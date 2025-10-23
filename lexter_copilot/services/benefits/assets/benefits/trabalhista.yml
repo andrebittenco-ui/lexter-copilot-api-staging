@@ -1,0 +1,34 @@
+acidente_trabalho:
+  id: "acidente_trabalho"
+  name: "Indenização por Acidente de Trabalho"
+  description: "Ações de indenização por danos materiais e morais decorrentes de acidentes de trabalho ou doenças ocupacionais, complementar aos benefícios previdenciários."
+  category: "trabalhista"
+  first_benefit_stage_id: "acidente_trabalho_triagem"
+
+rescisao_indireta:
+  id: "rescisao_indireta"
+  name: "Rescisão Indireta"
+  description: "Ações por rescisão indireta do contrato de trabalho quando o empregador comete falta grave, garantindo direitos como se fosse demissão sem justa causa."
+  category: "trabalhista"
+  first_benefit_stage_id: "rescisao_indireta_triagem"
+
+reversao_justa_causa:
+  id: "reversao_justa_causa"
+  name: "Reversão de Justa Causa"
+  description: "Ações para reversão de demissão por justa causa, buscando o reconhecimento da ilegalidade da dispensa e restabelecimento dos direitos trabalhistas."
+  category: "trabalhista"
+  first_benefit_stage_id: "reversao_justa_causa_triagem"
+
+revisao_fgts:
+  id: "revisao_fgts"
+  name: "Revisão do FGTS 1999–2013"
+  description: "Ações para revisão e correção do FGTS com aplicação de índices de correção mais favoráveis no período de 1999 a 2013."
+  category: "trabalhista"
+  first_benefit_stage_id: "revisao_fgts_triagem"
+
+vinculo_empregaticio:
+  id: "vinculo_empregaticio"
+  name: "Reconhecimento de Vínculo Empregatício"
+  description: "Ações para reconhecimento judicial de relação de emprego não formalizada, incluindo direitos trabalhistas como FGTS, 13º salário, férias."
+  category: "trabalhista"
+  first_benefit_stage_id: "vinculo_empregaticio_triagem"

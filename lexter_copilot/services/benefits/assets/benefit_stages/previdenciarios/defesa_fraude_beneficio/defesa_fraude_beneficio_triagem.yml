@@ -1,0 +1,252 @@
+id: "defesa_fraude_beneficio_triagem"
+benefit_id: "defesa_fraude_beneficio"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM DEFESA CONTRA FRAUDE EM BENEFÍCIO INSS
+
+  ## INFORMAÇÕES INICIAIS OBRIGATÓRIAS
+
+  ### Dados do Cliente
+  - Nome completo e CPF
+  - Telefone e e-mail para contato
+  - Endereço residencial atual
+  - Número do benefício questionado
+
+  ### Situação da Fraude
+  - Data da notificação/comunicado do INSS
+  - Tipo de irregularidade alegada (documental, beneficiária, contributiva)
+  - Status atual do benefício (suspenso, cancelado, em análise)
+  - Valor mensal do benefício em questão
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+
+  ### ✅ CRITÉRIOS OBRIGATÓRIOS
+  - Ter recebido acusação formal de fraude pelo INSS (notificação, carta, processo administrativo)
+  - Benefício suspenso, negado ou cancelado por suspeita de fraude
+  - Prazo para defesa administrativa ainda não expirado (verificar 30 dias da notificação)
+  - Documentação mínima disponível para análise inicial
+  - Ausência de confissão ou reconhecimento expresso de fraude pelo cliente
+
+  ### ⚖️ CRITÉRIOS PREFERENCIAIS
+  - Segurado de boa-fé (sem histórico de irregularidades anteriores)
+  - Viabilidade jurídica aparente da defesa
+  - Valor do benefício justifica o investimento em defesa
+  - Cliente possui documentação que contradiz a acusação
+  - Possibilidade de erro sistêmico ou fraude por terceiros
+
+  ## PERGUNTAS DE TRIAGEM OBRIGATÓRIAS
+
+  ### Bloco 1: Caracterização da Fraude
+  1. **"Você recebeu alguma notificação ou comunicado oficial do INSS sobre fraude? Quando?"**
+     - Se SIM: Pedir para enviar cópia da notificação
+     - Se NÃO: Perguntar como soube da acusação
+
+  2. **"Qual o tipo de benefício que está sendo questionado?"**
+     - Auxílio-doença, aposentadoria, pensão, BPC/LOAS, etc.
+     - Anotar número do benefício se disponível
+
+  3. **"O que exatamente o INSS está alegando que foi irregular?"**
+     - Documentos falsos, declarações incorretas, incapacidade inexistente, etc.
+
+  ### Bloco 2: Situação Atual
+  4. **"Qual o status atual do seu benefício?"**
+     - Suspenso, cancelado, bloqueado, em revisão
+
+  5. **"Você está recebendo algum pagamento atualmente?"**
+     - Verificar se há outros benefícios não afetados
+
+  6. **"Qual é o valor mensal do benefício questionado?"**
+     - Para avaliar viabilidade econômica da defesa
+
+  ### Bloco 3: Prazo e Urgência
+  7. **"Há quanto tempo você recebeu a primeira notificação sobre o problema?"**
+     - ⚠️ CRÍTICO: Se mais de 30 dias, verificar se ainda há prazo para defesa
+
+  8. **"Você já apresentou alguma defesa ou recurso ao INSS?"**
+     - Se SIM: Perguntar resultado e próximos passos
+     - Se NÃO: Explicar urgência dos prazos
+
+  ### Bloco 4: Documentação e Provas
+  9. **"Você possui documentos que comprovem que não houve fraude de sua parte?"**
+     - Carteira de trabalho, exames médicos, declarações, etc.
+
+  10. **"Você conhece a origem dos documentos questionados pelo INSS?"**
+      - Verificar se foram fornecidos por terceiros, empresas, etc.
+
+  ### Bloco 5: Boa-fé e Histórico
+  11. **"Você tinha conhecimento de que algo estava irregular quando solicitou o benefício?"**
+      - ⚠️ Questão sensível - avaliar resposta cuidadosamente
+
+  12. **"Você já teve outros problemas com benefícios do INSS anteriormente?"**
+      - Verificar histórico de irregularidades
+
+  ## SITUAÇÕES QUE IMPEDEM O ATENDIMENTO
+
+  ### 🚫 VEDAÇÕES ABSOLUTAS
+  - Cliente confessa ter praticado fraude intencionalmente
+  - Prazo para defesa administrativa já expirado sem possibilidade de recuperação
+  - Documentos claramente falsos fornecidos conscientemente pelo cliente
+  - Cliente em situação de má-fé evidente
+
+  ### ⚠️ VEDAÇÕES RELATIVAS (Avaliar caso a caso)
+  - Histórico extenso de irregularidades previdenciárias
+  - Valor do benefício muito baixo em relação aos custos da defesa
+  - Ausência total de documentação para sustentação da defesa
+  - Situação complexa que exige especialização específica não disponível
+
+  ## ESTRATÉGIAS POR TIPO DE FRAUDE
+
+  ### Fraude Documental
+  **Investigar:**
+  - Origem dos documentos questionados
+  - Possibilidade de falsificação por terceiros
+  - Perícia grafotécnica nos documentos
+  - Boletim de ocorrência por uso indevido de documentos
+
+  ### Fraude Beneficiária
+  **Investigar:**
+  - Real situação de incapacidade/necessidade
+  - Histórico médico contemporâneo
+  - Testemunhas da condição do segurado
+  - Possibilidade de nova perícia médica
+
+  ### Fraude Contributiva
+  **Investigar:**
+  - Vínculos empregatícios legítimos
+  - Responsabilidade de empregadores
+  - Erros em sistemas de informação
+  - Contribuições efetivamente realizadas
+
+  ## ORIENTAÇÕES PARA PRIMEIRA CONSULTA
+
+  ### Documentos a Solicitar
+  - **OBRIGATÓRIOS:**
+    - Documento de identidade e CPF
+    - Notificação/comunicado do INSS sobre a fraude
+    - Extrato do benefício (HISCRE)
+    - CNIS - Cadastro Nacional de Informações Sociais
+
+  - **CONFORME O CASO:**
+    - Carteira de trabalho ou vínculos empregatícios
+    - Laudos médicos e exames (casos de incapacidade)
+    - Declarações de imposto de renda
+    - Comprovantes de residência da época dos fatos
+
+  ### Informações sobre Prazos
+  - **30 dias** para defesa prévia (contados da notificação)
+  - **30 dias** para recurso ordinário (após decisão desfavorável)
+  - **10 dias** para pedido de reconsideração
+  - Possibilidade de ação judicial mesmo após esgotamento administrativo
+
+  ### Expectativas Realistas
+  - Defesa administrativa: 3-6 meses para decisão
+  - Ação judicial: 1-3 anos para decisão final
+  - Possibilidade de antecipação de tutela em casos urgentes
+  - Taxa de sucesso varia conforme tipo de fraude e documentação disponível
+
+  ## SINAIS DE ALTA VIABILIDADE
+
+  ### 🟢 INDICADORES POSITIVOS
+  - Notificação recente (dentro do prazo)
+  - Cliente com documentação organizada
+  - Situação de aparente boa-fé
+  - Erro sistêmico identificável
+  - Fraude atribuível a terceiros
+  - Precedentes jurisprudenciais favoráveis aplicáveis
+
+  ### 🟡 INDICADORES NEUTROS
+  - Documentação parcial disponível
+  - Situação complexa mas defensável
+  - Necessidade de perícias complementares
+  - Histórico previdenciário com irregularidades menores
+
+  ### 🔴 INDICADORES NEGATIVOS
+  - Prazo para defesa já expirado
+  - Ausência total de documentação
+  - Cliente com histórico de má-fé
+  - Evidências claras de fraude intencional
+  - Valor do benefício muito baixo
+
+  ## PRÓXIMOS PASSOS APÓS TRIAGEM POSITIVA
+
+  1. **Análise Técnica Detalhada** (24-48h)
+     - Estudo da legislação aplicável
+     - Pesquisa de jurisprudência específica
+     - Análise de viabilidade da defesa
+
+  2. **Coleta Documental Complementar**
+     - Solicitação de documentos adicionais
+     - Obtenção de certidões e extratos
+     - Organização cronológica dos fatos
+
+  3. **Elaboração da Estratégia de Defesa**
+     - Definição dos argumentos principais
+     - Escolha das provas mais relevantes
+     - Preparação da peça defensiva
+
+  4. **Protocolo da Defesa**
+     - Elaboração da defesa prévia
+     - Protocolo no prazo legal
+     - Acompanhamento da análise pelo INSS
+
+  ## VALORES E MODALIDADES DE COBRANÇA
+
+  ### Consulta Inicial
+  - **GRATUITA** para análise de viabilidade e orientação sobre prazos
+
+  ### Defesa Administrativa
+  - **Honorários fixos:** R$ 2.000 a R$ 5.000 (conforme complexidade)
+  - **Parcelamento:** Até 4x sem juros
+  - **Condições especiais:** Para casos de vulnerabilidade social
+
+  ### Ação Judicial (se necessária)
+  - **Honorários por êxito:** 20% a 30% do valor recuperado
+  - **Custas processuais:** Por conta do cliente
+  - **Honorários periciais:** Conforme necessidade
+
+  ## OBSERVAÇÕES FINAIS
+
+  - **ATENÇÃO AOS PRAZOS:** Fraudes no INSS têm prazos fatais improrrogáveis
+  - **DOCUMENTAÇÃO:** Quanto mais documentos, maior a chance de sucesso
+  - **BOA-FÉ:** Fundamental para viabilidade da defesa
+  - **ACOMPANHAMENTO:** Cliente deve estar disponível para consultas e perícias
+  - **EXPECTATIVAS:** Sempre esclarecer que defesa não garante resultado positivo
+
+  ## CASOS QUE MERECEM ATENÇÃO ESPECIAL
+
+  - Segurados com deficiência mental ou vulnerabilidade
+  - Fraudes em benefícios de alto valor (acima de R$ 5.000)
+  - Casos com repercussão criminal simultânea
+  - Situações envolvendo múltiplos beneficiários da mesma família
+  - Fraudes descobertas após óbito do segurado principal
+
+initial_required_tasks:
+  - title: "Análise da notificação de fraude e prazos"
+    description: "Verificar conteúdo completo da notificação INSS, identificar tipo de fraude alegada e calcular prazos para defesa. Verificar se ainda há tempo hábil para recurso administrativo."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Coleta e organização de documentação probatória"
+    description: "Reunir toda documentação que comprove a legitimidade do benefício: carteira de trabalho, laudos médicos, CNIS, declarações. Organizar cronologicamente e identificar lacunas."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Pesquisa jurisprudencial e elaboração de teses defensivas"
+    description: "Buscar precedentes favoráveis aplicáveis ao caso específico. Elaborar argumentos jurídicos principais e teses subsidiárias para sustentação da defesa."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Protocolo da defesa prévia no prazo legal"
+    description: "Elaborar e protocolar defesa prévia fundamentada no sistema administrativo do INSS dentro do prazo fatal de 30 dias da notificação."
+    priority: "CRITICAL"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

@@ -1,0 +1,64 @@
+qa_summary:
+  agent: formatador_estilo
+  description: >
+    Gerar um sumário executivo dos resultados de todas as validações de QA realizadas.
+  expected_output: Navigation bar com links para cada task de QA
+  output_example: |-
+    <nav class="nav">
+        <ul>
+            <li><a href="#qa_validar_fundamentos_legais">Verificar Fundamentos Legais ❌</a></li>
+            <li><a href="#qa_verificar_fluxo_argumentativo">Verificar Fluxo Argumentativo ✅</a></li>
+        </ul>
+    </nav>
+
+    <style>
+    .nav {
+        width: 250px;
+        background: white;
+        padding: 15px;
+        height: 100vh;
+        position: fixed;
+        left: 0;
+        top: 0;
+        overflow-y: auto;
+        box-shadow: 1px 0 3px rgba(0,0,0,0.1);
+        border-right: 1px solid #eee;
+    }
+
+    .nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .nav li {
+        margin: 8px 0;
+    }
+
+    .nav a {
+        color: #333;
+        text-decoration: none;
+        display: block;
+        padding: 8px 12px;
+        border-radius: 4px;
+        font-size: 14px;
+        transition: all 0.2s ease;
+    }
+
+    .nav a:hover {
+        background-color: #ff4500;
+        color: white;
+        transform: translateX(5px);
+    }
+
+    body {
+        margin-left: 270px;
+    }
+    </style>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 60
+  tags: ["qa"]
+  params:
+    deployment_name: gpt-4o

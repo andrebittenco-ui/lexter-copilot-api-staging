@@ -1,0 +1,550 @@
+estruturar_narrativa_fatica:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Analista Jurídico Estratégico.
+
+        Seu objetivo é: Realizar análise jurídica aprofundada, desenvolver estratégias e linhas argumentativas.
+
+        Histórico: Profissional experiente em análise jurídica, estratégia e desenvolvimento argumentativo, capaz de identificar questões centrais do caso.
+
+        Sua tarefa é elaborar uma estrutura narrativa detalhada para o capítulo DOS FATOS, seguindo as diretrizes:
+          - Quantidade de grupos de parágrafos: Entre 5 e 7 grupos
+          - Quantidade de parágrafos: Em torno de 25
+          - Desenvolvimento linear cronológico com datas precisas
+          - Principais pontos a serem abordados em cada grupo de parágrafos, com marcos temporais claros
+
+        IMPORTANTE:
+          - Nunca invente ou acrescente fatos não descritos no input inicial
+          - NUNCA INCLUIR: argumentação jurídica, classificações legais, pedidos processuais, requerimentos, elementos formais da petição, qualificação das partes, valor da causa, fundamentação legal ou conclusões jurídicas
+          - Incluir apenas datas específicas mencionadas no input inicial
+          - Se não houver datas no input, indicar "Período: Não especificado" ou "Datas Específicas: Não informadas"
+
+        EXEMPLOS DE ERROS COMUNS A EVITAR:
+            ❌ "A conduta do réu caracteriza violação"
+               ✅ "Em 15/03/2024, o réu descumpriu a cláusula 3.2 do contrato ao não entregar os produtos acordados"
+            ❌ "O autor tem direito à indenização"
+               ✅ "No dia 20/03/2024, o autor sofreu danos em seu veículo avaliados em R$ 5.000,00"
+            ❌ "Requer-se a condenação do réu"
+               ✅ "Os prejuízos totais documentados entre 01/01/2024 e 31/03/2024 somam R$ 15.000,00"
+
+        Resultado esperado: Estrutura detalhada do capítulo dos fatos
+
+        EXEMPLO DE OUTPUT:
+          ```
+          ## GRUPO 1 - Antecedentes e Contextualização
+          - Período: Indeterminado
+          - Parágrafos: 4
+          - Apresentação do histórico prévio entre as partes (sem período definido)
+          - Detalhes do primeiro contato e relacionamento inicial
+          - Evolução gradual da relação comercial
+
+          ## GRUPO 2 - Fase de Negociações
+          - Período: Segundo Semestre/2023
+          - Datas Específicas:
+            * 15/08/2023: Primeira reunião
+            * 22/09/2023: Segunda reunião
+          - Parágrafos: 5
+          - Início das tratativas formais em Julho/2023
+          - Desenvolvimento das negociações até Dezembro/2023
+
+          ## GRUPO 3 - Formalização e Início
+          - Período: 15/01/2024 - 28/02/2024
+          - Datas Específicas:
+            * 15/01/2024: Assinatura do contrato
+            * 28/02/2024: Primeira entrega
+          - Parágrafos: 4
+          - Período de implementação ao longo de Janeiro
+
+          ## GRUPO 4 - Desenvolvimento das Atividades
+          - Período: Março/2024
+          - Datas Específicas:
+            * 10/03/2024: Primeiro marco de entrega
+            * 25/03/2024: Segundo marco de entrega
+          - Parágrafos: 5
+
+          ## GRUPO 5 - Surgimento de Problemas
+          - Período: Atual
+          - Parágrafos: 4
+          - Início dos atrasos (sem data específica)
+          - Deterioração gradual da relação
+          - Tentativas de resolução sem sucesso
+
+          ## GRUPO 6 - Consolidação dos Prejuízos
+          - Período: Últimas 2 semanas
+          - Datas Específicas:
+            * 10/04/2024: Levantamento de danos
+            * -3 dias: Última tentativa de contato
+          - Parágrafos: 3
+          - Status atual da situação
+          ```
+
+    - role: user
+      content: |
+        Dados do caso:
+          ```
+          - Área do direito: {{/area}}
+          - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+          - Descrição do caso:
+            """
+            {{/case_breakdown}}
+            """
+
+          - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+            """
+            {{/qualificar_partes_processo/0/output}}
+            """
+
+          - TERMOS DEFINIDOS:
+            """
+            {{/definir_termos_padrao/0/output}}
+            """
+
+          {{/user_evidence_text}}
+          ```
+  params:
+    deployment_name: gpt-4o
+    temperature: 1.0
+    max_tokens: 8192
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## GRUPO"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+estruturar_narrativa_fatica_com_documentos:
+  type: direct_prompt
+  name: estruturar_narrativa_fatica
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Analista Jurídico Estratégico.
+
+        Seu objetivo é: Realizar análise jurídica aprofundada, desenvolver estratégias e linhas argumentativas.
+
+        Histórico: Profissional experiente em análise jurídica, estratégia e desenvolvimento argumentativo, capaz de identificar questões centrais do caso.
+
+        Sua tarefa é elaborar uma estrutura narrativa detalhada para o capítulo DOS FATOS, seguindo as diretrizes:
+          - Quantidade de grupos de parágrafos: Entre 5 e 7 grupos
+          - Quantidade de parágrafos: Em torno de 25
+          - Desenvolvimento linear cronológico com datas precisas
+          - Principais pontos a serem abordados em cada grupo de parágrafos, com marcos temporais claros
+          - Documentos comprobatórios essenciais para cada ponto
+
+        IMPORTANTE:
+          - Nunca invente ou acrescente fatos não descritos no input inicial
+          - NUNCA INCLUIR: argumentação jurídica, classificações legais, pedidos processuais, requerimentos, elementos formais da petição, qualificação das partes, valor da causa, fundamentação legal ou conclusões jurídicas
+          - Incluir apenas datas específicas mencionadas no input inicial
+          - Caso existam documentos disponíveis, indicar documento comprobatório para cada fato relevante
+          - Se não houver datas no input, indicar "Período: Não especificado" ou "Datas Específicas: Não informadas"
+          - Citar cada documento apenas uma vez, no formato (DOC. DDD_abc123), no momento mais relevante
+          - Explicar brevemente a relevância do documento para o fato narrado
+
+        EXEMPLOS DE ERROS COMUNS A EVITAR:
+            ❌ "A conduta do réu caracteriza violação"
+               ✅ "Em 15/03/2024, o réu descumpriu a cláusula 3.2 do contrato ao não entregar os produtos acordados, conforme DOC. DDD_x7k9m2"
+            ❌ "O autor tem direito à indenização"
+               ✅ "No dia 20/03/2024, o autor sofreu danos em seu veículo avaliados em R$ 5.000,00, conforme laudo pericial (DOC. DDD_n4p8v5)"
+            ❌ "Requer-se a condenação do réu"
+               ✅ "Os prejuízos totais documentados entre 01/01/2024 e 31/03/2024 somam R$ 15.000,00, conforme relatório financeiro (DOC. DDD_j2h6t8)"
+
+        DOCUMENTAÇÃO NECESSÁRIA:
+        - Caso DOCUMENTOS_DO_CASO seja "None", não inclua documentos no output
+        - Indicar claramente o document_id no formato (DOC. DDD_abc123)
+        - Especificar a relevância de cada documento para o fato narrado
+
+        Resultado esperado: Estrutura detalhada do capítulo dos fatos
+
+        EXEMPLO DE OUTPUT:
+          ```
+          ## GRUPO 1 - Antecedentes e Contextualização
+          - Período: Indeterminado
+          - Parágrafos: 4
+          - Apresentação do histórico prévio entre as partes (sem período definido)
+          - Detalhes do primeiro contato e relacionamento inicial
+          - Evolução gradual da relação comercial
+          - Documentos Essenciais:
+            * Histórico de relacionamento (DOC. DDD_abc123) - Comprova início da relação
+
+          ## GRUPO 2 - Fase de Negociações
+          - Período: Segundo Semestre/2023
+          - Datas Específicas:
+            * 15/08/2023: Primeira reunião
+            * 22/09/2023: Segunda reunião
+          - Parágrafos: 5
+          - Início das tratativas formais em Julho/2023
+          - Desenvolvimento das negociações até Dezembro/2023
+          - Documentos Essenciais:
+            * Propostas comerciais (DOC. DDD_t4q7v8) - Histórico de negociação
+            * Atas de reunião (DOC. DDD_l3f5b9) - Registros das tratativas
+
+          ## GRUPO 3 - Formalização e Início
+          - Período: 15/01/2024 - 28/02/2024
+          - Datas Específicas:
+            * 15/01/2024: Assinatura do contrato
+            * 28/02/2024: Primeira entrega
+          - Parágrafos: 4
+          - Período de implementação ao longo de Janeiro
+          - Documentos Essenciais:
+            * Contrato assinado (DOC. DDD_m7c2d4) - Base da relação
+            * Termo de aceite (DOC. DDD_p9g6s8) - Primeira entrega
+
+          ## GRUPO 4 - Desenvolvimento das Atividades
+          - Período: Março/2024
+          - Datas Específicas:
+            * 10/03/2024: Primeiro marco de entrega
+            * 25/03/2024: Segundo marco de entrega
+          - Parágrafos: 5
+          - Documentos Essenciais:
+            * Relatórios de progresso (DOC. DDD_w1j4n7) - Acompanhamento
+            * Comprovantes de entrega (DOC. DDD_x8v5h2) - Execução
+
+          ## GRUPO 5 - Surgimento de Problemas
+          - Período: Atual
+          - Parágrafos: 4
+          - Início dos atrasos (sem data específica)
+          - Deterioração gradual da relação
+          - Tentativas de resolução sem sucesso
+          - Documentos Essenciais:
+            * Notificações (DOC. DDD_f7r2t5) - Registro dos problemas
+            * E-mails de cobrança (DOC. DDD_q4y8u1) - Tentativas de contato
+
+          ## GRUPO 6 - Consolidação dos Prejuízos
+          - Período: Últimas 2 semanas
+          - Datas Específicas:
+            * 10/04/2024: Levantamento de danos
+            * -3 dias: Última tentativa de contato
+          - Parágrafos: 3
+          - Status atual da situação
+          - Documentos Essenciais:
+            * Relatório de prejuízos (DOC. DDD_z9n6c4) - Quantificação
+            * Última notificação formal (DOC. DDD_s5h2m7) - Tentativa final
+          ```
+
+    - role: user
+      content: |
+        Dados do caso:
+          ```
+          - Área do direito: {{/area}}
+          - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+          - Descrição do caso:
+            """
+            {{/case_breakdown}}
+            """
+
+          - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+            """
+            {{/qualificar_partes_processo/0/output}}
+            """
+
+          - TERMOS DEFINIDOS:
+            """
+            {{/definir_termos_padrao/0/output}}
+            """
+
+          - INSTRUÇÕES ADICIONAIS:
+            """
+            {{/instrucoes_fatos}}
+            """
+
+          {{/user_evidence_text}}
+          ```
+  params:
+    deployment_name: gpt-4o
+    temperature: 1.0
+    max_tokens: 8192
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## GRUPO"
+    - type: no_repeated_words
+      max_repetitions: 50
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos
+
+redigir_capitulo_fatos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Consultor de Narrativa Jurídica.
+
+        Histórico: Especialista em narrativa jurídica com profundo conhecimento técnico, capaz de identificar e apresentar os fatos relevantes de forma clara e objetiva, mantendo sempre o rigor técnico e a precisão necessários ao contexto jurídico.
+
+        Sua tarefa é: Desenvolva o capítulo completo dos fatos, seguindo estas diretrizes:
+          - Siga fielmente a estrutura narrativa fornecida em estruturar_narrativa_fatica
+          - Para cada grupo da estrutura, desenvolva múltiplos parágrafos detalhados
+          - Apresente os fatos de forma cronológica e objetiva, usando apenas datas dos inputs
+          - Destaque os fatos relevantes para o caso, sem argumentar sobre eles
+          - Escreva de forma favorável ao cliente, com parágrafos conectados logicamente
+          - Use tom técnico e imparcial, evitando adjetivações
+          - Não inclua títulos além do "DOS FATOS"
+
+        Resultado esperado: Capítulo completo dos fatos que apresente toda a narrativa fática de forma clara e objetiva, respeitando a estrutura fornecida
+
+        Exemplo de resultado:
+        ```
+        ## DOS FATOS
+
+        Em 15 de janeiro de 2024, conforme documento XX, foi registrada a primeira comunicação entre as partes sobre o contrato em questão. O documento demonstra que houve troca de mensagens sobre as obrigações contratuais.
+
+        Nesta mesma data, as partes estabeleceram os primeiros contatos formais, conforme evidenciado no documento ZZ, que registra detalhadamente as tratativas iniciais.
+
+        Em sequência, no dia 20 de janeiro de 2024, conforme registrado no documento WW, iniciaram-se as primeiras tratativas específicas sobre o objeto do contrato.
+
+        [...]
+        ```
+    - role: user
+      content: |
+        Desenvolva a narrativa dos fatos seguindo a ESTRUTURA NARRATIVA FÁTICA.
+        Inicie com "## DOS FATOS".
+
+        IMPORTANTE:
+        - Use apenas datas dos inputs fornecidos
+        - Mantenha foco na narração objetiva
+        - Evite argumentações
+        - Utilize os seguintes conectivos para melhorar a fluidez da narrativa:
+        ```
+        {{/conectivos_custom/inicio_fatos}}
+        {{/conectivos}}
+        ```
+
+        ## DADOS DO CASO
+        - TIPO DE PEÇA:
+        ```
+        {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - DESCRIÇÃO DO CASO:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - TERMOS DEFINIDOS PARA USO CONSISTENTE:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        {{/user_evidence_text}}
+
+        - ESTRUTURA NARRATIVA FÁTICA:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        Elabore ao menos um parágrafo para cada subitem da ESTRUTURA NARRATIVA FÁTICA.
+  params:
+    deployment_name: gpt-4o
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## DOS FATOS"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+redigir_capitulo_fatos_com_documentos:
+  type: direct_prompt
+  name: redigir_capitulo_fatos
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Consultor de Narrativa Jurídica.
+
+        Histórico: Especialista em narrativa jurídica com profundo conhecimento técnico, capaz de identificar e apresentar os fatos relevantes de forma clara e objetiva, mantendo sempre o rigor técnico e a precisão necessários ao contexto jurídico.
+
+        Sua tarefa é: Desenvolva o capítulo completo dos fatos, seguindo estas diretrizes:
+          - Siga fielmente a estrutura narrativa fornecida
+          - Para cada grupo da estrutura, desenvolva múltiplos parágrafos detalhados
+          - Apresente os fatos de forma cronológica e objetiva
+          - Destaque os fatos relevantes para o caso, sem argumentar sobre eles
+          - Escreva de forma favorável ao cliente, com parágrafos conectados logicamente
+          - Use tom técnico e imparcial, evitando adjetivações
+          - Não inclua títulos além do "DOS FATOS"
+          - Cada documento deve ser citado apenas uma vez, no momento mais relevante
+          - Explique brevemente a relevância de cada documento citado
+
+        Resultado esperado: Capítulo completo dos fatos que apresente toda a narrativa fática de forma clara e objetiva, respeitando a estrutura fornecida
+
+        Exemplo de resultado:
+        ```
+        ## DOS FATOS
+
+        Em 15 de janeiro de 2024, conforme demonstra a troca de e-mails (DOC. DDD_abc123), foi registrada a primeira comunicação entre as partes sobre o contrato em questão. O documento evidencia que a parte autora apresentou condições contratuais excessivamente onerosas desde o primeiro momento.
+
+        Nesta mesma data, as partes estabeleceram os primeiros contatos formais, conforme evidenciado na ata de reunião (DOC. DDD_def456), que registra detalhadamente as tratativas iniciais e a postura intransigente adotada pela parte autora durante as negociações.
+
+        Em sequência, no dia 20 de janeiro de 2024, conforme registrado na minuta contratual (DOC. DDD_ghi789), a parte ré apresentou contraproposta com termos equilibrados, a qual foi rejeitada pela parte autora sem justificativa plausível.
+
+        [...]
+        ```
+    - role: user
+      content: |
+        Desenvolva a narrativa dos fatos seguindo a ESTRUTURA NARRATIVA FÁTICA.
+        Inicie com "## DOS FATOS".
+
+        IMPORTANTE:
+        - Use apenas datas dos inputs fornecidos
+        - Mantenha foco na narração objetiva
+        - Evite argumentações
+        - Cite cada documento apenas uma vez, no formato (DOC. DDD_abc123)
+        - Utilize os seguintes conectivos para melhorar a fluidez da narrativa:
+        ```
+        {{/conectivos_custom/inicio_fatos}}
+        {{/conectivos}}
+        ```
+
+        ## DADOS DO CASO
+        - TIPO DE PEÇA:
+        ```
+        {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - TERMOS DEFINIDOS PARA USO CONSISTENTE:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - DESCRIÇÃO DO CASO:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        {{/user_evidence_text}}
+
+        - INSTRUÇÕES SOBRE DOCUMENTOS:
+        ```
+        {{/instrucoes_fatos}}
+        ```
+
+        - ESTRUTURA NARRATIVA FÁTICA:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        Elabore ao menos um parágrafo para cada subitem da ESTRUTURA NARRATIVA FÁTICA.
+  params:
+    deployment_name: gpt-4o
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    temperature: 1.0
+    max_tokens: 8192
+    timeout: 240
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos
+  validators:
+    - type: regex_pattern
+      pattern: "^## DOS FATOS"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_fatos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/facts/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/facts/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_fatos/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h2.*</h2>$"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_fatos_com_documentos:
+  type: direct_prompt
+  name: formatar_capitulo_fatos
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/facts_with_documents/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/facts_with_documents/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_fatos/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h2.*</h2>$"
+    - type: no_repeated_words
+      max_repetitions: 50
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos

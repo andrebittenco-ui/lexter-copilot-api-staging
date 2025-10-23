@@ -1,0 +1,208 @@
+id: "negativacao_indevida_triagem"
+benefit_id: "negativacao_indevida"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM NEGATIVAÇÃO INDEVIDA
+
+  **Explicação para o Cliente:**
+  "Entendo a frustração de ter seu nome negativado indevidamente. Isso causa transtornos enormes e você tem direito à reparação. Vamos analisar sua situação para verificar se essa negativação é irregular e buscar seus direitos, incluindo indenização por danos morais e remoção do seu nome dos órgãos de proteção ao crédito."
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Negativação comprovada em órgãos de proteção (SPC, Serasa, CCF, etc.)
+  - Dívida inexistente, quitada, prescrita ou com vício de origem
+  - Ausência ou inadequação da notificação prévia obrigatória
+  - Dentro do prazo prescricional (5 anos da ciência)
+  - Sem acordo específico sobre indenização por danos morais
+  - Danos configurados (automáticos em negativação indevida)
+
+  ## PERGUNTAS-CHAVE
+  - "Qual empresa negativou seu nome e qual o motivo alegado?"
+  - "Você deve essa dívida? Ela está quitada ou prescrita?"
+  - "Foi notificado antes da negativação?"
+  - "Quando descobriu a negativação e há quanto tempo está negativado?"
+  - "Tentou resolver com a empresa ou órgãos de proteção?"
+
+  ## QUESTÕES COMUNS E SITUAÇÕES ESPECIAIS
+
+  ### PRINCIPAIS IRREGULARIDADES:
+  - **Dívida prescrita** (5+ anos), **quitada sem baixa** ou **totalmente inexistente**
+  - **Ausência de notificação prévia** ou comunicação inadequada
+  - **Fraude/uso indevido de dados** pessoais por terceiros
+  - **Cobrança de terceiros** (cônjuge, parente) ou após morte
+  - **Valores incorretos** ou cobranças duplicadas
+
+  ### SETORES MAIS PROBLEMÁTICOS:
+  - **Bancos/Financeiras:** Contas encerradas, cartões não solicitados
+  - **Telecomunicações:** Cobranças pós-cancelamento, mudança de endereço
+  - **Varejo/Crediário:** Produtos devolvidos, garantias não respeitadas
+
+  ### CONSUMIDORES VULNERÁVEIS (proteção especial):
+  - **Idosos (60+), analfabetos, deficientes** - Valores majorados
+  - **Desempregados, rurais** - Dificuldades de comunicação/resolução
+
+  ## 1. VERIFICAÇÃO DA NEGATIVAÇÃO E ORIGEM
+  **Objetivo:** Identificar detalhes da negativação e vícios formais
+
+  ### MAPEAMENTO COMPLETO:
+  - "Em quais órgãos está negativado (SPC, Serasa, CCF, outros)? Quantas negativações?"
+  - "Nome completo da empresa credora? Tipo (banco, telecom, loja)?"
+  - "Valor exato e data da negativação? Número do contrato alegado?"
+  - "Já foi cliente desta empresa? Em que período?"
+
+  ### VERIFICAÇÃO DE DADOS E FRAUDE:
+  - "Dados estão corretos (nome, CPF, endereço)? Já mudou documentos?"
+  - "Tem homônimos na família? Já teve documentos roubados?"
+  - "Reconhece a empresa e o tipo de dívida alegado?"
+
+  **Orientação:** Verificar dados pessoais é fundamental para identificar fraude. Solicitar consulta atualizada nos órgãos.
+
+  ## 2. ANÁLISE DA LEGITIMIDADE DA DÍVIDA
+
+  ### RECONHECIMENTO E ORIGEM:
+  - "Reconhece a dívida? Contratou esse produto/serviço específico?"
+  - "Tem documentos do contrato? Como foi contratado (presencial, telefone, internet)?"
+  - "Se reconhece, está em dia? Quando foi o último pagamento?"
+  - "Pagou integralmente mas não deram baixa na negativação?"
+
+  ### ANÁLISE TEMPORAL (PRESCRIÇÃO):
+  - "Quando surgiu a dívida? Há quanto tempo parou de pagar?"
+  - "Passou mais de 5 anos desde o último vencimento?"
+  - "A empresa tentou cobrar antes de negativar? Por quanto tempo?"
+
+  ### SITUAÇÕES ESPECÍFICAS COMUNS:
+  **Bancos/Cartões:** "Encerrou conta? Contestou lançamentos? Desbloqueou cartão não solicitado?"
+  **Telecomunicações:** "Cancelou formalmente? Mudou de endereço? Devolveu equipamentos?"
+  **Outros:** "Estava desempregado/doente na época? Era menor quando contratou?"
+
+  **Orientação:** Dívidas com 5+ anos estão prescritas. Vícios de consentimento invalidam contratos.
+
+  ## 3. VERIFICAÇÃO DE NOTIFICAÇÃO PRÉVIA
+
+  ### EXISTÊNCIA E ADEQUAÇÃO:
+  - "Recebeu comunicação por escrito antes da negativação? Com quantos dias de antecedência?"
+  - "A notificação mencionava especificamente a negativação iminente?"
+  - "Dados estavam corretos (nome, CPF, endereço)? Você morava lá?"
+  - "Continha valor exato, origem da dívida e prazo para pagamento?"
+
+  ### FORMA E OPORTUNIDADE:
+  - "Como foi enviada (correio, e-mail, SMS)? Guarda comprovantes?"
+  - "Teve tempo para contestar? A empresa estava disponível para negociação?"
+  - "Explicava direitos de contestação e como resolver?"
+
+  **Explicação:** "CDC exige notificação prévia de 10 dias com dados corretos. Qualquer falha torna a negativação irregular."
+
+  ## 4. ANÁLISE DE IMPACTOS E DANOS SOFRIDOS
+
+  ### DANOS MATERIAIS:
+  - "Teve crédito negado? Perdeu financiamento, emprego ou oportunidades?"
+  - "Precisou pagar juros maiores ou usar crediário mais caro?"
+  - "Gastou dinheiro tentando resolver (cartório, advogado, deslocamento)?"
+
+  ### DANOS MORAIS E CONSTRANGIMENTOS:
+  - "Passou vergonha em lojas, bancos? Família/amigos souberam?"
+  - "Teve problemas de saúde (stress, ansiedade) por causa da negativação?"
+  - "Por quanto tempo ficou negativado indevidamente?"
+
+  ### IMPACTOS ESPECÍFICOS POR PROFISSÃO:
+  - **Comerciantes/Empresários:** "Afetou fornecedores, clientes, conta empresarial?"
+  - **Profissionais Liberais:** "Perdeu clientes? Afetou registro profissional?"
+  - **Servidores:** "Houve investigação? Afetou carreira/concursos?"
+
+  **Orientação:** Dano moral é automático (in re ipsa). Danos específicos e duração aumentam valor.
+
+  ## 5. TENTATIVAS DE RESOLUÇÃO E HISTÓRICO CREDITÍCIO
+
+  ### CONTATOS COM A EMPRESA:
+  - "Tentou resolver direto com a empresa? Por quais canais?"
+  - "Eles se dispuseram a explicar ou retirar? Fizeram acordo?"
+  - "Tem protocolos de atendimento? Acordo foi cumprido?"
+
+  ### ÓRGÃOS ADMINISTRATIVOS:
+  - "Tentou contestar no SPC/Serasa? Qual resposta?"
+  - "Usou Consumidor.gov.br, PROCON? Houve conciliação?"
+  - "Acionou órgão regulador (Bacen, Anatel)?"
+
+  ### HISTÓRICO CREDITÍCIO (SÚMULA 385 STJ):
+  - "Tem outras negativações além desta? São legítimas?"
+  - "Costuma pagar contas em dia? É primeira negativação?"
+  - "Já processou esta empresa antes?"
+
+  **Explicação:** "Tentativas administrativas mostram boa-fé e podem aumentar indenização se empresa nega resolver."
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem baseada nos critérios identificados.
+
+  ## INFORMAÇÕES TÉCNICAS ESSENCIAIS
+
+  ### VALORES INDENIZATÓRIOS (2024):
+  - **Primeira negativação:** R$ 8.000 a R$ 20.000
+  - **Consumidor vulnerável:** R$ 15.000 a R$ 30.000
+  - **Profissional liberal:** R$ 12.000 a R$ 25.000
+  - **Negativação múltipla:** R$ 3.000 a R$ 8.000 (Súmula 385 STJ)
+  - **Fraude/dados indevidos:** R$ 10.000 a R$ 25.000
+
+  ### PRAZOS CRÍTICOS:
+  - **Prescrição:** 5 anos da ciência da negativação
+  - **Notificação prévia:** 10 dias obrigatórios (CDC Art. 43, §2º)
+  - **Manutenção máxima:** 5 anos nos órgãos
+  - **Prescrição da dívida:** 5 anos do vencimento
+
+  ### BASE LEGAL PRINCIPAL:
+  - **CDC:** Art. 43, §§2º e 3º | **LGPD:** Art. 17 e 18
+  - **Lei 12.414/2011:** Cadastros de proteção
+  - **Súmula 359 STJ:** Dano moral automático
+  - **Súmula 385 STJ:** Múltiplas negativações reduzem valor
+
+  ### COMPETÊNCIA:
+  - **Foro:** Domicílio do consumidor | **Juizado:** Até R$ 60.720
+  - **Tutela urgente:** Cabível para cessar negativação
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE NEGATIVAÇÃO INDEVIDA
+
+  **CRITÉRIOS DE QUALIFICAÇÃO PRIORITÁRIA:**
+  ✅ **Dívida inexistente** (nunca contratou) ou **fraude**
+  ✅ **Dívida quitada sem baixa** ou **prescrita** (5+ anos)
+  ✅ **Ausência total de notificação prévia**
+  ✅ **Consumidor vulnerável** (idoso, analfabeto, deficiente)
+  ✅ **Primeira negativação** com histórico de bom pagador
+
+  **CRITÉRIOS DE DESQUALIFICAÇÃO:**
+  ❌ **Dívida legítima em aberto** com notificação adequada
+  ❌ **Múltiplas negativações legítimas** (Súmula 385 STJ)
+  ❌ **Acordo sobre danos morais** já firmado
+  ❌ **Prazo prescricional vencido** (5+ anos da ciência)
+
+  **SUBCATEGORIAS PRINCIPAIS:**
+  - **Dívida Inexistente/Fraude** | **Dívida Quitada** | **Dívida Prescrita**
+  - **Falta Notificação** | **Notificação Inadequada**
+  - **SPC/Serasa** | **CCF/Bancos** | **Setoriais**
+
+  **DIFERENÇAS vs OUTRAS DEMANDAS:**
+  - Dano moral **automático** (in re ipsa)
+  - Prescrição de **5 anos da ciência** da negativação
+  - **Tutela urgente** facilmente concedida
+  - **LGPD** potencializa direitos e valores
+
+initial_required_tasks:
+  - title: "Verificar legitimidade da dívida e prescrição"
+    description: "Analisar se dívida é inexistente, quitada, prescrita (5+ anos) ou fraudulenta, solicitando documentos comprobatórios"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Comprovar negativação e notificação prévia"
+    description: "Solicitar comprovante da negativação e verificar se houve notificação prévia adequada (10 dias, dados corretos)"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar danos e aplicar Súmula 385 STJ"
+    description: "Quantificar danos materiais/morais e verificar outras negativações para aplicação da Súmula 385 STJ"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

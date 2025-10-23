@@ -1,0 +1,210 @@
+id: "auxilio_doenca_triagem"
+benefit_id: "auxilio_doenca"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM AUXÍLIO-DOENÇA
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Segurado do INSS com qualidade de segurado mantida
+  - Incapacidade temporária para o trabalho por motivo de doença ou acidente
+  - Carência de 12 contribuições mensais (exceto acidentes de trabalho, doenças profissionais ou doenças especificadas em lei)
+  - Comprovação médica da incapacidade através de laudos médicos detalhados e atualizados
+  - Não estar recebendo auxílio-doença, aposentadoria por invalidez ou outro benefício incompatível
+  - Afastamento superior a 15 dias (CLT) ou imediato (autônomos/contribuintes individuais)
+
+  ## PERGUNTAS-CHAVE
+  - "Você tem carteira assinada ou contribui para o INSS como autônomo/MEI?"
+  - "Há quanto tempo você não consegue trabalhar por causa da doença?"
+  - "Possui laudos médicos detalhados que comprovem a incapacidade?"
+  - "A doença/acidente aconteceu no trabalho ou fora do trabalho?"
+  - "Quando foi sua última contribuição para o INSS?"
+  - "Já teve auxílio-doença negado pelo INSS anteriormente?"
+
+  ## QUESTÕES COMUNS
+  - **Perda da qualidade de segurado**: Verificar período de graça (12-36 meses dependendo da situação)
+  - **Documentação médica insuficiente**: Orientar sobre laudos especializados e exames complementares
+  - **Confusão com outros benefícios**: Esclarecer diferenças entre auxílio-doença, seguro-desemprego e aposentadoria por invalidez
+  - **Acidentes sem CAT**: Orientar sobre comunicação de acidente de trabalho
+  - **Incapacidade parcial**: Explicar que incapacidade para função habitual pode gerar direito ao benefício
+
+  ## 1. VERIFICAÇÃO DA QUALIDADE DE SEGURADO
+
+  **Situação contributiva:**
+  - "Você tem carteira assinada atualmente?"
+  - "Se não tem carteira assinada, quando foi sua última contribuição como autônomo/MEI?"
+  - "Ficou algum período sem contribuir? Por quanto tempo?"
+
+  **Orientação:** O período de graça é de 12 meses após a última contribuição para empregados. Para quem contribuiu mais de 10 anos, pode chegar a 24 meses. Desempregados que receberam seguro-desemprego têm até 36 meses.
+
+  **Estratégia comercial:** Tranquilizar o cliente explicando que mesmo períodos sem contribuir podem não impedir o benefício, aumentando confiança no serviço jurídico.
+
+  ## 2. ANÁLISE DA INCAPACIDADE E DOCUMENTAÇÃO
+
+  **Identificação da condição médica:**
+  - "Qual é o problema de saúde que está impedindo você de trabalhar?"
+  - "Esta condição te impede totalmente de exercer sua profissão atual?"
+  - "Há quanto tempo você está com este problema?"
+  - "A doença aconteceu por causa do trabalho, acidente de trabalho ou é doença comum?"
+
+  **Documentação médica necessária:**
+  - Laudos médicos especializados e detalhados (não apenas atestados simples)
+  - Exames complementares atuais (radiografias, ressonâncias, tomografias, etc.)
+  - Relatórios de tratamento e evolução médica
+  - Receitas médicas atuais demonstrando tratamento continuado
+  - CAT (Comunicação de Acidente de Trabalho) se aplicável
+
+  **Orientação técnica:** Documentação robusta é fundamental para sucesso no INSS e eventual ação judicial. Orientar sobre necessidade de laudos especializados versus atestados simples.
+
+  **Estratégia comercial:** Demonstrar expertise orientando sobre documentação adequada. Mencionar parcerias com médicos especializados se necessário.
+
+  ## 3. VERIFICAÇÃO DE CARÊNCIA E TIPO DE DOENÇA
+
+  **Análise do período contributivo:**
+  - "Há quanto tempo você contribui para o INSS?"
+  - "Teve algum período sem contribuir nos últimos anos?"
+
+  **Classificação da doença para carência:**
+  - **Doenças comuns**: 12 contribuições mensais obrigatórias
+  - **Acidentes de qualquer natureza**: sem carência
+  - **Doenças especificadas em lei** (câncer, AIDS, tuberculose ativa, etc.): sem carência
+  - **Doenças profissionais ou do trabalho**: sem carência
+
+  **Orientação:** Se a doença se enquadra nas exceções de carência, isso aumenta significativamente as chances de sucesso. Para doenças ocupacionais, buscar nexo causal com o trabalho.
+
+  ## 4. AFASTAMENTO DO TRABALHO E ASPECTOS TRABALHISTAS
+
+  **Para empregados CLT:**
+  - "Você já ficou afastado por mais de 15 dias consecutivos?"
+  - "A empresa pagou os primeiros 15 dias do afastamento?"
+  - "Tem atestados médicos cobrindo todo o período de afastamento?"
+  - "A empresa emitiu a CAT se for acidente/doença do trabalho?"
+
+  **Para autônomos/contribuintes individuais:**
+  - "Quando exatamente parou de trabalhar por causa da doença?"
+  - "Consegue comprovar que parou de trabalhar? (através de que meios?)"
+  - "Teve que recusar trabalhos por causa da doença?"
+
+  **Orientação:** Para CLT, o afastamento pelos primeiros 15 dias é responsabilidade da empresa. Para autônomos, a comprovação da incapacidade para trabalhar é mais subjetiva, mas igualmente válida.
+
+  ## 5. HISTÓRICO DE BENEFÍCIOS E PERÍCIAS
+
+  **Verificações de histórico:**
+  - "Já recebeu auxílio-doença antes por esta ou outra doença?"
+  - "Tem algum benefício do INSS atualmente?"
+  - "Já teve pedido de auxílio-doença negado pelo INSS?"
+  - "Se teve negativa, foi por qual motivo? Falta de documentação ou perícia médica?"
+
+  **Se houve negativa anterior:**
+  - "A negativa foi administrativa ou após perícia médica?"
+  - "Qual foi o motivo alegado pelo INSS?"
+  - "Houve mudança na sua condição de saúde desde a negativa?"
+
+  **Orientação:** Negativas administrativas são mais fáceis de reverter que negativas periciais. Histórico de benefícios anteriores pode ajudar ou prejudicar dependendo do contexto.
+
+  **Estratégia comercial:** Explicar que 70% dos casos negados administrativamente são ganhos na Justiça, tranquilizando clientes com negativas anteriores.
+
+  ## 6. ANÁLISE DE VIABILIDADE JURÍDICA
+
+  **Critérios de qualificação:**
+  - ✅ Qualidade de segurado confirmada ou dentro do período de graça
+  - ✅ Incapacidade comprovada por documentação médica adequada
+  - ✅ Carência cumprida (se doença comum) ou enquadramento em exceção
+  - ✅ Afastamento do trabalho devidamente documentado
+  - ✅ Ausência de benefícios incompatíveis em andamento
+
+  **Casos que merecem atenção especial:**
+  - Incapacidade parcial que impeça função habitual (Súmula 507 STJ)
+  - Doenças mentais/psiquiátricas com documentação consistente
+  - Casos de burnout ocupacional (nova jurisprudência)
+  - Fibromialgia e outras "doenças invisíveis" com documentação especializada
+  - Trabalhadores de economia gig (Uber, iFood, etc.)
+
+  ## 7. ESTRATÉGIA DE ABORDAGEM COMERCIAL
+
+  **Perfil do cliente ideal:**
+  - Trabalhadores em atividade contributiva regular
+  - Documentação médica já existente ou fácil de obter
+  - Incapacidade evidente para função atual
+  - Situação financeira comprometida pela doença
+
+  **Argumentos de conversão:**
+  - "Casos como o seu têm 85% de sucesso quando bem documentados"
+  - "Trabalhamos com honorários de sucesso - você só paga se ganhar"
+  - "Pode receber tanto o benefício mensal quanto valores atrasados"
+  - "Processo judicial tem prioridade de tramitação para casos de saúde"
+
+  **Objeções comuns e respostas:**
+  - **"Minha doença não é grave"**: "Não precisa ser grave, precisa impedir seu trabalho atual"
+  - **"Já foi negado pelo INSS"**: "70% dos casos negados administrativamente são ganhos na Justiça"
+  - **"Demora muito"**: "Casos de auxílio-doença têm tramitação prioritária, média de 8-12 meses"
+  - **"Não tenho dinheiro"**: "Honorários apenas em caso de sucesso, sem custo inicial"
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, considerando tanto a viabilidade técnica quanto o potencial comercial do caso.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Salário mínimo 2024: R$ 1.412,00
+  - Teto previdenciário: R$ 7.786,02
+  - Valor do benefício: 91% do salário-benefício
+  - Carência geral: 12 contribuições mensais (doenças comuns)
+  - Período de graça: 12-36 meses (dependendo da situação)
+  - Prazo prescricional: 10 anos para cobrança de parcelas em atraso
+  - Requerimento: Obrigatoriamente pelo Meu INSS (meu.inss.gov.br)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE AUXÍLIO-DOENÇA
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Auxílio-Doença (Auxílio por Incapacidade Temporária)
+  2. Subcategoria: Benefício Previdenciário Temporário
+  3. Verificação de requisitos mínimos:
+     - ✅ Qualidade de segurado mantida ou em período de graça
+     - ✅ Incapacidade temporária comprovada por laudos médicos
+     - ✅ Carência cumprida (12 meses) ou enquadramento em exceção
+     - ✅ Documentação médica especializada e atual
+     - ✅ Afastamento superior a 15 dias (CLT) ou comprovado (autônomos)
+     - ✅ Ausência de benefícios incompatíveis em andamento
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **vs. Aposentadoria por Invalidez**: Temporário vs. permanente, possibilidade de retorno ao trabalho
+  - **vs. Auxílio-Acidente**: Incapacidade total vs. sequela que reduz capacidade laboral
+  - **vs. Seguro-Desemprego**: Incapacidade por doença vs. desemprego involuntário
+  - **CLT vs. Autônomo**: Primeiros 15 dias pagos pela empresa vs. benefício desde primeiro dia
+  - **Doença comum vs. Ocupacional**: Carência obrigatória vs. sem carência
+
+  **PONTOS DE ATENÇÃO PARA CONVERSÃO:**
+  - Casos com negativa INSS têm alta taxa de conversão (urgência + frustração)
+  - Documentação médica robusta aumenta confiança do cliente na viabilidade
+  - Explicar diferencial da ação judicial vs. processo administrativo
+  - Destacar possibilidade de antecipação de tutela em casos urgentes
+  - Mencionar acompanhamento humanizado durante todo o processo
+
+initial_required_tasks:
+  - title: "Verificar qualidade de segurado no CNIS"
+    description: "Acessar extrato CNIS do cliente para confirmar qualidade de segurado e períodos contributivos. Verificar se está em período de graça."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar documentação médica especializada"
+    description: "Revisar laudos médicos, exames e relatórios para verificar adequação e necessidade de documentação complementar. Orientar sobre médicos especialistas se necessário."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular período de carência e enquadramentos"
+    description: "Verificar se cliente cumpre carência de 12 meses ou se enquadra em exceções (acidente, doença ocupacional, doença especificada em lei)."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar histórico de benefícios e estratégia processual"
+    description: "Pesquisar histórico de benefícios no PLENUS e definir estratégia processual. Se houve negativas anteriores, analisar motivos e mudanças na situação."
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

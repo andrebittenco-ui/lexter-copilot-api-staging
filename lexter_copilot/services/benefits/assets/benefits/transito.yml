@@ -1,0 +1,6 @@
+cnh_cassada:
+  id: "cnh_cassada"
+  name: "Carteira de Motorista Cassada (Cassação/Suspensão da CNH)"
+  description: "Defesa em processos administrativos de cassação ou suspensão da carteira nacional de habilitação, incluindo recursos e pedidos de reconsideração."
+  category: "transito"
+  first_benefit_stage_id: "cnh_cassada_triagem"

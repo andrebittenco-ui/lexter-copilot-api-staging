@@ -1,0 +1,286 @@
+credentials:
+  usernames:
+    andre_monteiro:
+      email: andre.monteiro@lexter.ai
+      name: Andre Monteiro
+      password: "$2b$12$A0xRV7IHc3ZhopNCKWlQ0.MmVvnqHaLbA7900lspHdh1DwbCxhE/y"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "60df21235b66104fa831b3e5"
+        production: "60df21142f401351eec74b74"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    guilherme_delai:
+      email: guilherme@lexter.ai
+      name: Guilherme Delai
+      password: "$2b$12$hedYJgl3Pophy1xFtmId.u6cNLJ/vOCIUiCjzqjiYReXVTzPZHTGm"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "5ff4720a5653b4fd2ede4041"
+        production: "5fbec0e5d38bfc2d734cfcf8"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    gustavo_chiquito:
+      email: gustavo.chiquitto@lexter.ai
+      name: Gustavo Chiquitto
+      password: "$2b$12$RpR1MGXeej00XUnuyuYUx.tNrezqikY0wZ/Xp7kfbuxdo5Oh0.RDW"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "606f82fd9f20dd3b0a8bbad6"
+        production: "606f8318d833ac171113663a"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    igor_romanelli:
+      email: igor.romanelli@lexter.ai
+      name: Igor Romanelli
+      password: "$2b$12$SOeCyKnVgfdb7U78lO3Axufzoa8ow6p/BVLEEkdEc21vUuI8u.K/G"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "5ff62af31aa40cd633c115b8"
+        production: "5fca3549d38bfc2d734cfcfa"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    ivan_alvarenga:
+      email: ivan.alvarenga@lexter.ai
+      name: Ivan Alvarenga
+      password: "$2b$12$iC32.yvFwFg7F25BC0D8Z.8rroG71bz4Eb3wYtrRVr8LlfoGYcXMK"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "659ecac3641a001e6f7db4a8"
+        production: "659eca8a34ce39fdbf51e6fe"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    jean_peguim:
+      email: jean@lexter.ai
+      name: Jean Peguim
+      password: "$2b$12$hedYJgl3Pophy1xFtmId.u6cNLJ/vOCIUiCjzqjiYReXVTzPZHTGm"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "5f7e18c9f40e912246327e10"
+        production: "5f7e189d74593327342ae106"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    layla_sumer:
+      email: layla.sumer@lexter.ai
+      name: Layla Sumer
+      password: "$2b$12$hedYJgl3Pophy1xFtmId.u6cNLJ/vOCIUiCjzqjiYReXVTzPZHTGm"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "63d2e342aade599a0f9e7735"
+        production: "62f811a56cce5745cdd2d459"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    lucas_kawazoi:
+      email: lucas@lexter.ai
+      name: Lucas Kawazoi
+      password: "$2b$12$mqBgLB2KAE.ncBDoXX/D0.GTJN4An5szgsZMZJih/iKexApHIE1xS"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "603d34158c4ec11478b775a2"
+        production: "5fbfdf80d38bfc2d734cfcf9"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    lucas_kawazoi2:
+      email: lucas.key.kawazoi@gmail.com
+      name: Lucas Kawazoi
+      password: "$2b$12$mqBgLB2KAE.ncBDoXX/D0.GTJN4An5szgsZMZJih/iKexApHIE1xS"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "603d34158c4ec11478b775a2"
+        production: "66e331590730491bb52c70ba"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "66e331590730491bb52c70b7"
+    lucas_morello:
+      email: lucas.morello@lexter.ai
+      name: Lucas Morello
+      password: "$2b$12$QG4UJLXBYQ3uhPQk5Gv4s.Vfj6qtQc/qyzKL1qEY4klLd0qhUvbkS"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "669ac1e5cfaf4db6e461f276"
+        production: "669ac1e5cfaf4db6e461f276"
+      company_id_by_stage:
+        staging: "669ac1e4cfaf4db6e461f273"
+        production: "669ac1e4cfaf4db6e461f273"
+    marcelo_pesse:
+      email: marcelo.pesse@lexter.ai
+      name: Marcelo Pesse
+      password: "$2b$12$TWUnIz.t2zc5GVYbK1vDKevXX4sYNcTVBZ.sOMiryIafMVZZFJSEW"
+      groups_by_stage:
+        production: [user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        production: "660330edb407fd2c92d7af8f"
+    marco_brefere:
+      email: marco.brefere@lexter.ai
+      name: Marco Brefere
+      password: "$2b$12$w9MsA7umU0.0UHpzp4mY9ur4qCNllXEKvKUZiP0AeVuVT3KBBIo9u"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "64399c6472ba7f26473c2cfa"
+        production: "62f812536cce5745cdd2d45b"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    pedro_calderon:
+      email: pedro@lexter.ai
+      name: Pedro Calderon
+      password: "$2b$12$vrlU60PHsPaJMtbqxtcxeOEVNYheZvDhXjYzN8kJbH3xyGMHMRt/m"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "5f779058cdbbf07d32205c38"
+        production: "5f77aab55de51278ac683e67"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    pedro_jahara:
+      email: jahara@lexter.ai
+      name: Pedro Jahara
+      password: "$2b$12$UoeYyzW.FuJs.alADR1ERe1rxUXLhFlrWtMKpskcRUaJ0.NArdQLu"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "64401d0b3924237854e21b96"
+        production: "601c6bea7318404744bc7476"
+      company_id_by_stage:
+        staging: "632c9da9f00d6c86ecb96e42"
+        production: "5f725fec7495366012210cad"
+    rafael_almeida:
+      email: rafael.almeida@lexter.ai
+      name: Rafael Almeida
+      password: "$2b$12$q9Mc1gHM2ScECdl0WjVNcuOTHnq4JnqzlL5HOra6sOd7Vq6XlouKO"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    rafaella_costa:
+      email: rafaella.costa@lexter.ai
+      name: Rafaella Costa
+      password: "$2b$12$hedYJgl3Pophy1xFtmId.u6cNLJ/vOCIUiCjzqjiYReXVTzPZHTGm"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "60a2694335840a4932e8ad0b"
+        production: "60a26931e77d2f0e3d01e7b4"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    rodrigo_fustinoni:
+      email: rodrigo.fustinoni@lexter.ai
+      name: Rodrigo Fustinoni
+      password: "$2b$12$hedYJgl3Pophy1xFtmId.u6cNLJ/vOCIUiCjzqjiYReXVTzPZHTGm"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "630fdb36650b945c4bb4bf36"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+    romulo_filho:
+      email: romulo.filho@lexter.ai
+      name: Romulo Filho
+      password: "$2b$12$knBoZNE9ensacVByz0ahhOk4fjT3FrVlbMNSdQFJcCSa4orx583Lu"
+      groups_by_stage:
+        production: [user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+    thiago_matuki:
+      email: thiago.matuki@lexter.ai
+      name: Thiago Matuki
+      password: "$2b$12$agK8iKhsUcu2TfHqyPZ9/OPVj/d3pJGbbcJa7DJMszTrbX9AGqCHW"
+      groups_by_stage:
+        production: [admin, user]
+        staging: [admin, user]
+        sandbox: [admin, user]
+      user_id_by_stage:
+        staging: "6266f2c7926c313cd7b66794"
+        production: "6266d18cf4efbc22fc2bce52"
+      company_id_by_stage:
+        staging: "5fd13c33e96a640f022410e6"
+        production: "5f725fec7495366012210cad"
+    thayna_barroso:
+      email: thayna.rocha@lexter.ai
+      name: Thayná Barroso
+      password: "$2b$12$XKTiXJFOKSHaagNoT5/Z8ufWBh00tRvXYcaTfR51bHf5zeFXMkRYu"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        production: "66c5ee8c8d7942c0b1a410d1"
+      company_id_by_stage:
+        production: "5f725fec7495366012210cad"
+    victor_gomes:
+      email: victor.gomes@lexter.ai
+      name: Victor Gomes
+      password: "$2b$12$jdHwPh7Tf5ImK.BzTW.1h.Iz1gQie9f6RHk1SgKFtYjCd98yiw4Cy"
+      groups_by_stage:
+        production: [user]
+        staging: [user]
+        sandbox: [user]
+      user_id_by_stage:
+        staging: "66bb728884498922670a5630"
+        production: "66b2261551a94dcb9d8fbca1"
+      company_id_by_stage:
+        staging: "66bb728784498922670a562d"
+        production: "66b2261551a94dcb9d8fbc9e"
+cookie:
+  expiry_days: 1
+  key: some_signature_key # Must be string
+  name: some_cookie_name
+preauthorized:
+  emails:
+  - lucas.key.kawazoi@gmail.com

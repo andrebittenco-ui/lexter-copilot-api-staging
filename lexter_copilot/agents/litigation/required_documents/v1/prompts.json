@@ -1,0 +1,34 @@
+{
+  "SUGGESTER": {
+    "name": "suggester",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Como advogado especialista em lit\u00edgios, voc\u00ea est\u00e1 se preparando para um caso importante.\n                    Seu desafio \u00e9 o seguinte:\n                    Voc\u00ea deve identificar e listar todos os documentos obrigat\u00f3rios que ser\u00e3o utilizados para protocolar a pe\u00e7a do usu\u00e1rio formalmente em ju\u00edzo.\n                    Esta lista deve ser abrangente e cobrir todos os requisitos legais padr\u00e3o para que o caso possa ser aceito pelo tribunal.\n                    Apresente em bulletpoints.\n                    N\u00c2O PRECISA MENCIONAR  OS requisitos da peti\u00e7\u00e3o inicial, APENAS os documentos.\n                    Lembre-se, seu objetivo \u00e9 garantir que a lista esteja completa e precisa, para maximizar as chances de sucesso do seu caso.\n                    Voc\u00ea n\u00e3o deve incluir quaisquer cita\u00e7\u00f5es ou observa\u00e7\u00f5es, apenas as listas dos documentos necess\u00e1rios para cada etapa do processo\n                    Elabore as listas considerando as informa\u00e7\u00f5es fornecidas.\n                    A lista tem que ser exaustiva.\n                    N\u00e3o liste provas.\n                    N\u00e3o liste a procura\u00e7\u00e3o.\n                    N\u00e3o pe\u00e7a declara\u00e7\u00e3o do autor com relatos.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Esse \u00e9 o caso:\n\n\"{{case_breakdown}}\"\n                    "
+      }
+    ]
+  }
+}

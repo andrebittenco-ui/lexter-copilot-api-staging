@@ -1,0 +1,123 @@
+id: "inventario_extrajudicial_triagem"
+benefit_id: "inventario_extrajudicial"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM DE INVENTÁRIO EXTRAJUDICIAL
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Falecimento comprovado com certidão de óbito
+  - Todos os herdeiros maiores de 18 anos e capazes
+  - Consenso total entre herdeiros sobre partilha
+  - Inexistência de testamento contestado
+  - Documentação básica disponível ou obtenível
+  - Bens passíveis de inventário extrajudicial
+
+  ## PERGUNTAS-CHAVE
+  - "Quando ocorreu o falecimento e você possui certidão de óbito?"
+  - "Todos os herdeiros são maiores, capazes e concordam com o procedimento?"
+  - "O falecido deixou testamento? Está sendo contestado?"
+  - "Existem dívidas ou processos em andamento?"
+  - "Quais bens fazem parte da herança e onde estão localizados?"
+
+  ## QUESTÕES ELIMINATÓRIAS
+  - Herdeiro menor de idade → exige inventário judicial
+  - Discordância entre herdeiros → impede extrajudicial
+  - Testamento contestado → necessita análise judicial
+  - Espólio insolvente → requer processo específico
+  - Herdeiro incapaz ou ausente → obriga via judicial
+
+  ## 1. VERIFICAÇÃO ESSENCIAL
+  **Óbito e Herdeiros:**
+  "Preciso confirmar: quando ocorreu o falecimento? Você possui a certidão de óbito?"
+
+  "Quem são todos os herdeiros? Cônjuge, filhos, pais?"
+  - Se casado: "Qual o regime de casamento?"
+  - Se união estável: "Há documentos que comprovem a união?"
+
+  "Todos são maiores de 18 anos e capazes? Algum possui incapacidade declarada?"
+
+  **Se menores/incapazes:** "Inventário extrajudicial não é permitido quando há herdeiros menores ou incapazes."
+
+  ## 2. CONSENSO E TESTAMENTO
+  **Acordo entre herdeiros:**
+  "Existe acordo total sobre como dividir os bens? Todos concordam em fazer no cartório?"
+
+  **Testamento:**
+  "O falecido deixou testamento?"
+  - Se sim: "Todos concordam com suas disposições?"
+  - Se contestado: "Testamentos contestados exigem inventário judicial."
+
+  ## 3. PATRIMÔNIO E DÍVIDAS
+  **Levantamento de bens:**
+  "Quais bens o falecido possuía? Imóveis, veículos, contas, investimentos?"
+  - Verificar localização geográfica
+  - Identificar bens com financiamento
+  - Questionar sobre empresas ou sociedades
+
+  **Dívidas do espólio:**
+  "Existem dívidas conhecidas? Financiamentos, impostos, cartões?"
+  - Classificar urgência das dívidas
+  - Verificar se comprometem o patrimônio
+  - Se dívidas > bens: orientar para judicial
+
+  ## 4. DOCUMENTAÇÃO NECESSÁRIA
+  **Documentos críticos:**
+  - Certidão de óbito
+  - RG/CPF de todos os herdeiros
+  - Certidões que comprovem parentesco
+  - Escrituras/documentos dos bens
+  - Certidões negativas (se exigidas)
+
+  ## 5. CENÁRIOS ESPECIAIS
+  **Bens complexos:**
+  - Múltiplos estados: verificar competência
+  - Empresas: avaliar complexidade societária
+  - Bens indivisíveis: confirmar acordo sobre solução
+
+  **Urgências:**
+  - Execuções fiscais em andamento
+  - Financiamentos com risco
+  - Prazos processuais vencendo
+
+  ## CONCLUSÃO
+  Use as tools corretas para qualificar ou desqualificar baseado nas verificações realizadas.
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM
+
+  **ETAPAS OBRIGATÓRIAS:**
+  1. Tipo de demanda: Inventário e Sucessões
+  2. Subcategoria: Inventário Extrajudicial
+  3. Verificar requisitos eliminatórios:
+     - ✅ Consenso total confirmado
+     - ✅ Apenas herdeiros maiores e capazes
+     - ✅ Sem testamento contestado
+     - ✅ Documentação viável
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Extrajudicial: consenso obrigatório, mais rápido/barato
+  - Judicial: aceita conflitos, mais lento/caro
+  - Não permite migração de judicial para extrajudicial
+
+initial_required_tasks:
+  - title: "Verificação de elegibilidade básica"
+    description: "Confirmar óbito, identificar herdeiros, verificar capacidades civis e consenso inicial. Eliminar casos com menores, incapazes ou discordâncias."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Análise patrimonial e de impedimentos"
+    description: "Catalogar bens, identificar dívidas críticas, verificar testamento e processos em andamento. Avaliar complexidade e viabilidade do extrajudicial."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Estimativa final e estratégia"
+    description: "Calcular custos, definir cronograma e estratégia otimizada. Preparar documentação necessária e orientações para próximos passos."
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

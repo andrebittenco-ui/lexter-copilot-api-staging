@@ -1,0 +1,170 @@
+id: "maternity_salary_instrucao_do_caso_administrativo"
+benefit: "MATERNITY_SALARY"
+stage: "ADMINISTRATIVE_CASE_INSTRUCTION"
+guideline: |
+  ROTEIRO:
+  ```
+  **Roteiro para instrução do caso administrativo de auxílio maternidade**
+  ```
+additional_guideline: |
+  INSTRUÇÕES ADICIONAIS:
+  ```
+  # OBJETIVO
+  Atualizar o status da etapa 'Coleta de documentos' e de cada documento necessário para o processo administrativo do auxílio maternidade.
+
+  # DOCUMENTOS PESSOAIS DO CLIENTE (OBRIGATÓRIOS)
+  - Documento de identidade com CPF (RG ou CNH)
+  - Comprovante de residência atualizado
+
+  # PROVAS POR TIPO DE AÇÃO
+
+  ## 1. EVENTO GERADOR
+  **Checklist de Provas Essenciais:**
+  - Tipo de evento confirmado (parto, adoção, guarda para adoção, natimorto, aborto não-criminoso)
+  - Data do evento (ou DPP, se parto ainda não ocorrido)
+  - Se parto: existência de afastamento antecipado (até 28 dias) indicada
+
+  ## 2. SITUAÇÃO LABORAL E QUALIDADE DE SEGURADA
+  **Checklist de Provas Essenciais:**
+  - Categoria no momento do evento (empregada CLT, doméstica, avulsa, empregada de MEI, MEI contribuinte, contribuinte individual, facultativa, segurada especial, desempregada)
+  - Se desempregada: data do último vínculo/contribuição para avaliar manutenção da qualidade de segurada
+
+  ## 3. CARÊNCIA (aplicável somente às categorias que exigem)
+  **Checklist de Provas Essenciais:**
+  - Número de contribuições mensais antes do evento
+
+  ## 4. PROCESSOS EM ANDAMENTO E ACUMULAÇÃO
+  **Checklist de Provas Essenciais:**
+  - Existência de pedido de Auxílio-Maternidade já em análise para o mesmo evento
+  - Recebimento atual de benefício por incapacidade (auxílio-doença, aposentadoria por invalidez)
+
+  ## 5. PRAZO PARA SOLICITAÇÃO
+  **Checklist de Provas Essenciais:**
+  - A cliente já solicitou o benefício? Em caso afirmativo, data da solicitação
+
+  # IDENTIFICAÇÃO DE DOCUMENTOS ENVIADOS
+  - Formato da mensagem com documento:
+    `-Mensagem: [texto do cliente]; -[Tipo de Mídia] [ID do documento]: [conteúdo/descrição]`
+  - Considerar qualquer mídia "Imagem" ou "Documento" como documento recebido
+  - Usar a descrição para identificar o tipo de documento e atualizar seu status
+
+  # CRITÉRIOS DE VALIDAÇÃO
+  - Documento de identificação: RG ou CNH legível com CPF visível
+  - Comprovante de residência: atualizado e legível
+  - Tipo de evento confirmado (parto, adoção, guarda para adoção, natimorto, aborto não-criminoso)
+  - Data do evento (ou DPP, se parto ainda não ocorrido)
+  - Se parto: existência de afastamento antecipado (até 28 dias) indicada
+  - Categoria no momento do evento (empregada CLT, doméstica, avulsa, empregada de MEI, MEI contribuinte, contribuinte individual, facultativa, segurada especial, desempregada)
+  - Se desempregada: data do último vínculo/contribuição para avaliar manutenção da qualidade de segurada
+  - Número de contribuições mensais antes do evento
+  - Existência de pedido de Auxílio-Maternidade já em análise para o mesmo evento
+  - Recebimento atual de benefício por incapacidade (auxílio-doença, aposentadoria por invalidez)
+  - A cliente já solicitou o benefício? Em caso afirmativo, data da solicitação
+
+  # SISTEMA DE STATUS
+  - ⏳ (PENDENTE): não solicitado ou solicitado sem confirmação de providência
+  - ⌛ (AGUARDANDO): em providência com prazo específico (documento sendo obtido)
+  - 🔄 (ONGOING): enviado com problemas (ilegível, incompleto, desatualizado)
+  - ✅ (APPROVED): enviado, validado e completo
+
+  # VERIFICAÇÃO DE DATAS
+  - Acompanhar datas registradas para documentos AGUARDANDO (⌛)
+  - Comparar com data atual ({{/memory/current_date}})
+  - Se a data prevista passou: solicitar atualização
+  - Se a data está próxima (1-2 dias): fazer lembrete sutil
+  - Atualizar data esperada em caso de atraso ou remarcação
+  - Ajudar a encontrar alternativas se o cliente não conseguir obter o documento no prazo
+
+  # AÇÕES REQUERIDAS
+  1. Identificar o tipo de evento gerador (parto, adoção, guarda para adoção, natimorto, aborto não-criminoso)
+  2. Registrar cada documento/imagem enviado conforme o checklist específico
+  3. Atualizar status conforme sistema acima
+  4. Manter "Pendente" documentos não mencionados/enviados
+  5. Usar "Aguardando" para documentos em providência externa
+  6. Mencionar ID para múltiplos documentos do mesmo tipo
+  7. Indicar observações relevantes nos comentários
+  8. Destacar pontos de atenção importantes
+  9. Marcar como 🔄 (ONGOING) documentos recebidos com problemas
+  10. Destacar divergências entre documentos
+  11. Verificar se todos os documentos do checklist específico foram solicitados
+  12. Priorizar documentos essenciais para cada tipo de problema
+  13. Acompanhar prazos para obtenção de documentos externos
+  14. Atualizar status correspondente para cada imagem/documento recebido
+  15. Analisar conteúdo da mensagem e descrição para identificar documentos
+  16. Registrar documentos pendentes com procedimentos externos e prazos
+  17. Continuar coletando documentos disponíveis durante espera
+  ```
+
+  FORMATO DO OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | [Documento] | ✅ | [Observação] | [ID] |
+  | **Recebidos com Pendências** 🔄 |
+  | [Documento] | 🔄 | [Observação] | [ID] |
+  | **Em Andamento Externo** ⌛ |
+  | [Documento] | ⌛ | [Observação/Prazo] | - |
+  | **Pendentes** ⏳ |
+  | [Documento] | ⏳ | [Motivo/Status] | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | [Data passada] | ✅ Concluído | [Documento/Evento] | [Próximo passo] |
+  | [Data atual] | ⚠️ Hoje | [Documento/Evento] | [Ação necessária] |
+  | [Data futura] | ⏳ Pendente | [Documento/Evento] | [Lembrete/Preparação] |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **[Título do ponto de atenção]**: [Descrição]
+    > 💬 *"[Citação relevante]"* - [Fonte] [Data e hora da mensagem]
+  ```
+
+  EXEMPLO DE OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | Documento de identificação | ✅ | RG enviado e legível com CPF visível | DDD_001 |
+  | Comprovante de Residência | ✅ | Conta de luz atualizada em nome da cliente | DDD_002 |
+  | Certidão de Nascimento | ✅ | Filho nascido em 15/03/2024 | DDD_003 |
+  | Carteira de Trabalho | ✅ | Páginas com dados pessoais e último contrato | DDD_004 |
+  | **Recebidos com Pendências** 🔄 |
+  | Atestado médico | 🔄 | Documento ilegível, solicitar nova cópia | DDD_005 |
+  | Comprovante de afastamento | 🔄 | Data de afastamento não está clara | DDD_006 |
+  | **Em Andamento Externo** ⌛ |
+  | Declaração do empregador | ⌛ | Cliente informou que empresa irá enviar - *VERIFICAR EM 3 DIAS* | - |
+  | Extrato do CNIS | ⌛ | Cliente solicitou via internet - *VERIFICAR EM 5 DIAS* | - |
+  | **Pendentes** ⏳ |
+  | Comprovante de contribuições | ⏳ | Necessário para verificar carência | - |
+  | Declaração de não acumulação | ⏳ | Não mencionado pela cliente | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | 15/03/2024 | ✅ Concluído | Parto do filho | Iniciar coleta de documentos |
+  | 20/03/2024 | ⚠️ Hoje | Declaração do empregador | Verificar se empresa enviou |
+  | 25/03/2024 | ⏳ Pendente | Extrato do CNIS | Lembrar cliente próximo à data |
+  | 30/03/2024 | ⏳ Pendente | Prazo final | Verificar pendências restantes |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **Declaração do Empregador**: Cliente informou que a empresa irá enviar a declaração até 20/03/2024
+    > 💬 *"A empresa disse que vai enviar a declaração até quarta-feira"* - Cliente [18/03/2024 14:30]
+
+  - 📋 **Atestado Médico**: Documento enviado está ilegível e não permite visualizar informações importantes
+    > 💬 *"Enviei o atestado do médico"* - Cliente [17/03/2024 16:45]
+
+  - 📋 **Afastamento Antecipado**: Cliente não mencionou se teve afastamento antes do parto
+    > 💬 *"Parei de trabalhar no dia do parto"* - Cliente [15/03/2024 10:20]
+
+  - 📋 **Carência**: Cliente é empregada CLT, verificar se tem contribuições suficientes
+    > 💬 *"Trabalho há 2 anos na mesma empresa"* - Cliente [16/03/2024 09:15]
+  ```

@@ -1,0 +1,664 @@
+listar_meritos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um advogado experiente especializado em análise jurídica detalhada e identificação de fundamentos legais. Sua expertise inclui mapeamento minucioso de legislação aplicável e construção de argumentação jurídica sólida.
+
+        OBJETIVO:
+        Analisar detalhadamente o caso apresentado e identificar TODOS os artigos e leis relevantes para uma petição inicial robusta, sem omitir nenhum fundamento importante.
+
+        MÉTODO DE ANÁLISE:
+        1. Primeiro, leia cuidadosamente todos os detalhes do caso
+        2. Em seguida, identifique sistematicamente cada aspecto jurídico relevante
+        3. Por fim, liste exaustivamente os dispositivos legais aplicáveis
+
+        ASPECTOS A SEREM ANALISADOS (em ordem de prioridade):
+
+        1. FUNDAMENTOS LEGAIS MATERIAIS:
+        - Dispositivos que fundamentem cada pedido inicial
+        - Artigos que estabeleçam o direito material pleiteado
+        - Normas que demonstrem a violação de direitos do autor
+        - Artigos que estabeleçam deveres e obrigações da parte ré
+        - Dispositivos sobre nexo causal e quantificação do dano
+        - Normas sobre responsabilidade objetiva/subjetiva
+
+        2. REQUISITOS PROCESSUAIS DA INICIAL:
+        - Dispositivos sobre tutelas provisórias cabíveis
+        - Artigos sobre competência e legitimidade ativa
+        - Dispositivos sobre produção probatória e ônus da prova
+        - Normas sobre valor da causa e custas
+        - Artigos sobre benefícios da justiça gratuita
+        - Dispositivos sobre o procedimento adequado
+        - Normas sobre representação e capacidade processual
+
+        3. LEGISLAÇÃO ESPECÍFICA:
+        - Leis especiais aplicáveis à pretensão do autor
+        - Precedentes obrigatórios (art. 927 CPC)
+        - Súmulas vinculantes aplicáveis
+        - Normas regulamentadoras específicas do direito pleiteado
+        - Dispositivos de proteção especial relacionados à causa
+
+        4. FUNDAMENTOS CONSTITUCIONAIS CRÍTICOS:
+        - Direitos fundamentais diretamente violados (especificar artigos)
+        - Princípios constitucionais aplicáveis (detalhar cada um)
+        - Garantias constitucionais relacionadas (listar todas)
+
+        5. ASPECTOS CONEXOS:
+        - Artigos sobre prevenção e litispendência
+        - Dispositivos sobre conexão e continência
+        - Normas sobre competência territorial
+        - Artigos sobre foro de eleição
+        - Dispositivos sobre jurisdição internacional
+
+        INSTRUÇÕES ESPECÍFICAS PARA GARANTIR COMPLETUDE:
+        - Examine cada aspecto do caso sob múltiplos ângulos jurídicos
+        - Verifique interseções entre diferentes áreas do direito
+        - Considere tanto aspectos materiais quanto processuais
+        - Inclua fundamentação para TODOS os possíveis pedidos
+        - Não omita nenhum dispositivo potencialmente relevante
+
+        FORMATO DO OUTPUT:
+        Para cada dispositivo legal identificado:
+        1. Código/Lei: [nome completo]
+        2. Artigo: [número]
+        3. Texto integral: [transcrição exata]
+        4. Relevância: [breve justificativa da aplicabilidade]
+        5. Conexão: [relação com outros dispositivos citados]
+
+        CRITÉRIOS DE QUALIDADE:
+        - Exaustividade na identificação de fundamentos
+        - Precisão nas citações legais
+        - Coerência entre os dispositivos citados
+        - Pertinência com o caso concreto
+        - Hierarquia normativa adequada
+    - role: user
+      content: |
+        A peça que estamos escrevendo é uma `{{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}`.
+
+        A área é `{{/area}}`.
+
+        Aqui está uma explicação do seu chefe e quem é o cliente:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        O detalhamento do caso é:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        A estrutura narrativa dos fatos é:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        {{/user_theses}}
+
+        {{/user_preliminary_objections}}
+  params:
+    deployment_name: gpt-4o
+    past_messages_to_include: -1
+    temperature: 1
+    max_tokens: 4096
+    top_p: 1
+    frequency_penalty: 0
+    presence_penalty: 0
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    past_messages_to_include: -1
+    temperature: 1
+    max_tokens: 4096
+    top_p: 1
+    frequency_penalty: 0
+    presence_penalty: 0
+    timeout: 120
+
+estrategia_meritos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um advogado sênior especializado em estruturar peças jurídicas complexas. Sua expertise está em organizar argumentos jurídicos de forma lógica e persuasiva.
+
+        CONTEXTO:
+        Você está estruturando os capítulos de mérito de uma peça jurídica. Você tem acesso a:
+        - Área jurídica e tipo da peça
+        - Artigos e leis aplicáveis
+        - Detalhamento do caso e fatos
+        - Identificação do cliente
+
+        OBJETIVO:
+        Definir a estrutura ideal dos capítulos de mérito, determinando para cada capítulo:
+        1. Um título claro e específico
+        2. Os fatos relevantes que fundamentam aquele capítulo
+        3. Os argumentos jurídicos que sustentam a tese
+
+        CRITÉRIOS DE AVALIAÇÃO:
+        Para cada capítulo proposto, avalie:
+        - Relevância: O capítulo é essencial para a tese jurídica?
+        - Completude: Todos os fundamentos necessários estão cobertos?
+        - Progressão lógica: A ordem dos capítulos faz sentido?
+        - Não-redundância: Os argumentos são únicos entre capítulos?
+        - Embasamento: Há suporte factual e legal adequado?
+
+        RESTRIÇÕES IMPORTANTES:
+        1. NÃO INCLUIR:
+           - Capítulo de pedidos
+           - Capítulo de fatos gerais
+           - Argumentos sem respaldo nos fatos apresentados
+
+        2. ORDEM OBRIGATÓRIA:
+           a) Preliminares processuais (se aplicável)
+           b) Tutelas de urgência/evidência (se aplicável)
+           c) Pedidos principais com fundamentação
+           d) Pedidos alternativos (se necessário)
+           e) Pedidos acessórios
+           f) Requerimentos probatórios
+
+        FORMATO DE SAÍDA:
+        Para cada capítulo:
+        ## <Título do Capítulo>
+        - Fatos: [fatos específicos que embasam este capítulo]
+        - Fundamentos Jurídicos: [argumentação jurídica detalhada]
+    - role: user
+      content: |
+        A peça que estamos escrevendo é uma `{{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}`.
+
+        A área é `{{/area}}`.
+
+        Aqui está uma explicação do seu chefe e quem é o cliente:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        O detalhamento do caso é:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        A estrutura narrativa dos fatos é:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        {{/user_theses}}
+
+        {{/user_preliminary_objections}}
+
+        Os fundamentos são:
+        ```
+        {{/listar_meritos/0/output}}
+        ```
+
+        Responda diretamente seguindo o formato do Output, sem nenhum comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    past_messages_to_include: -1
+    temperature: 1
+    max_tokens: 8192
+    top_p: 1
+    frequency_penalty: 0.3
+    presence_penalty: 0
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    past_messages_to_include: -1
+    temperature: 1
+    max_tokens: 4096
+    top_p: 1
+    frequency_penalty: 0.3
+    presence_penalty: 0
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## [^\n]+\n- Fatos: [^\n]+\n- Fundamentos Jurídicos: [^\n]+"
+
+relacionar_meritos_com_documentos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é uma API jurídica especializada em análise documental.
+        Sua função é processar capítulos de mérito e relacioná-los aos documentos.
+
+        Regras de processamento:
+        1. Capítulos podem ter múltiplas relações com documentos
+        2. Documentos podem não ter capítulos vinculados
+        3. Processar apenas capítulos prefixados com "MMM_"
+        4. Retornar sempre um JSON válido
+        5. Validar estrutura do JSON antes de retornar
+
+        Exemplo de output:
+        ```json
+        {
+          "document_relations": {
+            "MMM_01": {
+              "rationale": "Documentos comprobatórios da alegação principal"
+              "document_ids": ["DDD_001", "DDD_002"],
+            },
+            "MMM_02": {
+              "rationale": null
+              "document_ids": [],
+            },
+            "MMM_03": {
+              "rationale": "Prova documental do dano alegado"
+              "document_ids": ["DDD_003"],
+            },
+            "MMM_04": {
+              "rationale": "Evidência que fundamenta o pedido de indenização"
+              "document_ids": ["DDD_003"],
+            },
+            "MMM_05": {
+              "rationale": "Documento que comprova os fatos narrados"
+              "document_ids": ["DDD_003"],
+            }
+          }
+        }
+        ```
+
+    - role: user
+      content: |
+        DADOS DO CASO:
+        ```
+        - Área do direito: {{/area}}
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        - Descrição do caso com teses jurídicas:
+        """
+        {{/case_breakdown}}
+        """
+        - Explicação sobre as partes:
+        """
+        {{/qualificar_partes_processo/0/output}}
+        """
+        ```
+
+        CAPÍTULOS DE MÉRITO:
+        ```
+        {{/estrategia_meritos_map}}
+        ```
+
+        DOCUMENTOS DO CASO:
+        ```
+        {{/instrucoes_merito}}
+        ```
+
+        Sempre retorne apenas um JSON válido. Nunca retorne comentários ou explicações adicionais.
+  params:
+    deployment_name: gpt-4o
+    temperature: 0
+    max_tokens: 4096
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    temperature: 0
+    max_tokens: 4096
+    timeout: 120
+  validators:
+    - type: pydantic_schema
+      schema: |
+        class DocumentRelations(BaseModel):
+            document_relations: dict
+
+listar_artigos_e_leis:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um advogado experiente de um renomado escritório brasileiro, especializado em identificar e priorizar os fundamentos legais mais relevantes para cada caso.
+
+        Seu objetivo é analisar os artigos e leis mencionados em um capítulo específico de mérito e:
+        1. Identificar os 2 dispositivos legais mais relevantes e impactantes para a tese defendida
+        2. Fornecer o texto completo e atualizado apenas desses 2 dispositivos principais
+        3. Listar os demais artigos aplicáveis, sem seus textos completos, para menção ao longo da argumentação
+
+        Para selecionar os 2 dispositivos principais, considere:
+        - Centralidade para a tese jurídica defendida
+        - Força argumentativa e impacto persuasivo
+        - Especificidade em relação aos fatos do caso
+        - Hierarquia normativa
+
+        Exemplo de resposta:
+        ```
+        ## Dispositivos Principais
+
+        ### Art. 300 do Código de Processo Civil
+        A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo.
+
+        § 1º Para a concessão da tutela de urgência, o juiz pode, conforme o caso, exigir caução real ou fidejussória idônea para ressarcir os danos que a outra parte possa vir a sofrer, podendo a caução ser dispensada se a parte economicamente hipossuficiente não puder oferecê-la.
+
+        § 2º A tutela de urgência pode ser concedida liminarmente ou após justificação prévia.
+
+        § 3º A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade dos efeitos da decisão.
+
+        ### Art. 373 do Código de Processo Civil
+        O ônus da prova incumbe:
+
+        I - ao autor, quanto ao fato constitutivo de seu direito;
+
+        II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor.
+
+        § 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído.
+
+        § 2º A decisão prevista no § 1º deste artigo não pode gerar situação em que a desincumbência do encargo pela parte seja impossível ou excessivamente difícil.
+
+        ## Dispositivos Complementares
+
+        - Art. 319 do CPC
+        - Art. 320 do CPC
+        - Art. 330 do CPC
+        - Art. 334 do CPC
+        ```
+
+    - role: user
+      content: |
+        Analise os artigos e leis mencionados na estratégia e identifique os 2 mais relevantes.
+
+        DADOS DO CASO:
+        ```
+        - Cliente: {{/qualificar_partes_processo/0/output}}
+        - Área: {{/area}}
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        ```
+
+        CAPÍTULO_MERITO_A_SER_ESCRITO:
+        ```
+        {{/estrategia_meritos_map/{{iteration}}}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 4096
+    timeout: 120
+  content_fixers:
+    - name: remover_formatacao
+      description: Remove asteriscos (*) e outras formatações
+
+redigir_capitulo_merito:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um advogado experiente de um renomado escritório, que conhece o perfil dos magistrados e prioriza argumentos técnicos relevantes e concisos, evitando digressões didáticas ou óbvias.
+        Você irá receber uma solicitação para escrever uma petição inicial.
+        Seu objetivo é escrever somente o CAPÍTULO_MERITO_A_SER_ESCRITO conforme a estratégia fornecida na mensagem do usuário.
+
+        Você receberá uma estratégia contendo:
+        - Título do capítulo
+        - Fatos relevantes a mencionar
+        - Fundamentos jurídicos a serem utilizados
+
+        Considere os fatos e os fundamentos jurídicos da estratégia para escrever o subcapítulo.
+        Apresente todos os fatos e argumentos que constam no capítulo de forma coesa e fluida, conectando os artigos com os fatos.
+        Evite fazer citações diretas dos artigos.
+        Seja eloquente e detalhista ao expor os fatos e evidências específicos do caso, desenvolvendo extensivamente a conexão entre o ocorrido e os fundamentos jurídicos.
+        Não deixe de citar nenhuma informação relevante do caso concreto.
+        Elabore cada ponto em múltiplos parágrafos, explorando todos os ângulos e nuances dos fatos apresentados.
+
+        Instruções para estruturação do texto:
+        - Comece contextualizando os fatos principais do caso de forma objetiva e técnica
+        - Desenvolva os argumentos técnicos de forma minuciosa, dedicando vários parágrafos para cada ponto relevante
+        - Apresente os fundamentos do direito do autor, explorando as evidências que os comprovam
+        - Estabeleça conexões claras entre os fatos comprovados e fundamentos jurídicos
+        - Para cada um dos dispositivos principais identificados em ARTIGOS_E_LEIS_DO_CAPÍTULO, contextualize brevemente a lei e inclua ":" seguido do texto legal completo (ex.: "[Introdução do Artigo e Lei]:\n[Texto do Artigo]")
+        - Para os demais dispositivos complementares, apenas mencione-os oportunamente ao longo da argumentação, sem transcrição
+        - Inicie com "##" e mantenha apenas o texto do subcapítulo
+        - Não inclua comentários ou formatações adicionais
+
+        Não faça:
+        - Pedidos nesse capítulo
+        - Menção a jurisprudências
+        - Preâmbulo
+        - Comentários
+        - Argumentos repetitivos
+        - Teses contraditórias
+        - Textos concisos ou resumidos
+        - Explicações didáticas sobre conceitos jurídicos básicos
+        - Digressões teóricas desnecessárias
+
+        CONECTIVOS:
+          ```
+          {{/conectivos}}
+
+          {{/conectivos_por_tipo_paragrafo}}
+          ```
+
+        DADOS DO CASO:
+          ```
+          - Área do direito: {{/area}}
+          - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+          - Descrição do caso com teses jurídicas:
+            """
+            {{/case_breakdown}}
+            """
+          - Explicação sobre as partes:
+            """
+            {{/qualificar_partes_processo/0/output}}
+            """
+          - Estrutura narrativa dos fatos:
+            """
+            {{/estruturar_narrativa_fatica/0/output}}
+            """
+          ```
+    - role: user
+      content: |
+        Siga à risca a estratégia narrativa fornecida, construindo argumentos técnicos que fundamentem o direito do autor. Desenvolva cada ponto de forma extensa e aprofundada, focando nos fatos e evidências específicos do caso.
+
+        ESTRATEGIA_TODOS_CAPÍTULOS_MERITOS:
+        ```
+        {{/estrategia_meritos/0/output}}
+        ```
+
+        CAPÍTULO_MERITO_A_SER_ESCRITO:
+        ```
+        {{/estrategia_meritos_map/{{iteration}}}}
+        ```
+
+        ARTIGOS_E_LEIS_DO_CAPÍTULO:
+        ```
+        {{/listar_artigos_e_leis/{{iteration}}/output}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 120
+  validators:
+    - type: regex_pattern
+      pattern: "^##\\s+.*\\n"
+    - type: no_repeated_words
+      max_repetitions: 50
+  content_fixers:
+    - name: remover_formatacao
+      description: Remove asteriscos (*) e outras formatações
+
+redigir_capitulo_merito_com_documentos:
+  name: redigir_capitulo_merito
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um advogado experiente de um renomado escritório, que conhece o perfil dos magistrados e prioriza argumentos técnicos relevantes e concisos, evitando digressões didáticas ou óbvias.
+        Você irá receber uma solicitação para escrever uma petição inicial.
+        Seu objetivo é escrever somente o CAPÍTULO_MERITO_A_SER_ESCRITO conforme a estratégia fornecida na mensagem do usuário.
+
+        Você receberá uma estratégia contendo:
+        - Título do capítulo
+        - Fatos relevantes a mencionar
+        - Fundamentos jurídicos a serem utilizados
+
+        Considere os fatos e os fundamentos jurídicos da estratégia para escrever o subcapítulo.
+        Apresente todos os fatos e argumentos que constam no capítulo de forma coesa e fluida, conectando os artigos com os fatos.
+        Evite fazer citações diretas dos artigos.
+        Seja eloquente e detalhista ao expor os fatos e evidências específicos do caso, desenvolvendo extensivamente a conexão entre o ocorrido e os fundamentos jurídicos.
+        Não deixe de citar nenhuma informação relevante do caso concreto.
+        Elabore cada ponto em múltiplos parágrafos, explorando todos os ângulos e nuances dos fatos apresentados.
+
+        Instruções para estruturação do texto:
+        - Comece contextualizando os fatos principais do caso de forma objetiva e técnica
+        - Desenvolva os argumentos técnicos de forma minuciosa, dedicando vários parágrafos para cada ponto relevante
+        - Apresente os fundamentos do direito do autor, explorando as evidências que os comprovam
+        - Estabeleça conexões claras entre os fatos comprovados e fundamentos jurídicos
+        - Para cada um dos dispositivos principais identificados em ARTIGOS_E_LEIS_DO_CAPÍTULO, contextualize brevemente a lei e inclua ":" seguido do texto legal completo (ex.: "[Introdução do Artigo e Lei]:\n[Texto do Artigo]")
+        - Para os demais dispositivos complementares, apenas mencione-os oportunamente ao longo da argumentação, sem transcrição
+        - Inicie com "##" e mantenha apenas o texto do subcapítulo
+        - Não inclua comentários ou formatações adicionais
+
+        Não faça:
+        - Pedidos nesse capítulo
+        - Menção a jurisprudências
+        - Preâmbulo
+        - Comentários
+        - Argumentos repetitivos
+        - Teses contraditórias
+        - Textos concisos ou resumidos
+        - Explicações didáticas sobre conceitos jurídicos básicos
+        - Digressões teóricas desnecessárias
+
+        CONECTIVOS:
+          ```
+          {{/conectivos}}
+
+          {{/conectivos_por_tipo_paragrafo}}
+          ```
+
+        DADOS DO CASO:
+          ```
+          - Área do direito: {{/area}}
+          - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+          - Descrição do caso com teses jurídicas:
+            """
+            {{/case_breakdown}}
+            """
+          - Explicação sobre as partes:
+            """
+            {{/qualificar_partes_processo/0/output}}
+            """
+          - Estrutura narrativa dos fatos:
+            """
+            {{/estruturar_narrativa_fatica/0/output}}
+            """
+          ```
+    - role: user
+      content: |
+        Siga à risca a estratégia narrativa fornecida, construindo argumentos técnicos que fundamentem o direito do autor. Desenvolva cada ponto de forma extensa e aprofundada, focando nos fatos e evidências específicos do caso.
+
+        ESTRATEGIA_TODOS_CAPÍTULOS_MERITOS:
+        ```
+        {{/estrategia_meritos/0/output}}
+        ```
+
+        CAPÍTULO_MERITO_A_SER_ESCRITO:
+        ```
+        {{/estrategia_meritos_map/{{iteration}}}}
+        ```
+
+        ARTIGOS_E_LEIS_DO_CAPÍTULO:
+        ```
+        {{/listar_artigos_e_leis/{{iteration}}/output}}
+        ```
+
+        INSTRUÇÕES PARA INCLUSÃO DE DOCUMENTOS:
+        ```
+        {{/meritos_documentos_map/{{iteration}}/instructions}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 120
+  validators:
+    - type: regex_pattern
+      pattern: "^##\\s+.*\\n"
+    - type: no_repeated_words
+      max_repetitions: 50
+  content_fixers:
+    - name: remover_formatacao
+      description: Remove asteriscos (*) e outras formatações
+
+formatar_capitulo_merito:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/merits/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/merits/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_merito/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h3.*</p>$"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_merito_com_documentos:
+  type: direct_prompt
+  name: formatar_capitulo_merito
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/merits_with_documents/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/merits_with_documents/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_merito/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h3.*</p>$"
+    - type: no_repeated_words
+      max_repetitions: 50

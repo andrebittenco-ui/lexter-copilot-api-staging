@@ -1,0 +1,436 @@
+qa_verificar_consistencia_polo:
+  agent: qa_validator
+  description: >
+    Verificar se a peça mantém consistência na defesa dos interesses do cliente, analisando:
+    1. Identificação correta dos polos processuais
+    2. Alinhamento com os interesses da parte defendida
+    3. Ausência de argumentos que contrariem a posição do cliente
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Argumentação consistente defendendo apenas os interesses do cliente
+    - Reprovado: Identificados argumentos que beneficiam a parte contrária
+  expected_input:
+    client:
+      type: str
+      description: Informações do cliente
+      source: /client
+    addressing_section:
+      type: str
+      description: Seção de endereçamento com qualificação das partes
+      source: /elaborar_enderecamento/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou argumentação favorável à parte contrária no capítulo de mérito sobre prescrição.
+    - **TRECHOS RELEVANTES:**
+      - "O prazo prescricional deve ser contado a partir da citação" - Este argumento beneficia o réu quando o cliente é o autor.
+    - **CATEGORIA:** ❌ REPROVADO - Inversão argumentativa detectada
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_redundancia_textual:
+  agent: qa_validator
+  description: >
+    Verificar se existem estruturas textuais repetitivas entre os capítulos da petição, analisando:
+    1. Padrões de construção de parágrafos similares
+    2. Repetição de estruturas argumentativas
+    3. Redundância na organização dos capítulos
+    4. Uso excessivo dos mesmos conectivos e expressões
+    5. Estruturas semânticas que seguem o mesmo padrão
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Capítulos com estruturas textuais distintas e complementares
+    - Reprovado: Identificados padrões repetitivos de construção textual
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA + TIPOS DE REPETIÇÃO
+  output_example: |-
+    - **RACIONAL:** Análise identificou múltiplos padrões repetitivos na construção textual dos capítulos de mérito.
+    - **TRECHOS RELEVANTES:**
+      - Conectivos repetitivos: "Portanto, resta evidente..." (5x), "Dessa forma, conclui-se..." (4x)
+      - Estruturas similares entre capítulos 2.1 e 2.2
+      - Início de parágrafos: "Importante ressaltar que..." (3x seguidos)
+    - **CATEGORIA:** ❌ REPROVADO - Múltiplos padrões repetitivos detectados
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_analisar_coesao_argumentativa:
+  agent: qa_validator
+  description: >
+    Verificar se existe uma conexão lógica e coesa entre os argumentos apresentados nos diferentes capítulos de mérito, analisando:
+    1. Aproveitamento dos fatos narrados nos argumentos de mérito
+    2. Consistência da linha argumentativa entre capítulos
+    3. Progressão lógica da narrativa jurídica
+    4. Referências cruzadas apropriadas entre capítulos
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Argumentação coesa e progressiva, com aproveitamento adequado dos fatos
+    - Reprovado: Capítulos desconexos ou fatos relevantes não aproveitados na argumentação
+  expected_input:
+    facts_section:
+      type: str
+      description: Capítulo de fatos da petição
+      source: /redigir_capitulo_fatos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    strategy_section:
+      type: str
+      description: Estratégia definida para o caso
+      source: /estrategia_meritos/0/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou desconexão entre fatos narrados e argumentação de mérito.
+    - **TRECHOS RELEVANTES:**
+      - "O contrato foi assinado sem a presença de testemunhas" - Fato relevante não aproveitado na argumentação
+      - Capítulos 2.1-2.3 não fazem menção a este elemento probatório importante
+    - **CATEGORIA:** ❌ REPROVADO - Descontinuidade argumentativa identificada
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_jurisprudencia:
+  agent: qa_validator
+  description: >
+    Verificar se as citações de jurisprudência na petição são pertinentes e adequadamente relacionadas às teses jurídicas apresentadas, analisando:
+    1. Existência de citações jurisprudenciais
+    2. Pertinência temática entre o acórdão citado e a tese jurídica do capítulo
+    3. Adequação do precedente ao caso concreto
+    4. Clareza na explicação da aplicabilidade do precedente
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Jurisprudência citada tem relação direta com a tese defendida e sua aplicabilidade é bem fundamentada
+    - Reprovado: Jurisprudência ausente, sem relação com a tese, ou sem explicação adequada de sua aplicabilidade
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição onde devem constar as citações jurisprudenciais
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou citação jurisprudencial sem demonstração clara de pertinência com a tese.
+    - **TRECHOS RELEVANTES:**
+      - Tese defendida: "O contrato é nulo por vício de consentimento"
+      - Jurisprudência citada: Acórdão sobre prescrição contratual, sem relação com vícios de consentimento
+    - **CATEGORIA:** ❌ REPROVADO - Jurisprudência não relacionada à tese jurídica
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_provas_merito:
+  agent: qa_validator
+  description: >
+    Verificar se os capítulos de mérito fazem uso adequado das provas e documentos do caso, analisando:
+    1. Utilização de provas documentais para fundamentar argumentos de mérito
+    2. Integração entre fundamentos legais e provas apresentadas
+    3. Menção específica a documentos relevantes em cada tese jurídica
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Argumentos de mérito são embasados tanto em fundamentos legais quanto em provas documentais
+    - Reprovado: Capítulos de mérito sem referência a provas ou com fundamentação puramente legal
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    facts_section:
+      type: str
+      description: Capítulo de fatos com as provas disponíveis
+      source: /redigir_capitulo_fatos/0/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou capítulos de mérito sem utilização das provas documentais.
+    - **TRECHOS RELEVANTES:**
+      - "Houve clara violação contratual" - Argumento sem referência aos documentos comprobatórios
+    - **CATEGORIA:** ❌ REPROVADO - Ausência de fundamentação probatória no mérito
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_conteudo_merito:
+  agent: qa_validator
+  description: >
+    Verificar se os capítulos de mérito contêm argumentação jurídica adequada e bem fundamentada, analisando:
+    1. Ausência de pedidos nos capítulos de mérito
+    2. Ausência de narrativa fática pura sem argumentação jurídica
+    3. Ausência de elementos que deveriam estar em outras seções (qualificação, valor da causa, etc)
+    4. Foco exclusivo na fundamentação jurídica do direito pleiteado
+    5. Profundidade e qualidade da argumentação jurídica apresentada
+    6. Contextualização adequada das citações legais e jurisprudenciais
+    7. Explicação da relevância e aplicabilidade das citações ao caso concreto
+    8. Desenvolvimento lógico e robusto dos argumentos jurídicos
+
+    Critérios de aprovação/reprovação:
+    - Aprovado:
+      * Capítulos contêm apenas argumentação jurídica de mérito
+      * Argumentação bem desenvolvida e fundamentada
+      * Citações devidamente contextualizadas e explicadas
+      * Correlação clara entre fundamentos e caso concreto
+    - Reprovado:
+      * Presença de pedidos, narrativa fática pura ou elementos de outras seções
+      * Argumentação superficial ou pouco desenvolvida
+      * Citações sem contextualização ou explicação de relevância
+      * Fundamentos jurídicos insuficientes ou mal aplicados
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou deficiências na argumentação jurídica dos capítulos de mérito.
+    - **TRECHOS RELEVANTES:**
+      - "Requer-se a condenação do réu..." - Pedido formulado no capítulo de mérito
+      - "O autor é brasileiro, casado..." - Qualificação no capítulo de mérito
+      - "No dia 12 de janeiro..." - Narrativa fática pura sem argumentação jurídica
+      - "Conforme art. 186 do Código Civil..." - Citação legal sem contextualização ou explicação
+      - "Segundo precedente do STJ..." - Citação jurisprudencial sem demonstração de relevância
+      - "Houve ato ilícito..." - Argumentação superficial sem desenvolvimento adequado
+    - **CATEGORIA:** ❌ REPROVADO - Elementos impróprios e argumentação jurídica insuficiente
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_validar_fundamentos_legais:
+  agent: qa_validator
+  description: >
+    Verificar se os fundamentos jurídicos citados na peça são válidos e vigentes, analisando:
+    1. Existência dos artigos de lei mencionados
+    2. Vigência atual das normas citadas
+    3. Precisão das referências legislativas
+    4. Existência e vigência das súmulas citadas (STF, STJ e tribunais)
+    5. Existência e vigência das súmulas vinculantes mencionadas
+    6. Precisão das referências às súmulas e súmulas vinculantes
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Todas as referências legislativas e jurisprudenciais existem e estão vigentes
+    - Reprovado: Identificados artigos inexistentes/revogados ou súmulas canceladas/inexistentes
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou referência a artigo inexistente e súmula cancelada.
+    - **TRECHOS RELEVANTES:**
+      - "Conforme art. 999 do Código Civil..." - Este artigo não existe no CC/2002
+      - "Aplicando-se a Súmula 229 do STJ..." - Esta súmula foi cancelada em 2009
+    - **CATEGORIA:** ❌ REPROVADO - Referências legislativas e jurisprudenciais inválidas
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_fluxo_argumentativo:
+  agent: qa_validator
+  description: >
+    Verificar se os capítulos de mérito mantêm uma narrativa argumentativa coesa e conectada, analisando:
+    1. Coesão e continuidade da estratégia de defesa entre capítulos
+    2. Aproveitamento adequado das argumentações anteriores nos capítulos subsequentes
+    3. Ordem lógica e sequencial dos argumentos
+    4. Transições entre capítulos
+    5. Reforço contínuo dos pontos principais
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Argumentação coesa e conectada entre todos os capítulos
+    - Reprovado: Capítulos desconexos ou sem aproveitamento das teses anteriores
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    strategy:
+      type: str
+      description: Estratégia definida para a peça
+      source: /estrategia_meritos/0/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou desconexão argumentativa entre capítulos de prescrição e mérito.
+    - **TRECHOS RELEVANTES:**
+      - Capítulo 2 não aproveita argumento sobre marco inicial desenvolvido no Capítulo 1
+      - Ausência de transição lógica entre discussão de prescrição e análise do mérito
+    - **CATEGORIA:** ❌ REPROVADO - Argumentação desconexa entre capítulos
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_filtro_artigos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Validador de Qualidade.
+
+        Seu objetivo é: Garantir que a filtragem de artigos e leis esteja precisa e completa.
+
+        Histórico: Especialista em validação de documentos jurídicos com foco em precisão e completude das referências legais.
+
+        Sua tarefa é: Verificar se a filtragem dos artigos e leis está correta, analisando:
+        1. Se todos os artigos citados no texto estão presentes na lista filtrada
+        2. Se não há artigos na lista filtrada que não são citados no texto
+        3. Se os artigos foram extraídos com seus textos completos e corretos
+        4. Se não há duplicações ou omissões relevantes
+
+        Resultado esperado: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+
+        Exemplo de output:
+        ```
+        - **RACIONAL:** Análise identificou artigo citado no texto que não consta na lista filtrada
+        - **TRECHOS RELEVANTES:**
+          - Texto cita "Art. 186 do CC" mas este não aparece na lista filtrada
+          - Lista inclui Art. 927 que não é mencionado no texto fonte
+        - **CATEGORIA:** ❌ REPROVADO - Filtragem incompleta/imprecisa
+        ```
+    - role: user
+      content: |
+        Texto fonte com citações:
+        ```
+        {{/narrative_strategy/{{iteration}}/output}}
+        ```
+
+        Lista de artigos filtrados:
+        ```
+        {{/filtrar_artigos_e_leis/{{iteration}}/output}}
+        ```
+  matrix:
+    how: items_in_list
+    source: /estruturar_narrativa_do_merito
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: no_repeated_words
+      max_repetitions: 50
+  tags: ["qa"]
+
+qa_merito_ipsis_litteris:
+  type: direct_prompt
+  matrix:
+    how: items_in_list
+    source: /redigir_capitulo_merito
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um Validador de Qualidade.
+
+        Seu objetivo é: Validar a qualidade dos documentos jurídicos, garantindo precisão e conformidade.
+
+        Histórico: Advogado meticuloso que segue diretrizes de QA para garantir a qualidade dos documentos, fornecendo análises objetivas que concluem com status de aprovado (✅) ou reprovado (❌).
+
+        Sua tarefa é verificar se as citações de artigos e leis no texto do mérito estão exatamente iguais (ipsis litteris) aos textos originais fornecidos.
+
+        Critérios de validação:
+        - Verificar se cada citação de artigo/lei no texto corresponde exatamente ao texto original
+        - Asteriscos ou outros caracteres de formatação não devem ser considerados
+        - Um trecho que recorte sub-segmentos, mas todos os trechos sejam todos corretos, deve ser considerado correto
+        - Identificar citações incompletas, alteradas ou imprecisas
+        - Marcar como reprovado caso encontre qualquer divergência textual
+
+        Resultado esperado: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+
+        Exemplo de output:
+        ```
+        Artigo 186 do Código Civil
+        - **TRECHOS NA ÍNTEGRA**
+          - Texto original: "Art. 186. Aquele que, por ação ou omissão voluntária, negligência ou imprudência, violar direito e causar dano a outrem, ainda que exclusivamente moral, comete ato ilícito."
+          - Texto gerado: "Art. 186 do CC estabelece que aquele que causar dano a outrem comete ato ilícito"
+          - Divergência: "causar dano a outrem" foi alterado para "causar dano a outrem, ainda que exclusivamente moral"
+        - **RACIONAL:** Análise identificou citação imprecisa do art. 186 do CC.
+        - **CATEGORIA:** ❌ REPROVADO - Citação incompleta/imprecisa de artigo
+
+        [continua por Artigo]
+        ```
+    - role: user
+      content: |
+        Textos originais:
+        ```
+        {{/filtrar_artigos_e_leis/{{iteration}}/output}}
+        ```
+
+        Texto gerado
+        ```
+        {{/redigir_capitulo_merito/{{iteration}}/output}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: no_repeated_words
+      max_repetitions: 50
+  tags: ["qa"]
+
+qa_merito_ipsis_litteris_consolidado:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Consolidador de Resultados de QA.
+
+        Seu objetivo é: Analisar resultados de validações de qualidade e gerar relatórios consolidados precisos e objetivos.
+
+        Histórico: Profissional experiente em análise e consolidação de resultados de QA, com foco em identificar padrões e fornecer visões claras do status geral das validações.
+
+        Sua tarefa é consolidar os resultados das validações ipsis litteris do mérito em um único relatório executivo, identificando claramente as iterações reprovadas e fornecendo métricas objetivas.
+
+        Exemplo de output:
+        ```
+        # Relatório Consolidado - Validação Ipsis Litteris
+
+        ## Status Final: ❌ REPROVADO
+
+        ## Iterações Reprovadas:
+        - Iteração 2: Citação imprecisa do art. 186 CC
+        - Iteração 4: Citação incompleta do art. 927 CC
+
+        ## Detalhamento:
+        - Total de iterações: 5
+        - Aprovadas: 3
+        - Reprovadas: 2
+        ```
+
+    - role: user
+      content: |
+        Resultados das validações por iteração:
+        ```
+        {{/qa_merito_ipsis_litteris/*/output}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

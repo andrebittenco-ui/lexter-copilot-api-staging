@@ -1,0 +1,163 @@
+id: "auxilio_acidente_triagem"
+benefit_id: "auxilio_acidente"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM AUXÍLIO-ACIDENTE
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Segurado que sofreu acidente de qualquer natureza (trabalho, trânsito, doméstico, etc.)
+  - Presença de sequela definitiva que reduza a capacidade laborativa
+  - Carência de 12 contribuições mensais (exceto acidente de trabalho que dispensa carência)
+  - Estar recebendo auxílio-doença no momento da concessão do auxílio-acidente
+  - Laudo médico-pericial do INSS atestando a sequela definitiva
+  - Não estar aposentado por invalidez
+
+  ## PERGUNTAS-CHAVE
+  - "Você sofreu algum acidente que deixou sequelas permanentes?"
+  - "O acidente foi relacionado ao seu trabalho ou foi acidente comum?"
+  - "Você já recebeu auxílio-doença relacionado a esse acidente?"
+  - "Você tem laudos médicos que comprovem as sequelas definitivas?"
+  - "Suas limitações atuais impedem você de trabalhar normalmente?"
+
+  ## QUESTÕES COMUNS
+  - Confusão entre auxílio-doença (temporário) e auxílio-acidente (permanente)
+  - Sequelas que não reduzem capacidade laborativa suficientemente para o benefício
+  - Acidentes muito antigos sem documentação médica adequada
+  - Segurados que nunca solicitaram auxílio-doença previamente
+  - Diferenciação entre acidente de trabalho (sem carência) e comum (com carência)
+
+  ## 1. VERIFICAÇÃO INICIAL DO ACIDENTE
+  **Objetivo:** Identificar o tipo de acidente, data e suas consequências imediatas
+
+  "Você pode me contar detalhadamente como foi o acidente que você sofreu?"
+  - Anote: data exata, local, circunstâncias
+  - "Foi acidente de trabalho, trânsito, doméstico ou outro tipo?"
+  - "Que tipo de lesões você teve inicialmente?"
+  - "Ficou com alguma sequela ou limitação que persiste até hoje?"
+  - "Você foi atendido em hospital? Tem documentos desse atendimento?"
+
+  **Orientação:** Acidentes de trabalho não precisam de carência. Outros tipos exigem 12 contribuições mensais antes do acidente.
+
+  ## 2. AVALIAÇÃO DE SEQUELAS DEFINITIVAS
+  **Objetivo:** Confirmar se há sequela permanente que justifique o benefício
+
+  "Após o acidente, quais limitações permanentes você tem hoje?"
+  - "Você consegue fazer todas as atividades que fazia antes do acidente?"
+  - "Tem dor constante, limitação de movimento ou força reduzida?"
+  - "Precisa de alguma adaptação especial no trabalho?"
+  - "Os médicos confirmaram que essas limitações são permanentes?"
+  - "Você faz algum tratamento contínuo por causa das sequelas?"
+
+  **Orientação:** O auxílio-acidente exige sequela definitiva que reduza parcialmente (não totalmente) a capacidade laborativa. Se a incapacidade for total, seria caso de aposentadoria por invalidez.
+
+  ## 3. HISTÓRICO PREVIDENCIÁRIO
+  **Objetivo:** Verificar o histórico de auxílio-doença e contribuições
+
+  "Sobre o auxílio-doença relacionado a esse acidente:"
+  - "Você recebeu auxílio-doença por causa desse acidente?"
+  - Se sim: "Por quanto tempo? Quando cessou?"
+  - "O médico do INSS disse que você estava apto para retornar ao trabalho?"
+  - "Há quanto tempo você contribui para o INSS?"
+  - "Tinha pelo menos 12 contribuições antes do acidente?" (se não for de trabalho)
+
+  **Orientação:** Geralmente o auxílio-acidente é concedido quando cessa o auxílio-doença mas persistem sequelas. É essencial verificar a carência.
+
+  ## 4. DOCUMENTAÇÃO MÉDICA E COMPROBATÓRIA
+  **Documentos obrigatórios:**
+  - Relatórios médicos detalhando as sequelas permanentes
+  - Exames complementares (raio-x, ressonância, tomografia, etc.)
+  - Laudo médico atual descrevendo limitações funcionais
+  - Atestados médicos do período inicial do acidente
+  - CAT (Comunicação de Acidente de Trabalho) se acidente laboral
+  - Histórico de auxílio-doença concedido anteriormente
+
+  **Documentos complementares:**
+  - Boletim de ocorrência do acidente (se houver)
+  - Relatórios de fisioterapia ou reabilitação
+  - Parecer de médico especialista na área da lesão
+  - Prescrições médicas contínuas relacionadas às sequelas
+
+  ## 5. SITUAÇÃO LABORAL ATUAL
+  **Objetivo:** Entender o impacto das sequelas no trabalho atual
+
+  "Como está sua situação de trabalho hoje?"
+  - "Você está trabalhando atualmente?"
+  - "Consegue exercer a mesma função de antes do acidente?"
+  - "Sua produtividade ou capacidade foi reduzida?"
+  - "Precisa de pausas extras ou limitações de esforço?"
+  - "Sente dores ou limitações durante o trabalho?"
+
+  **Orientação:** O auxílio-acidente pode ser pago mesmo com o segurado trabalhando, diferentemente do auxílio-doença. É um benefício compensatório pela redução da capacidade.
+
+  ## 6. AVALIAÇÃO DE VIABILIDADE
+  **Objetivo:** Determinar a elegibilidade e chances de sucesso
+
+  **Critérios de aprovação:**
+  - Nexo causal entre acidente e sequelas comprovado
+  - Sequela definitiva confirmada por laudo médico
+  - Redução parcial (não total) da capacidade laborativa
+  - Carência atendida (se aplicável)
+  - Documentação médica consistente e atual
+
+  **Sinais de alerta:**
+  - Sequelas muito leves ou questionáveis
+  - Documentação médica inconsistente ou antiga
+  - Falta de nexo causal claro
+  - Capacidade laborativa totalmente preservada
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Valor atual: 50% do salário-de-benefício (Lei 8.213/91)
+  - Não há prazo prescricional para solicitar (benefício não prescritível)
+  - Pode ser cumulado com salário e aposentadoria
+  - Carência: 12 contribuições mensais (dispensada em acidente de trabalho)
+  - Sequela deve ser definitiva e reduzir (parcialmente) capacidade laborativa
+  - Benefício vitalício enquanto persistir a sequela
+  - Diferente do auxílio-doença: não exige afastamento do trabalho
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE AUXÍLIO-ACIDENTE
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Auxílio-Acidente
+  2. Subcategoria: Acidente de Trabalho / Acidente Comum
+  3. Verificação de requisitos mínimos:
+     - ✅ Acidente com sequela definitiva comprovada
+     - ✅ Redução da capacidade laborativa (parcial, não total)
+     - ✅ Carência de 12 contribuições (se não for acidente de trabalho)
+     - ✅ Documentação médica consistente e atual
+     - ✅ Nexo causal entre acidente e sequelas
+     - ✅ Não estar em auxílio-doença ou aposentadoria por invalidez
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **vs Auxílio-doença:** Permanente vs temporário; não exige afastamento
+  - **vs Aposentadoria por invalidez:** Incapacidade parcial vs total
+  - **vs Pensão por morte:** Para segurado vivo com sequelas vs dependentes de falecido
+  - **Valor fixo:** Sempre 50% do salário-de-benefício (não varia)
+  - **Cumulatividade:** Pode acumular com salário e outros benefícios
+  - **Vitaliciedade:** Permanece enquanto persistir a sequela
+
+initial_required_tasks:
+  - title: "Coletar e analisar documentação médica completa"
+    description: "Solicitar relatórios médicos atualizados, exames complementares e laudos que comprovem as sequelas definitivas e sua relação com o acidente"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar histórico contributivo e carência"
+    description: "Confirmar tempo de contribuição antes do acidente e verificar se há carência necessária (12 meses para acidentes comuns)"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Documentar impacto funcional das sequelas"
+    description: "Registrar detalhadamente como as sequelas afetam a capacidade laborativa atual do segurado, incluindo limitações específicas"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 4
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

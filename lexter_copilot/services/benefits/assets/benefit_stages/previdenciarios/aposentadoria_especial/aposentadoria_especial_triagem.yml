@@ -1,0 +1,180 @@
+id: "aposentadoria_especial_triagem"
+benefit_id: "aposentadoria_especial"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM APOSENTADORIA ESPECIAL
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ter trabalhado exposto a agentes nocivos à saúde (físicos, químicos ou biológicos)
+  - Comprovar tempo mínimo de exposição: 15, 20 ou 25 anos conforme o agente nocivo
+  - Ser segurado do INSS com período de carência de 180 contribuições
+  - Possuir documentação comprobatória da exposição (PPP, LTCAT, laudos técnicos)
+  - Não ter se aposentado anteriormente por tempo especial
+  - Exposição habitual e permanente (não ocasional nem intermitente)
+
+  ## PERGUNTAS-CHAVE
+  - "Você trabalhou em ambiente com ruído alto, calor excessivo, produtos químicos ou outros agentes perigosos?"
+  - "Tem documentos que comprovem essas condições especiais de trabalho (PPP, LTCAT)?"
+  - "Por quantos anos trabalhou nessas condições especiais?"
+  - "Qual sua profissão principal durante esse período?"
+  - "A empresa forneceu equipamentos de proteção? Você usava regularmente?"
+
+  ## QUESTÕES COMUNS
+  - **PPP incompleto ou empresa falida**: Pode usar prova testemunhal + laudo técnico complementar
+  - **Múltiplas exposições**: Exposição simultânea a diferentes agentes conta como tempo único
+  - **EPI fornecido**: Uso de equipamento não elimina automaticamente o direito
+  - **Trabalho intermitente**: Exposição deve ser superior a 50% da jornada
+  - **Conversão de tempo**: Possível até 13/11/2019 (EC 103/2019)
+
+  ## 1. VERIFICAÇÃO INICIAL DE ATIVIDADE ESPECIAL
+  **Objetivo:** Identificar se o cliente exerceu atividade enquadrada como especial
+
+  "Vou te ajudar a verificar se você tem direito à aposentadoria especial. Primeiro, preciso entender melhor sua atividade profissional."
+
+  **Perguntas:**
+  - "Qual foi sua principal profissão ao longo da carreira?"
+  - "Você trabalhou em fábricas, hospitais, mineração ou indústrias?"
+  - "Durante o trabalho, você ficava exposto a ruído alto, calor intenso, produtos químicos, radiação ou material biológico?"
+
+  **Orientação para o agente:**
+  - Atividades típicas: metalúrgicos, soldadores, enfermeiros, mineradores, operadores de máquinas, trabalhadores em frigoríficos
+  - Se a resposta for positiva, continuar com verificação de tempo
+  - Se negativa para exposição, verificar outras modalidades de aposentadoria
+
+  ## 2. VERIFICAÇÃO DE TEMPO DE EXPOSIÇÃO
+  **Objetivo:** Confirmar se o tempo mínimo foi atingido
+
+  "Agora preciso saber por quanto tempo você trabalhou nessas condições especiais."
+
+  **Perguntas:**
+  - "Por quantos anos trabalhou nessas condições?"
+  - "Trabalhou em uma empresa só ou várias?"
+  - "Houve períodos sem exposição entre os trabalhos especiais?"
+
+  **Orientação para cálculo:**
+  - **15 anos**: Mineração subterrânea, trabalho com amianto, materiais radioativos
+  - **20 anos**: Metalurgia, siderurgia, exposição a agentes químicos perigosos
+  - **25 anos**: Ruído acima de 85 dB, calor excessivo, agentes biológicos (hospitais)
+
+  ## 3. DOCUMENTAÇÃO COMPROBATÓRIA
+  **Objetivo:** Verificar disponibilidade dos documentos necessários
+
+  "Para comprovar suas condições especiais de trabalho, precisamos de documentos específicos."
+
+  **Documentos obrigatórios:**
+  - **PPP (Perfil Profissiográfico Previdenciário)**: Documento principal emitido pela empresa
+  - **LTCAT (Laudo Técnico das Condições Ambientais)**: Laudo técnico do ambiente
+  - **Formulário DSS-8030**: Para exposição a ruído (períodos antigos)
+
+  **Perguntas:**
+  - "Você tem o PPP (documento que lista os agentes nocivos) de todas as empresas?"
+  - "Consegue solicitar da empresa atual ou ex-empresas?"
+  - "Tem laudos médicos ou técnicos do ambiente de trabalho?"
+
+  **Se não tiver documentação completa:**
+  - Informar que existem alternativas legais (prova testemunhal + laudo técnico)
+  - Explicar que podemos auxiliar na obtenção junto às empresas
+  - Casos de empresa falida: estratégias específicas disponíveis
+
+  ## 4. VERIFICAÇÃO DE SITUAÇÃO ATUAL
+  **Objetivo:** Entender o contexto previdenciário do cliente
+
+  **Perguntas:**
+  - "Você já está aposentado ou ainda trabalha?"
+  - "Se aposentado: quando se aposentou e qual modalidade?"
+  - "Se trabalhando: ainda na mesma atividade especial?"
+  - "Tem mais de 60 anos (homem) ou 55 anos (mulher)?"
+
+  **Orientações específicas:**
+  - **Já aposentado**: Pode revisar em até 10 anos (aumento significativo do valor)
+  - **Ainda trabalhando**: Pode aposentar-se imediatamente se completou o tempo
+  - **Continuar na atividade especial**: Após aposentadoria especial perde o benefício
+
+  ## 5. ANÁLISE DE ESTRATÉGIA COMERCIAL
+  **Objetivo:** Demonstrar valor e viabilidade do caso
+
+  **Pontos de dor do cliente:**
+  - Desconhecimento do direito à aposentadoria especial
+  - Complexidade da documentação e processo
+  - Receio sobre custos advocatícios
+  - Incerteza sobre chances de sucesso
+
+  **Demonstração de valor:**
+  - Aposentadoria especial = 100% da média salarial (sem fator previdenciário)
+  - Aposentadoria comum = valor reduzido + idade mínima
+  - Diferença pode ser de R$ 500 a R$ 2.000 mensais
+  - Para quem já está aposentado: revisão pode aumentar 30% a 50%
+
+  **Argumentos técnicos:**
+  - Base legal sólida (Lei 8.213/91)
+  - Jurisprudência consolidada nos tribunais superiores
+  - Nosso escritório tem expertise específica em casos complexos
+  - Taxa de sucesso elevada mesmo em casos difíceis
+
+  **Timing comercial:**
+  - Durante a triagem: foco educativo e técnico
+  - Ao final: demonstração clara do benefício financeiro
+  - Urgência técnica: prazos legais e preservação documental
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, definindo se o caso é viável para aposentadoria especial.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - **Carência**: 180 contribuições mensais
+  - **Tempo mínimo**: 15, 20 ou 25 anos conforme atividade
+  - **Valor**: 100% da média dos salários de contribuição
+  - **Idade mínima**: Não há (diferencial principal)
+  - **Prescrição**: 10 anos para revisão de benefício
+  - **Teto**: R$ 7.507,49 (2024)
+  - **Conversão tempo especial**: Possível até 13/11/2019
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE APOSENTADORIA ESPECIAL
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Aposentadoria Especial
+  2. Subcategoria: Conforme agente nocivo (físico/químico/biológico)
+  3. Verificação de requisitos mínimos:
+     - ✅ Atividade enquadrada como especial
+     - ✅ Tempo mínimo de exposição (15/20/25 anos)
+     - ✅ Documentação disponível ou obtenível
+     - ✅ Carência de 180 contribuições
+     - ✅ Qualidade de segurado mantida
+
+  **DIFERENÇAS IMPORTANTES:**
+  - vs **Aposentadoria por Idade**: Não exige idade mínima, valor integral
+  - vs **Aposentadoria por Tempo**: Não precisa de 30/35 anos, valor maior
+  - vs **Auxílio-Doença**: Não precisa estar incapacitado, é definitiva
+  - vs **Aposentadoria por Invalidez**: Trabalhou em condições especiais, não por incapacidade
+
+  **QUALIFICAÇÃO RÁPIDA:**
+  - ✅ **Qualifica**: Metalúrgico com 20 anos + PPP completo
+  - ✅ **Qualifica**: Enfermeira com 25 anos + documentação parcial (revisão possível)
+  - ❌ **Desqualifica**: Escriturário sem exposição comprovada
+  - ❌ **Desqualifica**: Exposição esporádica ou inferior a 50% da jornada
+
+  **ESTRATÉGIA DE VENDAS:**
+  Perfil ideal: Profissionais de 45-60 anos, atividades industriais/hospitalares, preocupados com aposentadoria futura. Argumento principal: aposentar-se mais cedo com valor integral, melhorando qualidade de vida e saindo do ambiente nocivo.
+
+initial_required_tasks:
+  - title: "Verificação de documentação comprobatória"
+    description: "Solicitar e analisar PPP, LTCAT e demais documentos que comprovem atividade especial, orientando sobre alternativas em caso de documentação incompleta"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Cálculo de tempo de contribuição especial"
+    description: "Computar precisamente o tempo de exposição a agentes nocivos, verificando se atinge o mínimo necessário (15/20/25 anos) e possibilidade de conversão"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Simulação de benefício e estratégia jurídica"
+    description: "Calcular valor estimado da aposentadoria especial vs outras modalidades, definindo melhor estratégia (administrativa ou judicial) e próximos passos"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

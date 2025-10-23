@@ -1,0 +1,410 @@
+[
+    {
+      "mensagem": "Boa tarde | Maria, São Paulo. Gostaria de saber se tenho direito a alguma indenização por danos morais após ter meu nome incluído indevidamente no cadastro de inadimplentes por uma dívida que já havia quitado há mais de dois anos, tendo inclusive os comprovantes de pagamento. A empresa responsável pela inclusão indevida reconheceu o erro, mas se recusa a arcar com qualquer tipo de reparação pelos transtornos causados, como a recusa de crédito em diversas instituições financeiras e o constrangimento sofrido.",
+      "categoria": "Dúvida Financeira"
+    },
+    {
+      "mensagem": "Bom dia | João, Rio de Janeiro. Fui demitido sem justa causa após 10 anos de trabalho na mesma empresa. Recebi minhas verbas rescisórias, mas acredito que o valor está incorreto, pois não incluiu horas extras que realizei habitualmente, principalmente nos últimos dois anos, com a concordância do meu supervisor, embora não registradas oficialmente. Gostaria de saber como proceder para garantir o recebimento correto de todas as verbas a que tenho direito.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Olá | Ana, Belo Horizonte. Meu vizinho construiu um muro que invade cerca de 20cm do meu terreno, conforme consta na escritura do imóvel. Já tentei conversar amigavelmente com ele para que resolvesse a situação, mas ele se recusa a demolir a parte do muro que está em meu terreno. Quais as medidas legais que posso tomar para resolver esse problema e reaver a área que me pertence?",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa tarde | Pedro, Salvador. Sofri um acidente de carro há seis meses e fiquei com sequelas que me impedem de trabalhar. O outro motorista assumiu a culpa, mas a seguradora dele está oferecendo um valor de indenização que considero muito baixo, insuficiente para cobrir minhas despesas médicas, a perda de renda e os danos morais sofridos. Gostaria de saber se posso buscar uma indenização maior na justiça e quais as minhas chances de sucesso.",
+      "categoria": "Dúvida de Acidente"
+    },
+    {
+      "mensagem": "Bom dia | Clara, Curitiba. Estou me separando do meu marido e temos um filho menor de idade. Não estamos conseguindo chegar a um acordo sobre a guarda da criança e a pensão alimentícia. Ele se recusa a pagar um valor justo para as despesas do nosso filho e quer a guarda compartilhada, mesmo trabalhando em outra cidade e tendo pouco contato com a criança. Preciso de orientação jurídica para garantir os direitos do meu filho.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa noite | José, Porto Alegre. Fui vítima de calúnia e difamação nas redes sociais por um ex-funcionário que inventou histórias falsas sobre mim e minha empresa, prejudicando minha reputação e causando prejuízos financeiros. Gostaria de saber como posso processá-lo por danos morais e materiais e quais as provas que preciso reunir para ter sucesso na ação.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Olá | Luiza, Recife. Aluguei um apartamento há um ano e o proprietário está me cobrando um valor de aluguel acima do que foi acordado em contrato. Ele alega que houve um aumento no IPTU e que eu preciso arcar com essa diferença, mas o contrato não prevê essa cláusula. Gostaria de saber se essa cobrança é legal e o que posso fazer para me proteger.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Marcos, Fortaleza. Meu pai faleceu recentemente e deixou um testamento dividindo seus bens entre mim e meus irmãos. No entanto, um dos meus irmãos está contestando o testamento, alegando que nosso pai estava sob influência de medicamentos e não tinha plena capacidade mental no momento da assinatura. Preciso de auxílio jurídico para defender a validade do testamento e garantir o cumprimento da vontade do meu pai.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa tarde | Carolina, Brasília. Fui contratada por uma empresa como autônoma, mas na prática exercia as mesmas funções de um empregado regular, com horário fixo, subordinação e cumprimento de metas. Trabalhei assim por dois anos e fui dispensada sem receber nenhuma verba rescisória. Gostaria de saber se posso entrar na justiça para reconhecer o vínculo empregatício e receber os direitos trabalhistas que me são devidos.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | Renato, Goiânia. Comprei um carro usado há três meses e descobri que ele possui diversos problemas mecânicos que não foram informados pelo vendedor. Tentei contato com a loja, mas eles se recusam a arcar com os custos do reparo. Gostaria de saber quais as medidas legais que posso tomar para resolver esse problema e obter o ressarcimento dos prejuízos.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Boa noite | Flávia, Manaus. Fiz uma compra online de um celular há duas semanas e o produto ainda não foi entregue. A loja não responde aos meus contatos e o código de rastreio não fornece informações atualizadas. Gostaria de saber como posso cancelar a compra e obter o reembolso do valor pago, e se posso exigir alguma indenização pelos transtornos causados pelo atraso na entrega.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Olá | Ricardo, Belém. Meu filho foi expulso da escola particular onde estuda por suposta indisciplina. No entanto, acredito que a expulsão foi injusta e motivada por preconceito, pois meu filho é portador de TDAH e a escola não ofereceu o suporte necessário para sua inclusão. Gostaria de saber se posso recorrer judicialmente contra a expulsão e exigir a rematrícula do meu filho.",
+      "categoria": "Dúvida Educacional"
+    },
+    {
+      "mensagem": "Bom dia | Juliana, Guarulhos. Fui vítima de um golpe na internet. Depositei uma quantia em dinheiro em uma conta bancária para a compra de um produto que nunca foi entregue. Registrei um boletim de ocorrência na polícia, mas gostaria de saber se posso tomar alguma medida judicial para recuperar o dinheiro perdido e responsabilizar os criminosos.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Boa tarde | Fernando, Campinas. Estou sendo processado pelo meu ex-sócio, que alega que eu desviei recursos da empresa. No entanto, todas as movimentações financeiras foram realizadas de forma transparente e com a aprovação dele. Preciso de um advogado para me defender nesse processo e provar minha inocência.",
+      "categoria": "Dúvida Empresarial"
+    },
+    {
+      "mensagem": "Bom dia | Patrícia, São Bernardo do Campo. Meu marido faleceu sem deixar testamento e seus pais estão reivindicando parte da herança, mesmo ele tendo dois filhos menores de idade. Gostaria de saber qual a porcentagem da herança que cabe aos meus filhos e se os pais do meu marido têm direito a alguma parte.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa noite | Carlos, Santo André. Aluguei um imóvel comercial para abrir meu restaurante. No entanto, o imóvel apresenta diversos problemas estruturais, como infiltrações e problemas elétricos, que impedem o funcionamento do meu negócio. O proprietário se recusa a realizar os reparos necessários. Gostaria de saber se posso rescindir o contrato de locação e exigir indenização pelos prejuízos sofridos.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Olá | Isabela, Osasco. Fui demitida por justa causa, acusada de desvio de mercadorias. No entanto, sou inocente e a empresa não apresentou nenhuma prova concreta contra mim. Gostaria de saber se posso recorrer da demissão por justa causa e exigir o recebimento das verbas rescisórias.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | André, Jundiaí. Sofri um acidente de trabalho e fiquei afastado por seis meses, recebendo auxílio-doença. Agora, a empresa quer me demitir, alegando que não posso mais exercer minhas funções. Gostaria de saber se essa demissão é legal e quais os meus direitos.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Boa tarde | Camila, Sorocaba. Estou sendo assediada moralmente no meu trabalho por meu chefe, que constantemente me humilha e faz comentários ofensivos. Registrei as situações em áudios e mensagens. Gostaria de saber se posso processar a empresa por danos morais e quais as provas que preciso apresentar.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | Eduardo, Ribeirão Preto. Comprei um terreno em um condomínio fechado e descobri que a área do terreno é menor do que a informada no contrato de compra e venda. Gostaria de saber se posso exigir o abatimento proporcional do preço ou a rescisão do contrato.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa tarde | Sofia, Uberlândia. Meu ex-marido não está cumprindo o acordo judicial de pensão alimentícia para nossos dois filhos. Já entrei com uma ação de execução de alimentos, mas o processo está muito lento. Gostaria de saber se existe alguma forma de agilizar o processo e garantir o pagamento da pensão em atraso.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Bom dia | Victor, Contagem. Fui vítima de um acidente de trânsito causado por um motorista embriagado. Sofri lesões graves e precisei passar por diversas cirurgias. Gostaria de saber como posso entrar com uma ação de indenização por danos morais e materiais contra o motorista e a seguradora do veículo.",
+      "categoria": "Dúvida de Acidente"
+    },
+    {
+      "mensagem": "Olá | Larissa, Juiz de Fora. Estou abrindo uma pequena empresa e gostaria de saber quais os tipos de regimes tributários existentes e qual o mais adequado para o meu negócio, considerando o porte da empresa e o ramo de atividade.",
+      "categoria": "Dúvida Empresarial"
+    },
+    {
+      "mensagem": "Boa noite | Gustavo, Santos. Comprei um imóvel na planta há três anos e a construtora ainda não entregou o empreendimento. O prazo de entrega já foi prorrogado duas vezes e a construtora não apresenta justificativas plausíveis para o atraso. Gostaria de saber se posso rescindir o contrato e exigir a devolução dos valores pagos, com correção monetária e juros.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Aline, Niterói. Meu vizinho tem um cachorro que late constantemente, dia e noite, perturbando o sossego da minha família. Já conversei com ele diversas vezes, mas ele não toma nenhuma providência. Gostaria de saber quais as medidas legais que posso tomar para resolver esse problema.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa tarde | Rafael, São José dos Campos. Fui demitido da empresa onde trabalhava há cinco anos, sem justa causa. A empresa alega que a demissão foi motivada por dificuldades financeiras, mas desconfio que seja retaliação por eu ter denunciado irregularidades trabalhistas ao Ministério do Trabalho. Gostaria de saber se posso caracterizar a demissão como discriminatória e pleitear indenização por danos morais.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | Bruna, Joinville. Meu pai está internado em estado grave e não tem condições de gerir seus bens. Gostaria de saber como posso obter a curatela dele para administrar seus negócios e garantir seu bem-estar.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa noite | Leonardo, Campos dos Goytacazes. Fui vítima de difamação em um grupo de WhatsApp. Uma pessoa divulgou informações falsas sobre mim, prejudicando minha reputação. Gostaria de saber se posso processar a pessoa que divulgou as informações e os demais membros do grupo que compartilharam a mensagem.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Olá | Mariana, Feira de Santana. Meu filho sofreu bullying na escola e a direção não tomou as medidas necessárias para coibir a situação. O bullying causou danos psicológicos ao meu filho, que precisou de acompanhamento terapêutico. Gostaria de saber se posso responsabilizar a escola pelos danos causados ao meu filho.",
+      "categoria": "Dúvida Educacional"
+    },
+    {
+      "mensagem": "Bom dia | Paulo, Duque de Caxias. Aluguei um carro por um aplicativo de transporte e me envolvi em um acidente de trânsito. O carro ficou danificado e a locadora está me cobrando um valor exorbitante pelo conserto. Gostaria de saber se essa cobrança é justa e quais meus direitos como consumidor.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Boa tarde | Gabriela, Teresina. Publiquei um livro independente e descobri que uma editora está vendendo uma obra com conteúdo muito semelhante ao meu, sem minha autorização. Gostaria de saber se posso processar a editora por plágio e violação de direitos autorais.",
+      "categoria": "Dúvida de Direito Autoral"
+    },
+    {
+      "mensagem": "Bom dia | Henrique, Londrina. Sou servidor público e fui demitido do meu cargo. Acredito que a demissão foi ilegal e motivada por perseguição política. Gostaria de saber se posso entrar com uma ação judicial para anular a demissão e retornar ao meu cargo.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Olá | Letícia, Maceió. Estou me separando e meu marido se recusa a sair de casa. O imóvel foi adquirido durante o casamento, em regime de comunhão parcial de bens. Gostaria de saber como posso requerer a saída dele do imóvel e qual a minha parte na partilha dos bens.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa noite | Diego, Nova Iguaçu. Fui preso injustamente, acusado de um crime que não cometi. Passei dois meses na prisão e agora fui absolvido. Gostaria de saber se posso processar o Estado por indenização pelos danos morais e materiais sofridos.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Bom dia | Amanda, São Gonçalo. Estou recebendo ligações de cobrança de uma dívida que já foi quitada. A empresa de cobrança me liga diversas vezes ao dia, inclusive em horários inapropriados. Gostaria de saber como posso parar essas ligações e se posso processar a empresa por danos morais.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Boa tarde | Roberto, João Pessoa. Quero abrir uma empresa de comércio eletrônico e gostaria de saber quais as obrigações legais que preciso cumprir, como registro da empresa, emissão de notas fiscais e proteção de dados dos clientes.",
+      "categoria": "Dúvida Empresarial"
+    },
+    {
+      "mensagem": "Bom dia | Isadora, Jaboatão dos Guararapes. Meu filho foi diagnosticado com autismo e a escola se recusa a matriculá-lo, alegando que não possui estrutura para atender suas necessidades. Gostaria de saber se posso exigir a matrícula do meu filho na escola e quais os direitos dele à educação inclusiva.",
+      "categoria": "Dúvida Educacional"
+    },
+    {
+      "mensagem": "Boa noite | Tiago, Aracaju. Fiz um empréstimo bancário e as parcelas estão muito altas, comprometendo meu orçamento familiar. Gostaria de saber se posso renegociar a dívida com o banco e reduzir o valor das parcelas.",
+      "categoria": "Dúvida Financeira"
+    },
+    {
+      "mensagem": "Olá | Luana, Ananindeua. Meu marido está me ameaçando de morte e já registrei um boletim de ocorrência na polícia. Gostaria de saber como posso obter uma medida protetiva de urgência para garantir minha segurança e a segurança dos meus filhos.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Bom dia | César, Serra. Estou construindo uma casa em um terreno que comprei recentemente. Meu vizinho alega que a construção está invadindo o terreno dele e entrou com uma ação judicial para embargar a obra. Gostaria de saber como posso me defender nesse processo e provar que a construção está dentro dos limites do meu terreno.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa tarde | Vivian, Cuiabá. Meu pai faleceu recentemente e deixou uma herança considerável, incluindo imóveis, investimentos e contas bancárias. Um dos meus irmãos está se recusando a apresentar toda a documentação necessária para o inventário, o que está atrasando o processo. Gostaria de saber quais medidas legais posso tomar para obrigá-lo a colaborar com o inventário e garantir que a herança seja dividida de forma justa.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Bom dia | Samuel, Campo Grande. Sou proprietário de um imóvel que está alugado. O inquilino está com três meses de aluguel atrasado e se recusa a sair do imóvel. Já enviei notificação extrajudicial, mas ele a ignorou. Gostaria de saber como posso entrar com uma ação de despejo e quais os meus direitos como locador.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Olá | Melissa, Porto Velho. Trabalho em uma empresa como vendedora, recebendo salário fixo mais comissão sobre as vendas. No entanto, a empresa não está pagando as comissões corretamente, utilizando critérios obscuros e sem transparência. Gostaria de saber se posso entrar na justiça para exigir o pagamento correto das comissões e quais as provas que preciso apresentar.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Boa noite | Lucas, Boa Vista. Fui vítima de um golpe online. Comprei um produto em um site que parecia legítimo, mas o produto nunca foi entregue e o site desapareceu da internet. Gostaria de saber se posso recuperar o dinheiro perdido e como posso denunciar o site fraudulento.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Bom dia | Juliana, Rio Branco. Estou grávida e fui demitida do meu emprego sem justa causa. A empresa alega que a demissão não tem relação com a gravidez, mas desconfio que seja discriminação. Gostaria de saber se posso entrar na justiça para reverter a demissão e garantir meus direitos trabalhistas.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Boa tarde | Enzo, Macapá. Fui parado em uma blitz policial e fui multado por dirigir sob influência de álcool. No entanto, não bebi nada naquele dia e acredito que o teste do bafômetro tenha apresentado um resultado falso positivo. Gostaria de saber se posso recorrer da multa e quais as minhas chances de sucesso.",
+      "categoria": "Dúvida de Trânsito"
+    },
+    {
+      "mensagem": "Bom dia | Valentina, Palmas. Adotei uma criança há alguns anos e agora a mãe biológica quer reaver a guarda. Gostaria de saber quais os meus direitos como mãe adotiva e como posso garantir a permanência da criança comigo.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa noite | Thiago, São Luís. Meu vizinho construiu uma piscina em seu terreno, e a água está invadindo minha propriedade, causando infiltrações e danos à estrutura da minha casa. Já conversei com ele diversas vezes, mas ele se recusa a resolver o problema. Gostaria de saber como posso entrar com uma ação judicial para obrigá-lo a consertar a piscina e me indenizar pelos prejuízos.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Olá | Laura, Natal. Sou síndica do meu condomínio e um dos moradores se recusa a pagar a taxa condominial. Já tentamos negociar com ele, mas ele alega que não tem condições de pagar. Gostaria de saber como podemos entrar com uma ação de cobrança contra o morador inadimplente.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Guilherme, Fortaleza. Estou abrindo um restaurante e gostaria de saber quais as licenças e alvarás que preciso obter para funcionar legalmente, como alvará de funcionamento, licença sanitária e autorização do corpo de bombeiros.",
+      "categoria": "Dúvida Empresarial"
+    },
+    {
+      "mensagem": "Boa tarde | Manuela, Vitória. Sou artista plástica e descobri que uma loja está vendendo cópias não autorizadas das minhas obras. Já enviei uma notificação extrajudicial para a loja, mas eles continuam vendendo as falsificações. Gostaria de saber como posso entrar com uma ação judicial para proteger meus direitos autorais e exigir indenização pelos danos materiais e morais sofridos.",
+      "categoria": "Dúvida de Direito Autoral"
+    },
+    {
+      "mensagem": "Bom dia | Bernardo, Vila Velha. Aluguei um apartamento por temporada através de uma plataforma online. O hóspede causou danos ao imóvel, quebrando móveis e eletrodomésticos. Gostaria de saber como posso cobrar o valor do prejuízo do hóspede e se a plataforma online tem alguma responsabilidade pela situação.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Olá | Beatriz, Blumenau. Estou sofrendo assédio sexual no meu local de trabalho. Meu chefe faz comentários inapropriados e insinuações de cunho sexual. Tenho provas em mensagens de texto e áudios. Gostaria de saber como posso denunciar o assédio e quais os meus direitos trabalhistas.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Boa noite | Caio, Florianópolis. Comprei um imóvel em um leilão judicial. No entanto, o antigo proprietário se recusa a desocupar o imóvel. Gostaria de saber como posso obter a posse do imóvel e quais os procedimentos legais que devo seguir.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Alice, Joinville. Meu filho menor de idade sofreu um acidente em um parque de diversões e ficou gravemente ferido. Acredito que o acidente foi causado por negligência do parque, que não oferecia condições adequadas de segurança. Gostaria de saber como posso entrar com uma ação de indenização contra o parque para cobrir as despesas médicas e os danos morais sofridos pelo meu filho.",
+      "categoria": "Dúvida de Acidente"
+    },
+    {
+      "mensagem": "Boa tarde | Heitor, Curitiba. Fui vítima de um erro médico durante uma cirurgia. O médico deixou uma gaze dentro do meu corpo, o que me causou sérios problemas de saúde e me obrigou a passar por outra cirurgia para retirar a gaze. Gostaria de saber como posso processar o médico e o hospital por erro médico e negligência.",
+      "categoria": "Dúvida de Saúde"
+    },
+    {
+      "mensagem": "Bom dia | Helena, Londrina. Estou abrindo uma clínica médica e gostaria de saber quais as normas e regulamentações que preciso cumprir, como registro na vigilância sanitária, alvará de funcionamento e contratação de profissionais habilitados.",
+      "categoria": "Dúvida Empresarial"
+    },
+    {
+      "mensagem": "Boa noite | Arthur, Maringá. Meu pai sofre de Alzheimer e está incapacitado de gerir seus próprios bens. Gostaria de saber como posso obter a interdição dele e me tornar seu curador.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Olá | Sophia, Ponta Grossa. Meu marido faleceu sem deixar testamento e temos uma filha menor de idade. Gostaria de saber como fica a partilha dos bens e qual a parte que cabe a mim e à minha filha.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Bom dia | Lorenzo, Cascavel. Fui demitido do meu emprego por justa causa, acusado de furto. No entanto, sou inocente e a empresa não apresentou nenhuma prova concreta contra mim. Tenho testemunhas que podem confirmar minha inocência. Gostaria de saber como posso recorrer da demissão por justa causa e limpar meu nome.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Boa tarde | Isabella, Santos. Compramos um apartamento na planta, com previsão de entrega para dezembro de 2023. A construtora já informou que haverá atraso na entrega, sem especificar uma nova data. O contrato prevê multa por atraso, mas estamos preocupados com a possibilidade de a construtora não honrar o contrato. Gostaria de saber quais são nossos direitos e se podemos tomar alguma medida judicial para garantir a entrega do imóvel ou rescindir o contrato e receber o dinheiro de volta com correção.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Theo, São José do Rio Preto. Meu filho, de 16 anos, foi apreendido pela polícia por porte de drogas. Ele alega que a droga foi colocada em sua mochila por outra pessoa. Gostaria de saber como posso ajudá-lo e quais são os seus direitos como menor de idade.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Olá | Luiza, Bauru. Fui vítima de um golpe em um site de compras online. Efetuei o pagamento, mas o produto nunca foi entregue. O site saiu do ar e não consigo contato com os responsáveis. Registrei um boletim de ocorrência. Gostaria de saber se posso reaver o valor pago e quais medidas posso tomar contra os golpistas.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Boa noite | Miguel, Sorocaba. Trabalho em uma empresa há 10 anos e fui demitido sem justa causa. Recebi as verbas rescisórias, mas acredito que o valor da multa de 40% do FGTS está incorreto. Gostaria de saber como posso verificar o cálculo e se posso entrar na justiça para receber a diferença.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | Valentina, Ribeirão Preto. Meu ex-marido não paga a pensão alimentícia da nossa filha há seis meses. Já entrei com uma ação de execução de alimentos, mas o processo está demorando. Gostaria de saber se existe alguma forma de agilizar o recebimento da pensão em atraso.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Boa tarde | Bernardo, Presidente Prudente. Sofri um acidente de trânsito e o outro motorista fugiu do local sem prestar socorro. Registrei um boletim de ocorrência, mas a polícia ainda não identificou o culpado. Gostaria de saber se posso acionar o seguro DPVAT e como devo proceder.",
+      "categoria": "Dúvida de Acidente"
+    },
+    {
+      "mensagem": "Bom dia | Elisa, Marília. Meu vizinho tem uma fábrica que produz muito barulho, principalmente à noite. O ruído excessivo está prejudicando a saúde e o bem-estar da minha família. Já conversei com ele diversas vezes, mas ele não toma nenhuma providência. Gostaria de saber se posso entrar na justiça para exigir que ele reduza o barulho ou cesse as atividades da fábrica.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa noite | Henrique, Araraquara. Fui contratado por uma empresa como prestador de serviços, mas na prática exerço as mesmas funções de um empregado regular, com horário fixo, subordinação e metas a cumprir. Gostaria de saber se posso entrar na justiça para reconhecer o vínculo empregatício e receber os direitos trabalhistas que me são devidos.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Olá | Clara, Franca. Fui vítima de calúnia e difamação nas redes sociais. Uma pessoa publicou informações falsas sobre mim, prejudicando minha reputação pessoal e profissional. Gostaria de saber como posso processar essa pessoa e exigir a remoção das publicações.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Bom dia | Rafael, Piracicaba. Comprei um carro usado e descobri que o veículo possui diversos problemas mecânicos que não foram informados pelo vendedor. Gostaria de saber se posso exigir o conserto do veículo, a troca por outro ou a devolução do dinheiro.",
+      "categoria": "Dúvida de Consumidor"
+    },
+    {
+      "mensagem": "Boa tarde | Cecília, Campinas. Meu marido faleceu há um ano e deixou uma herança que inclui um imóvel. Estamos em processo de inventário, mas um dos herdeiros se recusa a assinar os documentos necessários para a finalização do processo. Gostaria de saber quais medidas posso tomar para resolver essa situação e concluir o inventário.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Bom dia | Antônio, São Carlos. Fui demitido da empresa onde trabalhava há cinco anos. A empresa alegou justa causa, acusando-me de desídia. No entanto, discordo da acusação e acredito que a demissão foi injusta. Gostaria de saber se tenho direito a recorrer e quais as minhas chances de reverter a justa causa.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Olá | Marina, Limeira. Meu filho sofreu bullying na escola e a direção não tomou nenhuma providência para coibir a situação. O bullying tem afetado a saúde emocional do meu filho, que tem apresentado sintomas de ansiedade e depressão. Gostaria de saber se posso responsabilizar a escola pelos danos causados ao meu filho e quais medidas posso tomar.",
+      "categoria": "Dúvida Educacional"
+    },
+    {
+      "mensagem": "Boa noite | Enzo, Americana. Comprei um terreno em um loteamento e descobri que a área do terreno é menor do que a constante no contrato de compra e venda. Gostaria de saber se posso exigir a rescisão do contrato ou o abatimento proporcional do preço.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Bom dia | Isadora, Rio Claro. Estou sendo ameaçada pelo meu ex-namorado. Ele tem me ligado e enviado mensagens com ameaças de violência física. Já registrei um boletim de ocorrência, mas as ameaças continuam. Gostaria de saber como posso obter uma medida protetiva e garantir minha segurança.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Boa tarde | Gustavo, Indaiatuba. Fui vítima de um acidente de trabalho e fiquei afastado por seis meses, recebendo auxílio-doença. Agora, a empresa quer me demitir, alegando que não posso mais exercer minhas funções. Gostaria de saber se a demissão é legal e quais são os meus direitos.",
+      "categoria": "Dúvida Trabalhista"
+    },
+    {
+      "mensagem": "Bom dia | Laura, Sumaré. Aluguei um imóvel comercial para abrir uma loja. No entanto, o imóvel apresenta problemas estruturais que impedem o funcionamento do meu negócio. O proprietário se recusa a realizar os reparos necessários. Gostaria de saber se posso rescindir o contrato de locação e exigir a devolução dos valores pagos.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa noite | Pedro, Hortolândia. Fui parado em uma blitz policial e multado por dirigir sem carteira de habilitação. No entanto, possuo carteira de habilitação e apresentei o documento ao policial, que se recusou a aceitá-lo. Gostaria de saber como posso recorrer da multa injusta.",
+      "categoria": "Dúvida de Trânsito"
+    },
+    {
+      "mensagem": "Olá | Sofia, Valinhos. Fiz um empréstimo consignado e as parcelas estão muito altas, comprometendo meu orçamento. Gostaria de saber se posso renegociar a dívida com o banco e reduzir o valor das parcelas.",
+      "categoria": "Dúvida Financeira"
+    },
+    {
+      "mensagem": "Bom dia | Miguel, Vinhedo. Meu vizinho tem um cachorro que late constantemente, perturbando o sossego da minha família. Já conversei com ele diversas vezes, mas ele não toma nenhuma providência. Gostaria de saber se posso entrar na justiça para exigir que ele controle o barulho do cachorro.",
+      "categoria": "Dúvida Imobiliária"
+    },
+    {
+      "mensagem": "Boa tarde | Alice, Jundiaí. Publiquei um vídeo no YouTube com uma música de fundo e recebi uma notificação de violação de direitos autorais. A música é de domínio público, mas a plataforma a identificou erroneamente como protegida por direitos autorais. Gostaria de saber como posso recorrer dessa decisão e provar que a música utilizada é de domínio público.",
+      "categoria": "Dúvida de Direito Autoral"
+    },
+    {
+      "mensagem": "Bom dia | Bernardo, Atibaia. Fui vítima de um golpe de phishing. Cliquei em um link falso que me levou a um site que imitava o site do meu banco. Acabei informando meus dados bancários e os golpistas roubaram todo o dinheiro da minha conta. Gostaria de saber se posso recuperar o dinheiro e quais medidas posso tomar contra os criminosos.",
+      "categoria": "Dúvida Criminal"
+    },
+    {
+      "mensagem": "Olá | Valentina, Bragança Paulista. Meu filho foi expulso da escola por suposta indisciplina. No entanto, acredito que a expulsão foi injusta e motivada por preconceito, pois meu filho é portador de deficiência auditiva e a escola não oferece o suporte adequado para a sua inclusão. Gostaria de saber como posso recorrer da expulsão e garantir o direito do meu filho à educação.",
+      "categoria": "Dúvida Educacional"
+    },
+    {
+      "mensagem": "Boa noite | Theo, Itatiba. Estou me separando da minha esposa e temos um filho menor de idade. Não estamos conseguindo chegar a um acordo sobre a guarda da criança e a pensão alimentícia. Gostaria de saber como a justiça define esses pontos e quais os meus direitos como pai.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+      "mensagem": "Bom dia | Elisa, Itu. Meu pai faleceu e deixou uma herança que inclui um imóvel no exterior. Gostaria de saber como funciona o processo de inventário para bens localizados em outro país e quais os impostos que incidem sobre a herança.",
+      "categoria": "Dúvida Familiar"
+    },
+    {
+        "mensagem": "Boa tarde | Henrique, Salto. Sou estrangeiro e gostaria de saber como posso obter a cidadania brasileira. Moro no Brasil há cinco anos e sou casado com uma brasileira. Gostaria de saber quais os requisitos e documentos necessários para o processo de naturalização.",
+        "categoria": "Dúvida de Cidadania"
+      },
+      {
+        "mensagem": "Bom dia | Clara, Itupeva. Fui vítima de difamação em um grupo de WhatsApp. Um dos membros do grupo divulgou informações falsas sobre mim, prejudicando minha reputação. Gostaria de saber se posso processar a pessoa que divulgou as informações e os demais membros do grupo que compartilharam a mensagem difamatória.",
+        "categoria": "Dúvida Criminal"
+      },
+      {
+        "mensagem": "Boa noite | Rafael, Cabreúva. Trabalho como motorista de aplicativo e fui banido da plataforma sem justa causa. A empresa alega que recebi diversas reclamações de passageiros, mas não me apresentou nenhuma prova concreta. Gostaria de saber se posso recorrer do banimento e voltar a trabalhar na plataforma.",
+        "categoria": "Dúvida Trabalhista"
+      },
+      {
+        "mensagem": "Olá | Sofia, Morungaba. Comprei um imóvel e descobri que existe uma dívida de IPTU em aberto. O vendedor não me informou sobre a dívida no momento da compra. Gostaria de saber se posso exigir que o vendedor quite a dívida ou se posso pedir o abatimento do valor no preço do imóvel.",
+        "categoria": "Dúvida Imobiliária"
+      },
+      {
+        "mensagem": "Bom dia | Miguel, Amparo. Sou aposentado por invalidez e a Previdência Social quer reverter minha aposentadoria, alegando que estou apto para o trabalho. No entanto, continuo com os mesmos problemas de saúde que me impediram de trabalhar anteriormente. Gostaria de saber como posso recorrer dessa decisão e manter minha aposentadoria.",
+        "categoria": "Dúvida Previdenciária"
+      },
+      {
+        "mensagem": "Boa tarde | Juliana, São José dos Campos. Fiz uma compra online em um site internacional e o produto nunca chegou. A loja não responde aos meus emails e não consigo rastrear a encomenda. O valor da compra foi alto e gostaria de saber como posso recuperar meu dinheiro e quais são meus direitos como consumidora em compras internacionais.",
+        "categoria": "Dúvida de Consumidor"
+      },
+      {
+        "mensagem": "Bom dia | Arthur, Taubaté. Desenvolvi um aplicativo para celular e descobri que outra empresa lançou um aplicativo muito similar ao meu, copiando minhas ideias e design. Gostaria de saber se posso processar essa empresa por plágio e violação de propriedade intelectual.",
+        "categoria": "Dúvida de Direito Autoral"
+      },
+      {
+        "mensagem": "Olá | Laura, Pindamonhangaba. Uma empresa de telecomunicações instalou uma antena de celular próxima à minha casa, sem a minha autorização. Acredito que a antena está emitindo radiação que pode ser prejudicial à saúde da minha família. Gostaria de saber se posso exigir a remoção da antena e quais são meus direitos.",
+        "categoria": "Dúvida Ambiental"
+      },
+      {
+        "mensagem": "Boa noite | Pedro, Caçapava. Fui vítima de um ataque hacker. Meus dados pessoais e financeiros foram roubados e utilizados para realizar compras online em meu nome. Gostaria de saber como posso me proteger de novos ataques e quais medidas posso tomar contra os criminosos.",
+        "categoria": "Dúvida Criminal"
+      },
+      {
+        "mensagem": "Bom dia | Sofia, Guaratinguetá. Fiz uma doação para uma ONG através de um site na internet. Descobri posteriormente que a ONG é falsa e o site foi criado para aplicar golpes. Gostaria de saber se posso recuperar o dinheiro doado e como posso denunciar a ONG fraudulenta.",
+        "categoria": "Dúvida Criminal"
+      },
+      {
+        "mensagem": "Boa tarde | Miguel, Campos do Jordão. Tenho um canal no YouTube com milhares de inscritos. Um usuário postou comentários ofensivos e caluniosos em meus vídeos, prejudicando minha imagem e reputação. Gostaria de saber como posso remover os comentários e processar o usuário por danos morais.",
+        "categoria": "Dúvida Digital"
+      },
+      {
+        "mensagem": "Olá | Enzo Santos, Teresina - Recebi uma cobrança indevida referente a um serviço que não foi prestado. Como posso contestar?",
+        "categoria": "Dúvida Financeira"
+      },
+      {
+        "mensagem": "Bom dia | Valentina, Ubatuba. Estou construindo uma casa na praia e a prefeitura embargou a obra, alegando que estou invadindo a área de preservação permanente. No entanto, a construção está dentro dos limites do meu terreno e respeita a legislação ambiental. Gostaria de saber como posso recorrer do embargo e retomar a construção.",
+        "categoria": "Dúvida Ambiental"
+      },
+      {
+        "mensagem": "Boa noite | Theo, Caraguatatuba. Comprei um carro elétrico e a bateria apresentou defeito após alguns meses de uso. A concessionária se recusa a trocar a bateria, alegando que o defeito foi causado por mau uso. No entanto, utilizei o carro conforme as instruções do manual. Gostaria de saber quais são meus direitos como consumidor e como posso exigir o reparo ou a troca do produto.",
+        "categoria": "Dúvida de Consumidor"
+      },
+      {
+        "mensagem": "Olá | Elisa, Ilhabela. Meu filho menor de idade sofreu um acidente de bicicleta e o motorista do carro envolvido no acidente fugiu do local sem prestar socorro. Meu filho precisou ser hospitalizado e ficou com sequelas permanentes. Gostaria de saber como posso identificar o motorista e processá-lo pelos danos causados ao meu filho.",
+        "categoria": "Dúvida de Acidente"
+      },
+      {
+        "mensagem": "Boa tarde | Samuel, Joinville - Preciso de informações sobre os requisitos legais para a contratação de estagiários na área de tecnologia da informação. ",
+        "categoria": "Procedimentos internos"
+      },
+      {
+        "mensagem": "Bom dia | Henrique, São Sebastião. Estou abrindo uma pousada na praia e gostaria de saber quais as licenças e autorizações que preciso obter para funcionar legalmente, como alvará de funcionamento, licença ambiental e autorização do corpo de bombeiros. Gostaria também de saber quais as normas e regulamentações que devo seguir em relação à segurança dos hóspedes e à preservação do meio ambiente.",
+        "categoria": "Dúvida Empresarial"
+      }
+    ]

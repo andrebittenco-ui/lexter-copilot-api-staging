@@ -1,0 +1,658 @@
+civel_consumidor:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.099 (26/09/1995 - LEI DOS JUIZADOS ESPECIAIS)
+    - LEI Nº 7.347 (24/07/1985 - LEI DA AÇÃO CIVIL PÚBLICA)
+    - LEI Nº 4.717 (29/06/1965 - Ação popular)
+    - LEI Nº 12.016 (7/8/2009 - Mandado de segurança)
+    - LEI Nº 13.300 (23/06/2016 - Mandado de injunção)
+    - LEI Nº 1.060 (5/2/1950 - Assistência judiciária gratuita)
+    - LEI Nº 8.038 (28/05/1990 - Recurso Especial e Extraordinário)
+    - LEI Nº 9.507 (12/11/1997 - Habeas data)
+    - LEI Nº 9.494 (10/9/1997 - Tutela antecipada)
+    - LEI Nº 8.437 (30/06/1992 - Medidas Cautelares)
+  material:
+    - LEI Nº 8.078 (11/9/1990 - CÓDIGO DE DEFESA DO CONSUMIDOR)
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - DECRETO Nº 2.181 (20/03/1997 - Sistema Nacional de Defesa do Consumidor – SNDC)
+    - LEI Nº 12.291 (20/07/2010 - Obrigatoriedade de manter exemplar do CDC nos estabelecimentos)
+    - DECRETO Nº 7.962 (15/03/2013 - Contratação no Comércio Eletrônico)
+    - LEI Nº 12.414 (9/6/2011 - Lei do Cadastro Positivo)
+    - LEI Nº 8.987 (13/02/1995 - Regime de concessão e permissão de serviços públicos)
+    - DECRETO-LEI Nº 4.657 (4/9/1942 - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO - LINDB)
+    - LEI Nº 7.357 (2/9/1985 - Lei do cheque)
+    - LEI Nº 9.279 (14/05/1996 - Propriedade Industrial)
+    - LEI Nº 9.609 (19/02/1998 - Propriedade intelectual de programas de computador)
+    - LEI Nº 9.610 (19/02/1998 - Direitos autorais)
+  especial:
+    - LEI Nº 9.656 (3/6/1998 - Planos e seguros privados de assistência à saúde)
+    - LEI Nº 9.472 (16/07/1997 - Lei Geral das Telecomunicações)
+    - LEI Nº 13.460 (26/06/2017 - Participação, proteção e defesa dos direitos do usuário dos serviços públicos)
+    - LEI Nº 13.709 (14/08/2018 - Lei Geral de Proteção de Dados Pessoais)
+    - LEI Nº 8.935 (18/11/1994 - Lei dos Cartórios)
+    - LEI Nº 11.795 (8/10/2008 - Sistema de Consórcio)
+    - LEI Nº 12.865 (9/10/2013 - Arranjos e instituições de pagamento)
+    - LEI Nº 13.455 (26/06/2017 - Diferenciação de preços de bens e serviços)
+    - LEI Nº 14.010 (10/6/2020 - Regime Jurídico Emergencial e Transitório-Covid-19)
+    - LEI Nº 14.934 (13/09/2023 - Marco Legal das Garantias)
+    - DECRETO Nº 11.034 (5/4/2022 - Serviço de Atendimento ao Consumidor - SAC)
+    - LEI Nº 12.741 (8/12/2012 - Transparência na cobrança de tributos)
+    - LEI Nº 12.529 (30/11/2011 - Sistema Brasileiro de Defesa da Concorrência)
+    - LEI Nº 10.962 (11/10/2004 - Oferta e afixação de preços)
+    - LEI Nº 13.874 (20/09/2019 - Declaração de Direitos de Liberdade Econômica)
+    - LEI Nº 6.099 (12/9/1974 - Leasing - Arrendamento Mercantil)
+    - LEI Nº 8.245 (18/10/1991 - Lei de locação)
+    - LEI Nº 9.307 (23/09/1996 - Arbitragem)
+    - LEI Nº 9.514 (20/11/1997 - Alienação fiduciária)
+    - DECRETO Nº 8.771 (11/5/2016 - Marco Civil da Internet - regulamento)
+    - DECRETO Nº 5.910 (27/09/2006 - Convenção sobre Transporte Aéreo Internacional)
+    - DECRETO Nº 8.327 (16/10/2014 - Convenção de Viena sobre Contratos de Compra e Venda Internacional de Mercadorias)
+
+civel_contratos:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.099 (26/09/1995 - LEI DOS JUIZADOS ESPECIAIS)
+    - LEI Nº 9.307 (23/09/1996 - Arbitragem)
+    - LEI Nº 13.140 (26/06/2015 - Lei da Mediação)
+    - LEI Nº 8.038 (28/05/1990 - Recurso Especial e Extraordinário)
+    - LEI Nº 9.494 (10/9/1997 - Tutela antecipada)
+    - LEI Nº 8.437 (30/06/1992 - Medidas Cautelares)
+    - LEI Nº 9.784 (29/01/1999 - Processo Administrativo)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - DECRETO-LEI Nº 4.657 (4/9/1942 - LEI DE INTRODUÇÃO ÀS NORMAS DO DIREITO BRASILEIRO - LINDB)
+    - LEI Nº 556 (25/06/1850 - CÓDIGO COMERCIAL)
+    - LEI Nº 8.078 (11/9/1990 - CÓDIGO DE DEFESA DO CONSUMIDOR)
+    - LEI Nº 13.874 (20/09/2019 - Declaração de Direitos de Liberdade Econômica)
+    - LEI Nº 8.245 (18/10/1991 - Lei de locação)
+    - LEI Nº 9.514 (20/11/1997 - Alienação fiduciária)
+    - LEI Nº 6.099 (12/9/1974 - Leasing - Arrendamento Mercantil)
+    - LEI Nº 4.886 (9/12/1965 - Representante comercial autônomo)
+    - DECRETO-LEI Nº 911 (1º/10/1969 - Alienação fiduciária)
+    - LEI Nº 7.357 (2/9/1985 - Lei do cheque)
+    - LEI Nº 5.474 (18/07/1968 - Lei da duplicata)
+    - DECRETO Nº 57.663 (24/01/1966 - Letras de câmbio e notas promissórias)
+    - LEI Nº 6.840 (3/11/1980 - Títulos de crédito comercial)
+    - LEI Nº 13.966 (26/12/2019 - Lei de Franquia)
+  especial:
+    - DECRETO Nº 8.327 (16/10/2014 - Convenção de Viena sobre Contratos de Compra e Venda Internacional de Mercadorias)
+    - LEI Nº 11.795 (8/10/2008 - Sistema de Consórcio)
+    - LEI Nº 12.865 (9/10/2013 - Arranjos e instituições de pagamento)
+    - LEI Nº 14.010 (10/6/2020 - Regime Jurídico Emergencial e Transitório-Covid-19)
+    - LEI Nº 14.934 (13/09/2023 - Marco Legal das Garantias)
+    - LEI Nº 12.529 (30/11/2011 - Sistema Brasileiro de Defesa da Concorrência)
+    - LEI Nº 13.455 (26/06/2017 - Diferenciação de preços de bens e serviços)
+    - DECRETO Nº 7.962 (15/03/2013 - Contratação no Comércio Eletrônico)
+    - LEI Nº 9.609 (19/02/1998 - Propriedade intelectual de programas de computador)
+    - LEI Nº 9.610 (19/02/1998 - Direitos autorais)
+    - DECRETO Nº 2.044 (31/12/1908 - Letra de câmbio e nota promissória)
+    - DECRETO Nº 9.176 (19/10/2017 - Convenção sobre a Lei Aplicável às Obrigações Contratuais)
+    - LEI Nº 6.313 (16/12/1975 - Títulos de crédito à exportação)
+
+civel_familia:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 5.478 (25/07/1968 - Lei de alimentos)
+    - LEI Nº 8.560 (29/12/1992 - Investigação de Paternidade)
+    - LEI Nº 12.318 (26/08/2010 - Alienação Parental)
+    - LEI Nº 12.415 (9/6/2011 - Alimentos provisórios)
+    - LEI Nº 11.804 (5/11/2008 - Alimentos gravídicos)
+    - LEI Nº 9.099 (26/09/1995 - JEC e JECRIM)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 6.515 (26/12/1977 - Divórcio)
+    - LEI Nº 8.971 (29/12/1994 - Lei dos companheiros)
+    - LEI Nº 9.278 (10/5/1996 - União Estável)
+    - LEI Nº 12.010 (3/8/2009 - Adoção)
+    - LEI Nº 8.069 (13/07/1990 - Estatuto da Criança e do Adolescente)
+    - DECRETO‑LEI Nº 3.200 (19/04/1941 - Organização e proteção da família)
+    - LEI Nº 11.340 (7/8/2006 - Lei Maria da Penha)
+    - LEI Nº 12.764 (27/12/2012 - Proteção aos Autistas)
+  especial:
+    - DECRETO No 99.710 (21/11/1990 - Convenção das Nações Unidas sobre os Direitos da Criança)
+    - DECRETO No 3.087 (21/07/1999 - Convenção de Haia sobre Adoção Internacional)
+    - DECRETO No 3.413 (14/04/2000 - Convenção sobre Sequestro Internacional de Crianças)
+    - DECRETO No 4.377 (13/09/2002 - Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher)
+    - DECRETO No 592 (06/07/1992 - Pacto Internacional sobre Direitos Civis e Políticos)
+
+civil_previdenciario:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 10.259 (12/7/2001 - Juizados Especiais Federais)
+    - LEI Nº 9.784 (29/01/1999 - Processo Administrativo)
+    - LEI Nº 12.153 (22/12/2009 - Juizados Especiais da Fazenda Pública)
+  material:
+    - LEI N. 10.999 (15/12/2004 - Revisão dos benefícios previdenciários)
+    - LEI Nº 10.666 (8/5/2003 - Concessão da aposentadoria especial)
+    - LEI Nº 10.779 (25/11/2003 - Seguro desemprego ao pescador artesanal)
+    - LEI Nº 11.053 (29/12/2004 - Tributação dos planos de benefícios previdenciários)
+    - LEI Nº 12.618 (30/04/2012 - Regime de previdência complementar)
+    - LEI Nº 14.717 (31/10/2023 - Pensão especial aos dependentes)
+    - LEI Nº 8.112 (11/12/1990 - Servidores Públicos)
+  especial:
+    - LEI Nº 9.796 (5/5/1999 - Compensação financeira entre regimes previdenciários)
+    - DECRETO Nº 10.742 (5/7/2021 - Pensões militares)
+    - LEI Nº 14.601 (19/06/2023 - Programa Bolsa Família)
+    - DECRETO No 591 (06/07/1992 - Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais)
+
+civel_responsabilidade_civil:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 7.347 (24/07/1985 - Ação civil pública)
+    - LEI Nº 9.494 (10/9/1997 - Tutela antecipada)
+    - LEI Nº 4.717 (29/06/1965 - Ação popular)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 8.078 (11/9/1990 - CÓDIGO DE DEFESA DO CONSUMIDOR)
+    - LEI Nº 10.744 (9/10/2003 - Responsabilidade Civil)
+    - LEI Nº 7.565 (19/12/1986 - Código Brasileiro de Aeronáutica)
+    - LEI Nº 9.503 (23/09/1997 - Código de Trânsito Brasileiro)
+  especial:
+    - LEI Nº 12.846 (1º/08/2013 - Lei Anticorrupção)
+    - DECRETO Nº 11.129 (11/7/2022 - Lei Anticorrupção – regulamento)
+    - LEI Nº 13.188 (11/11/2015 - Direito de resposta)
+
+civel_imoveis:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - DECRETO‑LEI Nº 3.365 (21/06/1941 - Desapropriação por utilidade pública)
+    - LEI Nº 4.132 (10/9/1962 - Desapropriação por interesse social)
+    - DECRETO‑LEI Nº 1.075 (22/01/1970 - Imissão de posse)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 4.591 (16/12/1964 - Lei do condomínio)
+    - LEI Nº 6.015 (31/12/1973 - Lei de registros públicos)
+    - LEI Nº 8.245 (18/10/1991 - Lei de locação)
+    - LEI Nº 6.969 (10/12/1981 - Usucapião especial)
+    - LEI Nº 9.514 (20/11/1997 - Alienação fiduciária)
+    - LEI Nº 8.009 (29/03/1990 - Impenhorabilidade do bem de família)
+    - LEI Nº 6.530 (12/5/1978 - Corretor de Imóveis)
+    - DECRETO‑LEI Nº 9.760 (5/9/1946 - Bens imóveis da União)
+  especial:
+    - DECRETO‑LEI Nº 58 (10/12/1937 - Loteamento de terrenos)
+    - DECRETO‑LEI Nº 271 (28/02/1967 - Loteamento urbano)
+    - LEI Nº 13.240 (30/12/2015 - Bens imóveis da União)
+    - LEI Nº 8.025 (12/4/1990 - Alienação de imóveis residenciais da União)
+    - LEI Nº 10.931 (2/8/2004 - Incorporações imobiliárias)
+
+civel_sucessoes:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 6.015 (31/12/1973 - Lei de registros públicos)
+    - LEI Nº 8.935 (18/11/1994 - Serviços notariais e de registro)
+    - LEI Nº 3.764 (25/04/1960 - Retificações no registro civil)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 7.433 (18/12/1985 - Lavratura de escrituras públicas)
+    - LEI Nº 8.971 (29/12/1994 - Lei dos companheiros)
+    - LEI Nº 9.278 (10/5/1996 - União Estável)
+    - LEI Nº 7.713 (22/12/1988 - Imposto de renda)
+  especial:
+    - DECRETO No 99.710 (21/11/1990 - Convenção sobre os Direitos da Criança)
+    - LEI Nº 14.717 (31/10/2023 - Pensão de vítimas de feminicídio)
+    - LEI Nº 10.741 (1º/10/2003 - Estatuto da Pessoa Idosa)
+
+empresarial_societario:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - LEI Nº 8.934 (18/11/1994 - Registro Público de Empresas Mercantis)
+    - LEI Nº 11.598 (3/12/2007 - REDESIM)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 6.404 (15/12/1976 - Lei das S/A)
+    - LEI Nº 13.874 (20/09/2019 - Lei da Liberdade Econômica)
+    - LEI COMPLEMENTAR Nº 123 (14/12/2006 - Estatuto da Microempresa)
+    - LEI Nº 11.638 (28/12/2007 - Sociedades de Grande Porte)
+    - LEI Nº 12.441 (11/07/2011 - EIRELI)
+  especial:
+    - LEI Nº 6.385 (7/12/1976 - Mercado de Valores Mobiliários)
+    - LEI Nº 14.195 (26/08/2021 - Ambiente de Negócios)
+    - LEI Nº 13.818 (24/04/2019 - Publicações Societárias)
+    - LEI Nº 13.303 (30/06/2016 - Lei das Estatais)
+
+empresarial_recuperacao_falencia:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 11.101 (9/2/2005 - Lei de Recuperação e Falência)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - LEI Nº 8.397 (6/1/1992 - Medida Cautelar Fiscal)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI COMPLEMENTAR Nº 118 (9/2/2005 - Alterações no CTN)
+    - LEI Nº 12.529 (30/11/2011 - Sistema de Defesa da Concorrência)
+    - LEI Nº 8.078 (11/09/1990 - Código de Defesa do Consumidor)
+  especial:
+    - LEI Nº 14.112 (24/12/2020 - Atualização da Lei de Falências)
+    - LEI Nº 13.999 (18/05/2020 - Pronampe)
+    - LEI Nº 14.043 (19/08/2020 - Programa de Suporte a Empresas)
+    - LEI Nº 14.554 (26/04/2023 - Marco Legal das Garantias)
+
+empresarial_propriedade_intelectual:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.279 (14/05/1996 - Lei da Propriedade Industrial)
+    - LEI Nº 9.610 (19/02/1998 - Lei de Direitos Autorais)
+    - LEI Nº 12.529 (30/11/2011 - Sistema de Defesa da Concorrência)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 9.456 (25/04/1997 - Lei de Proteção de Cultivares)
+    - LEI Nº 11.484 (31/05/2007 - Proteção à Propriedade Intelectual)
+    - LEI Nº 13.123 (20/05/2015 - Patrimônio Genético)
+  especial:
+    - LEI Nº 9.609 (19/02/1998 - Lei do Software)
+    - LEI Nº 13.709 (14/08/2018 - Lei Geral de Proteção de Dados)
+    - DECRETO Nº 9.289 (21/02/2018 - INPI)
+    - LEI Nº 14.533 (11/01/2023 - Startups e Empreendedorismo Inovador)
+
+empresarial_contratos:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.307 (23/09/1996 - Lei da Arbitragem)
+    - LEI Nº 8.078 (11/09/1990 - Código de Defesa do Consumidor)
+    - LEI Nº 13.129 (26/05/2015 - Reforma da Lei de Arbitragem)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 6.729 (28/11/1979 - Lei Ferrari)
+    - LEI Nº 4.886 (9/12/1965 - Lei dos Representantes Comerciais)
+    - LEI Nº 13.874 (20/09/2019 - Lei da Liberdade Econômica)
+  especial:
+    - LEI Nº 8.955 (15/12/1994 - Lei do Franchising)
+    - LEI Nº 11.795 (8/10/2008 - Consórcios)
+    - LEI Nº 14.195 (26/08/2021 - Ambiente de Negócios)
+    - LEI Nº 14.457 (21/09/2022 - Teletrabalho)
+
+bancario_operacoes:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 6.024 (13/03/1974 - Intervenção em Instituições Financeiras)
+    - LEI Nº 9.613 (3/3/1998 - Lavagem de Dinheiro)
+    - LEI Nº 13.506 (13/11/2017 - Processo Administrativo Sancionador)
+  material:
+    - LEI Nº 4.595 (31/12/1964 - Lei do Sistema Financeiro Nacional)
+    - LEI Nº 4.728 (14/07/1965 - Lei do Mercado de Capitais)
+    - LEI Nº 7.492 (16/06/1986 - Crimes contra o Sistema Financeiro)
+    - LEI Nº 14.286 (29/12/2021 - Marco Legal do Câmbio)
+  especial:
+    - LEI COMPLEMENTAR Nº 105 (10/1/2001 - Sigilo Bancário)
+    - LEI Nº 10.214 (27/03/2001 - Sistema de Pagamentos Brasileiro)
+    - LEI Nº 12.865 (9/10/2013 - Arranjos de Pagamento)
+    - LEI Nº 14.478 (21/12/2022 - Marco Legal das Criptomoedas)
+
+bancario_investimentos:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 6.385 (7/12/1976 - Mercado de Valores Mobiliários)
+    - LEI Nº 7.913 (7/12/1989 - Ação Civil Pública - Mercado de Valores)
+    - LEI Nº 13.506 (13/11/2017 - Processo Administrativo Sancionador)
+  material:
+    - LEI Nº 6.404 (15/12/1976 - Lei das S/A)
+    - LEI Nº 10.198 (14/02/2001 - Mercado de Valores Mobiliários)
+    - LEI Nº 11.638 (28/12/2007 - Demonstrações Financeiras)
+    - LEI Nº 14.457 (21/09/2022 - ESG e Sustentabilidade)
+  especial:
+    - LEI Nº 11.033 (21/12/2004 - Tributação Mercado Financeiro)
+    - LEI Nº 10.303 (31/10/2001 - Reforma da Lei das S/A)
+    - LEI Nº 12.543 (8/12/2011 - Fundos de Investimento)
+    - LEI Nº 14.478 (21/12/2022 - Criptoativos)
+
+seguros_sinistros:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 8.078 (11/09/1990 - Código de Defesa do Consumidor)
+    - DECRETO-LEI Nº 73 (21/11/1966 - Sistema Nacional de Seguros)
+    - LEI Nº 13.140 (26/06/2015 - Lei da Mediação)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI COMPLEMENTAR Nº 126 (15/1/2007 - Resseguro)
+    - LEI Nº 13.103 (2/3/2015 - Seguro de Cargas)
+    - LEI Nº 14.599 (19/06/2023 - Seguro Rural)
+  especial:
+    - LEI Nº 11.482 (31/05/2007 - DPVAT)
+    - LEI Nº 14.128 (26/03/2021 - Seguro Covid-19)
+    - LEI Nº 13.261 (22/03/2016 - Seguro Obrigatório de Cargas)
+    - LEI Nº 14.430 (3/8/2022 - Open Insurance)
+
+seguros_coberturas:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 8.078 (11/09/1990 - Código de Defesa do Consumidor)
+    - LEI COMPLEMENTAR Nº 109 (29/05/2001 - Previdência Complementar)
+    - LEI Nº 14.507 (11/12/2022 - Processo Sancionador Susep)
+  material:
+    - LEI Nº 10.406 (10/1/2002 - CÓDIGO CIVIL)
+    - LEI Nº 9.656 (3/6/1998 - Planos de Saúde)
+    - LEI Nº 10.185 (12/02/2001 - Seguradoras Especializadas)
+    - LEI Nº 14.510 (27/12/2022 - Nova Lei dos Planos de Saúde)
+  especial:
+    - LEI Nº 13.146 (6/7/2015 - Estatuto da Pessoa com Deficiência)
+    - LEI Nº 11.977 (7/7/2009 - Seguro Habitacional)
+    - LEI Nº 13.195 (25/11/2015 - Seguro Rural)
+    - LEI Nº 14.596 (13/06/2023 - Seguro Garantia)
+
+trabalhista_individual:
+  processual:
+    - DECRETO-LEI Nº 5.452 (1/5/1943 - CONSOLIDAÇÃO DAS LEIS DO TRABALHO)
+    - LEI Nº 5.584 (26/06/1970 - Assistência judiciária no Processo do Trabalho)
+    - LEI Nº 7.701 (21/12/1988 - Turmas dos Tribunais do Trabalho em processos coletivos)
+    - LEI Nº 8.984 (7/2/1995 - Competência da Justiça do Trabalho)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 13.467 (13/07/2017 - Reforma Trabalhista)
+    - LEI Nº 13.876 (20/09/2019 - Custas processuais trabalhistas)
+  material:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 605 (5/1/1949 - Repouso semanal remunerado)
+    - LEI Nº 4.090 (13/07/1962 - Gratificação de Natal)
+    - LEI Nº 4.749 (12/8/1965 - Pagamento da gratificação de Natal)
+    - LEI Nº 7.418 (16/12/1985 - Lei do vale-transporte)
+    - LEI Nº 8.036 (11/5/1990 - Fundo de Garantia do Tempo de Serviço-FGTS)
+    - LEI Nº 10.101 (19/12/2000 - Participação dos Lucros)
+    - LEI Nº 10.820 (17/12/2003 - Empréstimo consignado)
+    - LEI Nº 12.506 (11/10/2011 - Aviso Prévio)
+    - LEI Nº 14.442 (2/9/2022 - Pagamento de auxílio-alimentação)
+  especial:
+    - LEI Nº 6.019 (3/1/1974 - Lei do Trabalho Temporário)
+    - LEI Nº 7.064 (6/12/1982 - Serviços no exterior)
+    - LEI Nº 9.029 (13/04/1995 - Atestados de gravidez e esterilização)
+    - LEI Nº 9.601 (21/01/1998 - Contrato de trabalho por prazo determinado)
+    - LEI Nº 11.788 (25/09/2008 - Estágio)
+    - LEI Nº 13.103 (2/3/2015 - Motorista)
+    - LEI Nº 14.457 (21/09/2022 - Programa Emprega + Mulheres)
+    - LEI Nº 14.611 (3/7/2023 - Igualdade salarial entre mulheres e homens)
+
+trabalhista_coletivo:
+  processual:
+    - DECRETO-LEI Nº 5.452 (1/5/1943 - CONSOLIDAÇÃO DAS LEIS DO TRABALHO)
+    - LEI Nº 4.725 (13/07/1965 - Dissídios coletivos)
+    - LEI Nº 7.701 (21/12/1988 - Turmas dos Tribunais do Trabalho em processos coletivos)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 13.467 (13/07/2017 - Reforma Trabalhista)
+  material:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 7.783 (28/06/1989 - Greve)
+    - LEI Nº 11.648 (31/03/2008 - Centrais sindicais)
+    - LEI Nº 12.690 (19/07/2012 - Cooperativas de trabalho)
+    - LEI Nº 13.189 (19/11/2015 - Programa Seguro-Emprego)
+  especial:
+    - LEI Nº 7.998 (11/1/1990 - Lei do seguro-desemprego)
+    - LEI Nº 8.036 (11/5/1990 - Fundo de Garantia do Tempo de Serviço-FGTS)
+    - LEI Nº 14.020 (6/7/2020 - Manutenção do Emprego e da Renda-Covid-19)
+    - LEI Nº 14.437 (15/08/2022 - Programa Emergencial de Manutenção do Emprego e da Renda)
+
+tributario_federal:
+  processual:
+    - LEI Nº 5.172 (25/10/1966 - CÓDIGO TRIBUTÁRIO NACIONAL)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - LEI Nº 8.397 (6/1/1992 - Medida Cautelar Fiscal)
+    - LEI Nº 9.784 (29/1/1999 - Processo Administrativo Federal)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 13.988 (14/04/2020 - Transação Tributária)
+  material:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI COMPLEMENTAR Nº 123 (14/12/2006 - Simples Nacional)
+    - LEI COMPLEMENTAR Nº 116 (31/07/2003 - ISS)
+    - LEI Nº 9.249 (26/12/1995 - Legislação do IR e CS)
+    - LEI Nº 10.865 (30/04/2004 - PIS/COFINS-Importação)
+  especial:
+    - LEI Nº 8.137 (27/12/1990 - Crimes contra a ordem tributária)
+    - LEI Nº 9.430 (27/12/1996 - Legislação tributária federal)
+    - LEI Nº 10.522 (19/07/2002 - Cadastro Informativo de créditos não quitados)
+    - LEI Nº 13.043 (13/11/2014 - Parcelamentos Especiais)
+
+tributario_estadual:
+  processual:
+    - LEI Nº 5.172 (25/10/1966 - CÓDIGO TRIBUTÁRIO NACIONAL)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - LEI COMPLEMENTAR Nº 24 (7/1/1975 - CONFAZ)
+    - LEI COMPLEMENTAR Nº 87 (13/09/1996 - Lei Kandir)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+  material:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI COMPLEMENTAR Nº 160 (7/8/2017 - Benefícios Fiscais ICMS)
+    - LEI COMPLEMENTAR Nº 190 (4/1/2022 - ICMS Operações Interestaduais)
+    - LEI COMPLEMENTAR Nº 192 (11/03/2022 - ICMS Combustíveis)
+  especial:
+    - LEI COMPLEMENTAR Nº 123 (14/12/2006 - Simples Nacional)
+    - LEI Nº 8.137 (27/12/1990 - Crimes contra a ordem tributária)
+    - LEI COMPLEMENTAR Nº 194 (23/06/2022 - Alíquotas ICMS combustíveis)
+
+tributario_municipal:
+  processual:
+    - LEI Nº 5.172 (25/10/1966 - CÓDIGO TRIBUTÁRIO NACIONAL)
+    - LEI Nº 6.830 (22/09/1980 - Execução fiscal)
+    - LEI COMPLEMENTAR Nº 116 (31/07/2003 - ISS)
+    - LEI COMPLEMENTAR Nº 157 (29/12/2016 - Alterações ISS)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+  material:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI COMPLEMENTAR Nº 123 (14/12/2006 - Simples Nacional)
+    - LEI COMPLEMENTAR Nº 175 (23/09/2020 - ISS)
+    - LEI COMPLEMENTAR Nº 183 (22/09/2021 - ISS Serviços Digitais)
+  especial:
+    - LEI Nº 8.137 (27/12/1990 - Crimes contra a ordem tributária)
+    - LEI COMPLEMENTAR Nº 184 (23/09/2021 - ISS Planos de Saúde)
+    - LEI COMPLEMENTAR Nº 191 (8/3/2022 - ISS Serviços Notariais)
+
+administrativo_regulatorio:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.784 (29/1/1999 - Processo Administrativo Federal)
+    - LEI Nº 12.016 (7/8/2009 - Mandado de Segurança)
+    - LEI Nº 7.347 (24/07/1985 - Ação Civil Pública)
+    - LEI Nº 4.717 (29/06/1965 - Ação Popular)
+    - LEI Nº 13.300 (23/06/2016 - Mandado de Injunção)
+  material:
+    - LEI Nº 13.848 (25/06/2019 - Lei das Agências Reguladoras)
+    - LEI Nº 9.472 (16/07/1997 - Lei Geral de Telecomunicações)
+    - LEI Nº 9.427 (26/12/1996 - ANEEL)
+    - LEI Nº 9.478 (6/8/1997 - Política Energética Nacional)
+    - LEI Nº 9.961 (28/01/2000 - ANS)
+    - LEI Nº 10.233 (5/6/2001 - ANTT e ANTAQ)
+    - LEI Nº 11.182 (27/09/2005 - ANAC)
+    - LEI Nº 9.782 (26/01/1999 - ANVISA)
+  especial:
+    - LEI Nº 14.133 (1º/04/2021 - Lei de Licitações)
+    - LEI Nº 13.874 (20/09/2019 - Lei da Liberdade Econômica)
+    - LEI Nº 12.529 (30/11/2011 - Sistema de Defesa da Concorrência)
+    - LEI Nº 13.655 (25/04/2018 - Segurança Jurídica na Administração Pública)
+
+administrativo_contratos_publicos:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 12.462 (4/8/2011 - Regime Diferenciado de Contratações)
+    - LEI Nº 8.666 (21/06/1993 - Lei de Licitações antiga)
+    - LEI Nº 9.784 (29/1/1999 - Processo Administrativo Federal)
+  material:
+    - LEI Nº 14.133 (1º/04/2021 - Nova Lei de Licitações)
+    - LEI Nº 11.079 (30/12/2004 - Parcerias Público-Privadas)
+    - LEI Nº 8.987 (13/02/1995 - Lei de Concessões)
+    - LEI Nº 13.303 (30/06/2016 - Lei das Estatais)
+    - LEI Nº 12.598 (21/03/2012 - Contratações de Defesa)
+  especial:
+    - LEI Nº 12.232 (29/04/2010 - Licitações de Publicidade)
+    - LEI Nº 14.230 (25/10/2021 - Nova Lei de Improbidade)
+    - LEI Nº 12.846 (1º/08/2013 - Lei Anticorrupção)
+    - LEI Nº 14.133 (1º/04/2021 - Nova Lei de Licitações)
+    - LEI Nº 14.298 (5/1/2022 - Programa de Compras Públicas para Startups)
+
+administrativo_improbidade:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 7.347 (24/07/1985 - Ação Civil Pública)
+    - LEI Nº 8.429 (2/6/1992 - Lei de Improbidade Administrativa)
+    - LEI Nº 4.717 (29/06/1965 - Ação Popular)
+  material:
+    - LEI Nº 14.230 (25/10/2021 - Nova Lei de Improbidade)
+    - LEI Nº 12.846 (1º/08/2013 - Lei Anticorrupção)
+    - LEI COMPLEMENTAR Nº 135 (4/6/2010 - Lei da Ficha Limpa)
+    - LEI Nº 8.112 (11/12/1990 - Estatuto dos Servidores Públicos Federais)
+  especial:
+    - LEI Nº 8.666 (21/06/1993 - Lei de Licitações antiga)
+    - LEI Nº 14.133 (1º/04/2021 - Nova Lei de Licitações)
+    - LEI Nº 12.850 (2/8/2013 - Lei das Organizações Criminosas)
+    - LEI Nº 12.527 (18/11/2011 - Lei de Acesso à Informação)
+
+ambiental_licenciamento:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI COMPLEMENTAR Nº 140 (8/12/2011 - Competências Ambientais)
+    - LEI Nº 7.347 (24/07/1985 - Ação Civil Pública)
+    - LEI Nº 9.784 (29/1/1999 - Processo Administrativo Federal)
+  material:
+    - LEI Nº 6.938 (31/08/1981 - Política Nacional do Meio Ambiente)
+    - LEI Nº 12.651 (25/05/2012 - Código Florestal)
+    - LEI Nº 9.985 (18/07/2000 - Sistema Nacional de Unidades de Conservação)
+    - LEI Nº 11.428 (22/12/2006 - Lei da Mata Atlântica)
+    - LEI Nº 9.433 (8/1/1997 - Política Nacional de Recursos Hídricos)
+  especial:
+    - LEI Nº 14.119 (13/1/2021 - Pagamento por Serviços Ambientais)
+    - LEI Nº 14.285 (29/12/2021 - Áreas de Preservação Permanente)
+    - LEI Nº 14.289 (3/1/2022 - Licenciamento Ambiental)
+    - LEI Nº 13.123 (20/05/2015 - Lei da Biodiversidade)
+    - LEI Nº 12.305 (2/8/2010 - Política Nacional de Resíduos Sólidos)
+
+ambiental_danos:
+  processual:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (5/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 7.347 (24/07/1985 - Ação Civil Pública)
+    - LEI Nº 9.605 (12/02/1998 - Lei de Crimes Ambientais)
+    - LEI Nº 4.717 (29/06/1965 - Ação Popular)
+  material:
+    - LEI Nº 6.938 (31/08/1981 - Política Nacional do Meio Ambiente)
+    - LEI Nº 12.651 (25/05/2012 - Código Florestal)
+    - LEI Nº 11.428 (22/12/2006 - Lei da Mata Atlântica)
+    - LEI Nº 7.802 (11/07/1989 - Lei dos Agrotóxicos)
+    - LEI Nº 11.105 (24/03/2005 - Lei de Biossegurança)
+  especial:
+    - LEI Nº 13.123 (20/05/2015 - Lei da Biodiversidade)
+    - LEI Nº 14.119 (13/1/2021 - Pagamento por Serviços Ambientais)
+    - LEI Nº 9.433 (8/1/1997 - Política Nacional de Recursos Hídricos)
+    - LEI Nº 12.305 (2/8/2010 - Política Nacional de Resíduos Sólidos)
+    - LEI Nº 12.334 (20/09/2010 - Política Nacional de Segurança de Barragens)
+
+outros:
+  processual:
+    - LEI Nº 13.105 (16/03/2015 - CÓDIGO DE PROCESSO CIVIL)
+    - LEI Nº 9.099 (26/09/1995 - Lei dos Juizados Especiais)
+    - LEI Nº 7.347 (24/07/1985 - Lei da Ação Civil Pública)
+    - LEI Nº 12.016 (7/8/2009 - Mandado de Segurança)
+    - LEI Nº 11.417 (19/12/2006 - Súmula Vinculante)
+    - LEI Nº 11.419 (19/12/2006 - Informatização do Processo Judicial)
+    - LEI Nº 13.140 (26/06/2015 - Lei da Mediação)
+    - LEI Nº 9.784 (29/01/1999 - Processo Administrativo Federal)
+    - LEI Nº 6.830 (22/09/1980 - Execução Fiscal)
+    - LEI Nº 9.307 (23/09/1996 - Lei de Arbitragem)
+    - LEI Nº 13.300 (23/06/2016 - Mandado de Injunção)
+    - LEI Nº 8.038 (28/05/1990 - Recurso Especial e Extraordinário)
+    - LEI Nº 9.868 (10/11/1999 - ADI e ADC)
+    - LEI Nº 9.882 (03/12/1999 - ADPF)
+    - LEI Nº 12.153 (22/12/2009 - Juizados Especiais da Fazenda Pública)
+    - LEI Nº 5.584 (26/06/1970 - Assistência Judiciária no Processo do Trabalho)
+    - LEI Nº 1.060 (05/02/1950 - Assistência Judiciária Gratuita)
+    - DECRETO-LEI Nº 779 (21/08/1969 - Normas Processuais Trabalhistas)
+    - LEI Nº 14.112 (24/12/2020 - Atualização da Lei de Falências)
+    - RESOLUÇÃO Nº 02/2015 DO CFOAB (19/10/2015 - Código de Ética da OAB)
+    - DECRETO Nº 4.250 (27/05/2002 - Representação Judicial perante os JEFs)
+    - DECRETO Nº 2.044 (31/12/1908 - Letra de câmbio e nota promissória)
+    - DECRETO Nº 3.413 (14/04/2000 - Convenção sobre Sequestro Internacional de Crianças)
+    - LEI Nº 8.437 (30/06/1992 - Medidas Cautelares)
+    - LEI Nº 11.101 (09/02/2005 - Lei de Recuperação e Falência)
+    - LEI Nº 13.256 (04/02/2016 - Alterações no CPC)
+    - LEI Nº 11.280 (16/02/2006 - Alterações no CPC)  # Não listada originalmente
+    - LEI Nº 9.028 (12/04/1995 - Advocacia-Geral da União)  # Não listada originalmente
+    - LEI Nº 9.756 (17/12/1998 - Recursos no STJ e STF)  # Não listada originalmente
+
+  mérito:
+    - CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL (05/10/1988 - CONSTITUIÇÃO FEDERAL)
+    - LEI Nº 10.406 (10/01/2002 - CÓDIGO CIVIL)
+    - DECRETO-LEI Nº 4.657 (04/09/1942 - LINDB)
+    - LEI Nº 5.172 (25/10/1966 - CÓDIGO TRIBUTÁRIO NACIONAL)
+    - LEI Nº 8.078 (11/09/1990 - CÓDIGO DE DEFESA DO CONSUMIDOR)
+    - LEI Nº 8.069 (13/07/1990 - Estatuto da Criança e do Adolescente)
+    - LEI Nº 13.146 (06/07/2015 - Estatuto da Pessoa com Deficiência)
+    - LEI Nº 8.212 (24/07/1991 - Seguridade Social)
+    - LEI Nº 8.213 (24/07/1991 - Previdência Social)
+    - LEI Nº 8.906 (04/07/1994 - Estatuto da Advocacia e da OAB)
+    - LEI Nº 9.279 (14/05/1996 - Lei da Propriedade Industrial)
+    - LEI Nº 9.610 (19/02/1998 - Lei de Direitos Autorais)
+    - LEI Nº 9.605 (12/02/1998 - Lei de Crimes Ambientais)
+    - LEI Nº 13.709 (14/08/2018 - Lei Geral de Proteção de Dados Pessoais)
+    - LEI Nº 12.527 (18/11/2011 - Lei de Acesso à Informação)
+    - LEI Nº 13.874 (20/09/2019 - Lei da Liberdade Econômica)
+    - LEI Nº 13.467 (13/07/2017 - Reforma Trabalhista)
+    - LEI Nº 12.846 (01/08/2013 - Lei Anticorrupção)
+    - LEI Nº 8.429 (02/06/1992 - Improbidade Administrativa)
+    - LEI Nº 12.651 (25/05/2012 - Código Florestal)
+    - LEI Nº 5.452 (01/05/1943 - Consolidação das Leis do Trabalho - CLT)
+    - LEI Nº 8.080 (19/09/1990 - Lei Orgânica da Saúde)
+    - LEI Nº 9.656 (03/06/1998 - Planos de Saúde)
+    - LEI Nº 9.472 (16/07/1997 - Lei Geral de Telecomunicações)
+    - LEI Nº 13.977 (08/01/2020 - Lei Romeo Mion - Autismo)
+    - LEI Nº 14.230 (25/10/2021 - Nova Lei de Improbidade Administrativa)
+    - LEI Nº 6.015 (31/12/1973 - Lei de Registros Públicos)
+    - LEI Nº 7.210 (11/07/1984 - Lei de Execução Penal)
+    - LEI Nº 12.527 (18/11/2011 - Lei de Acesso à Informação)
+    - LEI Nº 13.869 (05/09/2019 - Abuso de Autoridade)
+    - LEI Nº 8.112 (11/12/1990 - Estatuto dos Servidores Públicos Federais)
+    - LEI Nº 8.935 (18/11/1994 - Serviços notariais e de registro)
+    - LEI Nº 8.987 (13/02/1995 - Lei de Concessões)
+    - LEI Nº 9.051 (18/05/1995 - Expedição de certidões)
+    - LEI Nº 9.427 (26/12/1996 - ANEEL)
+    - LEI Nº 9.478 (6/8/1997 - Política Energética Nacional)
+    - LEI Nº 9.782 (26/01/1999 - ANVISA)
+    - LEI Nº 9.961 (28/01/2000 - ANS)
+    - LEI Nº 9.985 (18/07/2000 - Sistema Nacional de Unidades de Conservação)
+
+  especiais:
+    - LEI COMPLEMENTAR Nº 105 (10/01/2001 - Sigilo Bancário)
+    - LEI COMPLEMENTAR Nº 116 (31/07/2003 - ISS)
+    - LEI COMPLEMENTAR Nº 123 (14/12/2006 - Simples Nacional)
+    - LEI COMPLEMENTAR Nº 135 (04/06/2010 - Lei da Ficha Limpa)
+    - LEI COMPLEMENTAR Nº 190 (04/01/2022 - ICMS em Operações Interestaduais)
+    - DECRETO Nº 6.949 (25/08/2009 - Convenção sobre os Direitos das Pessoas com Deficiência)
+    - LEI Nº 12.965 (23/04/2014 - Marco Civil da Internet)
+    - LEI Nº 14.478 (21/12/2022 - Marco Legal das Criptomoedas)
+    - DECRETO-LEI Nº 911 (01/10/1969 - Alienação Fiduciária)
+    - LEI Nº 9.613 (03/03/1998 - Lei de Lavagem de Dinheiro)
+    - LEI Nº 9.609 (19/02/1998 - Lei do Software)
+    - LEI Nº 9.615 (24/03/1998 - Lei Pelé - Desporto)
+    - LEI Nº 8.929 (22/08/1994 - Cédula de Produtor Rural)
+    - LEI Nº 9.491 (09/09/1997 - Programa Nacional de Desestatização)
+    - LEI Nº 13.709 (14/08/2018 - Lei Geral de Proteção de Dados)
+    - DECRETO Nº 10.742 (05/07/2021 - Pensões Militares)
+    - DECRETO Nº 11.034 (05/04/2022 - Serviço de Atendimento ao Consumidor - SAC)
+    - LEI Nº 14.151 (12/05/2021 - Covid-19 - Afastamento de Gestantes do Trabalho Presencial)
+    - LEI Nº 14.186 (15/07/2021 - Auxílio Emergencial)
+    - LEI Nº 14.689 (13/04/2023 - Marco Legal das Startups)
+    - DECRETO Nº 9.179 (23/10/2017 - Regulamenta a Lei de Crimes Ambientais)
+    - LEI Nº 13.303 (30/06/2016 - Lei das Estatais)
+    - LEI Nº 14.133 (01/04/2021 - Nova Lei de Licitações)
+    - DECRETO Nº 9.310 (15/03/2018 - Regulamenta a Lei de Migração)
+    - LEI Nº 12.846 (01/08/2013 - Lei Anticorrupção)
+    - LEI Nº 14.026 (15/07/2020 - Novo Marco Legal do Saneamento Básico)
+    - LEI Nº 14.132 (31/03/2021 - Stalking)
+    - DECRETO Nº 3.298 (20/12/1999 - Política Nacional para Integração da Pessoa Portadora de Deficiência)
+    - DECRETO Nº 4.827 (03/09/2003 - Convenção Interamericana contra a Corrupção)
+    - LEI COMPLEMENTAR Nº 109 (29/05/2001 - Previdência Complementar)
+    - LEI COMPLEMENTAR Nº 140 (8/12/2011 - Competências Ambientais)
+    - LEI COMPLEMENTAR Nº 157 (29/12/2016 - Alterações ISS)
+    - LEI COMPLEMENTAR Nº 175 (23/09/2020 - ISS)
+    - LEI COMPLEMENTAR Nº 183 (22/09/2021 - ISS Serviços Digitais)
+    - LEI COMPLEMENTAR Nº 184 (23/09/2021 - ISS Planos de Saúde)
+    - LEI COMPLEMENTAR Nº 191 (8/3/2022 - ISS Serviços Notariais)
+    - LEI COMPLEMENTAR Nº 192 (11/03/2022 - ICMS Combustíveis)
+    - LEI COMPLEMENTAR Nº 194 (23/06/2022 - Alíquotas ICMS combustíveis)

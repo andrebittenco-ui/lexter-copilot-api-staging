@@ -1,0 +1,207 @@
+id: "aposentadoria_tempo_triagem"
+benefit_id: "aposentadoria_tempo"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM APOSENTADORIA POR TEMPO DE CONTRIBUIÇÃO
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Tempo mínimo de contribuição: 35 anos (homens) ou 30 anos (mulheres)
+  - Qualidade de segurado do INSS
+  - Filiação anterior a 13/11/2019 (regras de transição) ou direito adquirido
+  - Comprovação do tempo de contribuição através de documentação válida
+  - Não estar recebendo outro benefício de aposentadoria
+  - Estar adimplente com contribuições em atraso (quando aplicável)
+
+  ## PERGUNTAS-CHAVE
+  - "Qual seu sexo e idade atual?"
+  - "Há quanto tempo você contribui para o INSS? Já fez contagem oficial?"
+  - "Tem carteira de trabalho, carnês de contribuição ou outros documentos?"
+  - "Trabalhou em atividade especial (insalubre, perigoso) ou como professor?"
+  - "Tem tempo de serviço público ou militar para computar?"
+  - "Já está aposentado por outro benefício?"
+  - "Conhece as regras de transição da reforma de 2019?"
+
+  ## QUESTÕES COMUNS
+  - Tempo de contribuição insuficiente ou mal contabilizado
+  - Confusão entre as 5 regras de transição disponíveis
+  - Períodos não reconhecidos por falta de documentação
+  - Dificuldade para localizar vínculos antigos ou informais
+  - Ansiedade sobre mudanças nas regras previdenciárias
+  - Incerteza sobre o momento ideal para requerer o benefício
+
+  ## 1. VERIFICAÇÃO DE PERFIL E ELEGIBILIDADE
+
+  **Dados básicos:**
+  "Vou precisar confirmar alguns dados básicos. Qual seu sexo e sua idade atual?"
+
+  **Tempo mínimo necessário:**
+  - Homens: 35 anos de contribuição
+  - Mulheres: 30 anos de contribuição
+
+  **Orientação:** A aposentadoria por tempo de contribuição sofreu mudanças significativas com a reforma de 2019. Para novos filiados (após 13/11/2019), só existe aposentadoria programada com idade mínima. Para quem já contribuía antes, aplicam-se regras de transição específicas.
+
+  ## 2. ANÁLISE DO TEMPO DE CONTRIBUIÇÃO ATUAL
+
+  **Tempo declarado:**
+  "Há quanto tempo você contribui para o INSS? Já fez alguma contagem oficial de tempo de contribuição?"
+
+  **Documentação disponível:**
+  "Você tem consigo sua carteira de trabalho? Guarda carnês de contribuição como autônomo? Tem documentos de tempo de serviço público ou militar?"
+
+  **Verificação no sistema:**
+  "Recomendo que consultemos juntos seu CNIS (extrato de contribuições) no Meu INSS para verificar todos os vínculos registrados."
+
+  **Orientação:** É fundamental ter documentação que comprove todo o tempo alegado. Muitas vezes há períodos não registrados no sistema que podem ser recuperados com a documentação adequada.
+
+  ## 3. IDENTIFICAÇÃO DA REGRA DE TRANSIÇÃO APLICÁVEL
+
+  **Data de filiação:**
+  "Quando você começou a contribuir para o INSS? Já contribuía antes de novembro de 2019?"
+
+  **Regras disponíveis em 2025:**
+  - **Regra dos pontos**: 92 pontos (mulher) ou 102 pontos (homem)
+  - **Idade progressiva**: 59 anos + 30 anos (mulher) ou 64 anos + 35 anos (homem)
+  - **Pedágio de 50%**: Para quem tinha 28+ anos em nov/2019 (sem idade mínima)
+  - **Pedágio de 100%**: 57 anos + 30 anos (mulher) ou 60 anos + 35 anos (homem)
+  - **Aposentadoria por idade**: 62 anos + 15 anos (mulher) ou 65 anos + 20 anos (homem)
+
+  **Análise personalizada:**
+  "Vamos simular todas as regras para identificar qual oferece o melhor resultado no seu caso específico."
+
+  ## 4. VERIFICAÇÃO DE TEMPO ESPECIAL
+
+  **Atividades especiais:**
+  "Você trabalhou exposto a ruído, calor, produtos químicos ou outras condições insalubres? Tem PPP (Perfil Profissiográfico Previdenciário)?"
+
+  **Magistério:**
+  "Trabalhou como professor de ensino básico? Por quanto tempo?"
+
+  **Conversão de tempo:**
+  - Tempo especial pode ser convertido em comum com acréscimo
+  - Homens: multiplicador de 1,4
+  - Mulheres: multiplicador de 1,2
+  - Aplicável apenas para períodos até 13/11/2019
+
+  **Orientação:** A conversão de tempo especial pode antecipar significativamente sua aposentadoria. É importante fazer essa análise detalhada.
+
+  ## 5. TEMPO DE SERVIÇO PÚBLICO E MILITAR
+
+  **Serviço público:**
+  "Trabalhou como servidor público em algum nível (municipal, estadual, federal)? Tem Certidão de Tempo de Contribuição (CTC)?"
+
+  **Serviço militar:**
+  "Prestou serviço militar obrigatório? Tem certificado de reservista?"
+
+  **Averbação:**
+  "Esses períodos podem ser computados no INSS mediante apresentação da certidão específica."
+
+  **Orientação:** Tempo de serviço público e militar são importantes para completar o período necessário, mas exigem documentação específica para comprovação.
+
+  ## 6. SITUAÇÃO DE QUALIDADE DE SEGURADO
+
+  **Situação atual:**
+  "Está trabalhando com carteira assinada atualmente? Se não está trabalhando, quando foi sua última contribuição?"
+
+  **Período de graça:**
+  - 12 meses após última contribuição
+  - Pode ser estendido em casos específicos (desemprego, recebimento de benefício)
+
+  **Regularização:**
+  "Se há perda da qualidade, é possível recuperar com nova filiação e carência."
+
+  **Orientação:** Manter a qualidade de segurado é essencial para concessão do benefício. Se perdida, deve ser recuperada antes da solicitação.
+
+  ## 7. ESTRATÉGIA DE MAXIMIZAÇÃO DO BENEFÍCIO
+
+  **Cálculo estimado:**
+  "Vamos calcular o valor estimado da sua aposentadoria em cada regra disponível para identificar a mais vantajosa."
+
+  **Momento ideal:**
+  "Existe um timing estratégico para solicitar que pode aumentar significativamente seu benefício."
+
+  **Contribuições adicionais:**
+  "Em alguns casos, vale a pena contribuir mais alguns meses para melhorar substancialmente o valor."
+
+  **Orientação:** Não é só sobre quando você PODE se aposentar, mas quando DEVE se aposentar para maximizar o benefício. Cada caso tem sua estratégia ideal.
+
+  ## 8. VERIFICAÇÃO DE PENDÊNCIAS E DOCUMENTAÇÃO
+
+  **Pendências no INSS:**
+  "Tem conhecimento de contribuições em atraso? Recebeu alguma notificação do INSS? Há processos em andamento?"
+
+  **Documentação necessária:**
+  - Documentos pessoais com foto
+  - Carteira de trabalho (física ou digital)
+  - Carnês de contribuição (autônomo/facultativo)
+  - PPP ou LTCAT (se houver tempo especial)
+  - Certidões de tempo (serviço público/militar)
+  - Comprovante de residência
+
+  **Orientação:** Pendências podem impedir a concessão e devem ser regularizadas antes do pedido. É melhor resolver tudo antes de protocolar.
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem e orientar sobre os próximos passos.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Tempo mínimo em 2025: 35 anos (homens) ou 30 anos (mulheres)
+  - Regras de transição: 5 modalidades diferentes para análise
+  - Salário mínimo 2025: R$ 1.518,00
+  - Teto previdenciário 2025: R$ 8.159,44
+  - Carência mínima: 180 meses (15 anos)
+  - Fator previdenciário: pode reduzir benefício (pedágio 50%)
+  - Idade mínima progressiva: aumenta 6 meses por ano
+  - Pontuação: aumenta 1 ponto por ano até limite
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE APOSENTADORIA POR TEMPO
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Aposentadoria por Tempo de Contribuição
+  2. Subcategoria: Regra de transição mais vantajosa
+  3. Verificação de requisitos mínimos:
+     - ✅ Tempo de contribuição adequado ao sexo
+     - ✅ Qualidade de segurado mantida
+     - ✅ Documentação comprobatória disponível
+     - ✅ Enquadramento em regra de transição
+     - ✅ Ausência de aposentadoria ativa
+     - ✅ Pendências administrativas resolvidas
+     - ✅ Estratégia de maximização definida
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Não exige idade mínima nas regras de pontos e pedágio 50%
+  - Cada regra de transição tem cálculo diferente do benefício
+  - Timing do pedido influencia diretamente no valor final
+  - Conversão de tempo especial limitada a períodos até 2019
+  - Regras ficam mais rigorosas a cada ano (transição progressiva)
+  - Planejamento estratégico pode aumentar benefício em 20-40%
+
+  **ESTRATÉGIA COMERCIAL:**
+  - Foco na ansiedade sobre regras complexas de transição
+  - Demonstrar valor através de simulações comparativas
+  - Enfatizar a importância do timing correto para maximizar benefício
+  - Posicionar expertise em navegação burocrática do INSS
+  - Destacar o risco de perder oportunidades por escolha errada da regra
+  - Oferecer tranquilidade através de acompanhamento especializado
+
+initial_required_tasks:
+  - title: "Análise completa do CNIS e documentação"
+    description: "Solicitar e analisar CNIS atualizado, carteira de trabalho e demais documentos comprobatórios do tempo de contribuição para verificação completa"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Simulação comparativa das regras de transição"
+    description: "Realizar simulações detalhadas de todas as regras aplicáveis para identificar a mais vantajosa em termos de tempo e valor do benefício"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificação de tempo especial e conversões"
+    description: "Analisar possibilidade de conversão de tempo especial (atividade insalubre, magistério) para otimização do tempo total de contribuição"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

@@ -1,0 +1,265 @@
+id: "reversao_justa_causa_triagem"
+benefit_id: "reversao_justa_causa"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM REVERSÃO DE JUSTA CAUSA
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Demissão por justa causa formal registrada em CTPS ou documento oficial
+  - Ausência de elementos que caracterizem efetivamente justa causa conforme art. 482, CLT
+  - Demissão ocorrida há menos de 2 anos (prazo prescricional)
+  - Provas ou indícios de irregularidades no processo disciplinar
+  - Violação aos princípios de gradação, proporcionalidade ou devido processo
+  - Não reconhecimento da falta pelo empregado ou desproporcionalidade da sanção
+
+  ## PERGUNTAS-CHAVE
+  - "Quando você foi demitido por justa causa e qual foi exatamente o motivo alegado pela empresa?"
+  - "A empresa te deu oportunidade de se defender antes da demissão ou seguiu algum processo disciplinar?"
+  - "Você já havia recebido advertências ou suspensões relacionadas ao motivo da justa causa?"
+  - "Você concorda que cometeu a falta alegada? Se sim, considera que merecia a penalidade máxima?"
+  - "Você tem documentos, mensagens, e-mails ou testemunhas que contradigam a versão da empresa?"
+  - "Houve demora entre a descoberta da suposta falta e a aplicação da demissão?"
+
+  ## QUESTÕES COMUNS
+  - Confusão entre falta disciplinar e justa causa (empresa não observou gradação de penalidades)
+  - Desconhecimento sobre direito ao contraditório e ampla defesa em processos disciplinares
+  - Casos onde a empresa não seguiu procedimento adequado antes da aplicação da justa causa
+  - Situações onde a conduta não se enquadra nas hipóteses taxativas do art. 482, CLT
+  - Desproporcionalidade clara entre gravidade da falta e penalidade aplicada
+  - Perdão tácito: demora excessiva entre conhecimento da falta e demissão
+
+  ## 1. VERIFICAÇÃO DA DEMISSÃO E DOCUMENTAÇÃO BÁSICA
+  **Objetivo:** Confirmar a demissão por justa causa e obter informações essenciais
+
+  **Perguntas específicas:**
+  - "Você tem a carteira de trabalho com a anotação da justa causa ou documento de demissão?"
+  - "A empresa entregou algum documento por escrito explicando detalhadamente o motivo?"
+  - "Há quanto tempo você trabalhava na empresa e qual era sua função?"
+  - "Como era seu histórico disciplinar anterior? Tinha advertências ou suspensões?"
+  - "Quando exatamente ocorreu a demissão? Data precisa é importante."
+
+  **Orientação:** É fundamental obter toda documentação relacionada à demissão. A falta de formalização adequada pela empresa pode ser um primeiro indício de irregularidade no processo.
+
+  ## 2. ANÁLISE DO MOTIVO ALEGADO E TIPIFICAÇÃO LEGAL
+  **Objetivo:** Verificar se a conduta se enquadra nas hipóteses taxativas do art. 482, CLT
+
+  **Hipóteses legais de justa causa:**
+  - a) Ato de improbidade
+  - b) Incontinência de conduta ou mau procedimento
+  - c) Negociação habitual por conta própria sem permissão
+  - d) Condenação criminal transitada em julgado
+  - e) Desídia no desempenho das funções
+  - f) Embriaguez habitual ou em serviço
+  - g) Violação de segredo da empresa
+  - h) Ato de indisciplina ou insubordinação
+  - i) Abandono de emprego
+  - j) Ato lesivo da honra ou ofensas físicas
+  - k) Prática constante de jogos de azar
+
+  **Perguntas de análise:**
+  - "Descreva detalhadamente o que aconteceu no dia ou período que motivou a demissão."
+  - "Essa situação específica já havia acontecido antes com você?"
+  - "Você considera que sua conduta realmente se enquadra no motivo alegado pela empresa?"
+  - "Havia alguma norma interna específica da empresa que teria sido violada?"
+  - "A empresa já havia orientado especificamente sobre esse tipo de conduta?"
+
+  ## 3. VERIFICAÇÃO DO PROCESSO DISCIPLINAR E DEVIDO PROCESSO
+  **Objetivo:** Analisar se foram respeitados os direitos fundamentais e procedimentos adequados
+
+  **Princípios que devem ser observados:**
+  - **Contraditório e ampla defesa:** direito de ser ouvido
+  - **Gradação de penalidades:** advertência → suspensão → justa causa
+  - **Proporcionalidade:** adequação entre falta e penalidade
+  - **Imediatidade:** aplicação logo após conhecimento da falta
+  - **Singularidade:** não aplicação de dupla punição (non bis in idem)
+
+  **Perguntas sobre o processo:**
+  - "A empresa te chamou para uma conversa antes da demissão para você explicar sua versão?"
+  - "Você teve oportunidade de apresentar sua defesa, testemunhas ou documentos?"
+  - "Houve alguma investigação interna ou sindicância sobre o ocorrido?"
+  - "Qual foi sua sequência de punições: teve orientações, advertências, suspensões antes?"
+  - "Quanto tempo passou entre a empresa saber do fato e te demitir?"
+
+  **Situações que indicam nulidade:**
+  - Demissão imediata sem direito de defesa prévia
+  - Ausência total de gradação (pular direto para justa causa em faltas leves)
+  - Falta de investigação adequada dos fatos alegados
+  - Aplicação desproporcional considerando a gravidade da conduta
+
+  ## 4. COLETA DE PROVAS E EVIDÊNCIAS DISPONÍVEIS
+  **Objetivo:** Reunir elementos que comprovem irregularidades na aplicação da justa causa
+
+  **Tipos de prova relevantes:**
+  - Documentos que contradigam ou relativizem a versão da empresa
+  - Testemunhas que presenciaram os fatos ou o processo disciplinar
+  - Histórico disciplinar favorável e avaliações positivas
+  - Comunicações internas (e-mails, WhatsApp, mensagens)
+  - Registros de ponto, relatórios de atividades
+  - Políticas internas da empresa não seguidas
+
+  **Perguntas sobre evidências:**
+  - "Você tem algum documento, foto, áudio ou vídeo relacionado ao caso?"
+  - "Há colegas que presenciaram a situação e poderiam confirmar sua versão?"
+  - "Você salvou e-mails, mensagens de WhatsApp ou conversas sobre o caso?"
+  - "Como eram suas avaliações de desempenho? Você tem cópias?"
+  - "A empresa seguiu o regulamento interno ou agiu diferente do procedimento padrão?"
+
+  **Orientação:** Preserve toda documentação disponível. Mesmo documentos que pareçam irrelevantes podem ser importantes para demonstrar o contexto ou a irregularidade do processo.
+
+  ## 5. ANÁLISE DE PRAZOS E CIRCUNSTÂNCIAS TEMPORAIS
+  **Objetivo:** Verificar cumprimento de prazos legais e imediatidade
+
+  **Prazos importantes:**
+  - **2 anos:** Prazo para ajuizar ação trabalhista após demissão
+  - **Imediatidade:** Justa causa deve ser aplicada logo após conhecimento da falta
+  - **5 anos:** Prescrição para direitos trabalhistas durante vigência do contrato
+
+  **Perguntas sobre timing:**
+  - "Quando exatamente você foi demitido e quando a empresa soube da suposta falta?"
+  - "Houve algum intervalo significativo entre a descoberta e a demissão?"
+  - "A empresa continuou te pagando normalmente após descobrir a falta?"
+  - "Você continuou trabalhando por alguns dias ou foi demitido na hora?"
+  - "Houve alguma mudança na sua rotina de trabalho entre o fato e a demissão?"
+
+  **Situações que podem invalidar:**
+  - Demora excessiva entre conhecimento da falta e aplicação da penalidade
+  - Perdão tácito: manutenção do empregado trabalhando após conhecimento
+  - Concessão de benefícios ou promoções após a suposta falta
+
+  ## 6. ANÁLISE DE VIABILIDADE JURÍDICA DO CASO
+  **Objetivo:** Avaliar probabilidade de sucesso na reversão
+
+  **Casos com boa perspectiva de sucesso:**
+  - Falta claramente não tipificada no art. 482, CLT
+  - Ausência completa de processo disciplinar ou direito de defesa
+  - Desproporcionalidade evidente entre falta e penalidade aplicada
+  - Provas documentais ou testemunhais que contradigam versão da empresa
+  - Violação clara dos princípios de gradação ou imediatidade
+
+  **Casos que precisam análise cuidadosa:**
+  - Faltas limítrofes que podem ou não caracterizar justa causa
+  - Casos com pouca documentação ou apenas testemunho do empregado
+  - Situações com versões muito conflitantes sem provas objetivas
+  - Histórico disciplinar negativo significativo do empregado
+
+  **Perguntas para avaliar chances:**
+  - "Considerando tudo que aconteceu, você acredita que merecia no máximo uma advertência ou suspensão?"
+  - "Em sua opinião, a empresa teve outros motivos para te demitir além da falta alegada?"
+  - "Você acha que outros empregados da empresa fariam a mesma coisa sem ser demitidos?"
+  - "Se fosse o chefe, qual punição você aplicaria para essa situação?"
+
+  ## 7. ESTRATÉGIA COMERCIAL E PRÓXIMOS PASSOS
+  **Objetivo:** Definir abordagem adequada e apresentar proposta de serviços
+
+  **Se o caso for viável (60%+ de chances):**
+  - Explicar o processo de reversão e timeline esperado (12-24 meses)
+  - Orientar sobre coleta adicional de provas se necessário
+  - Apresentar modelo de honorários de êxito (20-30% do valor recuperado)
+  - Calcular estimativa de valores: verbas rescisórias + FGTS + possíveis danos morais
+
+  **Se o caso for duvidoso (30-60% de chances):**
+  - Explicar transparentemente as dificuldades identificadas
+  - Sugerir tentativa de acordo extrajudicial como primeira opção
+  - Orientar sobre como fortalecer o caso com mais evidências
+  - Agendar reavaliação após coleta de documentação adicional
+
+  **Se o caso não for viável (menos de 30%):**
+  - Explicar objetivamente os motivos técnicos da baixa perspectiva
+  - Orientar sobre alternativas: seguro-desemprego, outros benefícios
+  - Avaliar possibilidade de outras ações (danos morais independentes, etc.)
+  - Indicar caminhos alternativos ou outros profissionais se aplicável
+
+  **Argumentos comerciais principais:**
+  - "Estatisticamente, 60-70% das ações de reversão são procedentes"
+  - "O ônus da prova é da empresa - ela precisa demonstrar que aplicou corretamente"
+  - "Trabalhamos com honorários de êxito - você só paga se ganharmos"
+  - "Valor recuperado normalmente varia entre R$ 15.000 a R$ 50.000"
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, classificando o caso como:
+  - **VIÁVEL**: Caso com boa perspectiva de reversão (chance > 60%)
+  - **ANÁLISE ADICIONAL**: Necessita mais informações ou documentação (chance 30-60%)
+  - **NÃO VIÁVEL**: Justa causa provavelmente aplicada corretamente (chance < 30%)
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Reversão de justa causa garante todos os direitos como demissão sem justa causa
+  - Verbas devidas: aviso prévio, 13º salário, férias + 1/3, FGTS + 40% multa, seguro-desemprego
+  - Prazo prescricional: 2 anos após término do contrato de trabalho
+  - Competência: Justiça do Trabalho no local da prestação de serviços
+  - Possibilidade de indenização adicional por danos morais (R$ 5.000 a R$ 20.000)
+  - Ônus da prova: empresa deve comprovar falta e regularidade do processo disciplinar
+  - Gratuidade da justiça: custas processuais gratuitas para empregados
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE REVERSÃO DE JUSTA CAUSA
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Reversão de Justa Causa
+  2. Subcategoria: Nulidade de demissão disciplinar
+  3. Verificação de requisitos mínimos:
+     - ✅ Demissão por justa causa formalmente registrada
+     - ✅ Dentro do prazo prescricional de 2 anos
+     - ✅ Falta não caracterizada ou processo irregular
+     - ✅ Violação de direitos de defesa ou due process
+     - ✅ Provas ou indícios favoráveis ao empregado
+     - ✅ Ausência de confissão ou reconhecimento da falta
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Reversão de justa causa vs rescisão indireta: aqui se contesta falta do empregado (não do empregador)
+  - Reversão vs demissão sem justa causa: aqui se busca anular justa causa incorretamente aplicada
+  - Reversão vs reintegração: objetivo é pagamento de verbas, não retorno ao emprego
+  - Reversão vs danos morais: são pedidos complementares mas com fundamentações distintas
+
+  **CUIDADOS ESPECIAIS:**
+  - Verificar se não há confissão clara da falta pelo próprio empregado
+  - Atentar para empregados com estabilidade (gestante, dirigente sindical, acidentado)
+  - Considerar possibilidade de acordo para evitar exposição pública
+  - Avaliar histórico da empresa com aplicação de justa causa (padrão abusivo)
+  - Verificar se empresa seguiu regulamento interno específico
+
+  **VALORES DE REFERÊNCIA (2024):**
+  - Salário mínimo: R$ 1.412,00
+  - Teto previdenciário: R$ 7.786,02
+  - Valor máximo seguro-desemprego: R$ 2.313,74
+  - Multa FGTS: 40% sobre saldo da conta
+  - Honorários advocatícios: 20-30% do valor recuperado
+  - Valor médio de condenação: R$ 15.000 a R$ 50.000
+  - Danos morais típicos: R$ 5.000 a R$ 20.000
+  - Custas processuais: Gratuitas (justiça gratuita)
+
+initial_required_tasks:
+  - title: "Verificar documentação da demissão por justa causa"
+    description: "Obter carteira de trabalho, comunicação da empresa sobre motivo da demissão, histórico disciplinar e todos os documentos relacionados ao processo"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar tipificação legal da suposta falta"
+    description: "Verificar se a conduta alegada pela empresa realmente se enquadra nas hipóteses taxativas de justa causa do art. 482, CLT"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar processo disciplinar e direitos de defesa"
+    description: "Verificar se foram respeitados contraditório, ampla defesa, gradação de penalidades e proporcionalidade na aplicação da justa causa"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Reunir provas e evidências favoráveis"
+    description: "Catalogar documentos, testemunhas, mensagens e evidências que contradigam a versão da empresa ou comprovem irregularidades no processo disciplinar"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar prazos e imediatidade da aplicação"
+    description: "Confirmar se a ação está dentro do prazo de 2 anos e se a empresa aplicou a justa causa de forma imediata após conhecimento da falta"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

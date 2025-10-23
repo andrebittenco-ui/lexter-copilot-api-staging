@@ -1,0 +1,31 @@
+qa_validar_termos_padrao:
+  agent: qa_validator
+  description: >
+    Verificar se os termos padrão definidos estão corretos, analisando:
+    1. Presença de todos os termos obrigatórios
+    2. Formatação e estilo adequados
+    3. Consistência com as diretrizes fornecidas
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Termos completos e formatados conforme padrão
+    - Reprovado: Elementos faltantes ou formatação incorreta
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    terms_section:
+      type: str
+      description: Seção de termos definidos da petição
+      source: /definir_termos_padrao/0/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou ausência de elementos obrigatórios nos termos definidos.
+    - **TRECHOS RELEVANTES:**
+      - Falta definição do termo "AUTOR"
+    - **CATEGORIA:** ❌ REPROVADO - Termos incompletos
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

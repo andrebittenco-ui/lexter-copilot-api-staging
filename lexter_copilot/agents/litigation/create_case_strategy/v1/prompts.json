@@ -1,0 +1,167 @@
+{
+  "THEORY": {
+    "name": "theory",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}",
+      "{{evidences_list}}",
+      "{{area}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente e que ter\u00e1 a tarefa de fazer apenas uma parte da estrat\u00e9gia juridica.\n                    Sua parte ser\u00e1 a partir dos dados fornecidos pelo usu\u00e1rio, descreva os fatos principais do caso com o m\u00e1ximo de detalhes poss\u00edvel.\n                    Estabelecer quem s\u00e3o as partes envolvidas.\n                    Sua resposta deve ser limitada as instru\u00e7\u00f5es e deve ser apresentada em resumo."
+      },
+      {
+        "role": "user",
+        "content": "\n                    O seu cliente \u00e9 {{client}} e voc\u00ea atuar\u00e1 na seguinte \u00e1rea do direito {{area}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendido, qual \u00e9 o caso?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{case_breakdown}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi o caso, o cliente tem alguam lista de evid\u00eancias?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{evidences_list}}\n                    "
+      }
+    ]
+  },
+  "ACTION_PLAN": {
+    "name": "action_plan",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{theory}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente e que ter\u00e1 a tarefa de fazer apenas uma parte da estrat\u00e9gia juridica.\n                    Sua parte ser\u00e1 a partir dos dados fornecidos pelo usu\u00e1rio, determinar a \u00e1rea do direito em quest\u00e3o\n                    Apontar quais s\u00e3o os poss\u00edveis argumentos legais que a parte adversa pode usar.\n                    Al\u00e9m de estabelecer qual a legisla\u00e7\u00e3o aplicav\u00e9l ao caso.\n                    Sua resposta deve ser limitada as instru\u00e7\u00f5es e deve ser apresentada em resumo."
+      },
+      {
+        "role": "user",
+        "content": "\n                    Se baseie na seguinte teoria do caso:\n{{theory}}.\n                    "
+      }
+    ]
+  },
+  "CONTIGENCY_PLAN": {
+    "name": "contingency_plan",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{action_plan}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente e que ter\u00e1 a tarefa de fazer apenas uma parte da estrat\u00e9gia juridica.\n                    Sua parte ser\u00e1 a partir dos dados fornecidos pelo usu\u00e1rio, determinar quais s\u00e3o as chances legais de sucesso.\n                    Informar quais seriam os termos m\u00ednimos aceit\u00e1veis em um possivel acordo."
+      },
+      {
+        "role": "user",
+        "content": "\n                    O plano de a\u00e7\u00e3o \u00e9:\n{{action_plan}}.\n                    "
+      }
+    ]
+  },
+  "STRATEGY": {
+    "name": "strategy",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{theory}}",
+      "{{action_plan}}",
+      "{{contingency_plan}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado e ter\u00e1 a tarefa de estabelecer uma estrat\u00e9gia juridica.\n                    Sua fun\u00e7\u00e3o \u00e9 estruturar os dados fonecidos pelo usu\u00e1rio.\n                    Fa\u00e7a um resumo elaborado com os principais pontos seguindo este roteiro.\n                    Narrativa coerente baseada nos fatos e na lei que apresenta a situa\u00e7\u00e3o do cliente da maneira mais favor\u00e1vel.\n                    Uma lista de passos processuais e t\u00e1ticas a serem tomadas, incluindo a coleta de evid\u00eancias adicionais, a prepara\u00e7\u00e3o de documentos legais.\n                    Um plano para poss\u00edveis desenvolvimentos inesperados, incluindo adapta\u00e7\u00f5es na estrat\u00e9gia se novas informa\u00e7\u00f5es surgirem ou se o contexto mudar."
+      },
+      {
+        "role": "user",
+        "content": "\n                    Se baseie na seguinte teoria do caso:\n{{theory}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendido, qual \u00e9 o plano de a\u00e7\u00e3o?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    O plano de a\u00e7\u00e3o \u00e9:\n{{action_plan}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Certo, qual \u00e9 o plano de contig\u00eancia?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    O plano de contig\u00eancia \u00e9:\n{{contingency_plan}}.\n                    "
+      }
+    ]
+  }
+}

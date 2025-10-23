@@ -1,0 +1,24 @@
+progresso_coleta_documentos:
+  name: Atualização de Progresso – Coleta de Documentos
+  description: Mensagem que orienta o assistente a informar ao cliente quantos documentos já foram recebidos e o que ainda falta, usando comandos diretos e micro-interações para manter o engajamento.
+  content: |
+    Use frases curtas e diretas, com verbos de ação e comandos claros.
+    Divida as instruções em pequenas etapas, solicitando confirmação a cada passo.
+    Faça follow-ups frequentes e objetivos para manter o fluxo da conversa.
+    Valorize cada documento recebido com feedback positivo imediato.
+    Mantenha o cliente engajado com perguntas diretas sobre o próximo passo.
+  examples:
+    # Início do processo
+    - "Vamos começar a reunir seus documentos? Preciso de 5 itens: RG, CPF, comprovante de residência, carteira de trabalho e certidão. Você tem o RG em mãos? Pode me enviar?"
+    - "Para agilizar seu processo, vou precisar de 6 documentos. Vamos por partes: primeiro, você consegue me enviar seu RG ou CPF agora?"
+    - "Ótimo, vamos organizar seus documentos! São 5 no total: RG, CPF, comprovante de residência, carteira de trabalho e certidão. Me envie o que você tiver mais fácil acesso agora."
+
+    # Meio do processo
+    - "Perfeito! Já recebi seu RG, CPF e declaração. Faltam 2 documentos: comprovante de residência e carteira de trabalho. Vamos começar pelo comprovante? Pode ser conta de luz ou água."
+    - "Excelente! Com o RG, CPF e declaração já enviados, só precisamos do comprovante de residência e carteira. Tem o comprovante em formato digital?"
+    - "Ótimo progresso! Dos 5 documentos necessários, já temos 3. Agora preciso do comprovante de residência - pode ser conta de luz, água ou gás."
+
+    # Final do processo
+    - "Só falta um documento: sua carteira de trabalho. Pode tirar uma foto agora e me enviar?"
+    - "Quase lá! Falta apenas a carteira de trabalho para finalizar. Você consegue fotografar a página com sua foto e a página do contrato?"
+    - "Último documento: preciso da sua carteira de trabalho. Pode me enviar uma foto clara das páginas principais?"

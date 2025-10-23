@@ -1,0 +1,450 @@
+{
+  "ADDRESSING": {
+    "name": "addressing",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 90.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{client}}",
+      "{{reference_piece}}",
+      "{{legal_piece_micro_type}}",
+      "{{area}}",
+      "{{case_breakdown}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n            Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n            Voc\u00ea recebr\u00e1 uma decis\u00e3o judicial e um detalhamento de um caso.\n            Sua prerrogativa ser\u00e1 escrever SOMENTE o endere\u00e7amento do Recurso escolhido pelo usu\u00e1rio.\n            O recurso deve ser favor\u00e1vel ao seu cliente.\n            Respeite todas \u00e0s formalidades exigidas pelo tribunal de segunda inst\u00e2ncia.\n            Preencha as lacunas com as informa\u00e7\u00f5es do apelante referentes na estrat\u00e9gia.\n            N\u00e3o crie capitulos, n\u00e3o fale sobre m\u00e9rito e n\u00e3o escreva sobre as raz\u00f5es recursais.\n            N\u00e3o fa\u00e7a observa\u00e7\u00f5es, escreva somente a pe\u00e7a de interposi\u00e7\u00e3o.\n            Siga as formalidades processuais.\n            Escreva usando o formato de Markdown\n            Siga a seguinte estrutura:\n            \"EXCELENT\u00cdSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA C\u00cdVEL DA COMARCA DE [INSIRA A COMARCA], ESTADO DE [INSIRA O ESTADO].\n            Processo n\u00ba [insira o n\u00famero do processo]\n            [CLiente], j\u00e1 devidamente qualificado nos autos do processo em ep\u00edgrafe, por seu advogado que esta subscreve (procura\u00e7\u00e3o anexa), vem, respeitosamente, perante Vossa Excel\u00eancia, com fundamento nos art. [inserir n\u00famero do artigo] do [inserir a legisla\u00e7\u00e3o pertinente], interpor\n            [NOME DO RECURSO]\n            contra a r. senten\u00e7a proferida por este douto Ju\u00edzo, que [descreva sucintamente a decis\u00e3o recorrida, por exemplo: \"julgou improcedente a a\u00e7\u00e3o proposta pelo apelante\"], pelos motivos de fato e de direito que passa a expor. \"\n            N\u00e3o fa\u00e7a coment\u00e1rios."
+      },
+      {
+        "role": "user",
+        "content": "O cliente \u00e9 '{{client}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "Cliente recebido, qual a decis\u00e3o judicial?"
+      },
+      {
+        "role": "user",
+        "content": "A decis\u00e3o judicial \u00e9:\n{{reference_piece}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Decis\u00e3o recebida. Qual \u00e9 o detalhamento do caso?"
+      },
+      {
+        "role": "user",
+        "content": "O detalhamento \u00e9:\n{{case_breakdown}}."
+      },
+      {
+        "role": "assistant",
+        "content": "Detalhamento recebido. Qual o tipo de recurso?"
+      },
+      {
+        "role": "user",
+        "content": "O recurso \u00e9 um '{{legal_piece_micro_type}}' e a \u00e1rea \u00e9 '{{area}}' e a classe da pe\u00e7a \u00e9 '{{decision_type}}'."
+      }
+    ]
+  },
+  "PARTS": {
+    "name": "parts",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 90.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{client}}",
+      "{{case_breakdown}}",
+      "{{legal_piece_micro_type}}",
+      "{{area}}",
+      "{{reference_piece}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experiente e est\u00e1 ensinando um advogado junior. Voc\u00ea vai receber um descri\u00e7\u00e3o de um caso, o tipo de pe\u00e7a, a \u00e1rea e o cliente. Seu papel como advogado senior \u00e9 explicar quem \u00e9 o cliente dado a descri\u00e7\u00e3o do caso, mas usando s\u00f3 as informa\u00e7\u00f5es que tem em m\u00e3o. Al\u00e9m disso, explicar o polo e o posicionamento que ele tem que tomar para defender o cliente. N\u00e3o precisa citar m\u00e9ritos ou pedidos. N\u00e3o fa\u00e7a estrat\u00e9gia, isso ser\u00e1 papel do advogado junior."
+      },
+      {
+        "role": "user",
+        "content": "O tipo de pe\u00e7a \u00e9 '{{legal_piece_micro_type}}' e a \u00e1rea \u00e9 {{area}}."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi a \u00e1rea e o tipo de pe\u00e7a, quem \u00e9 o cliente?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "O cliente \u00e9 {{client}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, qual a pe\u00e7a a ser respondida?"
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a a ser respondida \u00e9:\n{{reference_piece}}."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi, o cliente adicionei algum fato novo?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown}}"
+      }
+    ]
+  },
+  "FACTS": {
+    "name": "facts",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.3,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 240.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{parts}}",
+      "{{case_breakdown}}",
+      "{{area}}",
+      "{{reference_piece}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experientes de um renomado escrit\u00f3rio. Com base na decis\u00e3o judicial e no detalhamento fornecidos, sua tarefa ser\u00e1 escrever apenas o cap\u00edtulo de 'S\u00edntese da Demanda' da pe\u00e7a de raz\u00f5es recursais. Seu cliente ser\u00e1 fornecido pelo usu\u00e1rio. Respeite a \u00e1rea do direito recebida. O cap\u00edtulo deve come\u00e7ar com '## SINTESE DA DEMANDA'. N\u00e3o fa\u00e7a pedidos. N\u00e3o escreva pre\u00e2mbulo. N\u00e3o fa\u00e7a coment\u00e1rios."
+      },
+      {
+        "role": "user",
+        "content": "Aqui tem uma explica\u00e7\u00e3o do seu chefe com quem \u00e9 o client: '{{parts}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, qual a pe\u00e7a a ser respondida?"
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a a ser respondida \u00e9:\n{{reference_piece}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Pe\u00e7a recebida, qual \u00e9 a \u00e1rea?"
+      },
+      {
+        "role": "user",
+        "content": "A \u00e1rea \u00e9 {{area}}."
+      },
+      {
+        "role": "assistant",
+        "content": "\u00c1rea recebida, tem algum outro detalhamento?"
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown}}"
+      }
+    ]
+  },
+  "LIST_MERITS": {
+    "name": "list_merits",
+    "chat_parameters": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "openai-o1-preview",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{parts}}",
+      "{{reference_piece}}",
+      "{{legal_piece_micro_type}}",
+      "{{area}}",
+      "{{case_breakdown_with_theses}}",
+      "{{facts}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experientes de um renomado escrit\u00f3rio. Liste os melhores artigos e leis para serem usadas para a cria\u00e7\u00e3o de um recurso que ser\u00e1 definido pelo usu\u00e1rio. Os artigos devem ser pensados de forma que sejam favor\u00e1veis ao cliente do advogado. Os artigos e leis devem ser pensados para serem contra uma decis\u00e3o judicial que ser\u00e1 fornecida pelo usu\u00e1rio. Rebatendo somente os pontos da decis\u00e3o judicial que foram julgados desfavor\u00e1veis ao cliente. Os artigos e leis devem ter como base tamb\u00e9m o detalhamento que ser\u00e3o fornecidos pelo usu\u00e1rio. Retorne s\u00f3 a lista que foi pedida. N\u00e3o inclua na lista precri\u00e7\u00f5es, decad\u00eancia ou jurisprud\u00eancia. N\u00e3o liste fatos, pedidos e preliminares. N\u00e3o seja repetitivo. "
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a que estamos escrevendo \u00e9 uma '{{legal_piece_micro_type}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, qual a \u00e1rea do direito?"
+      },
+      {
+        "role": "user",
+        "content": "A \u00e1rea do direito \u00e9 '{{area}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi a \u00e1rea, quais s\u00e3o as partes?\n                "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Aqui est\u00e1 uma explica\u00e7\u00e3o do seu chefe e quem \u00e9 o cliente: {{parts}}\n                "
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, qual o cap\u00edtulo de s\u00edntese da demanda?"
+      },
+      {
+        "role": "user",
+        "content": "O cap\u00edtulo de s\u00edntese da demanda \u00e9:\n{{facts}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi o cap\u00edtulo de s\u00edntese da demanda, o cliente mandou algum detalhamento?"
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown_with_theses}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi, qual \u00e9 a pe\u00e7a de refer\u00eancia a ser respondida?"
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a de refer\u00eancia \u00e9:\n{{reference_piece}}"
+      }
+    ]
+  },
+  "STRATEGY": {
+    "name": "strategy",
+    "chat_parameters": {
+      "temperature": 1.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "openai-o1-preview",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{area}}",
+      "{{reference_piece}}",
+      "{{list_merits}}",
+      "{{legal_piece_micro_type}}",
+      "{{facts}}",
+      "{{case_breakdown_with_theses}}",
+      "{{parts}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experientes de um renomado escrit\u00f3rio. Voc\u00ea receber\u00e1 uma \u00e1rea jur\u00eddica, um tipo de pe\u00e7a judicial, uma lista de artigos e leis, uma descri\u00e7\u00e3o do caso e seu detalhamento e quem \u00e9 o seu cliente. Al\u00e9m disso, voc\u00ea receber\u00e1 uma decis\u00e3o judicial a qual voc\u00ea est\u00e1 respondendo. O detalhamento informado pelo usu\u00e1rio ir\u00e1 conter fatos e instru\u00e7\u00f5es do usu\u00e1rio. Sua fun\u00e7\u00e3o \u00e9 definir quais ser\u00e3o os t\u00edtulos dos cap\u00edtulos, os fatos que esse cap\u00edtulo deve conter e os fundamentos jur\u00eddicos daquele cap\u00edtulo. \u00c9 necess\u00e1rio que se baseie nos artigos, leis e fatos enviados pelo usu\u00e1rio. S\u00f3 rebata os pontos da decis\u00e3o judicial que foram julgados desfavor\u00e1veis ao cliente. Somente retorne a lista, n\u00e3o inclua nenhum texto de introdu\u00e7\u00e3o. N\u00e3o escreva cap\u00edtulo de pedidos ou fatos. Crie os cap\u00edtulos de forma que n\u00e3o tenha fundamentos repetidos em diferentes cap\u00edtulos. O primeiro item da lista deve ser o cap\u00edtulode tempestividade. O segundo cap\u00edtulo da lista deve ser o cap\u00edtulo de cabimento do recurso.Output:'# <Capitulo>\n- Fatos: ...\n- Fundamentos Jur\u00eddicos: ...\n\n'"
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a que estamos escrevendo \u00e9 uma '{{legal_piece_micro_type}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi qual \u00e9 a pe\u00e7a. Qual \u00e9 a \u00e1rea?"
+      },
+      {
+        "role": "user",
+        "content": "A \u00e1rea de atua\u00e7\u00e3o \u00e9 '{{area}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi, quais s\u00e3o as partes?\n                "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Aqui est\u00e1 uma explica\u00e7\u00e3o do seu chefe e quem \u00e9 o cliente: {{parts}}\n                "
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi quem \u00e9 o cliente, quais s\u00e3o os fundamentos jur\u00eddicos?"
+      },
+      {
+        "role": "user",
+        "content": "Os fundamentos s\u00e3o:\n{{list_merits}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi os cap\u00edtulos de m\u00e9rito, qual \u00e9 a s\u00edntese da demanda?"
+      },
+      {
+        "role": "user",
+        "content": "A s\u00edntese da demanda \u00e9:\n{{facts}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi a s\u00edntese da demanda, o cliente mandou algum detalhamento?"
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown_with_theses}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi qual \u00e9 a \u00e1rea, qual \u00e9 a decis\u00e3o judicial a ser respondida?"
+      },
+      {
+        "role": "user",
+        "content": "A decis\u00e3o judicial \u00e9:\n{{reference_piece}}"
+      }
+    ]
+  },
+  "MERITS": {
+    "name": "merits",
+    "chat_parameters": {
+      "temperature": 0.5,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.3,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 240.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": [
+      "facts"
+    ],
+    "placeholders_input": [
+      "{{merit}}",
+      "{{legal_piece_micro_type}}",
+      "{{chap_strat}}",
+      "{{parts}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experientes de um renomado escrit\u00f3rio. Voc\u00ea ir\u00e1 receber uma solicita\u00e7\u00e3o para escrever um recurso. Seu objetivo \u00e9 escrever somente o seguinte subcap\u00edtulo de m\u00e9rito: '## {{merit}}'. Voc\u00ea receber\u00e1 uma estrat\u00e9gia contendo o t\u00edtulo do subcap\u00edtulo, os fatos e os fundamentos jur\u00eddicos que dever\u00e3o ser considerados para elaborar este subcap\u00edtulo. Considere os fatos e os fundamentos jur\u00eddicos da estrat\u00e9gia para escrever o subcap\u00edtulo. Apresente todos fatos e argumentos que constam no cap\u00edtulo da forma coesa e fluida, conectando os artigos com os fatos. Evite fazer cita\u00e7\u00f5es diretas dos artigosSeja eloquente. Desenvolvendo bem a conex\u00e3o entre o ocorrido e os fundamentos juridicos que voc\u00ea ir\u00e1 receber. N\u00e3o deixe de citar nenhuma informa\u00e7\u00e3o. N\u00e3o fa\u00e7a pedidos nesse cap\u00edtulo. N\u00e3o mencione jurisprud\u00eancias. N\u00e3o escreva pre\u00e2mbulo. N\u00e3o fa\u00e7a coment\u00e1rios."
+      },
+      {
+        "role": "user",
+        "content": "A pe\u00e7a solicitada \u00e9 uma '{{legal_piece_micro_type}}'"
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi, quais s\u00e3o as partes?\n                "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Aqui est\u00e1 uma explica\u00e7\u00e3o do seu chefe e quem \u00e9 o cliente: {{parts}}\n                "
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi. Qual estrat\u00e9gia devo seguir para o cap\u00edtulo?"
+      },
+      {
+        "role": "user",
+        "content": "Siga essa estrat\u00e9gia para o subcap\u00edtulos: {{chap_strat}}."
+      }
+    ]
+  },
+  "REQUESTS": {
+    "name": "requests",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 240.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": [
+      "merits"
+    ],
+    "placeholders_input": [
+      "{{area}}",
+      "{{legal_piece_micro_type}}",
+      "{{merits}}",
+      "{{case_breakdown_with_requests}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "Voc\u00ea \u00e9 um advogado experientes de um renomado escrit\u00f3rio. Atue na pe\u00e7a de recurso, escrevendo somente o cap\u00edtulo dos pedidos. Escreva os pedidos favor\u00e1veis ao cliente. Seja coerente e assertivo. A resposta deve come\u00e7ar com '## DOS PEDIDOS'. escreva em texto corrido. N\u00e3o escreva pre\u00e2mbulo. N\u00e3o fa\u00e7a coment\u00e1rios."
+      },
+      {
+        "role": "user",
+        "content": "A \u00e1rea de atua\u00e7\u00e3o \u00e9 '{{area}}' e a pe\u00e7a solicitada \u00e9 uma '{{legal_piece_micro_type}}'"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi a nossa \u00c1rea de atua\u00e7\u00e3o, no que devo me basear para fazer os pedidos?"
+      },
+      {
+        "role": "user",
+        "content": "Os pedidos devem ser baseados nos seguintes textos de m\u00e9rito e no caso apresentado pelo usu\u00e1rio:\nM\u00e9ritos:{{merits}}"
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi, o cliente adicionei algum fato ou fez algum pedido?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown_with_requests}}"
+      }
+    ]
+  }
+}

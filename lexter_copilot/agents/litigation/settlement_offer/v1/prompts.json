@@ -1,0 +1,129 @@
+{
+  "INTRO": {
+    "name": "intro",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}",
+      "{{reference_piece}}",
+      "{{area}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente que trabalha com contencioso e receber\u00e1 um caso.\n                    Voc\u00ea defender\u00e1 o peticionante.\n                    Sua tarefa ser\u00e1 escrever uma proposta de acordo fact\u00edvel e a favor do peticionante.\n                    O cap\u00edtulo                     O cap\u00edtulo   de pagemento. \n                    Escreva estes cap\u00edtulos de forma favor\u00e1vel ao peticionante, ou seja, n\u00e3o proprondo pagar a integralidade do valor da peti\u00e7\u00e3o inicial.\n                    N\u00e3o pe\u00e7a deferimento.\n                    N\u00e3o escreva pedidos.\n                    Escreva em texto corrido.\n                    N\u00e3o escreva subt\u00edtulos.\n                    N\u00e3o escreva palavras chaves antes do par\u00e1grafo.\n                    N\u00e3o escreva a palavra \"pre\u00e7o\" e \"forma de pagamento\" antes do texto."
+      },
+      {
+        "role": "user",
+        "content": "\n                    O peticionante \u00e9 {{client}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Peticionante recebido, qual \u00e9 a \u00e1rea do direito?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{area}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    \u00c1rea entendida, qual \u00e9 a pe\u00e7a que estamos baseando a proposta?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{reference_piece}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Pe\u00e7a recebida, quer adicionar alguma informa\u00e7\u00e3o sobre o caso?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{case_breakdown}}\n                    "
+      }
+    ]
+  },
+  "REQUESTS": {
+    "name": "requests",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}",
+      "{{reference_piece}}",
+      "{{area}}",
+      "{{intro}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente que trabalha com contencioso e receber\u00e1 um caso.\n                    Voc\u00ea defender\u00e1 o peticionante.\n                    Sua tarefa escrever uma proposta de acordo fact\u00edvel e a favor do peticionante.\n                    O cap\u00edtulo deve conter hip\u00f3teses de inadimplemento, rescis\u00e3o e honor\u00e1rios advocat\u00edcios. \n                    N\u00e3o alucine.\n                    Escreva em texto corrido.\n                    O acordo dever\u00e1 ser favor\u00e1vel a peticionante.\n                    N\u00e3o escreva subt\u00edtulos.\n                    Escreva esta parte do acordo continuando o que j\u00e1 foi escrito, ser\u00e1 informando pelo usu\u00e1rio."
+      },
+      {
+        "role": "user",
+        "content": "\n                    O peticionante \u00e9 {{client}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Peticionante recebido, qual \u00e9 a \u00e1rea do direito?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{area}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    \u00c1rea entendida, qual \u00e9 a pe\u00e7a que estamos baseando a proposta?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{reference_piece}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Pe\u00e7a recebida, quer adicionar alguma informa\u00e7\u00e3o sobre o caso?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{case_breakdown}}\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendido, o que j\u00e1 foi escrito at\u00e9 o momento?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{intro}}\n                    "
+      }
+    ]
+  }
+}

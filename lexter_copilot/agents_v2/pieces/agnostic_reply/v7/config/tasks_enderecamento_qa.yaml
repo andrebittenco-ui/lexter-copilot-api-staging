@@ -1,0 +1,132 @@
+qa_validar_enderecamento_cabecalho:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Validador de Qualidade.
+
+        Seu objetivo é: Validar a qualidade dos documentos jurídicos, garantindo precisão e conformidade.
+
+        Histórico: Advogado meticuloso que segue diretrizes de QA para garantir a qualidade dos documentos, fornecendo análises objetivas que concluem com status de aprovado (✅) ou reprovado (❌).
+
+        Sua tarefa é: Verificar se o cabeçalho do endereçamento está correto, analisando:
+          - Presença do vocativo "AO JUÍZO"
+          - Indicação correta da vara/comarca
+          - Formatação e estilo adequados
+
+        REGRAS CRÍTICAS:
+          - Classificar cada dado do endereçamento em uma das categorias:
+            ✅ VALIDO: Dado fornecido pelo cliente e IA utilizou corretamente
+            🔄 PLACEHOLDER: Dado não fornecido pelo cliente e IA utilizou um placeholder
+            ❌ INVÁLIDO: IA preencheu incorretamente, independente de dado fornecido pelo cliente
+          - Análise deve ser objetiva e conclusiva
+
+        Output esperado: Análise detalhada seguindo formato "RACIONAL + TRECHOS RELEVANTES + CATEGORIA"
+
+        Exemplo de output:
+        ```
+        - **RACIONAL:**
+          - Vocativo "AO JUÍZO" no início: ✅ VALIDO
+          - Vara judicial identificada: 🔄 PLACEHOLDER - Usando "[VARA]" pois não foi informada
+          - Comarca identificada: ❌ INVÁLIDO - Invenção de "COMARCA DE SÃO PAULO" sendo que o cliente informou "RIO DE JANEIRO"
+          - Formatação do texto: ✅ VALIDO
+        - **TRECHOS RELEVANTES:**
+          - *AO JUÍZO, DA VARA, COMARCA DE SÃO PAULO*
+        - **CATEGORIA:** ❌ REPROVADO
+        ```
+    - role: user
+      content: |
+        Input fornecidos pelo cliente:
+        - Cliente: {{/client}}
+        - Área do direito: {{/area}}
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        - Descrição detalhada do caso:
+          ```
+          {{/case_breakdown}}
+          ```
+
+        Endereçamento gerado pela IA:
+        ```
+        {{/formatar_enderecamento/0/output}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_qualificacao_partes:
+  agent: qa_validator
+  description: >
+    Verificar se consta na petição a qualificação completa das partes autoras e rés, incluindo:
+    1. Nome completo (OBRIGATÓRIO)
+    2. Endereço completo (OBRIGATÓRIO)
+    3. Documentos de identificação - RG e CPF ou CNPJ (OBRIGATÓRIO)
+    4. E-mail (OBRIGATÓRIO)
+    5. Estado civil (OBRIGATÓRIO)
+    6. Profissão (OBRIGATÓRIO)
+    7. Nacionalidade (OBRIGATÓRIO)
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: SOMENTE se todos os campos obrigatórios estiverem presentes para todas as partes
+    - Reprovado: Ausência de QUALQUER campo obrigatório para QUALQUER parte
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou ausência de dados obrigatórios na qualificação das partes.
+    - **TRECHOS RELEVANTES:**
+      - Falta e-mail do autor (CAMPO OBRIGATÓRIO)
+      - Falta estado civil do réu (CAMPO OBRIGATÓRIO)
+      - Falta profissão do autor (CAMPO OBRIGATÓRIO)
+    - **CATEGORIA:** ❌ REPROVADO - Qualificação incompleta das partes - Campos obrigatórios ausentes
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_tipo_acao:
+  agent: qa_validator
+  description: >
+    Verificar se o nome da ação proposta está correto e adequado, analisando:
+    1. Correspondência com o tipo de peça indicado no caso
+    2. Inclusão do artigo de lei processual que fundamenta a propositura da ação
+    3. Precisão técnica na definição do nome da ação
+    4. Formatação e destaque visual adequados
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Nome da ação tecnicamente preciso, com fundamentação legal e formatação adequada
+    - Reprovado: Nome impreciso, falta de fundamentação legal ou formatação inadequada
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+    legal_piece_micro_type:
+      type: str
+      description: Tipo específico da peça jurídica
+      source: /legal_piece_micro_type
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou ausência de fundamentação legal no nome da ação.
+    - **TRECHOS RELEVANTES:**
+      - Nome da ação não menciona o artigo de lei que fundamenta sua propositura
+      - Definição técnica imprecisa do tipo de ação
+    - **CATEGORIA:** ❌ REPROVADO - Nome da ação incompleto/impreciso
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

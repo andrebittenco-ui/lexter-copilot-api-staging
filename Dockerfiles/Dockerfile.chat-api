@@ -1,0 +1,26 @@
+FROM amazon/aws-lambda-python:3.10
+LABEL maintainer="lucas@lexter.ai"
+
+RUN yes | yum groupinstall 'Development Tools'
+RUN yum install -y git mesa-libGL
+
+# Install static ffmpeg binaries
+RUN curl -L https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz | tar xJf -
+RUN cp ffmpeg-*-static/ffmpeg /usr/local/bin/
+RUN cp ffmpeg-*-static/ffprobe /usr/local/bin/
+RUN chmod +x /usr/local/bin/ffmpeg /usr/local/bin/ffprobe
+
+ENV PYTHONPATH=./
+RUN python -m pip install --upgrade pip
+
+COPY requirements_main.txt requirements.txt
+RUN pip install -r requirements.txt
+
+COPY requirements_api.txt requirements_api.txt
+RUN pip install -r requirements_api.txt
+
+COPY requirements_worker.txt requirements_worker.txt
+RUN pip install -r requirements_worker.txt
+
+COPY . ./
+CMD [ "lexter_copilot.handlers.chat_api.handler" ]

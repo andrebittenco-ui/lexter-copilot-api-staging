@@ -1,0 +1,127 @@
+qa_estruturar_narrativa_fatica:
+  agent: qa_validator
+  description: >
+    <p>Verificar se a estrutura narrativa dos fatos está adequada, analisando:</p>
+    <ol>
+      <li>Desenvolvimento cronológico linear dos eventos</li>
+      <li>Divisão adequada em grupos de parágrafos (entre 5-7 grupos, ~25 parágrafos no total)</li>
+      <li>Presença de marcos temporais claros e datas específicas</li>
+      <li>Citação correta de documentos comprobatórios para cada fato relevante</li>
+      <li>Ausência de elementos não factuais</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Reprovado</strong> se houver:
+        <ul>
+          <li>Fatos não respaldados por documentos</li>
+          <li>Ausência de datas específicas para eventos relevantes</li>
+          <li>Presença de elementos não factuais como:
+            <ul>
+              <li>Argumentação jurídica (ex: "caracteriza violação")</li>
+              <li>Classificações legais</li>
+              <li>Pedidos processuais</li>
+              <li>Requerimentos</li>
+              <li>Elementos formais da petição</li>
+              <li>Qualificação das partes</li>
+              <li>Valor da causa</li>
+              <li>Fundamentação legal</li>
+              <li>Conclusões jurídicas</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li><strong>Aprovado</strong>:
+        <ul>
+          <li>Estrutura com 5-7 grupos de parágrafos</li>
+          <li>Desenvolvimento cronológico com datas precisas</li>
+          <li>Cada fato relevante respaldado por documento(s)</li>
+          <li>Apenas narração objetiva de fatos e eventos</li>
+        </ul>
+      </li>
+    </ul>
+  expected_input:
+    narrative_structure:
+      type: str
+      description: Estrutura narrativa dos fatos
+      source: /estruturar_narrativa_fatica/0/output
+  expected_output: "<p>Análise detalhada da estrutura narrativa</p>"
+  output_example: >
+    <ul>
+      <li><strong>ANÁLISE DA ESTRUTURA:</strong>
+        <ul>
+          <li>Cronologia: ✅ Eventos apresentados em ordem temporal com datas específicas</li>
+          <li>Grupos: ✅ 6 grupos bem definidos com ~25 parágrafos no total</li>
+          <li>Marcos temporais: ✅ Datas precisas para eventos relevantes</li>
+          <li>Documentos: ✅ Cada fato relevante respaldado por documento(s)</li>
+          <li>Elementos não factuais: ❌ Contém argumentação jurídica ("caracteriza violação")</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Presença de elementos não factuais</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_redigir_capitulo_fatos:
+  agent: qa_validator
+  description: >
+    <p>Verificar se a redação do capítulo dos fatos está adequada, analisando:</p>
+    <ol>
+      <li>Aderência à estrutura narrativa definida:
+        <ul>
+          <li>Quantidade total de parágrafos (em torno de 25)</li>
+          <li>Quantidade de grupos (entre 5-7)</li>
+          <li>Distribuição de parágrafos por grupo conforme planejado</li>
+        </ul>
+      </li>
+      <li>Desenvolvimento cronológico linear dos eventos</li>
+      <li>Clareza e objetividade da narrativa</li>
+      <li>Precisão das informações factuais</li>
+      <li>Adequação ao estilo definido</li>
+    </ol>
+  expected_input:
+    documents:
+      type: List[dict]
+      description: Documentos do caso com suas análises
+      source: /documents/*
+      fields:
+        - document_id
+        - document_type
+        - summary
+        - detailed_description
+        - case_related_description
+    narrative_structure:
+      type: str
+      description: Estrutura narrativa dos fatos
+      source: /estruturar_narrativa_fatica/0/output
+    written_facts:
+      type: str
+      description: Capítulo dos fatos formatado
+      source: /formatar_capitulo_fatos/*/output
+  expected_output: "<p>Análise detalhada da redação</p>"
+  output_example: >
+    <ul>
+      <li><strong>ANÁLISE DA REDAÇÃO:</strong>
+        <ul>
+          <li><strong>Estrutura:</strong>
+            <ul>
+              <li>Quantidade de parágrafos: ❌ 15 (deveria ser ~25)</li>
+              <li>Quantidade de grupos: ✅ 6 grupos</li>
+              <li>Distribuição: ❌ Grupo 1 com 8 parágrafos (deveria ter 3)</li>
+            </ul>
+          </li>
+          <li><strong>Cronologia:</strong> ✅ Desenvolvimento linear adequado</li>
+          <li><strong>Clareza:</strong> ✅ Narrativa clara e objetiva</li>
+          <li><strong>Precisão:</strong> ❌ Inconsistência nas datas dos parágrafos 12-13</li>
+          <li><strong>Estilo:</strong> ✅ Adequado ao guia de estilo</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Estrutura diverge significativamente do planejado</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

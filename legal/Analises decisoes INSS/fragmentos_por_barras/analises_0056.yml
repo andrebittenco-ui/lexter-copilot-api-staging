@@ -1,0 +1,50 @@
+- id: acordao_0056
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "5000426-45.2022.4.03.6301"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; paralisia cerebral"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total e permanente (laudo)"
+  limitacoes_funcionais: "Déficits cognitivos e limitações motoras"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido (autor e INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Reconhecido impedimento de longo prazo, porém ausente miserabilidade segundo estudo social.
+  fundamentacao_tecnica: "Incapacidade total e permanente constatada em perícia."
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Regularidade da cessação por renda; ausência de miserabilidade."
+  composicao_familiar: "Não informado"
+  fontes_renda: "Doações, auxílio familiar; apontada renda de padrasto em período anterior."
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio, estado regular"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal em períodos avaliados"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social e perícia médica"
+  pericia_judicial: "Constatou paralisia cerebral e retardo mental graves"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelações do INSS e da parte autora, ambas improvidas"
+  observacoes: "Processo também tratou de inexigibilidade de débito"
+  analise_provas_determinantes: >
+    Ausência de miserabilidade conforme laudo social e elementos cadastrais determinou a manutenção do indeferimento.
+  elementos_prova:
+    - laudo social
+    - perícia médica
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+

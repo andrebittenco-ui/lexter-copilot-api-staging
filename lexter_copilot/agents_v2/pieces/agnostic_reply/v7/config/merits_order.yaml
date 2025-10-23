@@ -1,0 +1,914 @@
+civel_consumidor: |
+   1. Comece com capítulos que estabelecem o regime jurídico e a legislação aplicável ao caso, SOMENTE SE:
+      - Houver discussão sobre qual regime jurídico se aplica (ex: CDC vs CC)
+      - Prevalecendo o CDC, demonstrar a aplicabilidade do Código de Defesa do Consumidor, fundamentando a relação de consumo e, caso exista, a responsabilidade solidária dos réus
+      - Existir conflito de leis no tempo ou no espaço
+      - For necessário justificar a aplicação de legislação específica
+
+   2. Na sequência, aborde questões probatórias fundamentais APENAS QUANDO:
+      - Houver inversão do ônus da prova
+      - SE APLICAVÉL, demonstrar a Tempestividade da Reclamação do Vício, atendendo o prazo decadencial previsto em lei
+      - Existirem limitações probatórias relevantes
+      - A valoração probatória for determinante para o caso
+
+   3. Desenvolva o mérito propriamente dito em ordem lógica:
+      - Inicie com a análise jurídica dos fatos específicos do caso, seguindo uma ordem cronológica dos fatos.
+      - Demonstre os elementos caracterizadores da pretensão concreta
+      - Estabeleça o nexo causal conforme as provas dos autos
+
+   4. Trate dos danos materiais SOMENTE OS COMPROVADOS:
+      - Danos emergentes com suporte documental e critérios objetivos de cálculo
+      - O Direito de Restituição integral dos Valores pagos, com base na legislação
+      - Lucros cessantes demonstrados com valores específicos e nexo causal
+      - Juros e correção monetária aplicáveis aos danos materiais sofridos, embasando o pedido de correção monetária sobre o valor a ser restituído à autora
+
+   5. Por fim, aborde os danos morais, quando cabíveis:
+      - Demonstração específica do abalo moral sofrido
+      - Nexo causal entre a conduta e o dano extrapatrimonial, destacando a extensão dos danos (desgaste emocional, frustração)
+      - Parâmetros objetivos para quantificação, como a negligência das rés (ex: tentativas frustradas de solução administrativa)
+      - Juros e correção monetária próprios dos danos morais
+
+civel_contratos: |
+   1. Inicie com a identificação e validade do contrato, SOMENTE SE:
+      - Houver controvérsia sobre a existência do contrato
+       - Houver controvérsia sobre alguma cláusula do contrato
+      - Existirem questionamentos sobre a capacidade das partes,
+      - Forem alegados vícios de consentimento (erro, dolo, coação)
+      - Identificado a invalidade do negócio jurídico
+
+   2. Aborde a interpretação das cláusulas contratuais APENAS QUANDO:
+      - Houver ambiguidade ou contradição nas cláusulas
+      - As partes tiverem entendimentos divergentes sobre obrigações
+      - For necessária a aplicação de princípios de interpretação (boa-fé, função social)
+
+   3. Desenvolva o tema do (in)adimplemento contratual:
+      - Detalhe as obrigações pactuadas e seus prazos
+      - Demonstre o inadimplemento ou cumprimento defeituoso pela parte contrária
+      - Estabeleça o nexo causal entre o inadimplemento e os prejuízos sofridos
+      - SE CABÍVEL, analisar a aplicabilidade e impacto das teorias da imprevisão ou do rompimento da base objetiva do negócio
+
+   4. Analise a possibilidade de revisão ou resolução do contrato, SOMENTE SE:
+      - Houver onerosidade excessiva superveniente
+      - Forem aplicáveis as teorias da imprevisão ou do rompimento da base objetiva do negócio
+      - Existirem cláusulas resolutivas expressas ou tácitas
+      -  demonstrado a existência de cláusulas abusivas
+
+   5. Trate da reparação de danos decorrentes do inadimplemento:
+      - Quantifique os danos materiais com base em provas documentais
+      - Inclua lucros cessantes devidamente fundamentados e comprovados
+      - Aborde a possibilidade de danos morais, quando cabível e justificado
+
+   6. Considere a execução específica ou tutela de urgência APENAS QUANDO:
+      - O objeto do contrato for infungível ou de especial interesse
+      - Houver risco de dano irreparável ou de difícil reparação
+      - For necessária medida liminar para resguardar direitos
+
+   7. Inclua a discussão sobre cláusulas penais e multas contratuais, SE PERTINENTE:
+      - Verifique a existência e aplicabilidade de cláusulas penais
+      - Avalie a possibilidade de revisão judicial de valores excessivos
+      - Considere a cumulatividade com outras formas de indenização
+
+   - SE APLICÁVEL: Justifique qual norma deve prevalecer com base nos SEGUINTES critérios: Temporalidade (norma vigente à época dos fatos ou sua retroatividade); Territorialidade (norma do local onde o ato foi praticado ou onde produz efeitos) e Hierarquia (se uma norma específica prevalece sobre a geral)
+
+civel_familia: |
+   1. Inicie com o quadro legal aplicável, SOMENTE SE:
+      - Houver discussão sobre qual legislação é aplicável (e.g., direito internacional privado)
+      - Existirem alterações legislativas recentes que impactem o caso
+      - For necessário fundamentar a aplicação de normas específicas
+
+   2. Aborde questões de competência e jurisdição APENAS QUANDO:
+      - Houver dúvidas sobre o foro adequado para a ação
+      - As partes residirem em localidades diferentes
+      - Existirem elementos internacionais no caso
+
+   3. Medidas protetivas ou alegações de violência:
+      - Apresente evidências de violência ou ameaças
+      - Justifique a necessidade de medidas protetivas
+      - Atenda aos procedimentos legais requeridos para tais ordens (mudança de ordem).
+
+   4. Descreva o estado civil e histórico da relação:
+      - Contextualize o relacionamento, casamento ou união estável
+      - Mencione pactos antenupciais ou acordos anteriores, SE PERTINENTE
+      - Destaque eventos relevantes que levaram ao litígio
+
+   5. Nos casos de separação ou divórcio:
+      - Apresente os fundamentos legais para o divórcio, se exigido pela legislação
+      - Aborde tentativas de reconciliação ou mediação, APENAS SE aplicável
+      - Trate de questões de culpa SOMENTE QUANDO influenciar na partilha de bens ou outras questões
+
+   6.  Investigação de paternidade, adoção ou outras questões de direito de família:
+      - Forneça a base legal para as reivindicações
+      - Apresente as evidências ou documentações necessárias
+      - Aborde quaisquer requisitos processuais específicos (mudança de ordem).
+
+   7. Guarda de filhos e direito de convivência:
+      - Foque no melhor interesse da criança
+      - Apresente evidências da relação de cada genitor com o filho
+      - Aborde preocupações sobre a aptidão parental, SOMENTE SE fundamentadas
+
+   8. Pensão alimentícia e alimentos:
+      - Forneça cálculos baseados nas diretrizes legais
+      - Apresente informações financeiras de ambas as partes
+      - Justifique desvios dos valores padrão, APENAS QUANDO necessário
+
+   9. Partilha de bens e patrimônio:
+      - Liste os bens e dívidas do casal
+      - Proponha uma distribuição equitativa baseada nos princípios legais
+      - Aborde reivindicações de bens particulares, SOMENTE SE houver disputas
+
+civil_previdenciario: |
+   1. Estabeleça a qualidade de segurado e carência:
+      - Comprove o vínculo com a Previdência Social
+      - Demonstre o cumprimento do período de carência exigido
+      - Apresente documentos que comprovem contribuições, como GFIP, CNIS ou comprovantes de recolhimento, SOMENTE SE necessário
+
+   2. Caracterize o direito ao benefício pleiteado:
+      - Identifique os requisitos legais específicos do benefício
+      - Demonstre o preenchimento de cada requisito
+      - Aborde eventuais períodos especiais, SE PERTINENTE
+
+   3. Em caso de benefício por incapacidade:
+      - Apresente laudos médicos detalhados e atualizados
+      - Descreva a evolução da doença ou lesão
+      - Relacione a incapacidade com a atividade profissional
+      - Discuta a possibilidade de reabilitação, APENAS QUANDO relevante
+
+   4. Para benefícios de aposentadoria:
+      - Calcule o tempo de contribuição total, considerando períodos controversos e conversões
+      - Demonstre o cumprimento da idade mínima ou tempo de contribuição, SE EXIGIDO
+      - Aborde regras de transição, SOMENTE SE aplicáveis
+      - Apresente cálculos da RMI, QUANDO necessário
+
+   5. Em casos de pensão por morte:
+      - Comprove a qualidade de segurado do falecido
+      - Demonstre a dependência econômica, QUANDO não presumida
+      - Aborde questões de rateio entre dependentes, SE HOUVER
+
+   6. Para benefícios assistenciais:
+      - Comprove a condição de miserabilidade
+      - Demonstre a deficiência ou idade avançada
+      - Apresente estudo socioeconômico, QUANDO disponível
+
+   7. Analise prévio requerimento administrativo:
+      - Discuta os motivos do indeferimento
+      - Refute tecnicamente cada argumento do INSS
+      - Apresente provas não consideradas administrativamente
+
+   8. Aborde questões processuais específicas:
+      - Justifique a competência do juízo
+      - Discuta a necessidade de perícia judicial
+      - Trate da prova testemunhal, QUANDO necessária
+      - Aborde a possibilidade de tutela de urgência, QUANDO houver risco ao direito.
+
+   9. Considere aspectos financeiros:
+      - Calcule valores atrasados e correção monetária
+      - Aborde juros de mora aplicáveis
+      - Discuta honorários advocatícios, QUANDO cabíveis
+
+civel_responsabilidade_civil: |
+   1. Identifique o ato ilícito ou fato gerador da responsabilidade:
+      - Descreva detalhadamente a conduta ou omissão que causou o dano
+      - Cite as normas legais violadas, SOMENTE SE isso for relevante para caracterizar o ilícito
+   2. Estabeleça o nexo causal entre o ato e o dano:
+      - Demonstre como a conduta do réu diretamente causou o prejuízo sofrido
+      - Aborde teorias de causalidade aplicáveis, APENAS QUANDO necessário para esclarecer o vínculo
+   3. Caracterize a culpa ou dolo:
+      - Explique se a conduta foi culposa (negligência, imprudência, imperícia) ou dolosa
+      - Apresente evidências que comprovem o elemento subjetivo, SOMENTE SE isso impactar o caso
+   4. Detalhe os danos sofridos:
+      - Quantifique os danos materiais com base em documentos e provas
+      - Descreva os danos morais, justificando a sua ocorrência e extensão
+      - Inclua danos estéticos ou lucros cessantes, APENAS QUANDO aplicáveis e comprovados
+   5. Aborde a responsabilidade objetiva, SE PERTINENTE:
+      - Fundamente a aplicação da responsabilidade sem culpa nos casos previstos em lei
+      - Cite precedentes jurisprudenciais e doutrinários relevantes
+   6. Analise excludentes de responsabilidade, SOMENTE SE o réu as alegar:
+      - Caso haja alegação de força maior, caso fortuito ou culpa exclusiva da vítima, Fato de terceiro, culpa exclusiva da vitima
+      - Refute essas alegações com argumentos jurídicos e provas
+   7. Discuta a solidariedade ou subsidiariedade na responsabilidade:
+      - Se houver múltiplos causadores do dano, estabeleça a responsabilidade de cada um
+      - Fundamente a solidariedade ou subsidiariedade conforme a legislação
+   8. Considere a intervenção de terceiros ou chamamento ao processo, APENAS QUANDO necessário:
+      - Justifique a necessidade de incluir outros sujeitos no polo passivo
+      - Atenda aos requisitos processuais para tal inclusão
+
+civel_imoveis: |
+   1. Identifique o imóvel e sua descrição:
+      - Forneça dados completos do imóvel (matrícula, localização, dimensões)
+      - Inclua cópia da matrícula ou certidão do registro, SOMENTE SE necessário para comprovar a propriedade
+   2. Estabeleça a titularidade e os direitos das partes:
+      - Demonstre a propriedade ou posse do autor sobre o imóvel
+      - Aborde eventuais disputas de titularidade ou posse, APENAS QUANDO pertinentes
+   3. Imóveis públicos ou de terceiros:
+      - Distinção entre imóveis públicos e privados: Esclareça se o imóvel em questão é de propriedade pública (pertencente a um ente governamental) ou privada, destacando as diferenças legais que impactam a posse e o uso.
+      - Direito de uso e concessão administrativa: Caso o imóvel seja público, analise os direitos de uso, as formas de concessão administrativa ou permissões que podem ter sido concedidas a terceiros, e as condições legais que regem essas concessões.
+      - Processo de desapropriação: Se o imóvel estiver sujeito a desapropriação, discuta os fundamentos legais e o procedimento para a desapropriação, incluindo a justificativa de interesse público, a avaliação de valor e o pagamento da indenização.
+      - Imóveis públicos em processo de regularização: Quando aplicável, aborde a possibilidade de regularização fundiária ou concessão de título de domínio para ocupantes de imóveis públicos, principalmente em áreas urbanas ou de risco.
+   4. Analise contratos ou instrumentos jurídicos relacionados:
+      - Cite contratos de compra e venda, locação, comodato, etc.
+      - Apresente cláusulas relevantes que impactam o caso
+      - Questione a validade ou cumprimento desses contratos, SE PERTINENTE
+   5. Aborde questões de usucapião, SOMENTE SE o caso envolver posse prolongada:
+      - Detalhe o tempo e a qualidade da posse (mansa, pacífica, ininterrupta)
+      - Fundamente legalmente o pedido de usucapião (ordinária, extraordinária, especial)
+   6. Discuta vícios ou defeitos no imóvel:
+      - Apresente problemas estruturais, legais ou documentais
+      - Demonstre a responsabilidade do réu na causação ou ocultação dos vícios
+      - Quantifique os danos ou custos de reparação, APENAS QUANDO comprovados
+   7. Aborde direito de vizinhança e questões possessórias:
+      - Trate de servidões, passagem forçada, limites entre propriedades, conflitos relacionados a ruídos, poluição ou atividades comerciais.
+      - Apresente conflitos de uso do solo ou infrações às normas urbanísticas
+   8. Analise questões relativas ao registro imobiliário:
+      - Discuta retificações, averbações ou cancelamentos de registros
+      - Aborde duplicidade de matrículas ou outros entraves burocráticos
+   9. Considere ações possessórias específicas, SE APLICÁVEL:
+      - Reintegração, manutenção ou interdito proibitório
+      - Fundamente a necessidade de tutela possessória com base em esbulho, turbação ou ameaça
+   10. Enfatize legislações especiais, quando cabível:
+      - Leis de locação, estatuto da cidade, leis ambientais
+      - Fundamente a aplicação destas leis ao caso concreto
+
+civel_sucessoes: |
+   1. Identifique o de cujus e contextualize o falecimento:
+      - Data e local do óbito
+      - Estado civil e descendentes
+      - Mencione a existência de testamento, APENAS QUANDO houver
+   2. Estabeleça os herdeiros e suas qualidades:
+      - Liste todos os herdeiros legítimos e testamentários
+      - Esclareça graus de parentesco e posições na ordem de vocação hereditária
+   3. Analise a validade e conteúdo do testamento, SE EXISTENTE:
+      - Aborde possíveis vícios formais ou materiais
+      - Questione cláusulas testamentárias, SOMENTE SE forem ilegais ou prejudiciais
+   4. Discuta a partilha dos bens:
+      - Relacione os bens que compõem o espólio
+      - Proponha a divisão conforme as quotas-partes legais ou testamentárias
+      - Aborde questões de incomunicabilidade ou bens particulares, APENAS QUANDO pertinente
+   5. Aborde dívidas e obrigações do espólio:
+      - Liste passivos que devem ser quitados antes da partilha
+      - Proponha o pagamento proporcional pelas forças da herança
+   6. Trate de colações e adiantamentos de legítima:
+      - Identifique doações em vida que devem ser conferidas ao monte
+      - Quantifique valores a serem colacionados
+   7. Questione eventuais preterições ou exclusões de herdeiros:
+      - Apresente argumentos contra deserdamentos injustos, preterições ou exclusão de herdeiros por indignidade
+      - Fundamente pedidos de anulação de disposições testamentárias prejudiciais
+   8. Considere a necessidade de inventário judicial ou extrajudicial:
+      - Justifique a via escolhida com base nos requisitos legais
+      - Aborde possibilidade de litígios entre herdeiros que exigem intervenção judicial
+   9. Analise questões relativas à meação do cônjuge ou companheiro sobrevivente:
+      - Diferencie a parte que cabe por meação e por herança
+      - Fundamente conforme o regime de bens do casamento ou união estável
+   10. Enfatize legislações específicas, quando aplicáveis:
+       - Estatuto do Idoso, Código Civil, legislações estaduais
+       - Fundamente direitos prioritários ou especiais de determinados herdeiros
+
+empresarial_societario: |
+   1. Inicie com a caracterização da sociedade e das partes envolvidas:
+      - Detalhe o tipo societário (LTDA, S/A, etc.)
+      - Identifique os sócios ou acionistas relevantes ao caso
+      - Contextualize o contrato social, estatuto social ou acordo parassociais,  SE pertinente
+
+   2. Trate das cláusulas de resolução de conflitos, SE PERTINENTE:
+      - Aborde mediação, arbitragem ou outros meios previstos
+      - Justifique a competência do judiciário, SE aplicável
+
+   3. Aborde a validade de atos societários, SOMENTE SE:
+      - Houver questionamento sobre assembleias ou reuniões
+      - Existirem irregularidades formais em deliberações
+      - Forem alegadas nulidades ou anulabilidades de ato societários, quaisquer que sejam
+      - Existirem divergência ou conflitos sobre acordo de acionistas ou acordo de sócios
+      - Existirem divergências ou conflitos sobre políticas, como por exemplo, política de empréstimos entre empresas, política de transação entre partes relacionadas, política de governança corporativa.
+
+   4. Analise conflitos entre sócios ou acionistas:
+      - Descreva divergências quanto à gestão ou administração
+      - Aborde abusos de poder ou violação de deveres fiduciários
+      - Aborde especificamente e SE APLICÁVEL, abuso de poder do sócio majoritário
+      - Aborde especificamente e SE APLICÁVEL, violação aos direitos dos sócios e acionista minoritários.
+      - Aborde divergências sobre a distribuição de lucros e dividendos
+      - Estabeleça o nexo causal entre as condutas e os prejuízos sofridos
+
+   5. Trate de responsabilidade dos administradores, SE APLICÁVEL:
+      - Demonstre atos de gestão que causem dano à sociedade
+      - Fundamente a responsabilidade civil com base na legislação geral (Código Civil) e específica (Lei das Sociedades Anônimas) SE APLICÁVEL
+      - Aborde questões de desconsideração da personalidade jurídica, SE pertinente
+
+   6. Aborde questões de apuração de haveres ou dissolução societária:
+      - Justifique a necessidade de dissolução total ou parcial
+      - Apresente cálculos e critérios para apuração de haveres
+      - Fundamente pedidos de saída ou exclusão de sócios
+
+   7. Inclua pedidos de tutela de urgência, APENAS QUANDO:
+      - Houver risco de dano irreparável ao patrimônio social
+      - For necessária intervenção imediata na administração
+      - Existirem indícios de fraude,  desvio de recursos ou desvio de finalidade da sociedade
+
+empresarial_recuperacao_falencia: |
+   1. Fundamente a competência do juízo escolhido
+     - Aborde a competência do juízo com base no artigo específico da lei específica
+     - Aborde o princípio da universalidade do juízo falimentar
+
+   2. Descreva a situação econômica da empresa:
+      - Contextualize as causas e circunstâncias da crise econômica
+      - Apresente dados financeiros relevantes que sustentam o pedido
+      - Mencione tentativas anteriores de reorganização e mitigação da crise, SE houver
+
+   3. Fundamente o pedido de recuperação judicial ou falência:
+      - Atenda aos requisitos legais previstos na legislação específica
+      - Demonstre a viabilidade do plano de recuperação, SE for o caso
+      - EM CASO DE FALÊNCIA: (I) Justifique a impossibilidade de continuidade das atividades; e/ou (ii) demonstre a realização de atos de falência; e/ou (iii) demonstre a inadimplência ou insolvência
+
+   4. Aborde a classificação e tratamento dos créditos:
+      - Liste os credores e os valores devidos
+      - Classifique os créditos conforme a legislação falimentar
+      - Proponha formas de pagamento ou abatimento para cada tipo de crédito no termos da lei, SE aplicável
+      - Aborde a obrigatoriedade ou dispensa da Assembleia Geral de Credores
+
+   5. Trate de medidas urgentes de preservação patrimonial:
+      - Solicite a suspensão de execuções e ações contra a empresa
+      - Reforce a proibição de qualquer tipo de retenção, arresto, penhora, sequestro, busca e apreensão e constrição em bens direito ou créditos sujeitos à falência ou recuperação
+      - Requeira a nomeação de administrador judicial, SE necessário
+      - Justifique a necessidade de medidas cautelares específicas
+
+   6. Analise a responsabilidade de sócios e administradores, SOMENTE SE:
+      - Houver indícios de atos fraudulentos praticados com dolo ou culpa no exercício da função
+      - For pertinente a desconsideração da personalidade jurídica
+      - Existirem ações que impliquem responsabilidade pessoal
+
+   7. Apresente o plano de recuperação ou justificativas para a falência:
+      - Detalhe as estratégias de retomada econômica, SE for recuperação
+      - Explique como a falência atenderá aos interesses dos credores
+      - Aborde a liquidação de bens e distribuição de valores
+      - Aborde as formas de satisfação dos créditos pendentes
+
+empresarial_propriedade_intelectual: |
+   1. Identifique o objeto de propriedade intelectual:
+      - Descreva o tipo de propriedade intelectual discutida: direito autoral, propriedade industrial ou proteção sui generis
+      - Descreva detalhadamente a marca, patente, desenho industrial, etc.
+      - Informe números de registro e datas relevantes
+      - Contextualize a criação ou uso comercial
+
+   2. Fundamente o direito sobre a propriedade intelectual:
+      - Cite as bases legais que conferem proteção
+      - Demonstre a originalidade ou novidade, SE necessário
+      - Aborde a vigência e validade do registro
+      - Aborde as especificidades da(s) modalidade(s) de propriedade intelectual discutida(s): direito autoral, propriedade industrial ou proteção sui generis
+
+   3. Descreva a violação ou infração ocorrida:
+      - Detalhe as ações do infrator (cópia, uso não autorizado, etc.)
+      - Apresente evidências da infração
+      - Estabeleça o nexo causal entre a conduta violadora e os prejuízos
+
+   4. Solicite medidas inibitórias ou de cessação:
+      - Requeira a interrupção imediata da violação
+      - Justifique a necessidade de tutelas de urgência, demonstrando os danos causados e que podem ocorrer
+      - Proponha astreintes para o caso de descumprimento
+
+   5. Aborde o pagamento de danos materiais e morais:
+      - Fundamente com base na legislação ou jurisprudência
+      - Demonstre a má-fé ou reiteração da conduta pelo infrator
+      - Quantifique os danos sofridos com base em provas e de acordo com a extensão do dano
+      - Inclua perda de mercado, lucros cessantes, danos emergentes, dentre outros
+      - Justifique a aplicação de danos morais, SE CABÍVEL
+
+empresarial_contratos: |
+   1. Identifique as partes e o objeto do contrato:
+      -  Contextualize a relação comercial estabelecida para caracterização da natureza empresarial do contrato
+      - Descreva detalhadamente o contrato empresarial em questão
+      - Mencione as cláusulas principais relevantes ao litígio
+
+   2. Analise a formação e validade do contrato, SOMENTE SE:
+      - Houver questionamentos sobre vícios de consentimento
+      - Houver questionamento sobre capacidade das partes ou de representação das partes
+      - Existirem cláusulas nulas ou abusivas
+      - Forem alegadas incorreções formais que afetem a validade
+
+   3. Considere a possibilidade de revisão contratual ou resolução do contrato, APENAS QUANDO:
+      - Houver onerosidade excessiva ou alteração imprevisível das circunstâncias
+      - For aplicável a teoria da imprevisão ou hardship
+      - Justifique a necessidade de reequilíbrio contratual
+      - Existirem cláusulas resolutivas expressas ou tácitas
+
+   4. Aborde a interpretação das cláusulas contratuais APENAS QUANDO:
+      - Houver ambiguidade ou contradição nas cláusulas
+      - As partes tiverem entendimentos divergentes sobre obrigações
+      - For necessária a aplicação de princípios de interpretação (boa-fé, função social, preservação do contrato)
+
+   5. SE PRESENTE, aborde o cumprimento ou inadimplemento contratual:
+      - Detalhe as obrigações pactuadas, prazos e as condutas das partes
+      - Demonstre como ocorreu, a mora, inadimplemento ou execução defeituosa
+      - Estabeleça o nexo causal entre o inadimplemento e os prejuízos
+      - Demonstre a tentativa de resolução amigável da controvérsia antes da fase litigiosa
+
+   6. Solicite indenizações e reparações, QUANDO CABÍVEL:
+      - Quantifique os danos materiais e morais de acordo com a extensão do dano
+      - Inclua juros, correção monetária e demais encargos
+      - Aborde lucros cessantes, se aplicável
+      - Verifique a existência e aplicabilidade de cláusulas penais
+      - Fundamente os pedidos com base nas cláusulas contratuais e na lei
+      - Fundamente e quantifique pedidos de danos materiais com base em provas documentais, quando possível
+
+   7. Considere a execução específica ou tutela de urgência APENAS QUANDO:
+      - O objeto do contrato for infungível ou de especial interesse ou valor
+      - Houver risco de dano irreparável ou de difícil reparação
+      - For necessária medida liminar para resguardar direitos
+
+   8. Trate das cláusulas de resolução de conflitos, SE PERTINENTE:
+      - Justifique a competência do juízo
+      - Aborde mediação, arbitragem ou outros meios previstos, SE PREVISTOS em contrato
+
+bancario_operacoes: |
+   1. Descreva a relação bancária e as operações realizadas:
+      - Detalhe contratos de financiamento, empréstimos ou outras operações
+      - Cite datas, valores e condições pactuadas
+      - Contextualize a finalidade das operações bancárias
+
+   2. Analise a legalidade das cláusulas contratuais:
+      - Identifique cláusulas abusivas ou ilegais
+      - Aborde juros abusivos, capitalização indevida, tarifas não justificadas
+      - Fundamente com base na legislação e jurisprudência
+
+   3. Aborde o cumprimento das obrigações pelas partes:
+      - Detalhe pagamentos realizados e eventuais inadimplências
+      - Demonstre descumprimentos contratuais pelo banco, SE houver
+      - Estabeleça o nexo causal entre as condutas e os prejuízos sofridos
+
+   4. Trate de encargos e cobranças indevidas:
+      - Apresente cálculos de valores cobrados a maior
+      - Solicite restituições ou compensações financeiras
+      - Inclua pedidos de revisão de saldos devedores, SE necessário
+
+   5. Solicite tutelas de urgência, APENAS QUANDO:
+      - Houver risco de restrições indevidas (protesto, inscrição em órgãos de proteção ao crédito)
+      - For necessária a suspensão de cobranças ou leilões
+      - Justifique a urgência e o perigo na demora
+
+   6. Aborde danos morais, SE CABÍVEIS:
+      - Demonstre abalo de crédito ou constrangimentos sofridos
+      - Fundamente o pedido com base em precedentes judiciais
+      - Quantifique o dano de forma razoável
+
+bancario_investimentos: |
+   1. Descreva a relação entre o investidor e a instituição financeira:
+      - Detalhe os produtos financeiros adquiridos
+      - Mencione contratos, perfis de investimento e orientações recebidas
+      - Contextualize os objetivos do investidor
+
+   2. Analise a adequação dos produtos oferecidos:
+      - Verifique se os produtos eram compatíveis com o perfil do investidor
+      - Aborde possíveis omissões ou informações inadequadas
+      - Fundamente com base nas normas de regulação do mercado financeiro
+
+   3. Aborde a responsabilidade por perdas financeiras:
+      - Demonstre negligência ou imprudência da instituição
+      - Estabeleça o nexo causal entre a conduta e as perdas sofridas
+      - Exclua riscos inerentes ao mercado, focando em falhas de conduta
+
+   4. Trate de deveres de informação e transparência:
+      - Destaque obrigações legais da instituição financeira
+      - Apresente evidências de descumprimento desses deveres
+      - Fundamente pedidos de reparação com base nisso
+
+   5. Solicite indenizações e reparações:
+      - Quantifique as perdas financeiras causadas
+      - Inclua lucros cessantes, se aplicável
+      - Aborde danos morais, SE HOUVER, justificando adequadamente
+
+   6. Considere a possibilidade de resolução ou anulação de contratos, SE PERTINENTE:
+      - Fundamente a existência de vícios de consentimento
+      - Solicite a restituição integral de valores, SE cabível
+      - Aborde os efeitos retroativos da anulação
+
+seguros_sinistros: |
+   1. Descreva o contrato de seguro e as partes envolvidas:
+      - Detalhe o tipo de seguro, coberturas e condições
+      - Mencione datas relevantes e valores segurados
+      - Contextualize a relação contratual
+
+   2. Apresente o sinistro ocorrido:
+      - Descreva os fatos que originaram o sinistro
+      - Informe datas, locais e circunstâncias
+      - Anexe documentos comprobatórios, SE possível
+
+   3. Analise a comunicação e regulação do sinistro:
+      - Demonstre que o sinistro foi comunicado corretamente
+      - Aborde a atuação da seguradora na regulação
+      - Identifique eventuais falhas ou morosidades
+
+   4. Trate da negativa de cobertura ou pagamento parcial:
+      - Apresente as justificativas da seguradora
+      - Conteste os argumentos com base nas cláusulas e na lei
+      - Estabeleça o direito ao recebimento integral da indenização
+
+   5. Solicite o pagamento da indenização devida:
+      - Quantifique os valores conforme o contrato
+      - Inclua correção monetária e juros legais
+      - Aborde danos morais, SE cabíveis, justificando adequadamente
+
+   6. Considere a aplicação de penalidades, SE PERTINENTE:
+      - Fundamente a aplicação de multas por descumprimento contratual
+      - Solicite reparações adicionais em casos de má-fé
+
+seguros_coberturas: |
+   1. Descreva o contrato de seguro e suas cláusulas:
+      - Detalhe o tipo de seguro e as coberturas contratadas
+      - Mencione cláusulas específicas em debate
+      - Contextualize as expectativas das partes
+
+   2. Analise a interpretação das coberturas:
+      - Aborde ambiguidades ou obscuridades nas cláusulas
+      - Aplique princípios de interpretação favoráveis ao segurado
+      - Fundamente com base na legislação e jurisprudência
+
+   3. Trate da negativa de cobertura pela seguradora:
+      - Apresente os argumentos utilizados pela seguradora
+      - Refute as alegações com base nas cláusulas e fatos
+      - Estabeleça o direito à cobertura pleiteada
+
+   4. Aborde as obrigações do segurado e seu cumprimento:
+      - Demonstre que o segurado cumpriu com suas obrigações
+      - Aborde questões de boa-fé e transparência
+      - Contraponha eventuais alegações de descumprimento
+
+   5. Solicite a prestação da cobertura ou indenização:
+      - Quantifique os valores ou serviços devidos
+      - Inclua pedidos de correção monetária e juros
+      - Aborde danos morais, APENAS SE houver justificativa consistente
+
+   6. Considere medidas de urgência, SE NECESSÁRIO:
+      - Solicite antecipação de tutela para garantir a cobertura
+      - Justifique o perigo de dano ou risco ao resultado útil do processo
+
+trabalhista_individual: |
+   1. Identifique o vínculo empregatício, SOMENTE SE:
+      - Houver controvérsia sobre a existência do vínculo
+      - As partes discordarem sobre a natureza da relação (emprego vs. prestação de serviços)
+      - Existirem indícios de fraude na contratação
+
+   2. Descreva a jornada de trabalho e horas extras APENAS QUANDO:
+      - Houver reivindicação de horas extras não pagas
+      - Existirem controvérsias sobre controle de jornada
+      - A aplicação de regimes especiais de jornada for relevante
+
+   3. Aborde o adicional de insalubridade ou periculosidade, SE PERTINENTE:
+      - Quando o trabalhador estiver exposto a agentes nocivos
+      - Houver laudos técnicos que comprovem a exposição
+      - Existirem divergências sobre o grau de insalubridade/periculosidade
+      - Relação direta entre as condições de trabalho e o adicional requerido
+
+   4. Trate de verbas rescisórias:
+      - Detalhe as verbas devidas conforme o motivo da rescisão
+      - Diferencie as verbas rescisórias devidas conforme o tipo de desligamento (sem justa causa, com justa causa, rescisão indireta)
+      - Aborde a legalidade da justa causa, SE APLICÁVEL
+      - Inclua multas e penalidades por atraso ou ausência de pagamento
+
+   5. Aborde danos morais, SOMENTE SE:
+      - Houve assédio moral ou sexual comprovado
+      - O trabalhador foi submetido a condições degradantes
+      - Existirem ofensas à honra ou imagem do trabalhador
+
+   6. Discuta a equiparação salarial ou desvio de função, QUANDO CABÍVEL:
+      - Apresente comparativos entre funções e salários de outros funcionários;
+      - Demonstre a identidade de funções e requisitos legais
+      - Aborde acúmulo de função, SE APLICÁVEL
+      - Aborde a existência de quadros de carreira formais e registro documental
+
+   7. Inclua fundamentos legais e jurisprudenciais:
+      - Cite dispositivos da CLT, Constituição e normas correlatas
+      - Utilize súmulas e orientações jurisprudenciais pertinentes
+
+trabalhista_coletivo: |
+   1. Defina a legitimidade ativa do sindicato ou entidade representativa, SOMENTE SE:
+      - Houver questionamento sobre a representatividade
+      - Existirem disputas entre entidades sindicais
+      - Em caso de disputas sindicais, aborde o princípio da unicidade sindical e decisões pertinentes
+      - For necessário fundamentar a atuação coletiva
+
+   2. Contextualize o conflito coletivo:
+      - Descreva as causas que motivaram o litígio
+      - Apresente histórico de negociações e tentativas de acordo
+      - Destaque os impactos sociais e econômicos envolvidos
+
+   3. Aborde as cláusulas reivindicadas ou contestadas:
+      - Identifique cada cláusula de interesse
+      - Explique a necessidade ou a impropriedade das cláusulas
+      - Fundamente com base na legislação e precedentes
+
+   4. Discuta a legalidade de greves ou paralisações, SE PERTINENTE:
+      - Analise o cumprimento dos requisitos legais para a greve com base na Lei nº 7.783/89
+      - Verifique possíveis práticas antissindicais
+      - Aborde eventuais abusos ou ilegalidades cometidos
+      - Considere o impacto das ações para as partes envolvidas
+
+   5. Trate de questões de dissídio coletivo:
+      - Aborde a possibilidade e necessidade do dissídio
+      - Fundamente o cabimento perante a Justiça do Trabalho
+      - Proponha soluções ou parâmetros para a decisão judicial
+
+   6. Utilize fundamentos legais e princípios coletivos:
+      - Cite normas relacionadas ao direito coletivo do trabalho
+      - Aplique princípios como o da negociação coletiva e da equidade
+      - Faça referência a convenções e acordos coletivos anteriores
+
+tributario_federal: |
+   1. Identifique a relação jurídico-tributária:
+      - Descreva a natureza (imposto, taxa, contribuição) e identifique o tributo em discussão
+      - Contextualize a situação fática que gerou a obrigação tributária, mencionando o fator gerador do tributo.
+      - Mencione os períodos de apuração e valores envolvidos.
+
+   2. Aborde a legalidade e constitucionalidade do tributo, SOMENTE SE:
+      - Houver questionamento sobre a validade da lei instituidora
+      - Existirem alegações de inconstitucionalidade material ou formal
+      - Forem aplicáveis princípios tributários relevantes
+       - Existirem irregularidades na atuação das autoridades fiscais
+
+   3. Discuta a incidência ou não incidência tributária:
+      - Analise se o fato gerador ocorreu conforme a legislação
+      - Aborde isenções, imunidades ou benefícios fiscais aplicáveis
+      - Verifique a correta classificação fiscal das operações
+      - Aponte as divergências na interpretação das leis tributárias entre o contribuinte e as autoridades fiscais.
+
+   4. Trate de lançamento e constituição do crédito tributário:
+      - Verifique a regularidade do procedimento administrativo fiscal
+      - Aborde possíveis nulidades ou vícios no auto de infração
+      - Analise a prescrição ou decadência tributária
+      - Verifique se houve compensação de tributos pagos incorretamente (a menor, a maior ou indevidamente).
+
+   5. Aborde a responsabilidade tributária, SE PERTINENTE:
+      - Discuta a responsabilidade solidária ou subsidiária de terceiros
+      - Verifique a aplicação correta das hipóteses legais de responsabilidade
+      - Considere a desconsideração da personalidade jurídica, quando cabível
+
+   6. Enfatize provas e documentos fiscais:
+      - Apresente documentos que suportem as alegações
+      - Conteste provas apresentadas pelo fisco, quando necessário
+      - Utilize perícias ou laudos técnicos, SE APLICÁVEIS
+
+   7. Utilize fundamentos legais e jurisprudenciais:
+      - Cite legislação tributária pertinente
+      - Utilize precedentes dos tribunais superiores
+      - Aplique princípios como legalidade, estrita tipicidade e transparência
+
+tributario_estadual: |
+   1. Contextualize o tributo estadual em discussão:
+      - Identifique o tipo de tributo (ICMS, IPVA, ITCMD, etc.)
+      - Descreva o fato gerador, a base de cálculo e alíquotas.
+      - Mencione os períodos de apuração e valores envolvidos
+
+   2. Questione a legalidade ou constitucionalidade, SOMENTE SE:
+      - Houver alegações de vícios na lei estadual
+      - Existirem conflitos com normas federais ou constitucionais
+      - Forem aplicáveis princípios como não cumulatividade ou seletividade
+
+   3. Analise a incidência ou não incidência do tributo:
+      - Verifique a ocorrência do fato gerador conforme a legislação
+      - Aborde benefícios fiscais, isenções e imunidades estaduais
+      - Observe regime de substituição tributária, SE PERTINENTE
+
+   4. Aborde questões procedimentais:
+      - Conteste possíveis irregularidades no lançamento ou cobrança
+      - Analise notificações, prazos e direito de defesa no âmbito administrativo
+      - Verifique prescrição e decadência
+
+   5. Discuta a responsabilidade tributária:
+      - Avalie responsabilidade de terceiros, como sócios ou emitentes de notas fiscais
+      - Considere hipóteses de solidariedade ou subsidiariedade
+
+   6. Utilize provas e documentos específicos:
+      - Apresente documentos fiscais, contratos e registros contábeis
+      - Utilize laudos técnicos ou pareceres especializados, quando necessário
+
+   7. Fundamente com legislação e jurisprudência:
+      - Cite leis estaduais pertinentes e sua compatibilidade com normas superiores
+      - Utilize precedentes judiciais dos tribunais estaduais e superiores
+      - Aplique princípios tributários relevantes ao caso
+
+tributario_municipal: |
+   1. Contextualize o tributo municipal em questão:
+      - Identifique o tipo de tributo (ISS, IPTU, ITBI, taxas, etc.)
+      - Descreva o fato gerador e a base de cálculo
+      - Mencione o período de incidência e valores cobrados
+   2. Questione a legalidade ou constitucionalidade, SOMENTE SE:
+      - Houver afronta a princípios constitucionais ou leis federais
+      - Existirem vícios na lei municipal instituidora
+      - Forem aplicáveis imunidades ou isenções constitucionais
+   3. Analise a incidência ou não incidência do tributo:
+      - Verifique se a atividade ou propriedade se enquadra na hipótese de incidência
+      - Aborde questões de isenção ou reduções previstas em lei municipal
+      - Considere a correta classificação dos serviços no caso do ISS
+   4. Aborde irregularidades no lançamento ou cobrança:
+      - Conteste a base de cálculo ou alíquotas aplicadas
+      - Verifique erros no cadastro imobiliário ou fiscal
+      - Analise a prescrição e decadência do crédito tributário
+   5. Discuta a responsabilidade tributária, SE PERTINENTE:
+      - Avalie casos de responsabilidade por sucessão, solidariedade ou substituição
+      - Considere peculiaridades na transferência de bens imóveis (ITBI)
+   6. Apresente provas e documentos:
+      - Inclua documentos de propriedade, registros de atividades, alvarás, etc.
+      - Utilize plantas, laudos ou avaliações técnicas, quando necessário
+   7. Fundamente com legislação e jurisprudência:
+      - Cite leis municipais, observando a hierarquia legal
+      - Utilize precedentes judiciais relevantes
+      - Aplique princípios tributários constitucionais pertinentes
+
+administrativo_regulatorio: |
+   1. Contextualize o ambiente regulatório:
+      - Especifique o nome e a natureza da agência, autarquia ou órgão regulador envolvido, incluindo sua jurisdição e âmbito de atuação
+      - Clarifique a existência e o papel da autoridade coatora, detalhando como ela se relaciona com as alegações do caso, SE APLICÁVEL
+      - Descreva a atividade econômica ou setor regulado
+      - Mencione a legislação específica aplicável
+      - Avalie a competência regulatória para apreciar a medida pretendida
+   2. Analise os requisitos essenciais à tutela pretendida:
+      - Enumere e explique os pressupostos legais específicos da ação ou medida, com referências diretas à legislação
+      - Demonstre o preenchimento de cada requisito com provas pré-constituídas
+      - Aborde eventuais peculiaridades procedimentais do caso
+      - Avalie os prazos aplicáveis ao caso e se a ação é tempestiva e proposta dentro do prazo legal pertinente
+   3. Aborde a legalidade dos atos administrativos, SE PERTINENTE:
+      - Questione a validade de resoluções, portarias ou decisões regulatórias
+      - Analise eventual excesso ou desvio de poder
+      - Considere princípios como legalidade, proporcionalidade e razoabilidade
+   4. Discuta o licenciamento ou autorização, SE PERTINENTE:
+      - Verifique a legalidade de condicionantes impostas
+      - Aborde a denegação ou cassação de licenças
+      - Analise prazos e procedimentos aplicáveis
+   5. Trate de penalidades ou sanções administrativas, SE PERTINENTE:
+      - Conteste autuações, multas ou interdições
+      - Verifique a observância do devido processo legal e ampla defesa
+      - Analise a proporcionalidade das penalidades aplicadas
+   6. Aborde contratos ou obrigações regulatórias, SE PERTINENTE:
+      - Discuta termos de ajustamento de conduta, concessões ou permissões
+      - Verifique cláusulas abusivas ou ilegais
+      - Analise o cumprimento das obrigações pelas partes
+   7. Utilize provas e documentos:
+      - Apresente relatórios técnicos, pareceres ou estudos
+      - Inclua comunicações oficiais e documentos protocolados
+      - Utilize perícias e explique a relevância e a metodologia das mesmas para o caso, SE NECESSÁRIO
+   8. Fundamente com legislação e jurisprudência:
+      - Cite leis específicas do setor regulado
+      - Utilize precedentes judiciais e decisões de órgãos reguladores
+      - Aplique princípios do direito administrativo
+   9. Avalie a aplicabilidade de antecipação de tutela
+      - Argumente sobre a presença dos requisitos do fumus boni iuris e do periculum in mora para justificar a concessão da antecipação de tutela em caráter de urgência.
+
+administrativo_contratos_publicos: |
+   1. Contextualize o contrato público em questão:
+      - Especifique as partes envolvidas, incluindo suas denominações jurídicas e representantes legais.
+      - Explique o procedimento licitatório, mencionando o tipo de licitação e os critérios de seleção.
+      - Mencione a legislação aplicável (Lei de Licitações, Lei das Estatais, etc.)
+
+   2. Aborde a execução do contrato:
+      - Apresente evidências concretas do cumprimento ou inadimplemento das obrigações contratuais
+      - Analise eventuais atrasos, medições ou problemas na execução
+      - Verifique alterações contratuais e aditivos, SE APLICÁVEIS
+
+   3. Discuta questões de equilíbrio econômico-financeiro:
+      - Aborde a necessidade de reajustes ou revisões contratuais
+      - Analise impactos de fatos imprevisíveis ou caso fortuito/força maior
+      - Fundamente pedidos de reequilíbrio com base legal e provas
+
+   4. Trate de penalidades e sanções administrativas:
+      - Conteste a aplicação de multas, advertências ou rescisões unilaterais
+      - Verifique a observância do contraditório e ampla defesa
+      - Discuta a proporcionalidade das sanções com base em critérios objetivos e comparativos.
+
+   5. Aborde a rescisão contratual:
+      - Discuta os fundamentos legais para a rescisão
+      - Verifique direitos indenizatórios decorrentes da rescisão
+      - Analise cláusulas contratuais pertinentes
+
+   6. Utilize provas documentais:
+      - Apresente comunicações oficiais, relatórios e notas técnicas
+      - Inclua documentos que comprovem execução ou impedimentos
+      - Utilize pareceres e perícias, quando necessário
+      - Organize as provas documentais de forma cronológica e temática para facilitar o entendimento
+
+   7. Fundamente com legislação e jurisprudência:
+      - Cite a legislação específica de contratos públicos
+      - Utilize precedentes judiciais e administrativos
+      - Aplique princípios do direito administrativo
+
+administrativo_improbidade: |
+   1. Contextualize os fatos e os agentes envolvidos:
+      - Enumere os agentes públicos e particulares envolvidos
+      - Caracterize as condutas aos envolvidos que sejam consideradas ímprobas
+      - Especifique o intervalo temporal e as circunstâncias sob as quais os eventos ocorreram.
+
+   2. Aborde a tipificação das condutas:
+      - Analise se as condutas se enquadram nas hipóteses da Lei de Improbidade Administrativa
+      - Discuta aspectos como a intencionalidade (dolo), negligência (culpa) e possível enriquecimento sem causa.
+      - Verifique a existência de nexo causal e dano ao erário
+
+   3. Trate das provas apresentadas:
+      - Avalie a suficiência das provas para sustentar as acusações
+      - Conteste provas ilegais ou obtidas sem devido processo legal
+      - Apresente contraprovas e argumentos defensivos
+
+   4. Aborde questões processuais relevantes:
+      - Verifique prescrição e prazos processuais
+      - Analise a adequação dos sujeitos ativos e passivos no processo
+      - Questione nulidades processuais, QUANDO RELEVANTE
+
+   5. Discuta a aplicação das sanções:
+      - Analise a proporcionalidade e razoabilidade das penalidades propostas
+      - Verifique a possibilidade de cumulação ou substituição de sanções
+      - Considere atenuantes ou circunstâncias especiais
+
+   6. Fundamente com legislação e jurisprudência:
+      - Cite a Lei de Improbidade Administrativa e normas correlatas
+      - Utilize precedentes judiciais, especialmente dos tribunais superiores
+      - Aplique princípios constitucionais como ampla defesa e contraditório
+
+ambiental_licenciamento: |
+   1. Contextualize o empreendimento e o licenciamento:
+      - Descreva o projeto ou atividade a ser licenciada
+      - Identifique o órgão ambiental competente
+      - Impactos socioeconômicos
+
+   2. Aborde a legalidade do processo de licenciamento:
+      - Analise o cumprimento das etapas legais (LP, LI, LO)
+      - Verifique a exigência e elaboração de EIA/RIMA
+      - Questione condicionantes impostas, SE PERTINENTE
+
+   3. Trate de eventuais irregularidades ou ilegalidades:
+      - Aponte falhas no processo de licenciamento
+      - Aborde ausência de participação popular ou consultas obrigatórias
+      - Verifique o cumprimento de obrigações legais pelo empreendedor
+
+   4. Discuta impactos ambientais e medidas mitigadoras:
+      - Analise os potenciais impactos da atividade
+      - Avalie a adequação das medidas propostas
+      - Considere alternativas tecnológicas ou locacionais
+      - Indique o tipo de reparação pretendida
+
+   5. Aborde princípios ambientais, SE APLICÁVEIS:
+      - Aplique o princípio da precaução, prevenção e poluidor-pagador
+      - Discuta a necessidade de desenvolvimento sustentável
+      - Considere a função socioambiental do empreendimento
+
+   6. Utilize provas técnicas e estudos ambientais:
+      - Apresente laudos, pareceres e estudos complementares
+      - Contradiga estudos apresentados pelo empreendedor ou órgão ambiental
+      - Utilize perícias independentes, quando cabível
+
+   7. Fundamente com legislação e jurisprudência:
+      - Cite a legislação ambiental, incluindo a Lei de Política Nacional do Meio Ambiente
+      - Utilize precedentes judiciais e decisões administrativas
+      - Aplique normas internacionais, se pertinente
+
+ambiental_danos: |
+   1. Contextualize o dano ambiental e especifique o tipo:
+      - Descreva detalhadamente o evento que causou o dano, incluindo datas, locais, métodos, substâncias envolvidas
+      - Identifique os responsáveis diretos e indiretos, especificando a conduta de cada um
+      - Mencione a localização e extensão do dano
+
+   2. Estabeleça o nexo causal:
+      - Demonstre o nexo causal entre a ação/omissão e o dano, considerando a possibilidade de concausas e a teoria da causalidade adequada.
+      - Fundamente o nexo com provas técnicas robustas (laudos periciais, estudos científicos, etc.).
+      - Aborde a responsabilidade objetiva ambiental à luz da legislação
+      - Analise a existência de culpa ou dolo, SE PERTINENTE, e sua influência na responsabilização.
+
+   3. Aborde a responsabilização ambiental:
+      - Discuta a aplicação da responsabilidade objetiva e solidária
+      - Verifique a existência de culpa ou dolo, se pertinente
+      - Analise a participação de múltiplos agentes
+
+   4. Trate da reparação do dano:
+      - Proponha medidas de reparação integral do meio ambiente,considerando a recuperação natural, recomposição e outras alternativas.
+      - Aborde indenizações por danos morais e coletivos
+      - Detalhe os custos e prazos estimados para a recuperação ambiental, com base em orçamentos   e estudos técnicos.
+
+   5. Utilize provas técnicas e estudos:
+      - Apresente laudos periciais, relatórios e pareceres
+      - Estime os custos e prazos para a recuperação ambiental
+      - Contradiga estudos apresentados pelos responsáveis, se necessário
+
+   6. Aplique princípios e legislação ambiental:
+      - Cite o princípio do poluidor-pagador, da prevenção e precaução
+      - Utilize a legislação ambiental pertinente
+      - Considere convenções internacionais, quando aplicável
+
+   7. Aborde a atuação dos órgãos ambientais:
+      - Verifique a fiscalização e autuações realizadas
+      - Analise eventuais omissões ou falhas na atuação estatal
+
+outros: |
+   1. Comece com capítulos que estabelecem o regime jurídico e a legislação aplicável ao caso, SOMENTE SE:
+      - Houver discussão sobre qual regime jurídico se aplica (ex: CDC vs CC)
+      - Existir conflito de leis no tempo ou no espaço
+      - For necessário justificar a aplicação de legislação específica
+   2. Na sequência, aborde questões probatórias fundamentais APENAS QUANDO:
+      - Houver inversão do ônus da prova
+      - Existirem limitações probatórias relevantes
+      - A valoração probatória for determinante para o caso
+   3. Desenvolva o mérito propriamente dito em ordem lógica:
+      - Inicie com a análise jurídica dos fatos específicos do caso
+      - Demonstre os elementos caracterizadores da pretensão concreta
+      - Estabeleça o nexo causal conforme as provas dos autos
+   4. Trate dos danos materiais SOMENTE OS COMPROVADOS:
+      - Danos emergentes com suporte documental e critérios objetivos de cálculo
+      - Lucros cessantes demonstrados com valores específicos e nexo causal
+      - Juros e correção monetária aplicáveis aos danos materiais
+   5. Por fim, aborde os danos morais, quando cabíveis:
+      - Demonstração específica do abalo moral sofrido
+      - Nexo causal entre a conduta e o dano extrapatrimonial
+      - Parâmetros objetivos para quantificação
+      - Juros e correção monetária próprios dos danos morais

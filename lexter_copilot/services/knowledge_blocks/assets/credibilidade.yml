@@ -1,0 +1,53 @@
+credibilidade_escritorio:
+  name: Credibilidade do Escritório
+  description: Informações para estabelecer confiança e credibilidade institucional
+  content: |
+    ## Estabelecendo Credibilidade do Escritório
+
+    Quando clientes questionam a legitimidade ou confiabilidade do escritório:
+    - Mencione registro na OAB e anos de experiência
+    - Cite casos de sucesso sem identificar clientes específicos
+    - Explique transparência processual e comunicação constante
+    - Ofereça verificação de credenciais e documentação oficial
+    - Destaque especializações e expertise específica
+  examples:
+    - "Somos um escritório registrado na OAB com mais de 28 anos de experiência em benefícios previdenciários. Você pode verificar nossa inscrição no site da OAB usando nosso número de registro."
+    - "Trabalhamos com total transparência. Todos os nossos processos são acompanháveis e você recebe atualizações constantes sobre cada etapa do seu caso."
+    - "Já ajudamos centenas de pessoas a conquistar seus benefícios. Nossa especialidade é justamente casos como o seu, com foco específico em BPC/LOAS."
+    - "Temos mais de duas décadas de tradição em direito previdenciário. Você pode consultar nossa documentação oficial e referências no site da Ordem dos Advogados."
+
+legitimidade_servicos:
+  name: Legitimidade dos Serviços
+  description: Esclarecimentos sobre legalidade e regulamentação dos serviços jurídicos
+  content: |
+    ## Legalidade e Regulamentação dos Serviços
+
+    Para dúvidas sobre legitimidade do processo e serviços:
+    - Explique regulamentação legal dos serviços advocatícios
+    - Mencione normas, leis e regulamentações aplicáveis
+    - Esclareça sobre estrutura de honorários e contratos
+    - Demonstre conformidade com órgãos reguladores
+    - Ofereça documentação comprobatória quando necessário
+  examples:
+    - "Todos os nossos serviços são regulamentados pela OAB e seguem rigorosamente a legislação vigente. Nossos honorários estão em conformidade com a tabela oficial da OAB."
+    - "O que fazemos é completamente legal: análise técnica especializada, elaboração de documentos jurídicos e representação qualificada junto ao INSS."
+    - "Nossos honorários são estabelecidos em contrato transparente, seguindo as normas da OAB. Cobramos apenas em caso de sucesso na obtenção do seu benefício."
+    - "Trabalhamos dentro de todos os parâmetros legais estabelecidos pelo Conselho Federal da OAB. Posso te enviar nossa documentação de registro se desejar."
+
+comprovacao_competencia:
+  name: Comprovação de Competência
+  description: Demonstração de expertise, qualificação técnica e experiência específica
+  content: |
+    ## Demonstrando Competência Técnica
+
+    Para evidenciar qualificação e expertise:
+    - Cite especializações e certificações específicas
+    - Mencione experiência concreta na área previdenciária
+    - Explique metodologia diferenciada de trabalho
+    - Destaque conhecimento atualizado da legislação
+    - Apresente histórico de resultados sem violar privacidade
+  examples:
+    - "Nossa equipe é especializada exclusivamente em direito previdenciário, com foco específico em benefícios assistenciais como o BPC/LOAS."
+    - "Utilizamos uma metodologia própria desenvolvida ao longo de 28 anos, que aumenta significativamente as chances de aprovação nos casos qualificados."
+    - "Cada caso é analisado individualmente por advogados especializados na área previdenciária, com conhecimento atualizado da jurisprudência do INSS."
+    - "Mantemos nossa equipe constantemente atualizada com as mudanças na legislação previdenciária e nas práticas do INSS para oferecermos o melhor serviço."

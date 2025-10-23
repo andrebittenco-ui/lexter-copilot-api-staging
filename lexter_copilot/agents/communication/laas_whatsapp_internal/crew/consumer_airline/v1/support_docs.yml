@@ -1,0 +1,10 @@
+welcome_airline_contract_lara_advogados:
+  name: Boas-vindas do Lara Advogados após assinatura do contrato de ação contra companhia aérea
+  description: Vídeo de confirmação do Lara Advogados pós-contrato explicando sobre o processo contra companhia aérea e próximos passos
+  content: Oi, obrigada por confiar no Lara Advogados e assinar nosso contrato com a gente. Com mais de 25 anos de atuação, nosso escritório se destaca por profissionalismo e excelência jurídica na defesa dos direitos dos passageiros aéreos. Nosso time está de plantão para coletar documentos, organizar suas informações e te orientar da melhor forma possível. Vamos trabalhar para garantir que seus direitos como consumidor sejam respeitados e que você receba a indenização justa pelos transtornos enfrentados com a companhia aérea. Pode contar com a gente para garantir o que é seu.
+  wait_time_seconds: 5
+  stage_document_ids_map:  # TODO: atualizar com documento certo
+    staging:
+      - b1ac696ebc2f46e895415aa1cc0ac0b4
+    production:
+      - 99c6d2585474423aae9b7f0c7b7076b0

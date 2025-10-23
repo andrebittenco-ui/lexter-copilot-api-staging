@@ -1,0 +1,26 @@
+FROM python:3.10
+LABEL maintainer="lucas@lexter.ai"
+
+WORKDIR /app
+
+RUN apt-get update
+RUN apt-get install gettext ffmpeg libsm6 libxext6 -y
+
+COPY .config.template /app/.config.template
+RUN mkdir ~/.aws/
+RUN envsubst < /app/.config.template > ~/.aws/config
+RUN rm /app/.config.template
+
+RUN python -m pip install --upgrade pip
+
+COPY requirements_main.txt requirements.txt
+RUN pip install -r requirements.txt
+
+COPY requirements_front.txt requirements_front.txt
+RUN pip install -r requirements_front.txt
+
+ENV PYTHONPATH=./
+
+EXPOSE 8501
+COPY . ./
+ENTRYPOINT ["streamlit", "run", "lexter_copilot/front/🏠_Home.py", "--server.port=8501", "--server.address=0.0.0.0"]

@@ -1,0 +1,215 @@
+STAGE: "production"
+LOG_LEVEL: "INFO"
+AWS_DEFAULT_ACCOUNT: "216495393214"
+BUCKET_ML_WORKER: "backoffice-ml-worker-production"
+ATHENA_QUERY_RESULTS_BUCKET: "aws-athena-query-results-216495393214-us-east-1"
+LLM_LOAD_BALANCER_API_URL: "https://api-load-balancer.lexter.ai/"
+GCP_LITE_LLM_API_URL: "https://litellm-service-806926686677.us-central1.run.app/"
+DEBUG_MODE: False
+FRONT_URL: "https://lexter-copilot-production.lexter.ai/"
+main: #used in Makefile
+  STACK_NAME: "lexter-copilot-api-production"
+  ECR_REGISTRY: "216495393214.dkr.ecr.us-east-1.amazonaws.com"
+  ECS_CLUSTER_NAME: "ecs-infra-ecs-cluster-production"
+  CERTIFICATE_ARN: "arn:aws:acm:us-east-1:216495393214:certificate/d5ba52a3-6227-427b-928c-fc8012851819"
+  DOMAIN_NAME: lexter.ai
+api:
+  API_URL: "https://lexter-copilot-api-production.lexter.ai"
+data_lake:
+  DATABASE: "gold_data_eng_production"
+  CLAIMS_TABLE: "silver_mongo_legal_core_production.claims"
+  EVENTS_TABLE: "silver_mongo_legal_core_production.events"
+  TASKS_TABLE: "silver_mongo_legal_core_production.tasks"
+  NOTES_TABLE: "silver_mongo_legal_core_production.notes"
+  MESSAGES_TABLE: "silver_mongo_legal_core_production.messages"
+  PARTNER_TABLE: "ftran_google_sheets.partner"
+  TEST_APPLICANTS_TABLE: "ftran_google_sheets.test_applicant_phone_numbers"
+  ASSISTANT_ABANDONMENT_TABLE: "silver_lexter_copilot_assistant_production.lexter_copilot_assistant_abandonment"
+  ASSISTANT_SOCIAL_SECURITY_TABLE: "silver_lexter_copilot_assistant_production.lexter_copilot_assistant_social_security_classification"
+jobs:
+  shared_resources:
+    LEXTER_COPILOT_QA_BUCKET_NAME: "lexter.data-lake/silver/lexter_copilot_qa/production"
+    LEXTER_BSP_BUCKET_NAME: "lexter.data-lake/silver/lexter_bsp/production"
+    DATA_ENG_BUCKET_NAME: "lexter.data-lake/gold/data_eng/production"
+    FIVETRAN_GOOGLE_SHEETS_BUCKET_NAME: "lexter.data-lake/silver/fivetran/ftran_google_sheets"
+    DYNAMO_TABLE_NAME: "lexter-copilot-qa-production"
+    MONGO_LEGAL_CORE_BUCKET_NAME: "lexter.data-lake/silver/mongo_legal_core/production"
+  laas_abandonment_classification:
+    name: "laas-abandonment-classification"
+    output: "LaasAbandonmentClassificationOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(0 21 * * ? *)"  # Runs once daily at 21:00 UTC (18:00 Brasília time)
+    dockerfile_path: "lexter_copilot/jobs/laas_abandonment_classification/Dockerfile.laas-abandonment-classification"
+    enabled: true  # Following best practices: distributed execution to avoid peak hour accumulation
+  laas_social_security_classification:
+    name: "laas-social-security-classification"
+    output: "LaasSocialSecurityClassificationOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(0 23 * * ? *)"  # Runs once daily at 23:00 UTC (20:00 Brasília time)
+    dockerfile_path: "lexter_copilot/jobs/laas_social_security_classification/Dockerfile.laas-social-security-classification"
+    enabled: true  # Following best practices: distributed execution to avoid peak hour accumulation
+  laas_fup_administrative_case_proceedings:
+    name: "laas-fup-administrative-case-proceedings"
+    output: "LaasFupAdministrativeCaseProceedingsOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(*/15 10-21 ? * MON-FRI *)"  # Runs every 15 minutes, Monday to Friday, 7 AM to 9 PM Brasília time (10 AM to 12 AM UTC)
+      - "cron(*/15 12-21 ? * SAT *)"      # Runs every 15 minutes, Saturday, 9 AM to 6 PM Brasília time (12 PM to 9 PM UTC)
+    dockerfile_path: "lexter_copilot/jobs/laas_fup_administrative_case_proceedings/Dockerfile.laas-fup-administrative-case-proceedings"
+    enabled: true  # Following best practices: distributed execution to avoid peak hour accumulation
+  laas_unanswered_claims_monitoring:
+    name: "laas-unanswered-claims-monitoring"
+    output: "LaasUnansweredClaimsMonitoringOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(*/15 11-23,0-1 * * ? *)"  # Runs every 15 minutes, avoiding 23h-8h Brasília (02h-11h UTC)
+    dockerfile_path: "lexter_copilot/jobs/laas_unanswered_claims_monitoring/Dockerfile.laas-unanswered-claims-monitoring"
+    enabled: true
+    min_hours_since_last_contact: 2    # Standard interval for production
+    max_days_since_last_contact: 7     # Longer window for production
+    query_limit: 1000                  # Higher limit for production
+  daily_conversation_metrics:
+    name: "daily-conversation-metrics"
+    output: "DailyConversationMetricsOutput"
+    memory_size: 4096  # Mais memória em produção
+    timeout: 900
+    step_function_timeout: 60
+    cronjob_expressions:
+      - "cron(0 12 * * ? *)"  # 9h Brasília = 12h UTC
+    dockerfile_path: "lexter_copilot/jobs/daily_conversation_metrics/Dockerfile.daily-conversation-metrics"
+    enabled: true
+  claim_execution:
+    name: "claim-execution"
+    output: "ClaimExecutionOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(* 11-23,0-1 * * ? *)"  # Runs every minute, avoiding 23h-8h Brasília (02h-11h UTC)
+    dockerfile_path: "lexter_copilot/jobs/claim_execution/Dockerfile.claim-execution"
+    enabled: true  # Following best practices: distributed execution to avoid peak hour accumulation
+  claim_execution_cleanup:
+    name: "claim-execution-cleanup"
+    output: "ClaimExecutionCleanupOutput"
+    memory_size: 1024
+    timeout: 300  # 5 minutes
+    cronjob_expressions:
+      - "cron(*/10 11-23,0-1 * * ? *)"  # Runs every 10 minutes, avoiding 23h-8h Brasília (02h-11h UTC)
+    dockerfile_path: "lexter_copilot/jobs/claim_execution_cleanup/Dockerfile.claim-execution-cleanup"
+    enabled: true
+    max_processing_time_hours: 2
+    auto_fail_stuck: true
+    alert_threshold: 1
+  laas_agent_task_execution:
+    name: "laas-agent-task-execution"
+    output: "LaasAgentTaskExecutionOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(0 12-22 ? * MON-SAT *)"  # Every hour from 9h-19h Brasília (12h-22h UTC), Monday to Saturday
+    dockerfile_path: "lexter_copilot/jobs/laas_agent_task_execution/Dockerfile.laas-agent-task-execution"
+    enabled: true
+    runtime_config:
+      query_limit: 1000  # Full production limit
+      default_config:
+        message_threshold_hours: 12
+        message_analysis_enabled: true
+        group_threshold_minutes: 5
+        max_severity_score: 60.0
+      stage_configs:
+        SCREENING:
+          message_threshold_hours: 12
+          message_analysis_enabled: true
+          group_threshold_minutes: 5
+          max_severity_score: 35.0
+  laas_auto_abandon_claims:
+    name: "laas-auto-abandon-claims"
+    output: "LaasAutoAbandonClaimsOutput"
+    memory_size: 1024
+    timeout: 900
+    cronjob_expressions:
+      - "cron(0 12 * * ? *)"  # Every day at 9am Brasília (12h UTC)
+    dockerfile_path: "lexter_copilot/jobs/laas_auto_abandon_claims/Dockerfile.laas-auto-abandon-claims"
+    enabled: true
+    # Production: All stages auto-abandon after 5 days, ai_enabled determines behavior
+    days_threshold: 5  # Default threshold for all stages - 5 days
+    query_limit: 1000  # Full production limit
+    # Use default production channel (LIA_NEED_TECH_ACTION_SLACK_CHANNEL_NAME)
+    # Stage-specific configuration for SCREENING - abandon even with AI disabled
+    stage_configs:
+      SCREENING:
+        threshold: 5
+        auto_abandon_enabled: true
+        send_slack_alerts: true
+        alert_threshold_reached: false
+        abandon_even_with_ai_disabled: true  # SCREENING abandons even with AI disabled due to high volume
+      COMMERCIAL_CLOSURE:
+        threshold: 5
+        auto_abandon_enabled: true
+        send_slack_alerts: true
+        alert_threshold_reached: false
+        abandon_even_with_ai_disabled: true  # COMMERCIAL_CLOSURE also auto-abandons due to initial stage
+external_services:
+  LLM_LOAD_BALANCER_STT_MCH_ARN: "arn:aws:states:us-east-1:216495393214:stateMachine:llm-load-balancer-production"
+  CHAT_WORKER_STT_MCH_ARN: "arn:aws:states:us-east-1:216495393214:stateMachine:lexter-copilot-api-production"
+  PREPROCESS_LAMBDA_ARN: "arn:aws:lambda:us-east-1:216495393214:function:smart-fields-production-sf-ada-preprocess"
+  ALERT_SNS_TOPIC_ARN: "arn:aws:sns:us-east-1:216495393214:aws-alerts-alertas-data"
+  COPILOT_API_EXECUTION_ARN: "arn:aws:states:us-east-1:216495393214:execution:lexter-copilot-api-production:*"
+  DOCUMENTS_PIPELINE_API_URL: "https://documents-pipeline-api.lexter.ai/"
+  DOCUMENTS_PIPELINE_FRONT_URL: "https://documents-pipeline.lexter.ai"
+  COPILOT_API_URL: "https://copilot-api.lexter.ai/api"
+  USERS_API_URL: "https://api.lexter.ai/api/v1"
+  EVENTS_DELIVERY_STREAM_ARN: "arn:aws:firehose:us-east-1:216495393214:deliverystream/lexter-events-production-bronze-firehose"
+  FEATURE_FLAGS_SLACK_CHANNEL_NAME: "feature-flags-updates"
+  LIA_DOCUMENTS_SLACK_CHANNEL_NAME: "lia-documentos"
+  LIA_NO_ACTION_NEEDED_SLACK_CHANNEL_NAME: "alertas-lia-sem-acao-necessaria"
+  LIA_NEED_ACTION_SLACK_CHANNEL_NAME: "alertas-lia"
+  LIA_NEED_TECH_ACTION_SLACK_CHANNEL_NAME: "alertas-data"
+  ALERTAS_CONCIERGE_SLACK_CHANNEL_NAME: "alertas-concierge"
+  ADMIN_URL: "https://api.lexter.ai/api/v1"
+  ADDIN_URL: "https://assistente.lexter.ai"
+  BSP_SERVER_API_URL: "https://bsp-connection-server.lexter.ai/api"
+  LAAS_UI_URL: "https://app.legal.lexter.ai"
+  LAAS_CORE_API_URL: "https://core.legal.lexter.ai"
+  FILE_CONVERTER_HOST: "https://file-converter.lexter.ai"
+front:
+  SERVICE_NAME: "lexter_copilot_api_production_front"
+  DEFAULT_FARGATE_CPU: 256  # Default is 256 (512 is 0.5 vCPU, 2048 is 2 vCPU)
+  DEFAULT_FARGATE_MEMORY_LIMIT_MIB: 1024  # Default is 512
+  COST_OPTIMIZATION_ENABLED: true
+table:
+  NAME: "lexter-copilot-production"
+qa_table:
+  NAME: "lexter-copilot-qa-production"
+assistant_table:
+  NAME: "lexter-copilot-assistant-production"
+secrets:
+  LITE_LLM_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:lite-llm-step-func-default-production-Epcwpw"
+  TAVILY_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:prod/tavily-api-key-yxx8Mi"
+  JUIT_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:juit-beta-test-key-2UhYZK"
+  DOCUMENTS_PIPELINE_AUTH_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:documents-pipeline-production-pUXhMd"
+  USERS_API_AUTH_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:admin-api-internal-ops-token-production-l174Li"
+  AUTH_TOKEN_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:lexter-copilot-api-production-uCHhON"
+  LAUNCH_DARKLY_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:launchdarkly-contencioso-production-XvBxUY"
+  COPILOT_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:copilot-api-production-h0PZoA"
+  BSP_SERVER_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:whatsapp-server-api-production-tK10P4"
+  GCP_SERVICE_ACCOUNT_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:test-google-tts-service-account-key-PjuKxP"
+  GCP_ONCALL_ROTATION_CREDENTIALS_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:gcp-oncall-rotation-credentials-UxAUOB"
+  LAAS_CORE_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:laas-core-basic-auth-production-trgFt1"
+  FILE_CONVERTER_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:file-converter-6kzVLR"
+  LAAS_FIREBASE_PRIVATE_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:laas-firebase-production-cred-json-2MKmjn"
+  GOOGLE_GENAI_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:google-ai-studio-api-key-PWiCA2"
+  ELEVEN_LABS_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:eleven-labs-secret-key-production-yCKhqR"
+  SLACK_WEBHOOK_URL_AND_TOKEN_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:slack-lia-app-OniQql"
+  GCP_LITE_LLM_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:lite-llm-step-func-default-production-gcp-isSBUR"
+  LANGFUSE_PUBLIC_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:langfuse-public-key-eKkdAA"
+  LANGFUSE_SECRET_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:langfuse-secret-key-EHRhcc"
+langfuse:
+  tags: ["stage:production", "product:assistant"]
+DEFAULT_COMPANY_ID: "6716dba0fb585dc861a0e374"
+DEFAULT_PARTNER_ID: "6716d7fd0af2dae4d1e60511" #TO DO atualizar para o partner_id do laas

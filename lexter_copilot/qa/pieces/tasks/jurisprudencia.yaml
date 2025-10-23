@@ -1,0 +1,37 @@
+qa_verificar_jurisprudencia:
+  agent: qa_validator
+  description: >
+    <p>Verificar se as citações de jurisprudência na petição são pertinentes e adequadamente relacionadas às teses jurídicas apresentadas, analisando:</p>
+    <ol>
+      <li>Existência de citações jurisprudenciais</li>
+      <li>Pertinência temática entre o acórdão citado e a tese jurídica do capítulo</li>
+      <li>Adequação do precedente ao caso concreto</li>
+      <li>Clareza na explicação da aplicabilidade do precedente</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Jurisprudência citada tem relação direta com a tese defendida e sua aplicabilidade é bem fundamentada</li>
+      <li><strong>Reprovado:</strong> Jurisprudência ausente, sem relação com a tese, ou sem explicação adequada de sua aplicabilidade</li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição onde devem constar as citações jurisprudenciais
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou citação jurisprudencial sem demonstração clara de pertinência com a tese.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Tese defendida: “O contrato é nulo por vício de consentimento”</li>
+          <li>Jurisprudência citada: Acórdão sobre prescrição contratual, sem relação com vícios de consentimento</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Jurisprudência não relacionada à tese jurídica</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

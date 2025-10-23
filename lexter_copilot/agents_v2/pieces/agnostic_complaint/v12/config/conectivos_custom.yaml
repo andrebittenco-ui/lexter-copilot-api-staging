@@ -1,0 +1,39 @@
+inicio_fatos:
+  inicio_direto:
+    - "Inicialmente"
+    - "No dia"
+    - "Em apertada síntese"
+    - "Conforme será demonstrado"
+    - "Cumpre destacar, preliminarmente"
+    - "Ab initio"
+    - "De início"
+    - "Prefacialmente"
+    - "Em sede preliminar"
+    - "Como se passa a expor"
+
+  contextualizacao_acao:
+    - "Conforme se depreende da documentação acostada aos autos"
+    - "Os elementos probatórios demonstram que"
+    - "O conjunto documental evidencia que"
+    - "Consoante se extrai dos documentos anexos"
+    - "Da análise acurada dos autos, verifica-se que"
+    - "O acervo probatório demonstra, de forma inequívoca, que"
+
+  origem_demanda:
+    - "Os fatos que deram origem à presente demanda"
+    - "A presente demanda tem origem"
+    - "A presente demanda judicial origina-se"
+    - "Os fatos que ensejaram o ajuizamento desta ação"
+    - "A controvérsia em questão teve início"
+    - "A presente ação judicial fundamenta-se"
+    - "O cerne da presente demanda reside"
+    - "A questão sub examine originou-se"
+
+  narrativa_fatos:
+    - "A narrativa dos fatos que fundamentam a presente ação"
+    - "Para melhor compreensão dos fatos"
+    - "O contexto fático que embasa a presente demanda"
+    - "O cenário fático que motivou a presente ação"
+    - "Os acontecimentos que alicerçam a presente demanda"
+    - "A sequência fática que ampara o pleito autoral"
+    - "O arcabouço fático que sustenta a pretensão"

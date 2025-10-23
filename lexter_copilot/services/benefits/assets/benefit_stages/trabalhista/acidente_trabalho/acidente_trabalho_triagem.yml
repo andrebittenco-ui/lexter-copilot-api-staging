@@ -1,0 +1,186 @@
+id: "acidente_trabalho_triagem"
+benefit_id: "acidente_trabalho"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM INDENIZAÇÃO POR ACIDENTE DE TRABALHO
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Trabalhador que sofreu acidente de trabalho ou doença ocupacional
+  - Ocorrência no local de trabalho, trajeto, ou durante exercício da atividade laboral
+  - Danos materiais e/ou morais decorrentes do evento
+  - Nexo causal entre trabalho e acidente/doença comprovado
+  - Culpa ou negligência do empregador (total ou parcial) OU atividade de risco
+  - Acidente ocorrido dentro do prazo prescricional (3 anos)
+  - Não ter acordo final específico assinado sobre indenização
+
+  ## PERGUNTAS-CHAVE
+  - "Você sofreu algum acidente durante o trabalho ou desenvolveu doença relacionada à atividade?"
+  - "O acidente aconteceu no local de trabalho, no trajeto casa-trabalho, ou exercendo suas funções?"
+  - "Houve negligência da empresa nas condições de segurança, EPIs ou treinamentos?"
+  - "Você possui documentação médica, CAT ou outros registros do acidente?"
+  - "Quando exatamente aconteceu o acidente? Faz mais de 3 anos?"
+  - "Já recebeu alguma indenização da empresa especificamente por este acidente?"
+
+  ## QUESTÕES COMUNS
+  - Confusão entre auxílio-acidente previdenciário e indenização trabalhista civil
+  - Acidentes sem nexo causal claro ou direto com o trabalho
+  - Falta de comprovação de culpa/negligência em atividades não consideradas de risco
+  - Documentação insuficiente (ausência de CAT, laudos médicos, testemunhas)
+  - Prazo prescricional ultrapassado (acidente há mais de 3 anos)
+  - Acordo de quitação geral abrangente assinado recentemente
+
+  ## 1. VERIFICAÇÃO INICIAL DO EVENTO
+  **Objetivo:** Identificar o tipo de acidente/doença, data, local e circunstâncias
+
+  "Vamos entender exatamente o que aconteceu. Pode me descrever o acidente?"
+  - Anote: data exata, local específico, horário, atividade exercida
+  - "O acidente foi dentro da empresa, no trajeto, ou durante serviço externo?"
+  - "Que tipo de lesões ou problemas de saúde você teve?"
+  - "Havia outras pessoas presentes? Existem testemunhas?"
+  - "A empresa preencheu a CAT (Comunicação de Acidente de Trabalho)?"
+  - "Você recebeu atendimento médico imediato? Onde e por quem?"
+
+  **Orientação:** Nexo causal é fundamental. Acidentes de trajeto (casa-trabalho) também são cobertos. Anote detalhes específicos para futuras investigações.
+
+  ## 2. ANÁLISE DE RESPONSABILIDADE E CULPA
+  **Objetivo:** Verificar se houve culpa/negligência do empregador ou se é atividade de risco
+
+  "Sobre as condições de segurança no seu trabalho:"
+  - "A empresa fornecia e exigia o uso de equipamentos de proteção (EPIs)?"
+  - "Você recebeu treinamento adequado de segurança para sua função?"
+  - "As condições do local de trabalho eram seguras e adequadas?"
+  - "Havia riscos conhecidos que não foram adequadamente protegidos ou sinalizados?"
+  - "A empresa seguia as normas de segurança do trabalho (NRs)?"
+  - "Você já havia alertado sobre perigos ou sugerido melhorias na segurança?"
+
+  **Orientação:** Para atividades de risco (construção, indústria, transporte, etc.), a responsabilidade é objetiva. Para outras, é necessário provar culpa/negligência. Mesmo com culpa concorrente, pode haver indenização proporcional.
+
+  ## 3. CONSEQUÊNCIAS E DANOS SOFRIDOS
+  **Objetivo:** Identificar e quantificar danos materiais e morais
+
+  "Quais foram os impactos do acidente na sua vida?"
+  - "Você ficou afastado do trabalho? Por quanto tempo?"
+  - "Teve gastos médicos particulares? Medicamentos, consultas, exames?"
+  - "Perdeu capacidade de trabalho permanente ou temporariamente?"
+  - "Precisou adaptar sua casa, comprar equipamentos especiais ou fazer reformas?"
+  - "Como foi o impacto emocional? Sofreu constrangimento, depressão, ansiedade?"
+  - "Sua vida familiar, social ou sexual foi afetada?"
+
+  **Orientação:** Danos materiais: gastos médicos, lucros cessantes, pensão vitalícia. Danos morais: sofrimento, abalo emocional, mudanças na qualidade de vida. Em acidentes graves, danos morais são presumidos.
+
+  ## 4. DOCUMENTAÇÃO E COMPROVAÇÃO
+  **Documentos obrigatórios:**
+  - CAT (Comunicação de Acidente de Trabalho) preenchida pela empresa
+  - Relatórios médicos detalhando lesões, sequelas e limitações
+  - Exames complementares (raio-x, ressonância, tomografia, etc.)
+  - Atestados médicos do período de afastamento
+  - Comprovantes de gastos médicos (receitas, notas fiscais)
+  - Laudos médicos sobre incapacidade laboral atual
+
+  **Documentos complementares:**
+  - Boletim de ocorrência policial (se houver)
+  - Fotos do local do acidente e das lesões
+  - Documentos sobre condições de segurança inadequadas
+  - Depoimentos ou contatos de testemunhas
+  - Perícia técnica do ambiente de trabalho (se disponível)
+  - Histórico de outros acidentes na empresa
+
+  ## 5. SITUAÇÃO TRABALHISTA ATUAL
+  **Objetivo:** Entender o impacto na relação de trabalho e situação atual
+
+  "Como está sua situação profissional hoje?"
+  - "Você ainda trabalha na mesma empresa onde sofreu o acidente?"
+  - "Foi demitido após o acidente? Quando e por qual motivo alegado?"
+  - "Consegue exercer a mesma função de antes ou precisou mudar de atividade?"
+  - "Sua capacidade de trabalho, produtividade ou salário foi reduzida?"
+  - "Está recebendo auxílio-doença, auxílio-acidente ou aposentadoria do INSS?"
+
+  **Orientação:** Indenização trabalhista é independente dos benefícios previdenciários. Demissão após acidente pode configurar dispensa discriminatória, gerando direito adicional à estabilidade.
+
+  ## 6. HISTÓRICO DE NEGOCIAÇÕES E ACORDOS
+  **Objetivo:** Verificar tentativas anteriores de solução e possíveis óbices
+
+  "Sobre acordos ou negociações com a empresa:"
+  - "Você procurou a empresa para conversar sobre indenização?"
+  - "A empresa ofereceu algum acordo, valor ou benefício?"
+  - "Você assinou algum documento de quitação após o acidente?"
+  - "Existe processo trabalhista em andamento sobre outros direitos?"
+  - "Já recebeu alguma indenização ou valor da empresa por este acidente?"
+
+  **Orientação:** Quitação geral pode abranger indenização por acidente, mas quitação específica de salários/verbas rescisórias não impede ação indenizatória específica por danos decorrentes do acidente.
+
+  ## 7. AVALIAÇÃO DE VIABILIDADE JURÍDICA
+  **Objetivo:** Determinar elegibilidade, força probatória e chances de sucesso
+
+  **Critérios de aprovação:**
+  - Nexo causal entre trabalho e acidente/doença bem estabelecido
+  - Culpa/negligência do empregador demonstrável OU atividade de risco caracterizada
+  - Danos materiais e/ou morais evidentes e mensuráveis
+  - Documentação médica e trabalhista suficiente e consistente
+  - Prazo prescricional respeitado (máximo 3 anos do acidente)
+  - Ausência de quitação específica abrangente sobre indenização por acidentes
+
+  **Sinais de alerta:**
+  - Falta de nexo causal claro entre trabalho e acidente/doença
+  - Culpa exclusiva do trabalhador comprovada
+  - Documentação insuficiente, contraditória ou muito antiga
+  - Prazo prescricional ultrapassado
+  - Quitação geral ampla e recente assinada voluntariamente
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Prazo prescricional: 3 anos da data do acidente ou conhecimento da doença ocupacional
+  - Responsabilidade objetiva para atividades de risco (STF 2019)
+  - Indenização é independente e cumulativa com benefícios previdenciários
+  - Possibilidade de pensão vitalícia em casos de incapacidade permanente
+  - Competência exclusiva da Justiça do Trabalho (Súmula Vinculante 22)
+  - Danos morais presumidos em acidentes graves (valores: R$ 3.000 a R$ 200.000+)
+  - Responsabilidade solidária por terceirizados (Súmula 331 TST)
+  - Estatísticas: 612.900 acidentes/ano no Brasil, custo médio R$ 250.000 por acidente grave
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE ACIDENTE DE TRABALHO
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Indenização Civil por Acidente de Trabalho
+  2. Subcategoria: Acidente Típico / Doença Ocupacional / Acidente de Trajeto
+  3. Verificação de requisitos mínimos:
+     - ✅ Nexo causal trabalho-acidente/doença estabelecido
+     - ✅ Culpa/negligência empregador OU atividade de risco caracterizada
+     - ✅ Danos materiais e/ou morais comprovados ou evidentes
+     - ✅ Documentação médica e trabalhista disponível ou recuperável
+     - ✅ Prazo prescricional respeitado (máximo 3 anos)
+     - ✅ Ausência de quitação específica sobre indenização por acidente
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **vs Auxílio-acidente (INSS):** Indenização civil complementar vs benefício previdenciário substitutivo
+  - **vs Estabilidade acidentária:** Indenização por danos vs direito à reintegração/indenização substitutiva
+  - **vs Seguro de vida/acidentes:** Indenização por culpa vs cobertura securitária contratual
+  - **Competência:** Justiça do Trabalho exclusiva para indenizações por acidentes laborais
+  - **Cumulatividade:** Pode acumular com todos os benefícios previdenciários e seguros
+  - **Prescrição:** 3 anos (direito civil) vs 5 anos (direitos trabalhistas) vs sem prescrição (previdenciário)
+
+initial_required_tasks:
+  - title: "Reunir e analisar documentação completa do acidente"
+    description: "Coletar CAT, relatórios médicos, exames, laudos e documentos que comprovem nexo causal, extensão dos danos e circunstâncias do acidente de trabalho"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Investigar condições de segurança e responsabilidade do empregador"
+    description: "Apurar falhas nas condições de segurança, fornecimento de EPIs, treinamentos e cumprimento de normas regulamentadoras que possam caracterizar culpa ou negligência"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular e fundamentar danos materiais e morais"
+    description: "Quantificar gastos médicos, lucros cessantes, redução da capacidade laborativa e avaliar danos morais considerando impacto na qualidade de vida e jurisprudência específica"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 7
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

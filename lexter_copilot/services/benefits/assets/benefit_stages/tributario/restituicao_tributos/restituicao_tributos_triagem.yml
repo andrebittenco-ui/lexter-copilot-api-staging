@@ -1,0 +1,218 @@
+id: "restituicao_tributos_triagem"
+benefit_id: "restituicao_tributos"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM RESTITUIÇÃO DE TRIBUTOS INDEVIDOS
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Pagamento de tributo indevido nos últimos 5 anos (prazo prescricional)
+  - Documentação fiscal comprobatória (original ou segunda via)
+  - Situação configuradora de pagamento indevido (roubo/furto, ilegalidade, duplicidade, erro)
+  - Viabilidade econômica (valor vs custos vs tempo)
+  - Ausência de impedimentos jurídicos (processos, acordos, prescrição)
+  - Legitimidade ativa para pleitear restituição
+
+  ## PERGUNTAS-CHAVE
+  - "Qual tributo específico foi pago indevidamente, em que valor e período?"
+  - "Por que considera o pagamento indevido? Qual foi a situação?"
+  - "Possui comprovantes de pagamento e documentos relacionados?"
+  - "Já tentou solução administrativa junto ao órgão arrecadador?"
+  - "Há processos, acordos ou outros tributos em aberto com o mesmo ente?"
+
+  ## QUESTÕES COMUNS E SOLUÇÕES
+  - **Prazo prescricional** - verificar causas interruptivas (protocolos, citações)
+  - **Documentação perdida** - orientar sobre segunda via e reconstituição
+  - **Valores baixos** - avaliar agrupamento ou orientar sobre inviabilidade
+  - **Múltiplos tributos** - organizar por órgão e potencial de êxito
+  - **Medo de represálias** - tranquilizar sobre direitos constitucionais
+
+  ## 1. IDENTIFICAÇÃO DO TRIBUTO E SITUAÇÃO
+  **Objetivo:** Mapear precisamente o tributo e contexto fático
+
+  "Vamos identificar exatamente qual tributo foi pago e em que circunstâncias para construir a melhor estratégia."
+
+  ### PRINCIPAIS SITUAÇÕES DE PAGAMENTO INDEVIDO
+
+  #### **IPVA - CASOS MAIS COMUNS**
+  - **Veículo roubado/furtado:** "Seu veículo foi roubado antes ou após o pagamento do IPVA?"
+  - **Venda não transferida:** "Vendeu o veículo mas o comprador não transferiu?"
+  - **Erro de classificação:** "O veículo foi classificado incorretamente (tipo, cilindrada)?"
+  - **Sinistro total:** "O veículo foi destruído ou dado como perda total?"
+
+  #### **TAXAS MUNICIPAIS QUESTIONÁVEIS**
+  - **Taxa desproporcional:** "A taxa é muito superior ao custo do serviço?"
+  - **Serviço não prestado:** "Cobra taxa mas o serviço não é efetivamente prestado?"
+  - **Área rural sem benefício:** "Mora em zona rural mas paga taxa urbana?"
+
+  #### **DUPLICIDADE TRIBUTÁRIA**
+  - **Pagamento duplo:** "Pagou o mesmo tributo duas vezes no mesmo período?"
+  - **IR duplicado:** "Imposto retido na fonte mas também cobrado na declaração?"
+  - **IPTU pós-desapropriação:** "Continua pagando IPTU de imóvel desapropriado?"
+
+  ## 2. VERIFICAÇÃO TEMPORAL E PRESCRIÇÃO
+  **Objetivo:** Confirmar se o caso está dentro do prazo legal
+
+  "O tempo é crucial. Vamos analisar todas as datas para garantir seus direitos."
+
+  ### ANÁLISE DE PRAZOS
+  - **Regra geral:** 5 anos da data do pagamento indevido (art. 168 CTN)
+  - **IPVA roubado:** 5 anos da data do crime
+  - **Causas interruptivas:** protocolos administrativos, citações judiciais
+  - **Causas suspensivas:** incapacidade civil
+
+  **Cálculo prático:** "Pagamento em [data] + eventuais interrupções = prazo até [nova data]"
+
+  ## 3. DOCUMENTAÇÃO NECESSÁRIA
+  **Objetivo:** Mapear documentos essenciais para cada situação
+
+  ### DOCUMENTOS POR TIPO DE CASO
+
+  #### **IPVA VEÍCULO ROUBADO**
+  **Essenciais:**
+  - Comprovante pagamento IPVA
+  - Boletim de Ocorrência (data anterior ao vencimento)
+  - CRLV do veículo
+  **Complementares:**
+  - Comunicação venda/sinistro, fotos, perícias
+
+  #### **TAXAS MUNICIPAIS**
+  **Essenciais:**
+  - Guias/carnês de pagamento
+  - Lei municipal instituidora
+  - Documentos do imóvel/atividade
+  **Complementares:**
+  - Histórico prestação serviço, planilhas de custos
+
+  #### **DUPLICIDADE**
+  **Essenciais:**
+  - Múltiplos comprovantes mesmo tributo
+  - Extratos bancários detalhados
+  - Correspondências fiscais
+
+  **Estratégias de obtenção:** Segunda via sempre possível nos órgãos, bancos mantêm histórico 10 anos, certidões via LAI.
+
+  ## 4. ANÁLISE ECONÔMICO-FINANCEIRA
+  **Objetivo:** Avaliar viabilidade considerando custos e benefícios
+
+  ### CÁLCULO DO VALOR RECUPERÁVEL
+  - **Valor principal** pago indevidamente
+  - **Correção monetária** (IPCA-E/INPC)
+  - **Juros legais** (Selic federal / 1% a.m. estadual/municipal)
+  - **Honorários** (10-20% do êxito)
+
+  ### CUSTOS ENVOLVIDOS
+  - **Juizado Especial (até R$ 60.720):** Gratuito
+  - **Vara Cível:** Custas 2-4% + perícias se necessárias
+  - **Tempo estimado:** 1-3 anos
+
+  ### VIABILIDADE
+  - **Acima R$ 5.000:** Altamente viável
+  - **R$ 2.000-5.000:** Viável com estratégia adequada
+  - **R$ 500-2.000:** Avaliar Juizado ou agrupamento
+  - **Abaixo R$ 500:** Orientar sobre inviabilidade
+
+  ## 5. TENTATIVA ADMINISTRATIVA
+  **Objetivo:** Explorar solução extrajudicial prévia
+
+  "Antes da Justiça, vamos tentar resolver administrativamente."
+
+  ### POR ÓRGÃO ARRECADADOR
+  - **DETRAN (IPVA):** Requerimento obrigatório, 60-90 dias resposta
+  - **Prefeituras:** Secretaria Finanças, 30-60 dias
+  - **Receita Federal:** Sistema e-CAC, 90-180 dias
+  - **Receitas Estaduais:** Portal específico por estado
+
+  **Status possíveis:** Não tentou (obrigatório), negado (partir para judicial), em análise (aguardar).
+
+  ## 6. IMPEDIMENTOS E ÓBICES
+  **Objetivo:** Identificar obstáculos que possam prejudicar o caso
+
+  ### IMPEDIMENTOS ABSOLUTOS (DESQUALIFICAM)
+  - Coisa julgada (processo transitado)
+  - Acordo judicial homologado
+  - Prescrição consumada
+  - Transação formalizada
+
+  ### IMPEDIMENTOS RELATIVOS (CONTORNÁVEIS)
+  - Débitos em aberto (parcelar)
+  - Processo administrativo pendente (aguardar/desistir)
+  - Documentação incompleta (completar)
+
+  ## 7. COMPETÊNCIA E ESTRATÉGIA PROCESSUAL
+  **Objetivo:** Definir foro e procedimento adequados
+
+  ### COMPETÊNCIA JURISDICIONAL
+  - **Tributos federais:** Justiça Federal
+  - **Tributos estaduais/municipais:** Justiça Estadual
+
+  ### PROCEDIMENTO POR VALOR
+  - **Até R$ 60.720:** Juizado Especial (preferencial)
+  - **Acima R$ 60.720:** Vara Cível
+
+  ### JURISPRUDÊNCIA FAVORÁVEL
+  - **IPVA veículo roubado:** 95% êxito (jurisprudência consolidada)
+  - **Taxas desproporcionais:** 80% êxito se bem fundamentado
+  - **Duplicidade comprovada:** 90% êxito
+
+  ## CONCLUSÃO
+  Use as ferramentas adequadas para finalizar a triagem, considerando viabilidade jurídica, econômica e temporal.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - **Prazo prescricional:** 5 anos (art. 168 CTN)
+  - **Correção:** IPCA-E/INPC + juros Selic ou 1% a.m.
+  - **Limite Juizado:** R$ 60.720 (2024)
+  - **Tentativa administrativa:** Obrigatória para IPVA, facultativa demais casos
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM
+
+  **ETAPAS DE TRIAGEM:**
+  1. **Identificar** tipo de tributo e situação específica
+  2. **Verificar** prazo prescricional e causas modificativas
+  3. **Mapear** documentação necessária e disponível
+  4. **Calcular** viabilidade econômica (valor vs custos)
+  5. **Checar** tentativas administrativas e impedimentos
+  6. **Definir** estratégia processual adequada
+
+  **SUBCATEGORIAS POR CHANCE DE ÊXITO:**
+  - **Alta (90-95%):** IPVA roubado, duplicidade comprovada
+  - **Média (70-80%):** Taxas desproporcionais, IPVA erro classificação
+  - **Variável:** ISS duplicado, IR indevido (depende documentação)
+
+  **VERIFICAÇÃO FINAL:**
+  - ✅ Prazo prescricional respeitado
+  - ✅ Documentação suficiente
+  - ✅ Viabilidade econômica confirmada
+  - ✅ Ausência impedimentos absolutos
+  - ✅ Estratégia processual definida
+  - ✅ Expectativas realistas do cliente
+
+  **ALERTAS CRÍTICOS:**
+  - **IPVA:** BO deve ser anterior ao vencimento
+  - **Taxas:** Verificar legislação municipal específica
+  - **Duplicidade:** Confirmar ausência de estorno automático
+  - **Prescrição:** Cuidado com casos limítrofes
+  - **Expectativas:** Nunca prometer valores exatos ou prazos rígidos
+
+initial_required_tasks:
+  - title: "Verificação Documental e Prescrição"
+    description: "Analisar documentação fiscal disponível e calcular precisamente o prazo prescricional, considerando data do pagamento indevido e eventuais causas interruptivas/suspensivas."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Análise de Viabilidade Econômica"
+    description: "Calcular valor atual a ser restituído (principal + correção + juros), estimar custos processuais e tempo, realizar análise custo-benefício considerando diferentes cenários."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificação de Tentativas Administrativas"
+    description: "Investigar histórico de tentativas administrativas, protocolos existentes e avaliar obrigatoriedade de esgotamento da via administrativa antes da judicial."
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"

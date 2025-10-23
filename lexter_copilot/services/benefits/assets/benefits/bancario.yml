@@ -1,0 +1,6 @@
+fraude_bancaria:
+  id: "fraude_bancaria"
+  name: "Golpe / Fraude Bancária (Pix)"
+  description: "Ações contra instituições financeiras por golpes e fraudes bancárias, incluindo Pix, transferências e operações não autorizadas."
+  category: "bancario"
+  first_benefit_stage_id: "fraude_bancaria_triagem"

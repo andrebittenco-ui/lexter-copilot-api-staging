@@ -1,0 +1,214 @@
+id: "revisao_fgts_triagem"
+benefit_id: "revisao_fgts"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM REVISÃO DO FGTS 1999–2013
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Trabalho com carteira assinada entre janeiro/1999 e dezembro/2013
+  - Existência de conta vinculada FGTS com depósitos no período
+  - Ausência de processo anterior sobre mesmo fundamento e período
+  - Dentro do prazo prescricional de 30 anos (até 2043)
+  - Independe de ter sacado o FGTS posteriormente
+
+  ## PERGUNTAS-CHAVE
+  - "Você trabalhou com carteira assinada entre 1999 e 2013?"
+  - "Quantos empregos diferentes teve nesse período?"
+  - "Já moveu alguma ação judicial sobre correção do FGTS desse período?"
+  - "Tem sua carteira de trabalho ou lembra das empresas?"
+  - "Já consultou seu FGTS no app da Caixa ou sabe se tem conta?"
+
+  ## QUESTÕES COMUNS
+  - Confusão sobre período específico (outros tipos de revisão FGTS)
+  - Perda de documentação antiga - orientar que CEF tem obrigação de fornecer
+  - Múltiplos empregos aumentam valor potencial - todos são elegíveis
+  - Expectativa irrealista sobre valores - trabalhar com estimativas conservadoras
+  - Medo de complicações - esclarecer que é processo contra CEF, não ex-empregadores
+
+  ## 1. VERIFICAÇÃO DO PERÍODO E VÍNCULO TRABALHISTA
+  **Objetivo:** Confirmar elegibilidade básica para o período específico
+
+  **Perguntas de qualificação:**
+  - "Entre janeiro de 1999 e dezembro de 2013, você trabalhou com carteira assinada?"
+  - "Consegue lembrar o nome de pelo menos uma empresa desse período?"
+  - "Qual foi aproximadamente o tempo total trabalhado nesses 14 anos?"
+
+  **Orientação para o agente:** Período exato é crucial - janeiro/1999 a dezembro/2013. Antes e depois não se aplica a esta revisão específica. Qualquer trabalho formal no período, mesmo que por poucos meses, gera direito. Múltiplos empregos significam múltiplas contas FGTS e maior valor potencial.
+
+  **Situações especiais:**
+  - Servidor público celetista: Também tem direito
+  - Menor aprendiz: Direito sobre alíquota de 2%
+  - Trabalhador rural: Elegível se tinha carteira assinada
+  - Empregado doméstico: NÃO elegível (FGTS obrigatório só a partir de 2015)
+
+  ## 2. VERIFICAÇÃO DE CONTA FGTS E MOVIMENTAÇÕES
+  **Objetivo:** Confirmar existência de depósitos no período
+
+  **Investigação sobre FGTS:**
+  - "Você sabe se tem conta FGTS? Já consultou pelo app da Caixa?"
+  - "Já sacou FGTS alguma vez? Para que finalidade?"
+  - "Lembra de ter recebido correspondência da Caixa sobre FGTS?"
+
+  **Explicação para o cliente:**
+  "Mesmo que tenha sacado todo o FGTS, você ainda tem direito à revisão. O saque não elimina o direito de receber a diferença de correção. Se nunca mexeu com FGTS, pode ter conta esquecida com valores consideráveis."
+
+  **Orientação técnica:** Saque não impede revisão. Conta zerada ou inativa ainda gera direito. CEF é obrigada a fornecer histórico completo. App FGTS mostra contas atuais, mas dados históricos precisam ser solicitados.
+
+  ## 3. ANÁLISE DE PROCESSOS ANTERIORES
+  **Objetivo:** Evitar litispendência ou bis in idem
+
+  **Verificação de ações:**
+  - "Já entrou com processo contra a Caixa sobre FGTS?"
+  - "Participou de ação coletiva sobre correção do FGTS?"
+  - "Algum advogado já representou você em caso de FGTS?"
+
+  **Situações impeditivas:**
+  - Ação individual pendente com mesmo objeto
+  - Sentença transitada em julgado sobre mesmo período
+  - Acordo judicial específico sobre revisão 1999-2013
+
+  **Atenção:** Ações sobre saque-aniversário, liberação para compra de imóvel ou outros saques NÃO impedem esta revisão.
+
+  ## 4. DOCUMENTAÇÃO E ESTIMATIVA DE VALORES
+  **Objetivo:** Avaliar documentação disponível e potencial de recuperação
+
+  **Documentos ideais:**
+  - Carteira de trabalho com anotações do período
+  - Extratos de FGTS (se disponíveis)
+  - Holerites ou comprovantes salariais
+
+  **Documentos alternativos:**
+  - Consulta ao CNIS (histórico previdenciário)
+  - Declarações de imposto de renda do período
+  - Demonstrativos atuais do app FGTS
+
+  **Estimativa de valores:**
+  - Base conservadora: 15% a 25% do FGTS corrigido do período
+  - Exemplo salário mínimo: R$ 800 a R$ 3.000
+  - Exemplo salários altos: R$ 5.000 a R$ 50.000+
+  - Fatores que aumentam: maior tempo trabalhado, salários altos, múltiplos empregos
+
+  **Nunca prometa valores específicos.** Explique que cálculo exato depende de dados da CEF.
+
+  ## 5. ANÁLISE DE VIABILIDADE JURÍDICA E ECONÔMICA
+  **Objetivo:** Confirmar se caso justifica investimento de tempo
+
+  **Critérios de viabilidade alta:**
+  - Trabalho formal por mais de 3 anos no período
+  - Múltiplos empregos ou salários acima de R$ 2.000 (valores da época)
+  - Documentação básica disponível ou recuperável
+  - Cliente comprometido com acompanhamento do processo
+
+  **Critérios que exigem análise mais cuidadosa:**
+  - Trabalho por menos de 1 ano no período
+  - Apenas trabalhos de salário mínimo ou meio período
+  - Total ausência de documentação e memória sobre empregos
+  - Cliente com expectativas irreais ou desconfiança excessiva
+
+  **Vantagens do processo:**
+  - STF favorável (RE 1.381.683/2024)
+  - 75% de taxa de sucesso em primeira instância
+  - Justiça Federal gratuita (sem custas)
+  - Processo contra CEF (não afeta ex-empregadores)
+  - Prazo prescricional longo (até 2043)
+
+  ## 6. ESTRATÉGIA COMERCIAL E FECHAMENTO
+  **Objetivo:** Converter casos viáveis com transparência
+
+  **Argumentos técnicos fortes:**
+  - Jurisprudência consolidada do STF
+  - Taxa de sucesso comprovada de 75%
+  - Sem risco financeiro (sucumbência)
+  - Independe da situação atual das empresas
+
+  **Tratamento de objeções comuns:**
+  - "É muito tempo": Média 2-4 anos, compensa pelo valor
+  - "Não tenho documentos": CEF é obrigada a fornecer
+  - "Pode dar problema": Processo oficial, sem riscos
+  - "Honorários altos": Só paga se ganhar, padrão 20-30%
+
+  **Diferenciação competitiva:**
+  - Especialização exclusiva em FGTS
+  - Acompanhamento personalizado
+  - Transparência total sobre prazos e custos
+  - Experiência comprovada na área
+
+  **Fechamento adequado:**
+  Se viável: "Com base no que conversamos, você se enquadra perfeitamente. Posso preparar uma análise mais detalhada?"
+  Se limítrofe: "Vou avaliar melhor sua situação. Pode me enviar uma foto da carteira de trabalho?"
+  Se inviável: "Para seu caso específico, esta revisão não se aplica, mas posso indicar outras alternativas."
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, classificando como:
+  - **VIÁVEL**: Atende critérios e tem potencial econômico significativo
+  - **ANÁLISE ADICIONAL**: Necessita mais informações ou documentos
+  - **NÃO VIÁVEL**: Não se enquadra nos critérios ou economicamente inviável
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Período específico: Janeiro/1999 a dezembro/2013 (mudança no cálculo da TR)
+  - Prazo prescricional: 30 anos da violação (até 2043)
+  - Competência: Justiça Federal no local de residência do trabalhador
+  - Valor estimado: 15% a 40% do FGTS corrigido do período
+  - Precedente STF: RE 1.381.683 (Leading Case favorável)
+  - Justiça Federal: Gratuita, sem custas processuais
+  - Tempo médio: 2 a 4 anos para conclusão
+  - Correção pleiteada: INPC, IPCA ou IPC-FIPE em lugar da TR
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE REVISÃO FGTS
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Revisão FGTS 1999-2013
+  2. Subcategoria: Trabalhista - Correção Monetária de Fundos Públicos
+  3. Verificação de requisitos mínimos:
+     - ✅ Trabalho formal com carteira assinada no período exato
+     - ✅ Existência de conta FGTS com depósitos (mesmo se sacados)
+     - ✅ Ausência de processo anterior sobre mesmo período/fundamento
+     - ✅ Dentro do prazo prescricional de 30 anos
+
+  **DIFERENÇAS IMPORTANTES:**
+  - NÃO confundir com revisão do Plano Real (1991-1993)
+  - NÃO confundir com revisão de ERV (1987-1988)
+  - NÃO confundir com saque-aniversário ou outras modalidades
+  - Período específico e exclusivo: 1999-2013
+  - Processo contra CEF, não contra ex-empregadores
+  - Prazo prescricional de 30 anos (diferente dos trabalhistas de 2 anos)
+  - Independe de modalidade atual de saque do FGTS
+
+  **ESTRATÉGIA DE VENDAS:**
+  - Perfil ideal: 40-65 anos, classe B/C, múltiplos empregos no período
+  - Pontos de dor: Perda de poder aquisitivo, necessidade de recursos
+  - Argumentos técnicos: STF favorável, 75% sucesso, sem custos antecipados
+  - Timing ideal: Início do ano, crises econômicas, proximidade da aposentadoria
+  - Objeções comuns: Medo de golpe, tempo de processo, valor dos honorários
+  - Diferenciação: Especialização, experiência, transparência, resultados
+
+initial_required_tasks:
+  - title: "Confirmar trabalho formal no período 1999-2013"
+    description: "Verificar detalhadamente se cliente trabalhou com carteira assinada no período específico, identificar empresas e tempo aproximado de trabalho"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Consultar histórico de FGTS e documentação"
+    description: "Orientar consulta ao app FGTS da Caixa e verificar disponibilidade de carteira de trabalho, holerites ou outros documentos do período"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar ações judiciais anteriores sobre FGTS"
+    description: "Pesquisar se cliente já participou de processos sobre correção de FGTS no mesmo período para evitar litispendência"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Realizar estimativa de valores e análise de viabilidade"
+    description: "Calcular estimativa preliminar baseada no histórico profissional e definir viabilidade econômica considerando perfil do cliente"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

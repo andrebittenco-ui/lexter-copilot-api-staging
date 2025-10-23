@@ -1,0 +1,353 @@
+id: "vinculo_empregaticio_triagem"
+benefit_id: "vinculo_empregaticio"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM RECONHECIMENTO DE VÍNCULO EMPREGATÍCIO
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Prestação de serviços sem carteira assinada por período contínuo
+  - Presença dos elementos caracterizadores da relação de emprego (CLT art. 3º): pessoalidade, habitualidade, subordinação, onerosidade
+  - Dentro do prazo prescricional: 5 anos (vigência) + 2 anos (rescisão)
+  - Disponibilidade de evidências documentais ou testemunhais mínimas
+  - Trabalho prestado por pessoa física (não pessoa jurídica genuína)
+  - Identificação de indícios de subordinação jurídica
+
+  ## PERGUNTAS-CHAVE
+  - "Há quanto tempo você prestava serviços para essa empresa/pessoa?"
+  - "Você trabalhava com horário fixo ou podia escolher quando trabalhar?"
+  - "Quem controlava sua forma de trabalhar e dava as ordens do que fazer?"
+  - "Como você recebia o pagamento? Era mensal, semanal, por serviço?"
+  - "Você trabalhava apenas para essa empresa ou tinha outros clientes?"
+  - "Usava materiais e equipamentos da empresa ou seus próprios?"
+  - "Tinha que pedir permissão para faltar ou sair mais cedo?"
+
+  ## QUESTÕES COMUNS
+  - Confusão entre trabalho autônomo genuíno e falso autônomo (pejotização)
+  - Desconhecimento sobre direitos trabalhistas não pagos (13º, férias, FGTS)
+  - Casos de terceirização ilícita mascarada como prestação de serviços
+  - Situações onde o trabalhador aceitou trabalhar "como PJ" por pressão
+  - Empresas que usam contratos de prestação de serviços para burlar CLT
+  - Trabalhadores que temem processar por medo de não conseguir outro emprego
+
+  ## 1. VERIFICAÇÃO INICIAL DA RELAÇÃO DE TRABALHO
+  **Objetivo:** Confirmar a existência de prestação de serviços e obter informações básicas
+
+  **Perguntas específicas:**
+  - "Quando você começou a trabalhar para essa empresa/pessoa?"
+  - "Como você foi contratado? Foi chamado para uma entrevista?"
+  - "Você assinou algum contrato? Era de que tipo?"
+  - "Qual era exatamente sua função e o que você fazia no dia a dia?"
+  - "Você tinha registro em carteira ou era tudo informal?"
+  - "Quando terminou a prestação de serviços e por qual motivo?"
+
+  **Orientação:** É fundamental estabelecer o período exato da prestação de serviços e a natureza das atividades desenvolvidas. Contratos de prestação de serviços ou pessoa jurídica não descaracterizam vínculo se presentes os elementos da relação de emprego.
+
+  ## 2. ANÁLISE DOS ELEMENTOS CARACTERIZADORES (ART. 3º CLT)
+  **Objetivo:** Verificar a presença dos elementos essenciais da relação de emprego
+
+  ### A) PESSOALIDADE (Intuitu Personae)
+  **Perguntas sobre pessoalidade:**
+  - "Você poderia mandar outra pessoa no seu lugar para trabalhar?"
+  - "A empresa aceitaria qualquer pessoa fazendo seu serviço?"
+  - "Você tinha que estar lá pessoalmente ou podia delegar para outros?"
+  - "Se você ficasse doente, podia mandar um substituto?"
+
+  **Orientação:** A pessoalidade é caracterizada quando o trabalhador deve prestar os serviços pessoalmente, sendo infungível. A possibilidade de substituição ocasional e excepcional não descaracteriza a pessoalidade.
+
+  ### B) HABITUALIDADE/NÃO-EVENTUALIDADE
+  **Perguntas sobre continuidade:**
+  - "Quantos dias por semana você trabalhava? Tinha dias fixos?"
+  - "Qual era seu horário de trabalho? Era sempre o mesmo?"
+  - "Você trabalhava há quanto tempo seguido? Teve interrupções?"
+  - "Era um trabalho contínuo ou apenas quando eles precisavam?"
+
+  **Orientação:** A habitualidade não exige trabalho diário, mas continuidade com expectativa de repetição. Trabalho eventual é caracterizado por descontinuidade no tempo, sem padrão de repetição.
+
+  ### C) SUBORDINAÇÃO JURÍDICA
+  **Perguntas sobre subordinação:**
+  - "Quem decidia como você deveria fazer seu trabalho?"
+  - "Você tinha que seguir regras da empresa? Quais?"
+  - "Podia escolher livremente seus horários e forma de trabalhar?"
+  - "Tinha que pedir autorização para faltar ou chegar mais tarde?"
+  - "Quem definia suas metas, prazos e prioridades?"
+  - "Você usava uniforme, crachá ou tinha mesa/sala fixa?"
+
+  **Orientação:** A subordinação é o elemento mais importante. Manifesta-se pelo poder diretivo, disciplinar e fiscalizatório do empregador. Inclui controle de horários, forma de prestação dos serviços, e aplicação de penalidades.
+
+  ### D) ONEROSIDADE
+  **Perguntas sobre remuneração:**
+  - "Como você recebia? Era fixo mensal ou variava?"
+  - "Recebia 13º salário, férias, vale-transporte, vale-refeição?"
+  - "O valor era negociado por serviço ou era um salário mensal?"
+  - "Eles descontavam algo do seu pagamento (INSS, IR)?"
+  - "Você emitia nota fiscal ou recibo? Era obrigado a isso?"
+
+  **Orientação:** A onerosidade se caracteriza pela troca da força de trabalho por remuneração. O que importa é a intenção contraprestativa, não necessariamente o efetivo pagamento.
+
+  ## 3. VERIFICAÇÃO DE SUBORDINAÇÃO E CONTROLE DIGITAL
+  **Objetivo:** Detalhar a existência de comando, direção e fiscalização, incluindo meios tecnológicos
+
+  **Indicadores de subordinação moderna:**
+  - Horário rígido e controle de ponto (físico ou digital)
+  - Controle via aplicativos, GPS ou sistemas de monitoramento
+  - Uso de uniforme, crachá ou identificação da empresa
+  - Local de trabalho fixo ou integração ao ambiente empresarial
+  - Recebimento de ordens diretas e supervisão constante
+  - Participação obrigatória em reuniões, treinamentos, eventos
+  - Cumprimento de metas e avaliações de desempenho
+  - Proibição de trabalhar para concorrentes (exclusividade)
+
+  **Perguntas específicas:**
+  - "Você batia ponto, assinava livro de presença ou controlavam seu horário?"
+  - "Participava de reuniões de equipe, treinamentos ou eventos da empresa?"
+  - "Tinha email da empresa, WhatsApp corporativo ou grupos de trabalho?"
+  - "Usava equipamentos, materiais, veículo ou ferramentas da empresa?"
+  - "Havia controle via aplicativo, GPS ou sistema de monitoramento?"
+  - "Podia trabalhar para outras empresas ao mesmo tempo?"
+
+  **Orientação:** A subordinação moderna inclui controle por meios telemáticos e informatizados (Art. 6º CLT). O controle algorítmico em plataformas digitais pode caracterizar subordinação.
+
+  ## 4. ANÁLISE DE DOCUMENTAÇÃO E EVIDÊNCIAS DISPONÍVEIS
+  **Objetivo:** Catalogar provas que demonstrem a relação de emprego
+
+  **Documentos importantes:**
+  - Contratos de prestação de serviços ou pessoa jurídica
+  - Comprovantes de pagamento, transferências bancárias
+  - E-mails, WhatsApp, mensagens com orientações de trabalho
+  - Fotos do local de trabalho, uniformes, crachás
+  - Registros de ponto, relatórios de atividades
+  - Documentos que demonstrem subordinação (ordens, cobranças)
+  - Testemunhas que podem confirmar a rotina de trabalho
+
+  **Perguntas sobre evidências:**
+  - "Você tem comprovantes dos pagamentos que recebia?"
+  - "Salvou e-mails, mensagens ou conversas sobre o trabalho?"
+  - "Tem fotos do local onde trabalhava ou usando uniforme/crachá?"
+  - "Há colegas que trabalhavam com você e podem ser testemunhas?"
+  - "Você tem o contrato que assinou? Era de prestação de serviços?"
+  - "A empresa tem site, redes sociais onde você aparece como funcionário?"
+
+  **Orientação:** Preserve toda documentação disponível. O princípio da primazia da realidade valoriza os fatos sobre a documentação formal. Comunicações via WhatsApp e e-mails são evidências importantes.
+
+  ## 5. VERIFICAÇÃO DE FRAUDES CONTRATUAIS COMUNS
+  **Objetivo:** Identificar tentativas de mascarar relação de emprego
+
+  **Modalidades fraudulentas típicas:**
+  - **Pejotização:** Obrigar trabalhador a abrir CNPJ/MEI para trabalhar
+  - **Contrato de prestação de serviços:** Terceirização ilícita de atividade-fim
+  - **Cooperativa de trabalho:** Sem real cooperação entre membros
+  - **Parceria comercial:** Sem risco nem resultado empresarial genuíno
+  - **Estágio:** Fora das hipóteses legais ou sem supervisão educacional
+
+  **Perguntas sobre fraudes:**
+  - "A empresa obrigou você a abrir firma/MEI para trabalhar?"
+  - "Eles disseram que era 'melhor para você' não ter carteira assinada?"
+  - "Você tinha que emitir nota fiscal todo mês mesmo sem saber como?"
+  - "Chamavam você de 'parceiro', 'colaborador' ou 'prestador'?"
+  - "Você assumia prejuízos ou riscos do negócio da empresa?"
+
+  **Orientação:** O Art. 9º da CLT declara nulos os atos praticados para fraudar a aplicação da legislação trabalhista. A forma contratual não prevalece sobre a realidade dos fatos.
+
+  ## 6. ANÁLISE DE PRAZOS PRESCRICIONAIS
+  **Objetivo:** Verificar se a ação está dentro dos prazos legais
+
+  **Prazos trabalhistas:**
+  - **Durante o contrato:** 5 anos para direitos trabalhistas
+  - **Após término:** 2 anos para ajuizar ação trabalhista
+  - **Marco inicial:** Data da última prestação de serviços
+  - **Prescrição total:** Direitos anteriores a 5 anos do ajuizamento
+
+  **Perguntas sobre prazos:**
+  - "Quando foi seu último dia de trabalho para essa empresa?"
+  - "Você trabalhou de forma contínua ou teve interrupções?"
+  - "Houve períodos em que parou e depois voltou a trabalhar?"
+  - "Tem documentos que comprovem as datas de início e fim?"
+
+  **Orientação:** O prazo prescricional é fundamental para viabilidade da ação. Interrupções no trabalho podem fragmentar os períodos para cálculo de prescrição.
+
+  ## 7. CÁLCULO ESTIMATIVO DE DIREITOS TRABALHISTAS
+  **Objetivo:** Dimensionar o valor dos direitos não pagos
+
+  **Direitos típicos em reconhecimento de vínculo:**
+  - Diferenças salariais (se recebia menos que salário mínimo)
+  - 13º salário proporcional aos anos trabalhados
+  - Férias vencidas e proporcionais + 1/3 constitucional
+  - FGTS de todo o período + 40% multa (se demissão sem justa causa)
+  - Aviso prévio (se demissão sem justa causa)
+  - Horas extras habituais (se comprovadas)
+  - Adicional noturno (se trabalho noturno - 22h às 5h)
+  - Verbas rescisórias não pagas
+
+  **Perguntas para cálculo:**
+  - "Quanto você recebia por mês em média?"
+  - "Recebia sempre o mesmo valor ou variava?"
+  - "Trabalhava mais de 8 horas por dia? Quantas horas extras?"
+  - "Trabalhava sábados, domingos ou feriados?"
+  - "Trabalhava no período noturno (22h às 5h)?"
+  - "Por quantos anos completos você trabalhou?"
+
+  **Orientação:** Use o salário médio para cálculos. Considere adicional de 50% para horas extras e 20% para adicional noturno. FGTS: 8% sobre remuneração + 40% multa rescisória.
+
+  ## 8. AVALIAÇÃO DE VIABILIDADE JURÍDICA DO CASO
+  **Objetivo:** Determinar perspectivas de reconhecimento do vínculo
+
+  **Casos com excelente perspectiva (80%+ sucesso):**
+  - Horário rígido com controle de ponto documentado
+  - E-mails/mensagens demonstrando subordinação clara
+  - Testemunhas que confirmem rotina típica de empregado
+  - Documentos da empresa tratando pessoa como funcionário
+  - Uso de uniforme, crachá, email corporativo comprovado
+  - Exclusividade de fato mesmo com contrato PJ
+
+  **Casos com boa perspectiva (60-80% sucesso):**
+  - Alguns elementos de subordinação bem caracterizados
+  - Documentação parcial mas convincente
+  - Trabalho por período longo (mais de 1 ano)
+  - Atividade dentro do objeto social da empresa
+  - Exclusividade ou preferência pela empresa
+
+  **Casos que precisam análise cuidadosa (30-60%):**
+  - Poucos elementos de subordinação clara
+  - Trabalho esporádico ou muito especializado
+  - Contrato de prestação de serviços bem fundamentado
+  - Trabalhador exercia atividade empresarial genuína
+  - Apenas testemunho do próprio interessado
+
+  **Casos com baixa perspectiva (menos de 30%):**
+  - Verdadeiro trabalho autônomo com liberdade total
+  - Múltiplos clientes simultâneos comprovados
+  - Uso exclusivo de materiais e equipamentos próprios
+  - Definição autônoma de preços e condições
+  - Ausência total de subordinação documentada
+
+  ## 9. ESTRATÉGIA COMERCIAL E APRESENTAÇÃO DO CASO
+  **Objetivo:** Conduzir adequadamente a proposta comercial
+
+  **Para casos viáveis (acima de 60%):**
+  - Explicar o processo judicial e timeline esperado (18-36 meses)
+  - Calcular estimativa de valores recuperáveis
+  - Apresentar modelo de honorários de êxito (20-30%)
+  - Orientar sobre importância de coleta de mais provas
+  - Demonstrar expertise do escritório em direito trabalhista
+
+  **Para casos duvidosos (30-60%):**
+  - Ser transparente sobre dificuldades identificadas
+  - Sugerir tentativa de acordo extrajudicial como primeira opção
+  - Orientar sobre fortalecimento do caso com mais evidências
+  - Agendar nova avaliação após coleta de documentação adicional
+  - Explicar riscos e custos do processo judicial
+
+  **Para casos não viáveis (menos de 30%):**
+  - Explicar tecnicamente por que não caracteriza vínculo
+  - Orientar sobre alternativas (ação de cobrança, outras demandas)
+  - Sugerir consultoria para formalização futura
+  - Indicar caminhos para outros profissionais se aplicável
+
+  **Argumentos comerciais principais:**
+  - "Vínculo empregatício é uma das ações trabalhistas com maior índice de procedência"
+  - "Trabalhadores têm direito aos mesmos benefícios de quem tem carteira assinada"
+  - "Empresa que burla CLT responde por todos os direitos do período"
+  - "Honorários apenas em caso de sucesso - você só paga se ganharmos"
+  - "Justiça gratuita - sem custos processuais para o trabalhador"
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, classificando o caso como:
+  - **VIÁVEL**: Elementos claros de vínculo empregatício (chance > 60%)
+  - **ANÁLISE ADICIONAL**: Necessita mais documentação/provas (chance 30-60%)
+  - **NÃO VIÁVEL**: Caracterizado trabalho autônomo genuíno (chance < 30%)
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Vínculo reconhecido garante todos os direitos trabalhistas do período
+  - Direitos incluem: diferenças salariais, 13º, férias, FGTS, verbas rescisórias
+  - Prazo prescricional: 2 anos após término + 5 anos de direitos durante contrato
+  - Competência: Justiça do Trabalho no local da prestação de serviços
+  - Valor médio de condenação: R$ 20.000 a R$ 80.000 (dependendo do tempo e salário)
+  - Ônus da prova: repartido - empregado prova prestação de serviços, empresa prova autonomia
+  - Gratuidade da justiça: custas processuais gratuitas para trabalhadores
+  - Possibilidade de danos morais adicionais: R$ 5.000 a R$ 15.000
+  - Estabilidade provisória durante a ação (proteção contra retaliação)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE VÍNCULO EMPREGATÍCIO
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Reconhecimento de Vínculo Empregatício
+  2. Subcategoria: Declaratória de relação de emprego com condenações
+  3. Verificação de requisitos mínimos:
+     - ✅ Prestação de serviços pessoais (pessoalidade)
+     - ✅ Trabalho habitual e não eventual (habitualidade)
+     - ✅ Subordinação jurídica demonstrável
+     - ✅ Onerosidade dos serviços prestados
+     - ✅ Dentro do prazo prescricional (2+5 anos)
+     - ✅ Disponibilidade de provas mínimas
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Vínculo empregatício vs autônomo: presença/ausência de subordinação é elemento chave
+  - Vínculo vs terceirização lícita: atividade deve ser do objeto social da empresa
+  - Vínculo vs sociedade: trabalhador não assume riscos nem participa de resultados
+  - Vínculo vs estágio: deve haver atividade laboral efetiva, não educacional
+  - Vínculo vs cooperativa: deve haver subordinação direta, não cooperação
+
+  **CUIDADOS ESPECIAIS:**
+  - Verificar se não há elementos de autonomia genuína bem caracterizados
+  - Atentar para casos de terceirização lícita (atividade-meio vs atividade-fim)
+  - Considerar trabalho intermitente ou teletrabalho (novas modalidades CLT)
+  - Avaliar casos de tecnologia/startups com modelos contratuais diferenciados
+  - Verificar se empresa tem histórico de condenações por falta de registro
+  - Considerar decisões recentes sobre economia de plataformas (apps)
+
+  **SETORES DE ALTA INCIDÊNCIA:**
+  - Aplicativos de delivery e transporte (Uber, iFood, Loggi, 99)
+  - Tecnologia e desenvolvimento (programadores "PJ")
+  - Vendas externas e representação comercial
+  - Consultorias especializadas
+  - Serviços domésticos e cuidadores
+  - Educação (professores particulares/cursos)
+
+  **VALORES DE REFERÊNCIA (2024):**
+  - Salário mínimo: R$ 1.412,00
+  - Teto previdenciário: R$ 7.786,02
+  - FGTS: 8% sobre remuneração + 40% multa rescisória
+  - Férias: Valor mensal + 1/3 constitucional
+  - 13º salário: 1/12 por mês trabalhado
+  - Honorários advocatícios: 20-30% do valor recuperado
+  - Valor médio de condenação: R$ 20.000 a R$ 80.000
+  - Danos morais típicos: R$ 5.000 a R$ 15.000
+  - Custas processuais: Gratuitas (justiça gratuita)
+
+initial_required_tasks:
+  - title: "Verificar elementos caracterizadores da relação de emprego"
+    description: "Analisar presença de pessoalidade, habitualidade, subordinação e onerosidade na prestação de serviços, com foco especial na subordinação jurídica"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Catalogar documentação e provas disponíveis"
+    description: "Reunir contratos, comprovantes de pagamento, comunicações eletrônicas e evidências que demonstrem subordinação e integração empresarial"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar prazos prescricionais e período de trabalho"
+    description: "Confirmar datas de início/fim da prestação de serviços e verificar se ação está dentro do prazo de 2 anos após término"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular estimativa de direitos trabalhistas não pagos"
+    description: "Dimensionar valores de diferenças salariais, 13º, férias, FGTS e demais verbas devidas no período de prestação de serviços"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Identificar possíveis testemunhas e evidências adicionais"
+    description: "Mapear colegas de trabalho, supervisores e outros que possam corroborar a existência da relação de emprego e subordinação"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

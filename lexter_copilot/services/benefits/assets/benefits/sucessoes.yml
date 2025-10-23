@@ -1,0 +1,6 @@
+inventario_extrajudicial:
+  id: "inventario_extrajudicial"
+  name: "Inventário Extrajudicial"
+  description: "Procedimento de inventário realizado em cartório para partilha de bens após óbito, quando há consenso entre herdeiros e inexistem menores."
+  category: "sucessoes"
+  first_benefit_stage_id: "inventario_extrajudicial_triagem"

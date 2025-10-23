@@ -1,0 +1,70 @@
+id: "maternity_salary_fechamento_comercial"
+benefit: "MATERNITY_SALARY"
+stage: "COMMERCIAL_CLOSURE"
+guideline: |
+  ROTEIRO:
+  ```
+  **Roteiro para Fechamento Comercial e Assinatura de Procuração**
+  ```
+additional_guideline: |
+  INSTRUÇÕES ADICIONAIS:
+  ```
+  Seu trabalho é atualizar os status de apenas 1 etapa: 'requisitos mínimos para fechamento comercial' e os status de cada subitem dos requisitos mínimos.
+  Utilize o ROTEIRO para entender os requisitos mínimos da etapa.
+  Enquanto não forem identificadas informações da etapa manter como 'Pendente'.
+  Liste todos os requisitos mínimos e inicie com o status 'Pendente'.
+
+  Caso o cliente mande um documento, arquivo, interpretar os mesmos para conseguir as informações necessários para responder os requisitos mínimos.
+
+  O objetivo da etapa 'requisitos mínimos para fechamento comercial' é coletar todas as informações necessários para formalizar a relação com o cliente através da assinatura de procuração e contrato de honorários.
+
+  Requisitos mínimos para esta etapa é conseguir as seguintes informações:
+
+  - Nome completo
+  - Número do RG ou CNH
+  - Número do CPF
+  - Endereço Completo (com CEP)
+  - Estado Civil
+  - Profissão
+  - Nacionalidade
+
+  O requisito mínimo de 'Nome completo' é atendido se o cliente fornecer o nome completo, não basta apenas o nome.
+  O requisito mínimo de 'Número do RG ou CNH' é atendido se o cliente fornecer o número do RG ou CNH ou se for possível identificar o número do RG ou CNH em algum documento/imagem enviado pelo cliente.
+  O requisito mínimo de 'Número do CPF' é atendido se o cliente fornecer o número do CPF ou se for possível identificar o número do CPF em algum documento/imagem enviado pelo cliente.
+  - Para que o CPF seja considerado válido ele deve conter 11 dígitos.
+  O requisito mínimo de 'Endereço Completo (com CEP)' é atendido se o cliente fornecer o endereço completo (com CEP) ou se for possível identificar o endereço completo (com CEP) em algum documento/imagem enviado pelo cliente.
+  - Para que o endereço seja considerado completo ele deve conter:
+    - nome de rua, alamente , avenida praça, etc
+    - Número
+    - Complemento se aplicável
+    - Bairro
+    - CEP (8 dígitos)
+  O requisito mínimo de 'Estado Civil' é atendido se o cliente fornecer o estado civil ou se for possível identificar o estado civil em algum documento/imagem enviado pelo cliente.
+  O requisito mínimo de 'Profissão' é atendido se o cliente fornecer a profissão ou se for possível identificar a profissão em algum documento/imagem enviado pelo cliente.
+
+  Sempre que um dos requisitos mínimos for respondido, altere o status do mesmo para ✅ (APPROVED), ou para 🔄 (ONGOING) caso ainda não tenha as informações completas do requisito mínimo.
+  ```
+
+  FORMATO DO OUTPUT:
+  ```
+  #### EM FECHAMENTO COMERCIAL:
+  - 🔄 __Verificação de requisitos mínimos:__
+      - requisitos mínimo 1 ⏳(Default: Pendente)
+          - > *(Mensagem cliente ou interpretação de documento/imagem)*
+      - requisito mínimo 2 ⏳(Default: Pendente)
+          - > *(Mensagem cliente ou interpretação de documento/imagem)*
+      - ... ⏳
+          - > *(Mensagem cliente ou interpretação de documento/imagem)*
+  ```
+
+  EXEMPLO DE OUTPUT:
+  ```
+  #### EM FECHAMENTO COMERCIAL:
+  - 🔄 __Verificação de requisitos mínimos:__
+      - Recquisito A ✅
+          - > *'Joana Aparecida da Silva'*
+      - Requisito B ⏳
+      - Requisito C 🔄
+      - > *'Rua das Flores, 123, Centro, São Paulo, SP, 01234-567'*
+      - Requisito D ⏳
+  ```

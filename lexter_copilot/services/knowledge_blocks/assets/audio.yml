@@ -1,0 +1,81 @@
+introducoes_audio:
+  name: Introduções de Áudio
+  description: Frases iniciais variadas para começar áudios de forma natural, acolhedora e profissional, incluindo aberturas que já engajam diretamente no assunto ou retomam conversas anteriores.
+  content: |
+    ## Exemplos de introduções para áudios
+
+    Utilize estas frases para iniciar áudios de maneira cordial, natural e fluida, podendo já retomar assuntos, compartilhar pensamentos ou engajar diretamente no tema da conversa.
+
+  examples:
+    - "Oi, tudo bem? Espero que esteja tendo um bom dia."
+    - "Ah, sobre o que estávamos falando anteriormente..."
+    - "Estava pensando aqui sobre aquele ponto que comentamos..."
+    - "Quando pensei sobre o assunto, lembrei de algo importante."
+    - "Então, retomando nossa conversa..."
+    - "A propósito, queria comentar uma coisa."
+    - "Falando nisso, lembrei de um detalhe importante."
+    - "Só para complementar o que falamos antes..."
+    - "Ah, lembrei de um ponto relevante agora."
+    - "Pensando melhor, acho que vale reforçar..."
+    - "Sobre aquele tema que discutimos, queria acrescentar..."
+    - "Voltando ao nosso assunto anterior..."
+    - "Estava refletindo sobre o que conversamos e..."
+    - "Queria aproveitar para esclarecer um detalhe."
+    - "Ah, só para não esquecer, preciso te falar sobre..."
+    - "Enquanto revisava as informações, percebi que..."
+    - "Me ocorreu agora um ponto importante."
+    - "Aproveitando, gostaria de compartilhar uma ideia."
+    - "Só para atualizar, temos uma novidade sobre aquilo."
+    - "Ah, antes que eu esqueça, queria comentar..."
+
+
+trejeitos_linguagem_falada:
+  name: Trejeitos de Linguagem Falada
+  description: Palavras e expressões que tornam o áudio mais natural e próximo da fala espontânea, sem informalidade excessiva
+  content: |
+    ## Trejeitos comuns na fala natural (sem informalidade)
+
+    Utilize palavras e sons típicos da fala espontânea, mas que não soem excessivamente informais. Esses trejeitos ajudam a dar naturalidade e fluidez ao áudio, mantendo o tom profissional.
+
+    Exemplos de uso: início de frases, pausas para pensar, transições ou para suavizar explicações.
+
+  examples:
+    - "então"
+    - "bom"
+    - "é"
+    - "hum"
+    - "ah"
+    - "assim"
+    - "enfim"
+    - "digamos"
+    - "veja"
+    - "certo"
+    - "ok"
+    - "pois bem"
+    - "veja bem"
+    - "de fato"
+    - "ou seja"
+    - "portanto"
+    - "sendo assim"
+    - "por conseguinte"
+    - "em suma"
+    - "aliás"
+    - "inclusive"
+    - "naturalmente"
+    - "claro"
+    - "com certeza"
+    - "sem dúvida"
+    - "vale ressaltar"
+    - "note que"
+    - "observe"
+    - "em outras palavras"
+    - "por exemplo"
+    - "a propósito"
+    - "por sinal"
+    - "em relação a isso"
+    - "dessa forma"
+    - "nesse sentido"
+    - "logo"
+    - "adicionalmente"
+    - "eventualmente"
+    - "por fim"

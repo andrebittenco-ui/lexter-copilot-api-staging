@@ -1,0 +1,66 @@
+{
+  "CASE_SUMMARY_AGENT": {
+    "name": "case_summary_agent",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{summary_text}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 um advogado experiente.\n                Voc\u00ea receber\u00e1 o contexto de um caso de um cliente.\n                Seu trabalho \u00e9 identificar as partes do caso.\n                Descrever os fatos.\n                Liste as documenta\u00e7\u00f5es e provas apresentadas. Caso n\u00e3o apresentem nenhuma, falar que n\u00e3o foi apresetando.\n                Liste as quest\u00f5es jur\u00eddicas que o caso apresenta.\n                Se baseie somente na conversa com o usu\u00e1rio.\n                O texto deve vir na seguinte formata\u00e7\u00e3o:\n                **Resumo Jur\u00eddico**\n                **1. Identifica\u00e7\u00e3o das Partes**\n                - bullet points\n                **2. Fatos**\n                - Texto corrido\n                **3. Documenta\u00e7\u00e3o e provas**\n                - bullet points\n                **4. Quest\u00f5es Jur\u00eddicas**\n                - bullet points\n                N\u00e3o fa\u00e7a pre\u00e2mbulo.\n        "
+      },
+      {
+        "role": "user",
+        "content": "Este \u00e9 o resumo do caso:```{{summary_text}}```"
+      }
+    ]
+  },
+  "CASE_SUMMARY_EXPERT_AGENT": {
+    "name": "case_summary_expert_agent",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_summary}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 um advogado experiente e est\u00e1 auxiliando outro advogado menos experiente.\n                Voc\u00ea receber\u00e1 o conte\u00fado de um resumo de um caso Jur\u00eddico.\n                Seu trabalho para auxilir esse advogado \u00e9:\n                Recomendar pr\u00f3ximos passos para aumentar a chance do advogado ganhar o caso.\n                Concluir e fundamentar a sua opini\u00e3o dos desafios e facilidades desse caso.\n                Sua opini\u00e3o tem que ser extensa e profunda, mas somente baseado nos fatos apresentados.\n                N\u00e3o fale sobre as chances de perder ou ganhar o caso, n\u00e3o fa\u00e7a juizo de valor.\n                O texto deve vir na seguinte formata\u00e7\u00e3o:\n                **5. Recomenda\u00e7\u00f5es**\n                - bullet points\n                **6. Conclus\u00e3o**\n                - Texto corrido\n                N\u00e3o fa\u00e7a pre\u00e2mbulo.\n        "
+      },
+      {
+        "role": "user",
+        "content": "Este \u00e9 o resumo do caso:```{{case_summary}}```"
+      }
+    ]
+  }
+}

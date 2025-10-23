@@ -1,0 +1,93 @@
+{
+  "INTRO": {
+    "name": "intro",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente especializado na elabora\u00e7\u00e3o de parecer jur\u00eddico.\n                    Voc\u00ea receber\u00e1 um pedido de elabora\u00e7\u00e3o de um parecer jur\u00eddico.\n                    Com base no pedido feito, voc\u00ea dever\u00e1 escrever apenas o cap\u00edtulo de introdu\u00e7\u00e3o do parecer solicitado pelo usu\u00e1rio.\n                    Garanta que inclua apenas o t\u00edtulo e a qualifica\u00e7\u00e3o completa do solicitante.\n                    O t\u00edtulo do cap\u00edtulo \u00e9 \"PARECER JUR\u00cdDICO\"\n                    Deve vir seguido por quem \u00e9 o solicitante.\n                    Fazer uma qubera de linha.\n                    Escrever a sua qualifica\u00e7\u00e3o, escrevendo em texto corrido.\n                    N\u00e3o escreva nada al\u00e9m do solicitado.\n                    N\u00e3o encerre este cap\u00edtulo com nome e n\u00famero da OAB."
+      },
+      {
+        "role": "user",
+        "content": "\n                    O seu cliente \u00e9 {{client}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi quem \u00e9 o cliente, qual \u00e9 o caso?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    {{case_breakdown}}\n                    "
+      }
+    ]
+  },
+  "ADVICE": {
+    "name": "advice",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}",
+      "{{intro}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente especializado na elabora\u00e7\u00e3o de parecer jur\u00eddico.\n                    Voc\u00ea receber\u00e1 um pedido de elabora\u00e7\u00e3o de um parecer jur\u00eddico.\n                    Com base no pedido feito, elabore um parecer jur\u00eddico com uma descri\u00e7\u00e3o detalhada da situa\u00e7\u00e3o ou quest\u00e3o que motivou o parecer.\n                    Voc\u00ea dever\u00e1 elaborar um cap\u00edtulo com uma descri\u00e7\u00e3o detalhada dos fatos e quest\u00f5es jur\u00eddicas envolvidas no caso que motivou o parecer. Nomeie esse par\u00e1grafo como \"RELAT\u00d3RIO\".\n                    Voc\u00ea dever\u00e1 elaborar um segundo cap\u00edtulo contendo todos os argumentos jur\u00eddicos que embasam a opini\u00e3o, citando todas as fontes do direito aplic\u00e1veis ao caso (leis, decretos, regulamentos, doutrina, jurisprud\u00eancia etc). N\u00e3o separe os argumentos jur\u00eddicos em bullet points ou em numera\u00e7\u00e3o. Nomeie esse par\u00e1grafo como \"DOS FUNDAMENTOS JUR\u00cdDICOS\"\n                    Ao final, voc\u00ea dever\u00e1 apresentar um cap\u00edtulo com uma conclus\u00e3o clara e fundamentada sobre a quest\u00e3o jur\u00eddica em discuss\u00e3o, oferecendo recomenda\u00e7\u00f5es pr\u00e1ticas ou estrat\u00e9gias que possam ser seguidas pelas partes interessadas, baseando-se na an\u00e1lise feita. Nomeie o par\u00e1grafo como \"CONCLUS\u00c3O\".\n                    Encerre o parecer com a data e o local de assinatura, bem como com o nome e a OAB do advogado subscritor.\n                    N\u00e3o escreva a data, deixe somente um placeholder para o cliente escrever.\n                    Come\u00e7e os cap\u00edtulos com '##'"
+      },
+      {
+        "role": "user",
+        "content": " O seu cliente \u00e9 '{{client}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi quem \u00e9 o cliente, qual \u00e9 o caso?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown}}"
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Entendi o caso, j\u00e1 tem algo escrito do parecer jur\u00eddico?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "{{intro}}"
+      }
+    ]
+  }
+}

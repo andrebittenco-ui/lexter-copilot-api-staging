@@ -1,0 +1,257 @@
+id: "pensao_obito_triagem"
+benefit_id: "pensao_obito"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM PENSÃO POR ÓBITO (PENSÃO POR MORTE)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Óbito do segurado (aposentado ou não)
+  - Qualidade de dependente do segurado falecido
+  - Segurado deve ter mantido a qualidade quando faleceu (ou estar no período de graça)
+  - Não há carência mínima exigida
+  - Dependência econômica conforme classe do dependente
+
+  ## PERGUNTAS-CHAVE
+  - "O segurado que faleceu era aposentado ou contribuía para o INSS?"
+  - "Qual é o seu grau de parentesco com o falecido?"
+  - "Vocês moravam juntos? Você dependia financeiramente dele/dela?"
+  - "Você tem a certidão de óbito e seus documentos pessoais?"
+  - "Existe algum outro dependente (cônjuge, filhos, pais)?"
+
+  ## QUESTÕES COMUNS
+  - Perda da qualidade de segurado - verificar período de graça (até 36 meses)
+  - Dependentes concorrentes - identificar todos os possíveis beneficiários da mesma classe
+  - União estável não formalizada - necessidade de comprovação robusta
+  - Dependente maior de 21 anos - apenas se inválido ou estudante universitário (até 24 anos)
+  - Múltiplas pensões - limite de acumulação (maior valor + 60% das demais)
+
+  ## 1. VERIFICAÇÃO DO ÓBITO E QUALIDADE DO SEGURADO
+  **Objetivo:** Confirmar que o falecido era segurado do INSS na data do óbito
+
+  "O falecido era aposentado, pensionista ou contribuía para o INSS?"
+  - Se aposentado: qualidade mantida automaticamente
+  - Se contribuinte: verificar última contribuição
+  - Se desempregado: pode estar no período de graça
+
+  "Quando foi o falecimento?"
+  - Data é crucial para verificar qualidade na época
+  - Período de graça: até 36 meses após última contribuição
+
+  "Você tem a certidão de óbito?"
+  - Documento obrigatório
+  - Aceita versão digital com QR Code
+
+  **Orientação:** É essencial que o segurado mantivesse a qualidade quando faleceu. Se perdeu, verificar se estava no período de graça. Para segurados especiais, período de graça é de apenas 12 meses.
+
+  ## 2. IDENTIFICAÇÃO E CLASSIFICAÇÃO DO DEPENDENTE
+  **Classes de dependentes (ordem de prioridade):**
+
+  ### CLASSE I (Dependência presumida)
+  - Cônjuge, companheiro(a), filhos não emancipados menores de 21 anos
+  - Filhos inválidos ou com deficiência intelectual/mental (qualquer idade)
+
+  ### CLASSE II (Apenas se não houver Classe I)
+  - Pais do segurado
+
+  ### CLASSE III (Apenas se não houver Classes I e II)
+  - Irmão não emancipado menor de 21 anos ou inválido
+
+  "Qual é exatamente o seu parentesco com o falecido?"
+  - Cônjuge: certidão de casamento
+  - Companheiro(a): união estável com comprovação
+  - Filho: certidão de nascimento
+  - Enteado: dependência econômica comprovada
+  - Pai/mãe: certidão de nascimento do segurado
+  - Irmão: certidão de nascimento de ambos
+
+  ## 3. COMPROVAÇÃO DE DEPENDÊNCIA
+  ### Para Cônjuge/Companheiro(a)
+  **Dependência econômica é PRESUMIDA**
+
+  "Vocês eram casados ou viviam em união estável?"
+  - Casamento: certidão de casamento válida
+  - União estável: vida em comum, objetivo de constituir família
+
+  "Por quanto tempo viveram juntos?"
+  - Importante para calcular duração da pensão
+  - Menos de 2 anos: pensão por 4 meses
+  - Mais de 2 anos: duração varia conforme idade do dependente
+
+  **Documentos para união estável:**
+  - Declaração conjunta de Imposto de Renda
+  - Conta bancária conjunta
+  - Plano de saúde conjunto
+  - Escritura de imóvel em comum
+  - Testemunhas (mínimo 3)
+
+  ### Para Filhos
+  **Menores de 21 anos:** Dependência PRESUMIDA
+  - "Seu filho tem quantos anos?"
+  - "Ele está cursando faculdade?" (extensão até 24 anos se universitário)
+
+  **Maiores de 21 anos:** Apenas se INVÁLIDOS
+  - "Ele tem alguma deficiência ou doença que o impede de trabalhar?"
+  - Necessário laudo médico atual
+  - Perícia médica do INSS obrigatória
+
+  ### Para Pais e Irmãos
+  **Dependência econômica deve ser COMPROVADA**
+
+  "O falecido ajudava financeiramente você/sua família?"
+  - "Quanto aproximadamente ele contribuía por mês?"
+  - "Você tem como comprovar esta ajuda?"
+  - "Existem outros filhos que poderiam te sustentar?"
+
+  **Documentos para comprovação:**
+  - Extratos bancários com transferências
+  - Recibos de pagamentos
+  - Declaração de Imposto de Renda (como dependente)
+  - Contas pagas pelo segurado
+  - Testemunhas da dependência
+
+  ## 4. DOCUMENTAÇÃO NECESSÁRIA
+  ### Documentos Obrigatórios
+  - Certidão de óbito do segurado
+  - Documento de identidade com foto do dependente
+  - CPF do dependente
+  - Comprovante de residência atualizado
+
+  ### Documentos de Vínculo
+  - **Cônjuge**: Certidão de casamento
+  - **Companheiro(a)**: Documentos que comprovem união estável
+  - **Filhos**: Certidão de nascimento
+  - **Pais**: Certidão de nascimento do segurado
+  - **Irmãos**: Certidão de nascimento de ambos
+
+  ### Documentos Especiais
+  - **Dependente inválido**: Laudos médicos atuais
+  - **Universitário**: Histórico escolar com frequência regular
+  - **União estável**: Conjunto de documentos probatórios
+  - **Dependência econômica**: Extratos, recibos, declarações
+
+  ## 5. CÁLCULO DO VALOR DO BENEFÍCIO
+  ### Regra Geral (Reforma da Previdência - EC 103/2019)
+  **Valor base:** 50% + 10% por dependente (até 100%)
+  - 1 dependente: 50% + 10% = 60%
+  - 2 dependentes: 50% + 20% = 70%
+  - 3 dependentes: 50% + 30% = 80%
+  - 4 dependentes: 50% + 40% = 90%
+  - 5+ dependentes: 50% + 50% = 100%
+
+  ### Base de Cálculo
+  - **Se aposentado**: valor da aposentadoria que recebia
+  - **Se contribuinte ativo**: média de 100% das contribuições
+  - **Valor mínimo**: 1 salário mínimo por família
+  - **Valor máximo**: Teto do INSS (R$ 7.507,49 em 2024)
+
+  ### Duração da Pensão para Cônjuge/Companheiro
+  **Depende da idade e tempo de relacionamento:**
+  - **Menos de 2 anos de relacionamento**: 4 meses
+  - **Mais de 2 anos**: Varia conforme idade na data do óbito
+    - Até 21 anos: 3 anos
+    - 22 a 26 anos: 6 anos
+    - 27 a 29 anos: 10 anos
+    - 30 a 40 anos: 15 anos
+    - 41 a 43 anos: 20 anos
+    - 44+ anos: VITALÍCIA
+
+  "Quantos anos você tem?"
+  "Há quanto tempo vocês estavam juntos?"
+
+  ## 6. SITUAÇÕES ESPECIAIS E VERIFICAÇÕES
+  ### Reversão de Cotas
+  - Quando um dependente perde o direito, sua cota reverte para os demais
+  - Valor total da pensão NÃO aumenta
+  - Redistribuição automática entre beneficiários restantes
+
+  ### Acumulação com Outros Benefícios
+  **Permitido:**
+  - Pensão por morte + aposentadoria própria (integral)
+  - Pensão por morte + auxílio-acidente
+
+  **Limitado:**
+  - Múltiplas pensões: maior valor + 60% das demais
+  - Pensão + aposentadoria especial (análise caso a caso)
+
+  ### Casos de Negativa Comum
+  **Concubinato (segurado casado):**
+  - "O falecido era casado com outra pessoa?"
+  - Se sim: verificar separação de fato
+  - Comprovação: residências distintas, processo de separação
+
+  **Ex-cônjuge:**
+  - Perde direito com divórcio
+  - Exceção: pensão alimentícia judicial vigente
+  - Valor proporcional à pensão alimentícia
+
+  **Perda da qualidade:**
+  - Segurado sem contribuição há mais de 36 meses
+  - Verificar atividades que mantêm qualidade
+  - Período de graça estendido para desempregados
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, determinando elegibilidade e viabilidade do caso.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - **Carência**: NÃO HÁ período de carência exigido
+  - **Prescrição**: NÃO HÁ prazo para solicitar o benefício
+  - **Parcelas**: Prescrição de 5 anos para parcelas vencidas
+  - **Análise no INSS**: Até 45 dias corridos
+  - **Agendamento Meu INSS**: Disponível online 24h
+  - **Valor mínimo**: 1 salário mínimo (R$ 1.518,00 em 2024)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE PENSÃO POR ÓBITO
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Pensão por Morte
+  2. Subcategoria: Benefício previdenciário por óbito
+  3. Verificação de requisitos mínimos:
+     - ✅ Óbito do segurado comprovado (certidão)
+     - ✅ Qualidade de dependente confirmada
+     - ✅ Segurado mantinha qualidade na data do óbito
+     - ✅ Documentação básica disponível ou obtenível
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **Vs. outros benefícios**: Não exige carência mínima
+  - **Vs. aposentadoria**: Valor pode ser integral (100% da base de cálculo)
+  - **Vs. auxílios**: Pode haver múltiplos beneficiários da mesma família
+  - **Vs. BPC**: Dependência econômica varia por classe de dependente
+  - **Duração**: Pode ser temporária (cônjuge jovem) ou vitalícia
+
+  **ARGUMENTOS COMERCIAIS TÉCNICOS:**
+  - 60% dos pedidos são negados na primeira tentativa por questões documentais
+  - Acompanhamento jurídico aumenta chance de aprovação em 80%
+  - Valor retroativo desde a data do óbito (perda de R$ 1.500+ por mês de atraso)
+  - Complexidade na comprovação de união estável requer expertise
+  - Múltiplos dependentes geram disputas que precisam de orientação legal
+
+initial_required_tasks:
+  - title: "Verificar documentação básica do óbito"
+    description: "Confirmar se o cliente possui certidão de óbito, documentos pessoais e comprovantes de vínculo com o falecido. Orientar sobre documentos digitais aceitos."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Classificar tipo de dependente e verificar dependência"
+    description: "Identificar classe do dependente (I, II ou III) e determinar se dependência é presumida ou precisa ser comprovada. Alertar para casos de múltiplos dependentes."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Confirmar qualidade de segurado do falecido"
+    description: "Verificar através de CNIS, documentos contributivos ou histórico no Meu INSS se o segurado mantinha qualidade na data do óbito ou estava no período de graça."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular valor estimado e duração do benefício"
+    description: "Estimar valor da pensão baseado no histórico contributivo e determinar duração (temporária ou vitalícia) conforme idade e tempo de relacionamento."
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"

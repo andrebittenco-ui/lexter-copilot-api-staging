@@ -1,0 +1,3755 @@
+- id: acordao_0001
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5012420-10.2023.4.04.7206/SC"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+    - inexistência de meios de manutenção
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, renda per capita superior ao limite legal e ausência de vulnerabilidade social, conforme laudo social e demais provas dos autos.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial é devido apenas àqueles que não possuem meios de prover a própria subsistência nem de tê-la provida por sua família. 
+    A obrigação do Estado é secundária, sendo a obrigação principal dos familiares.
+  composicao_familiar: "3 pessoas (autor, marido e filho)"
+  fontes_renda: "Aposentadoria do marido (R$ 2.138,00)"
+  despesas_medicas: "R$ 400,00 medicamentos"
+  condicoes_habitacionais: "Imóvel próprio em regular estado de conservação, equipado com eletrodomésticos"
+  situacao_miserabilidade: "Não reconhecida - família possui renda suficiente e condições adequadas de moradia"
+  renda_per_capita: "R$ 712,66"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo social detalhado com análise fotográfica"
+  pericia_judicial: "Perícia socioeconômica realizada por assistente social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a família consegue arcar com despesas médicas e possui condições adequadas de vida. 
+    Não houve dedução de despesas comuns. A decisão ressalta a necessidade de decreto regulamentador para ampliação do limite de renda.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando renda familiar adequada (R$ 2.138,00 total), 
+    moradia em bom estado com eletrodomésticos, e capacidade de arcar com despesas médicas. 
+    As provas demonstraram ausência de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - documentos de identidade
+    - CadÚnico
+    - registros fotográficos da residência
+  citacoes_elementos_prova: >
+    Laudo social: "A família vive em condições materiais medianas. Moram em imóvel próprio, em regular estado de conservação. 
+    Os bens que guarnecem encontram-se igualmente em regular estado. Possuem os seguintes eletrodomésticos: TV, fogão a gás, 
+    geladeira, freezer, forno elétrico, micro-ondas, máquina de lavar roupas, ventilador e rádio."
+
+- id: acordao_0010
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "5003020-25.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "neoplasia"
+  patologias_grupo: "Doenças Cardiovasculares e Neurológicas"
+  cids: "CID C508"
+  incapacidade_laborativa: "total e permanente"
+  limitacoes_funcionais: "Dor lombar e no membro superior esquerdo, decorrente de cirurgia radical para neoplasia mamária"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Quimioterapia"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a parte autora reside em imóvel próprio com boas condições, 
+    possui veículo e a família tem renda suficiente para prover o sustento.
+  fundamentacao_tecnica: "Laudo médico pericial atestou incapacidade total e permanente para o exercício de atividade laborativa"
+  dispositivos_legais:
+    - "art. 203, inciso V da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 2º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial não é destinado à complementação de renda, mas sim para socorrer aos desamparados. 
+    A família possui condições adequadas de vida e não há situação de miserabilidade.
+  composicao_familiar: "2 pessoas (autor e marido)"
+  fontes_renda: "Marido: R$ 2.200,00 (aposentadoria) + trabalhos informais (fabricação de móveis)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio com 2 salas, cozinha, 3 quartos, área da frente e fundo, equipado com móveis e eletrodomésticos"
+  situacao_miserabilidade: "Não reconhecida - família possui renda adequada e boas condições de moradia"
+  renda_per_capita: "Superior a 1/4 do salário mínimo"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo social detalhado com análise fotográfica"
+  pericia_judicial: "Perícia médica e social realizadas"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS"
+  observacoes: >
+    A decisão destaca que a família possui veículo (Palio) e moradia adequada. 
+    O objetivo do benefício não é complementar a renda, mas fornecer o mínimo àqueles que vivem em situação verdadeiramente indigna.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando que a família reside em imóvel próprio bem equipado, 
+    possui veículo e renda suficiente. As provas demonstraram ausência de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - laudo médico pericial
+    - documentos pessoais
+    - registros fotográficos
+  citacoes_elementos_prova: >
+    Laudo social: "A parte autora reside em imóvel próprio, em estado regular de conservação, que possui duas salas, 
+    cada uma com TV e sofás de três lugares; cozinha com fogão cinco bocas, geladeira e armário de aço; três quartos, 
+    sendo: dois com camas de casal e um com cama de solteiro, todos com guarda-roupas; área da frente com banco de madeira; 
+    e área do fundo com mesa de oito lugares e freezer vertical. E possui um veículo palio."
+
+- id: acordao_0011
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5000433-47.2024.4.04.7139/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "3 pessoas (autor, mãe e irmão de 4 anos)"
+  fontes_renda: "Mãe: R$ 1.600,00 (servente escolar)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Reconhecida - família em situação de vulnerabilidade"
+  renda_per_capita: "R$ 415,00 (superior ao limite legal)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo social e registro fotográfico"
+  pericia_judicial: "Perícia social realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte ré"
+  observacoes: >
+    A decisão destaca que, embora a renda per capita seja superior ao limite legal, 
+    a análise do caso concreto demonstrou situação de miserabilidade.
+  analise_provas_determinantes: >
+    O laudo social e o registro fotográfico foram determinantes, demonstrando situação de vulnerabilidade 
+    da família, mesmo com renda superior ao limite legal.
+  elementos_prova:
+    - laudo social
+    - registro fotográfico
+    - documentos pessoais
+  citacoes_elementos_prova: >
+    Laudo social: "Em que pese a renda supere o limite legal, no caso concreto, pelo exame do laudo social e do registro fotográfico, 
+    verifico situação de miserabilidade, de forma que deve ser mantida a concessão do benefício."
+
+- id: acordao_0012
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5000756-58.2023.4.04.7213/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "autismo infantil"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "CID-10 F84.0"
+  incapacidade_laborativa: "temporária"
+  limitacoes_funcionais: "Impedimento de longo prazo de natureza mental e intelectual"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Tratamento multidisciplinar"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a família possui renda per capita superior ao limite legal 
+    e condições adequadas de moradia e subsistência.
+  fundamentacao_tecnica: "Perícia médica atestou incapacidade temporária e recomendou reavaliação em dois anos"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial não é destinado à complementação de renda, mas sim para socorrer aos desamparados. 
+    A família possui condições adequadas de vida e não há situação de miserabilidade.
+  composicao_familiar: "3 pessoas (autor, mãe e irmão)"
+  fontes_renda: "Mãe: R$ 450,00 (trabalho informal) + pensão alimentícia: R$ 800,00"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Residência cedida pelos avós maternos, de boa qualidade e adequadamente equipada"
+  situacao_miserabilidade: "Não reconhecida - família possui renda adequada e boas condições de moradia"
+  renda_per_capita: "R$ 415,00 (superior ao limite legal)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo social detalhado com análise fotográfica"
+  pericia_judicial: "Perícia médica e social realizadas"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a família não só tem condições de manter a parte autora, como de fato o faz. 
+    O autor está matriculado em escola regular e recebe atendimento especializado pelo SUS.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando que a família possui renda adequada, 
+    moradia em boas condições e o autor recebe atendimento adequado pelo SUS.
+  elementos_prova:
+    - laudo social
+    - perícia médica
+    - registros fotográficos
+    - documentos escolares
+  citacoes_elementos_prova: >
+    Laudo social: "A família mora em residência cedida pelos avós maternos, de boa qualidade e de tamanho adequado, 
+    satisfatoriamente abastecida por móveis e utensílios. É possível observar, através das fotos anexadas ao laudo, 
+    que a família vive bem."
+
+- id: acordao_0013
+  tribunal: TRF4
+  relator: "Juiz Federal JOSÉ FRANCISCO ANDREOTTI SPIZZIRRI"
+  numero_processo: "5000402-39.2024.4.04.7135/RS"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a parte autora reside em imóvel próprio 
+    com condições adequadas de vida e possui renda familiar suficiente.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial não é destinado à complementação de renda, mas sim para socorrer aos desamparados. 
+    A parte autora possui condições adequadas de vida e não há situação de miserabilidade.
+  composicao_familiar: "2 pessoas (autora e marido)"
+  fontes_renda: "Marido: R$ 2.224,68 (aposentadoria por idade)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio de alvenaria com estrutura e equipamentos capazes de suprir as necessidades básicas"
+  situacao_miserabilidade: "Não reconhecida - família possui renda adequada e boas condições de moradia"
+  renda_per_capita: "R$ 406,34 (pouco inferior a 1/3 do salário mínimo)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo socioeconômico detalhado"
+  pericia_judicial: "Perícia socioeconômica realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS"
+  observacoes: >
+    A decisão destaca que a parte autora possui acompanhamento médico regular através do SUS 
+    e que as condições materiais da residência sugerem a existência de condições mínimas de dignidade.
+  analise_provas_determinantes: >
+    O laudo socioeconômico foi determinante, demonstrando que a família possui renda adequada 
+    e moradia em boas condições, incompatível com situação de miserabilidade.
+  elementos_prova:
+    - laudo socioeconômico
+    - documentos pessoais
+    - registros fotográficos
+  citacoes_elementos_prova: >
+    Laudo socioeconômico: "A parte autora reside em imóvel próprio, de alvenaria, com estrutura e equipamentos 
+    capazes de suprir as suas necessidades básicas dignamente, ainda que com simplicidade."
+
+- id: acordao_0014
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5001820-91.2023.4.04.7217/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "fratura pertrocantérica"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "S72.1"
+  incapacidade_laborativa: "sem incapacidade atual"
+  limitacoes_funcionais: "Não identificadas"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de deficiência, considerando que a perícia médica não constatou 
+    impedimento de longo prazo da parte autora.
+  fundamentacao_tecnica: "Perícia médica ortopédica concluiu pela ausência de incapacidade atual"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 2º da Lei 8.742/93"
+  argumentos_principais: >
+    A doença em si não gera direito ao benefício, apenas o impedimento de longo prazo, 
+    que deve ser demonstrado nos autos.
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada - prejudicada pela ausência de deficiência"
+  renda_per_capita: "Não informado"
+  limite_renda: "Não informado"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Robusta - perícia médica ortopédica"
+  pericia_judicial: "Perícia médica ortopédica realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a fratura está consolidada e sem alterações morfoestruturais. 
+    Não há acompanhamento ortopédico e não foram comprovados tratamentos.
+  analise_provas_determinantes: >
+    A perícia médica foi determinante, concluindo pela ausência de incapacidade atual 
+    e que não há sinais clínicos que determinem limitações e incapacidade para o trabalho.
+  elementos_prova:
+    - perícia médica ortopédica
+    - documentos médicos
+    - exames complementares
+  citacoes_elementos_prova: >
+    Perícia médica: "NÃO HÁ NO EXAME FÍSICO ORTOPÉDICO ATUAL, SINAIS CLÍNICOS DE QUE AS PATOLOGIAS OBSERVADAS 
+    DETERMINEM LIMITAÇÕES E INCAPACIDADE PARA O TRABALHO. PERICIADO NÃO APRESENTA ALTERAÇÕES EM EXAME CLÍNICO 
+    E EXAMES COMPLEMENTARES QUE INDIQUE LESÃO QUE NÃO PERMITAM QUE SE REALIZE O TRATAMENTO CONCOMITANTE AO SERVIÇO LABORAL."
+
+- id: acordao_0015
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5024516-72.2023.4.04.7201/SC"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - idade
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a família possui renda per capita superior ao limite legal 
+    e condições adequadas de moradia e subsistência.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial não é destinado à complementação de renda, mas sim para socorrer aos desamparados. 
+    A família possui condições adequadas de vida e não há situação de miserabilidade.
+  composicao_familiar: "2 pessoas (autora e marido)"
+  fontes_renda: "Marido: R$ 2.062,27 (aposentadoria) + R$ 1.412,00 (salário como caseiro)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel cedido pelos patrões do marido, sem gastos com moradia"
+  situacao_miserabilidade: "Não reconhecida - família possui renda adequada e boas condições de moradia"
+  renda_per_capita: "Superior a meio salário mínimo"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo socioeconômico detalhado"
+  pericia_judicial: "Perícia socioeconômica realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a família não possui gastos com moradia, que é cedida pelos patrões do marido. 
+    A soma dos gastos declarados fica abaixo do valor da renda auferida.
+  analise_provas_determinantes: >
+    O laudo socioeconômico foi determinante, demonstrando que a família possui renda adequada, 
+    moradia sem custos e condições de vida satisfatórias.
+  elementos_prova:
+    - laudo socioeconômico
+    - documentos pessoais
+    - registros fotográficos
+  citacoes_elementos_prova: >
+    Laudo socioeconômico: "Evidenciou-se por meio do Estudo Social realizado, a ausência de vulnerabilidade social 
+    e carência econômica, haja vista ter declarado possuir renda para suprir as necessidades básica e primordiais 
+    e não passa por privações de alimentos."
+
+- id: acordao_0016
+  tribunal: TRF4
+  relator: "Juíza Federal PEPITA DURSKI TRAMONTINI"
+  numero_processo: "5007416-10.2023.4.04.7006/PR"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "14/06/2023"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - idade
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "2 pessoas (autora e marido)"
+  fontes_renda: "Marido: R$ 600,00 (pedreiro autônomo) + Autora: R$ 600,00 (Auxílio Brasil)"
+  despesas_medicas: "Medicamentos obtidos gratuitamente no SUS"
+  condicoes_habitacionais: "Imóvel próprio de alvenaria com 6 cômodos, em boas condições, com móveis antigos mas conservados"
+  situacao_miserabilidade: "Reconhecida - família em situação precária"
+  renda_per_capita: "R$ 600,00 (superior ao limite legal)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo socioeconômico detalhado"
+  pericia_judicial: "Perícia socioeconômica realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a renda obtida pelo esposo é baixa e incerta, não sendo suficiente para fazer frente 
+    nem mesmo às despesas básicas do casal.
+  analise_provas_determinantes: >
+    O laudo socioeconômico foi determinante, demonstrando situação precária da família, 
+    com renda baixa e incerta, moradia simples e necessidade de amparo assistencial.
+  elementos_prova:
+    - laudo socioeconômico
+    - documentos pessoais
+    - registros fotográficos
+  citacoes_elementos_prova: >
+    Laudo socioeconômico: "Embora os gastos comprovados não sejam excessivos, observa-se que a situação da família é precária. 
+    A renda obtida pelo esposo, também com idade avançada, é baixa e incerta, não sendo suficiente pra fazer frente 
+    nem mesmo às despesas básicas do casal."
+
+- id: acordao_0017
+  tribunal: TRF3
+  relator: "Desembargadora Federal DALDICE SANTANA"
+  numero_processo: "5001498-60.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental moderado"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "total e permanente"
+  limitacoes_funcionais: "Comprometimento significativo do comportamento desde o nascimento"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a família possui renda adequada 
+    e condições de moradia satisfatórias.
+  fundamentacao_tecnica: "Perícia médica judicial concluiu pela deficiência do autor"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 2º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial não é destinado à complementação de renda, mas sim para socorrer aos desamparados. 
+    A família possui condições adequadas de vida e não há situação de miserabilidade.
+  composicao_familiar: "3 pessoas (autor, mãe e irmão)"
+  fontes_renda: "Mãe: R$ 2.111,95 (trabalho formal desde 22/01/2016)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel cedido pela irmã do autor, de alvenaria, com boas condições de higiene e organização"
+  situacao_miserabilidade: "Não reconhecida - família possui renda adequada e boas condições de moradia"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - perícia médica e social"
+  pericia_judicial: "Perícia médica e social realizadas"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação da parte autora"
+  observacoes: >
+    A decisão destaca que há razoáveis condições de moradia e de sobrevivência, pois a família reside em imóvel 
+    sem custos de aluguel guarnecido com bens suficientes ao conforto da família.
+  analise_provas_determinantes: >
+    A perícia médica e social foram determinantes, demonstrando que a família possui renda adequada 
+    e condições de moradia satisfatórias, incompatível com situação de miserabilidade.
+  elementos_prova:
+    - perícia médica
+    - estudo social
+    - documentos pessoais
+    - registros fotográficos
+  citacoes_elementos_prova: >
+    Estudo social: "A família reside em imóvel cedido pela irmã do autor. A casa é de alvenaria, composta por uma sala, 
+    uma cozinha, dois quartos e um banheiro. Residência em boas condições de higiene e organização."
+
+- id: acordao_0018
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5021493-09.2023.4.04.7205/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Transtorno de Déficit de Atenção e Hiperatividade"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F91.3, F90.0"
+  incapacidade_laborativa: "sem incapacidade atual"
+  limitacoes_funcionais: "Não identificadas"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de deficiência, considerando que a perícia médica não constatou 
+    impedimento de longo prazo da parte autora.
+  fundamentacao_tecnica: "Perícia médica psiquiátrica concluiu pela ausência de incapacidade atual"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 2º da Lei 8.742/93"
+  argumentos_principais: >
+    A doença em si não gera direito ao benefício, apenas o impedimento de longo prazo, 
+    que deve ser demonstrado nos autos.
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada - prejudicada pela ausência de deficiência"
+  renda_per_capita: "Não informado"
+  limite_renda: "Não informado"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Robusta - perícia médica psiquiátrica"
+  pericia_judicial: "Perícia médica psiquiátrica realizada"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a parte autora não apresenta impedimentos para o desempenho das atividades próprias de sua idade 
+    e não há incapacidade que obstrua sua participação plena e efetiva na sociedade.
+  analise_provas_determinantes: >
+    A perícia médica foi determinante, concluindo pela ausência de incapacidade atual 
+    e que não há impedimentos para o desempenho das atividades próprias da faixa etária.
+  elementos_prova:
+    - perícia médica psiquiátrica
+    - documentos médicos
+    - exames complementares
+  citacoes_elementos_prova: >
+    Perícia médica: "A autora não apresenta diagnóstico compatível com deficiência mental. 
+    Não apresenta impedimentos para o desempenho das atividades próprias de sua idade, 
+    bem assim não há incapacidade que obstrua sua participação plena e efetiva na sociedade."
+
+- id: acordao_0019
+  tribunal: TRF4
+  relator: "Não informado"
+  numero_processo: "Não informado"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência auditiva neurossensorial grave"
+  patologias_grupo: "Outras Condições"
+  cids: "Não informado"
+  incapacidade_laborativa: "total e permanente"
+  limitacoes_funcionais: "Sem possibilidade de inserção no mercado de trabalho"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "Não identificada"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "Não calculado"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+    - renda per capita
+  fundamentacao: >
+    A decisão fundamentou-se na presença de ambos os requisitos: impedimento de longo prazo de natureza física 
+    e situação de miserabilidade comprovada pelo estudo social.
+  fundamentacao_tecnica: "Laudo médico pericial atestou deficiência auditiva neurossensorial grave"
+  dispositivos_legais:
+    - "art. 203, V da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "Lei 13.982/2020"
+  argumentos_principais: >
+    A exclusão de benefício previdenciário de até um salário mínimo da composição da renda familiar 
+    é aplicável para a análise da condição de vulnerabilidade.
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel cedido"
+  situacao_miserabilidade: "Reconhecida - precariedade das condições de vida"
+  renda_per_capita: "Não informado"
+  limite_renda: "Não informado"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim - exclusão de benefício previdenciário de até um salário mínimo"
+  qualidade_provas: "Robusta - laudo médico pericial e estudo social"
+  pericia_judicial: "Perícia médica e social realizadas"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação da parte autora"
+  observacoes: >
+    A decisão destaca que a parte autora residia sozinha em imóvel cedido, sem renda própria 
+    e em estado de extrema vulnerabilidade.
+  analise_provas_determinantes: >
+    O laudo médico pericial e o estudo social foram determinantes, demonstrando deficiência auditiva grave 
+    e situação de miserabilidade da parte autora.
+  elementos_prova:
+    - laudo médico pericial
+    - estudo social
+    - documentos pessoais
+  citacoes_elementos_prova: >
+    Estudo social: "Evidenciou a precariedade das condições de vida da parte autora, que residia sozinha em imóvel cedido, 
+    sem renda própria e em estado de extrema vulnerabilidade."
+
+- id: acordao_0002
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5021021-95.2024.4.04.7100/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "3 pessoas (autor e pais)"
+  fontes_renda: "Trabalho do pai (R$ 2.400,00 até 04/24)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa própria de alvenaria, 1 dormitório, 1 sala, cozinha, 1 banheiro, condições precárias"
+  situacao_miserabilidade: "Reconhecida - condições habitacionais precárias e baixo padrão construtivo"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Completa - laudo social detalhado com registro fotográfico"
+  pericia_judicial: "Constatação em moradia por assistente social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte ré"
+  observacoes: >
+    A decisão destaca que as condições habitacionais são precárias e limitadas, com muita umidade e pouca circulação de ar, 
+    condizente com o mínimo recurso financeiro que recebe a família.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando condições habitacionais precárias com baixo padrão construtivo, 
+    mobiliário em desgaste e condições de moradia limitadas. As provas demonstraram situação de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - constatação em moradia
+    - registros fotográficos da residência
+  citacoes_elementos_prova: >
+    Laudo social: "A casa encontra-se na zona urbana da cidade de Tapes. Localiza-se em bairro popular. 
+    A estrutura da casa possui baixo padrão construtivo, de alvenaria, condições que exigem total manutenção, 
+    sem pintura externa ainda em reboco, pintura interna exige manutenção, há pontos de infiltração."
+
+- id: acordao_0003
+  tribunal: TRF4
+  relator: "Não identificado"
+  numero_processo: "Não informado"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "diabetes, depressão, epilepsia"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Parcial e permanente"
+  limitacoes_funcionais: "Crises convulsivas a cada três meses, incapacidade para trabalho como cuidadora"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Medicamentos para epilepsia, atendimento médico no SUS"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "Não calculado"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na incapacidade parcial e permanente da autora, que tem crises convulsivas a cada três meses, 
+    prejudicando o desenvolvimento do trabalho como cuidadora de idosas. A família não possui renda, sobrevive com benefício 
+    do bolsa família no valor de R$ 750,00.
+  fundamentacao_tecnica: "Laudo médico pericial atestou epilepsia desde os 06 meses de idade, diabetes insulinodependente, depressão e TDAH"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: >
+    Embora a incapacidade da autora seja parcial e permanente, o fato de ter crise a cada três meses prejudica o desenvolvimento 
+    do trabalho como cuidadora de idosas, ou ainda, qualquer outro tipo de atividade. A família não possui renda, sobrevive com 
+    benefício do bolsa família.
+  composicao_familiar: "2 pessoas (autora e filha de 06 anos)"
+  fontes_renda: "Benefício bolsa família (R$ 750,00)"
+  despesas_medicas: "R$ 180,00 medicamentos"
+  condicoes_habitacionais: "Imóvel alugado, 04 cômodos sem acabamento, pouca mobília, regular estado de organização"
+  situacao_miserabilidade: "Reconhecida - família sem renda, sobrevive com bolsa família"
+  renda_per_capita: "R$ 375,00"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo médico pericial e laudo social"
+  pericia_judicial: "Laudo médico pericial realizado em 07/03/2024"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação da autora"
+  observacoes: >
+    A autora foi dispensada de seu último emprego, como cuidadora de idosos, após ter uma crise convulsiva no ambiente de trabalho. 
+    A filha da autora também aguarda atendimento com neuropediatra, visto que está apresentando agressividade.
+  analise_provas_determinantes: >
+    O laudo médico pericial foi determinante, atestando epilepsia desde os 06 meses de idade, diabetes insulinodependente, 
+    depressão e TDAH. O laudo social confirmou a miserabilidade com família sem renda, sobrevive com bolsa família. 
+    As provas demonstraram incapacidade parcial e permanente.
+  elementos_prova:
+    - laudo médico pericial
+    - laudo social
+    - registros fotográficos da moradia
+    - documentos de identidade
+  citacoes_elementos_prova: >
+    Laudo médico: "A autora é portadora de epilepsia desde os 06 meses de idade, sendo tratada com medicamentos e mesmo assim 
+    ainda tem crises convulsivas. Atesta ser portadora de diabetes insulinodependente, depressão e TDAH." 
+    Laudo social: "A autora reside em imóvel alugado, composto de 04 cômodos sem acabamento, com pouca mobília e em regular 
+    estado de organização em companhia de sua filha de 06 anos."
+
+- id: acordao_0004
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5006780-92.2024.4.04.7108/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "3 pessoas (autor e pais)"
+  fontes_renda: "Trabalho da genitora como merendeira (R$ 1.700,00)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa própria de madeira, 2 quartos, banheiro, sala e cozinha, equipada com móveis e utensílios"
+  situacao_miserabilidade: "Reconhecida - condições habitacionais simples mas adequadas"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Completa - laudo social detalhado"
+  pericia_judicial: "Estudo social realizado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte ré"
+  observacoes: >
+    A decisão destaca que em que pese a renda supere o limite legal, no caso concreto, pelo exame do laudo social e do registro fotográfico, 
+    verifico situação de miserabilidade, de forma que deve ser mantida a concessão do benefício.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando condições habitacionais simples mas adequadas, com casa própria de madeira 
+    equipada com móveis e utensílios necessários. As provas demonstraram situação de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - registros fotográficos da residência
+  citacoes_elementos_prova: >
+    Laudo social: "Residem em uma casa própria, de madeira, composta de dois quartos, banheiro, sala e cozinha, 
+    equipada com móveis e utensílios necessários a subsistência familiar."
+
+- id: acordao_0005
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5006780-92.2024.4.04.7108/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "3 pessoas (autor e pais)"
+  fontes_renda: "Trabalho da genitora como merendeira (R$ 1.700,00)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa própria de madeira, 2 quartos, banheiro, sala e cozinha, equipada com móveis e utensílios"
+  situacao_miserabilidade: "Reconhecida - condições habitacionais simples mas adequadas"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Completa - laudo social detalhado"
+  pericia_judicial: "Estudo social realizado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte ré"
+  observacoes: >
+    A decisão destaca que em que pese a renda supere o limite legal, no caso concreto, pelo exame do laudo social e do registro fotográfico, 
+    verifico situação de miserabilidade, de forma que deve ser mantida a concessão do benefício.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando condições habitacionais simples mas adequadas, com casa própria de madeira 
+    equipada com móveis e utensílios necessários. As provas demonstraram situação de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - registros fotográficos da residência
+  citacoes_elementos_prova: >
+    Laudo social: "Residem em uma casa própria, de madeira, composta de dois quartos, banheiro, sala e cozinha, 
+    equipada com móveis e utensílios necessários a subsistência familiar."
+
+- id: acordao_0006
+  tribunal: TRF4
+  relator: "Juíza Federal PEPITA DURSKI TRAMONTINI"
+  numero_processo: "5066472-89.2023.4.04.7000/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise da composição do grupo familiar, excluindo a filha e o genro da autora do cálculo da renda per capita, 
+    conforme entendimento do STF sobre o conceito de família para fins de benefício assistencial.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 1º da Lei 8.742/93"
+  argumentos_principais: >
+    A filha e o genro da autora não fazem parte do grupo familiar, devendo ser os mesmos e suas rendas excluídos do cálculo da renda per capita. 
+    As despesas declaradas devem ser proporcionalmente reduzidas, a partir da exclusão destes do grupo.
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não informado"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Não informado"
+  pericia_judicial: "Não informado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Embargos de declaração opostos pela autora"
+  observacoes: >
+    A decisão trata de embargos de declaração opostos pela autora em face do acórdão que deu provimento ao recurso do INSS, 
+    reformando a sentença de procedência do pedido de benefício assistencial à pessoa idosa.
+  analise_provas_determinantes: "Não informado"
+  elementos_prova:
+    - laudo social
+    - documentos de identidade
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0071
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5009373-54.2024.4.04.9999/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "lesão de plexo braquial congênita (paralisia de MS esquerdo)"
+  patologias_grupo: "Outras Condições"
+  cids: "P14.3"
+  incapacidade_laborativa: "Permanente; impedimento de longo prazo"
+  limitacoes_funcionais: "Disfunção permanente do membro superior esquerdo, limitando atividades laborais"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-03"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Perícia reconheceu deficiência congênita com impedimento superior a 2 anos; flexibilização do critério econômico e análise do contexto socioeconômico indicaram vulnerabilidade.
+  fundamentacao_tecnica: "Laudo pericial: paralisia congênita de MS esquerdo, permanente e limitante"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; §10 do art. 20; precedentes STF/STJ"
+  argumentos_principais: "Reconhecimento de deficiência e miserabilidade à luz de elementos probatórios além da renda"
+  composicao_familiar: "Casal; renda principal do cônjuge"
+  fontes_renda: "Salário do cônjuge; Auxílio Brasil (histórico)"
+  despesas_medicas: "Não comprovadas nos autos (menção no laudo social)"
+  condicoes_habitacionais: "Imóvel alugado; mobiliário em bom estado; gastos básicos declarados"
+  situacao_miserabilidade: "Sim (considerada no conjunto probatório)"
+  renda_per_capita: "> 1/4 SM (flexibilizado pelo contexto)"
+  limite_renda: "1/4 do salário mínimo (flexibilizado)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Parcial (consideradas despesas essenciais)"
+  qualidade_provas: "Perícia médica e laudo social"
+  pericia_judicial: "Sim (evento 42)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação provida"
+  observacoes: "Sentença de 1º grau improcedente reformada para concessão"
+  analise_provas_determinantes: >
+    A conclusão pericial sobre impedimento de longo prazo, associada ao laudo socioeconômico, determinou a concessão.
+  elementos_prova:
+    - perícia médica
+    - laudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0066
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5010568-74.2024.4.04.9999/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtornos mentais; alegação de deficiência monocular; outras comorbidades"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não constatada; ausência de impedimento de longo prazo (perícia)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Acompanhamento em CAPS desde 1997 (alegado)"
+  data_pedido: "Não informado"
+  data_ajuizamento: "2024"
+  data_sentenca: "2025-02-18"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Perícia afasta impedimento de longo prazo; sem deficiência nos termos do art. 20, §2º, LOAS; análise de renda prejudicada.
+  fundamentacao_tecnica: "Laudo judicial completo e coerente; ausência de incapacidade prolongada"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Predominância da prova pericial; inexistência de deficiência para fins LOAS"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não avaliada (prejudicada)"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia judicial; parecer MPF"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Sim (não prevaleceram)"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "Aplicados precedentes TRF4; honorários majorados (art. 85, §11, CPC)"
+  analise_provas_determinantes: >
+    Conclusão pericial pela inexistência de impedimento de longo prazo foi determinante para negar o benefício.
+  elementos_prova:
+    - perícia médica
+    - parecer MPF
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0067
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5020446-87.2024.4.04.7100/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "cardiopatia isquêmica (stents em 2001/2002)"
+  patologias_grupo: "Doenças Cardiovasculares e Neurológicas"
+  cids: "I25.5 (miocardiopatia isquêmica)"
+  incapacidade_laborativa: "Não constatada; sem impedimento de longo prazo (perícia)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "AAS; enalapril; metoprolol"
+  data_pedido: "Não informado"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-02"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Perícia cardiovascular concluiu inexistir incapacidade atual e impedimento mínimo de 2 anos; ausência de deficiência legal.
+  fundamentacao_tecnica: "Laudo pericial cardiológico objetivo e suficiente"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Predominância do laudo; inexistência de impedimento prolongado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não avaliada (prejudicada)"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia judicial detalhada"
+  pericia_judicial: "Sim (cardiologia)"
+  laudos_medicos_particulares: "Não apresentados relevantes"
+  exames_complementares: "ECG normal; sem reagudização"
+  recursos_interpostos: "Recurso improvido"
+  observacoes: "Sessão presencial/virtual conforme atas; custas/honorários conforme regra"
+  analise_provas_determinantes: >
+    Laudo pericial conclusivo foi determinante para negar o benefício por ausência de impedimento prolongado.
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0068
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5009391-48.2024.4.04.7001/PR"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "Não informado"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-03"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: >
+    Laudo social indica renda familiar suficiente (aposentadoria + aluguéis), imóvel próprio e gastos cobertos; ausência de miserabilidade.
+  fundamentacao_tecnica: "Não aplicável"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; art. 20-B (elementos adicionais)"
+  argumentos_principais: "Subsidiariedade; renda e bens afastam vulnerabilidade"
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria (cônjuge) + aluguéis"
+  despesas_medicas: "Sem comprovação de despesas extraordinárias"
+  condicoes_habitacionais: "Imóvel próprio, bom estado; móveis simples porém suficientes"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "> 1/4 SM"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social; CadÚnico; fotos"
+  pericia_judicial: "Não"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Laudo social e documentação econômica foram determinantes para manter a improcedência.
+  elementos_prova:
+    - laudo social
+    - CadÚnico
+    - fotografias
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0069
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5008721-64.2021.4.04.7114/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2021"
+  data_ajuizamento: "2021"
+  data_sentenca: "2024-12-16 (juízo de retratação)"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido (mantida decisão anterior da Turma)"
+  decisao_final: "Negado"
+  tempo_duracao: "4 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    À luz do IRDR 12 e provas do caso concreto, afastada miserabilidade (renda oculta/apoio familiar), mantendo-se cancelamento do BPC.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; IRDR 12 (TRF4)"
+  argumentos_principais: "Presunção absoluta <1/4 SM (IRDR) e possibilidade de afastá-la ante renda oculta/apoio familiar"
+  composicao_familiar: "Autor com mãe; apoio do pai (rendimentos)"
+  fontes_renda: "Pensão alimentícia; apoio paterno; imóvel herdado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel em boas condições; bens suficientes"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Não informado (contexto indica suficiência)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social; fotos; consulta CNIS do genitor"
+  pericia_judicial: "Não informado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Juízo de retratação; mantida decisão anterior"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Elementos socioeconômicos e renda de apoio familiar afastaram estado de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - fotografias
+    - CNIS (genitor)
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0070
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5021457-64.2023.4.04.7108/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "discopatia degenerativa lombar; transtorno afetivo bipolar; transtornos por uso de substâncias (em abstinência)"
+  patologias_grupo: "Doenças Musculoesqueléticas; Doenças Mentais e Psiquiátricas"
+  cids: "F31.6; F19.8; M54.5"
+  incapacidade_laborativa: "Total e temporária (~90 dias); sem impedimento de longo prazo"
+  limitacoes_funcionais: "Dores lombares; limitação para esforço; sintomas psíquicos em ajuste medicamentoso"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Ajuste medicamentoso; fisioterapia pendente"
+  data_pedido: "2023"
+  data_ajuizamento: "2023"
+  data_sentenca: "2024-12-02"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Incapacidade temporária não se confunde com deficiência (impedimento > 2 anos); ausência de impedimento de longo prazo.
+  fundamentacao_tecnica: "Perícia ortopédica/medicina do trabalho concluiu por incapacidade temporária, sem deficiência legal"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; Súmula 48 TNU"
+  argumentos_principais: "Distinção BPC x auxílio por incapacidade; necessidade de impedimento duradouro"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não avaliada (prejudicada)"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia judicial; laudos médicos"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "RX coluna lombar; relatórios clínicos"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Laudo pericial que atestou incapacidade apenas temporária levou à negativa do BPC.
+  elementos_prova:
+    - perícia médica
+    - documentos clínicos
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0061
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5010320-84.2024.4.04.7000/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; epilepsia; comorbidades maternas (hipertensão, diabetes, ansiedade)"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F71 (retardo mental); outros não informados"
+  incapacidade_laborativa: "Impedimento de longo prazo (perícia)"
+  limitacoes_funcionais: "Déficits cognitivos; necessidade de supervisão"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Lamotrigina, topiramato, clobazam"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-03"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Deficiência reconhecida; afastada miserabilidade ante apoio familiar e renda paterna suficiente; BPC não é complementação de renda.
+  fundamentacao_tecnica: "Perícia psiquiátrica reconheceu impedimento de longo prazo; requisito socioeconômico não preenchido"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Subsidiariedade estatal; alimentos civis; padrão de vida incompatível com miserabilidade"
+  composicao_familiar: "Autora com mãe; pai presta integral sustento"
+  fontes_renda: "Aposentadoria do pai (> 2 SM); apoio familiar"
+  despesas_medicas: "Medicamentos de uso contínuo (custos indicados)"
+  condicoes_habitacionais: "Imóvel em bom estado; móveis/eletros suficientes"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal (considerada rede de apoio)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Parcialmente consideradas"
+  qualidade_provas: "Laudo social e perícia psiquiátrica"
+  pericia_judicial: "Sim (psiquiatria)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "Aplicação de precedentes sobre subsidiariedade e IRDR 12 (presunção absoluta <1/4 SM)"
+  analise_provas_determinantes: >
+    Laudo social e comprovação de sustento paterno afastaram miserabilidade.
+  elementos_prova:
+    - laudo social
+    - perícia psiquiátrica
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0062
+  tribunal: TRF4
+  relator: "Juiz Federal JOSÉ FRANCISCO ANDREOTTI SPIZZIRRI"
+  numero_processo: "5008304-27.2024.4.04.7108/RS"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-16"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: >
+    Laudo socioeconômico demonstra imóvel próprio bem estruturado e renda regular; ausência de miserabilidade.
+  fundamentacao_tecnica: "Não aplicável"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Critério de renda relativizado, mas contexto afasta vulnerabilidade"
+  composicao_familiar: "Autora e mãe (benefícios)"
+  fontes_renda: "Aposentadoria e pensão por morte (genitora)"
+  despesas_medicas: "Não extraordinárias"
+  condicoes_habitacionais: "Casa ampla e confortável, equipamentos básicos"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Acima de 1/4 SM"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social, fotos e CadÚnico"
+  pericia_judicial: "Não"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado improvido"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Laudo socioeconômico e documentação demonstraram suficiência econômica mínima.
+  elementos_prova:
+    - laudo social
+    - CadÚnico
+    - fotografias
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0063
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "5000566-31.2022.4.03.6123"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtornos fóbico-ansiosos; episódio depressivo prolongado"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total e permanente (perícia)"
+  limitacoes_funcionais: "Limitações psíquicas que impedem o labor"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Quimioterapias passadas (onco); acompanhamento psicológico/psiquiátrico"
+  data_pedido: "2019-07-03 (DER)"
+  data_ajuizamento: "2022"
+  data_sentenca: "Não informado"
+  data_der: "2019-07-03"
+  resultado_recurso: "Parcialmente provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Reconhecidos impedimento de longo prazo e miserabilidade; termo inicial fixado na DER.
+  fundamentacao_tecnica: "Perícia médica atestou incapacidade total e permanente"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; art. 49, II, Lei 8.213/91"
+  argumentos_principais: "Flexibilização do critério econômico; provas robustas"
+  composicao_familiar: "Autor sem renda, dependente de auxílio de terceiros"
+  fontes_renda: "Doações; auxílio de terceiros"
+  despesas_medicas: "Presentes"
+  condicoes_habitacionais: "Imóvel simples; bens básicos e antigos"
+  situacao_miserabilidade: "Sim"
+  renda_per_capita: "Inferior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim"
+  qualidade_provas: "Robusta (perícia e laudo social)"
+  pericia_judicial: "Sim (médica)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Apelação parcialmente provida (ajustes)"
+  observacoes: "Fixação de termo inicial na DER"
+  analise_provas_determinantes: >
+    Perícia e laudo social foram decisivos para a concessão.
+  elementos_prova:
+    - perícia médica
+    - laudo social
+    - documentos clínicos
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0064
+  tribunal: TRF3
+  relator: "Desembargador Federal BAPTISTA PEREIRA"
+  numero_processo: "5004958-26.2022.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Neoplasia maligna do encéfalo (C71.0); G94.1"
+  patologias_grupo: "Outras Condições"
+  cids: "C71.0; G94.1"
+  incapacidade_laborativa: "Impedimento de longo prazo (infantil)"
+  limitacoes_funcionais: "Necessidade de acompanhamento contínuo; tratamentos oncológicos"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Quimioterapia; acompanhamento oncológico desde 2019"
+  data_pedido: "2019-09-22 (DER)"
+  data_ajuizamento: "2022"
+  data_sentenca: "Não informado"
+  data_der: "2019-09-22"
+  resultado_recurso: "Parcialmente provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Comprovados impedimento de longo prazo e vulnerabilidade; termo inicial na DER; possibilidade de revisão bianual.
+  fundamentacao_tecnica: "Provas oncológicas e laudo social corroboraram deficiência e hipossuficiência"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; Súmula 48 TNU"
+  argumentos_principais: "Exclusões legais de renda de programas sociais; aplicação de precedentes STF/STJ"
+  composicao_familiar: "Mãe e três filhos, renda informal e auxílios"
+  fontes_renda: "Trabalho informal; Auxílio Emergencial; Bolsa Família"
+  despesas_medicas: "Relevantes (oncológicas)"
+  condicoes_habitacionais: "Imóvel alugado, simples, bens básicos"
+  situacao_miserabilidade: "Sim"
+  renda_per_capita: "Inferior ao limite legal (consideradas exclusões)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Sim (onco/infantil, em parte documental)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Apelação parcialmente provida"
+  observacoes: "Determinação de implantação e comunicação imediata ao INSS"
+  analise_provas_determinantes: >
+    Laudo social e documentação oncológica determinaram a concessão.
+  elementos_prova:
+    - laudo social
+    - relatórios oncológicos
+    - CadÚnico
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0065
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5019225-78.2024.4.04.7000/PR"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "hipertensão; diabetes; câncer na bexiga (cônjuge)"
+  patologias_grupo: "Doenças Respiratórias e Metabólicas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "Não informado"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-03"
+  data_der: "Não informado"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado (restabelecimento cassado)"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: >
+    Contexto socioeconômico afasta miserabilidade; BPC não complementa renda; auxílio familiar e pequeno saldo bancário evidenciam suficiência.
+  fundamentacao_tecnica: "Laudo social detalhou padrão habitacional e apoio familiar"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; §14 do art. 20 (exclusões)"
+  argumentos_principais: "Subsidiariedade; padrão de vida; inexistência de risco social"
+  composicao_familiar: "Casal idoso; filha auxilia (condomínio/telefone)"
+  fontes_renda: "Aposentadoria do cônjuge (>1 SM); ajuda de filha"
+  despesas_medicas: "Existem, mas não superam renda"
+  condicoes_habitacionais: "Apartamento cedido; bom estado; bens básicos"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "> 1/4 SM (após exclusões, ainda afastada miserabilidade pelo contexto)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Parcial"
+  qualidade_provas: "Laudo social; extratos bancários"
+  pericia_judicial: "Não"
+  laudos_medicos_particulares: "Sim (cônjuge)"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS provida"
+  observacoes: "Inexigibilidade de valores mantida por ausência de má-fé"
+  analise_provas_determinantes: >
+    Laudo social e extratos afastaram vulnerabilidade; atuação subsidiária do Estado ressaltada.
+  elementos_prova:
+    - laudo social
+    - extratos bancários
+    - documentos médicos do cônjuge
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0056
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "5000426-45.2022.4.03.6301"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; paralisia cerebral"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total e permanente (laudo)"
+  limitacoes_funcionais: "Déficits cognitivos e limitações motoras"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido (autor e INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Reconhecido impedimento de longo prazo, porém ausente miserabilidade segundo estudo social.
+  fundamentacao_tecnica: "Incapacidade total e permanente constatada em perícia."
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Regularidade da cessação por renda; ausência de miserabilidade."
+  composicao_familiar: "Não informado"
+  fontes_renda: "Doações, auxílio familiar; apontada renda de padrasto em período anterior."
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio, estado regular"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal em períodos avaliados"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social e perícia médica"
+  pericia_judicial: "Constatou paralisia cerebral e retardo mental graves"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelações do INSS e da parte autora, ambas improvidas"
+  observacoes: "Processo também tratou de inexigibilidade de débito"
+  analise_provas_determinantes: >
+    Ausência de miserabilidade conforme laudo social e elementos cadastrais determinou a manutenção do indeferimento.
+  elementos_prova:
+    - laudo social
+    - perícia médica
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0057
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5017839-10.2024.4.04.7001/PR"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024"
+  data_der: "Não informado"
+  resultado_recurso: "Provido (ordem para reabertura e reanálise administrativa)"
+  decisao_final: "Não informado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita (exclusão de até 1 SM de idoso)
+  fundamentacao: >
+    Determinada reanálise administrativa com exclusão de 1 SM do benefício do cônjuge idoso no cálculo da renda.
+  fundamentacao_tecnica: "Não aplicável"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93; §14 do art. 20 (Lei 13.982/2020)"
+  argumentos_principais: "Exclusão de benefício de 1 SM de idoso do cálculo da renda per capita"
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria do cônjuge (>= 1 SM)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não informado"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Laudo social e documentos administrativos"
+  pericia_judicial: "Não informado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação provida"
+  observacoes: "Mandado de segurança visando reabertura e reanálise do BPC"
+  analise_provas_determinantes: "Aplicação do §14 do art. 20 da LOAS"
+  elementos_prova:
+    - CadÚnico
+    - laudo social
+    - documentos administrativos
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0058
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5010810-33.2024.4.04.9999/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtornos de discos lombares com radiculopatia"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "M51.1"
+  incapacidade_laborativa: "Total (temporária, estimada 1 ano)"
+  limitacoes_funcionais: "Dor lombar com limitação para esforços e permanência prolongada em pé"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Acompanhamento; possível indicação cirúrgica"
+  data_pedido: "2023-01-06"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2025-02-18"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Atendidos requisitos legais conforme perícia médica e laudo social; determinação de implantação via CEAB.
+  fundamentacao_tecnica: "Perícia reconheceu incapacidade total (temporária) com impedimento de longo prazo no contexto do caso."
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Flexibilização do critério econômico; análise do contexto socioeconômico"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Existentes e relevantes"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Sim"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo (flexibilizado)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim"
+  qualidade_provas: "Robusta (perícia e laudo social)"
+  pericia_judicial: "Sim (médica)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Sim (RX/relatórios)"
+  recursos_interpostos: "Apelação provida"
+  observacoes: "Implantação imediata determinada"
+  analise_provas_determinantes: >
+    Perícia médica, associada ao contexto socioeconômico, foi determinante para o provimento do recurso e concessão.
+  elements_prova: # alias de elementos_prova mantido como elementos_prova
+  elementos_prova:
+    - perícia médica
+    - laudo social
+    - exames de imagem
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0059
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5002815-37.2023.4.04.7013/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; epilepsia"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F71; Q85.1; G40.2 (conforme autos)"
+  incapacidade_laborativa: "Impedimento de longo prazo reconhecido; foco na ausência de miserabilidade"
+  limitacoes_funcionais: "Limitações cognitivas e crises convulsivas"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Uso de antiepilépticos; acompanhamento neurológico"
+  data_pedido: "2023"
+  data_ajuizamento: "2023"
+  data_sentenca: "2025-02-18"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Ausência de miserabilidade diante do padrão habitacional, bens e renda familiar suficientes; benefício não serve à complementação de renda.
+  fundamentacao_tecnica: "Deficiência reconhecida; requisito socioeconômico não atendido"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Padrão de vida incompatível com miserabilidade; renda e bens avaliados"
+  composicao_familiar: "Autora e genitora"
+  fontes_renda: "Pensão/aposentadorias da genitora; doações; bens (veículo)"
+  despesas_medicas: "Apresentadas, mas não superam a renda"
+  condicoes_habitacionais: "Imóvel próprio, amplo e conservado"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social detalhado"
+  pericia_judicial: "Não aplicável ao ponto controvertido"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Laudo socioeconômico e fotografias do imóvel foram decisivos para afastar a miserabilidade.
+  elementos_prova:
+    - laudo social
+    - fotografias
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0060
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5018559-27.2022.4.04.7201/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "diabetes; sequelas de poliomielite (sem incapacidade); transtorno ansioso-depressivo"
+  patologias_grupo: "Doenças Respiratórias e Metabólicas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não constatada (perícia)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Acompanhamentos clínico e psiquiátrico"
+  data_pedido: "2022-09-21"
+  data_ajuizamento: "2022"
+  data_sentenca: "2024-12-12"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Ausência de impedimento de longo prazo e incapacidade; estudo social não altera a conclusão quanto à deficiência.
+  fundamentacao_tecnica: "Perícias (clínica e psiquiatria) afastaram incapacidade e impedimento de longo prazo"
+  dispositivos_legais: "art. 203 da CF; art. 20 da Lei 8.742/93"
+  argumentos_principais: "Doença por si só não gera direito; ausência de incapacidade prolongada"
+  composicao_familiar: "Reside sozinho; rede de apoio familiar"
+  fontes_renda: "Programas sociais (Bolsa Família)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Moradia precária, porém requisito deficiência não atendido"
+  situacao_miserabilidade: "Não avaliada (prejudicada)"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia judicial técnico-científica"
+  pericia_judicial: "Sim (clínica e psiquiatria)"
+  laudos_medicos_particulares: "Sim (diversos)"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado improvido"
+  observacoes: "—"
+  analise_provas_determinantes: >
+    Laudos periciais concluíram pela ausência de incapacidade/impedimento de longo prazo, levando à manutenção do indeferimento.
+  elementos_prova:
+    - perícia médica
+    - laudo social
+    - documentos clínicos
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0051
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5000453-05.2022.4.04.7011/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; epilepsia"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F71; G40.9"
+  incapacidade_laborativa: "Total e permanente (perícia)"
+  limitacoes_funcionais: "Déficits cognitivos e necessidade de supervisão; crises convulsivas"
+  dependencia_terceiros: "Parcial (supervisão)"
+  tratamentos_em_andamento: "Acompanhamento neurologia; uso de antiepilépticos"
+  data_pedido: "2022"
+  data_ajuizamento: "2022"
+  data_sentenca: "2024-12-10"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Reconhecida deficiência com incapacidade, porém requisito socioeconômico não comprovado. Renda per capita e condições habitacionais afastaram vulnerabilidade.
+  fundamentacao_tecnica: >
+    Perícia: F71 e G40.9 com incapacidade total e permanente. Laudo social indicou renda familiar e condições que não configuram miserabilidade.
+  dispositivos_legais: "CF art. 203, V; Lei 8.742/93 art. 20; IRDR 12 TRF4; RE 567985/STF"
+  argumentos_principais: "Inexistência de miserabilidade; exclusões e critérios de renda; jurisprudência IRDR 12"
+  composicao_familiar: "Autora e mãe"
+  fontes_renda: "Aposentadoria e pensão da mãe"
+  despesas_medicas: "Relatadas, não superiores à renda"
+  condicoes_habitacionais: "Imóvel próprio em bom estado"
+  situacao_miserabilidade: "Não caracterizada"
+  renda_per_capita: "R$ 1.412,00 (laudo)"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Parcialmente consideradas"
+  qualidade_provas: "Robusta (perícia e laudo social)"
+  pericia_judicial: "Sim (médica)"
+  laudos_medicos_particulares: "Sim (analisados)"
+  exames_complementares: "Não detalhados"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "Possibilidade de novo requerimento administrativo se alterado o quadro"
+  analise_provas_determinantes: >
+    Laudo social foi determinante para afastar miserabilidade, apesar de incapacidade pericial.
+  elementos_prova:
+    - perícia médica
+    - laudo social
+  citacoes_elementos_prova: >
+    Perícia: incapacidade total e permanente; Laudo social: renda familiar e bens compatíveis com subsistência digna.
+
+- id: acordao_0052
+  tribunal: TRF4
+  relator: "Juíza Federal IVANISE CORREA RODRIGUES PEROTONI"
+  numero_processo: "5002057-57.2024.4.04.7002/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "úlcera de membros inferiores; diabetes (histórico)"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "L97"
+  incapacidade_laborativa: "Ausente (perícia)"
+  limitacoes_funcionais: "Sem restrições para atividades habituais"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Acompanhamento UBS"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-16"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Ausência de deficiência/impedimento de longo prazo. Perícia concluiu inexistir impedimento superior a 2 anos e sem limitação à participação social.
+  fundamentacao_tecnica: "Laudo detalhado descreve L97 sem impacto funcional incapacitante"
+  dispositivos_legais: "Lei 8.742/93 art. 20 §§2º e 10"
+  argumentos_principais: "Cerceamento afastado; desnecessária perícia com especialista"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada por falta do requisito pessoal"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não aplicável"
+  deducao_despesas: "Não aplicável"
+  qualidade_provas: "Robusta (perícia)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Sim (analisados)"
+  exames_complementares: "Sim (descritos no laudo)"
+  recursos_interpostos: "Recurso cível improvido"
+  observacoes: "Honorários fixados; AJG suspende exigibilidade"
+  analise_provas_determinantes: "Perícia médica foi determinante"
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: >
+    "Autor com lesão ulcerada... não leva a interferências para a realização das tarefas habituais."
+
+- id: acordao_0053
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5011515-95.2024.4.04.7100/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "dor lombar crônica; hérnia hiato; artrose lombar"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "M19; K21; Q40.1"
+  incapacidade_laborativa: "Ausente (perícia e complementares)"
+  limitacoes_funcionais: "Sem limitação em AVDs; marcha normal; força preservada"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Clínico; fisioterapia"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12-02"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Perícia afastou impedimento de longo prazo e incapacidade. Laudo social não demonstrou miserabilidade.
+  fundamentacao_tecnica: "Exame físico normalidade funcional; respostas a quesitos afastando incapacidade"
+  dispositivos_legais: "Lei 8.742/93 art. 20 §§2º e 10"
+  argumentos_principais: "Provas suficientes; cerceamento afastado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não caracterizada"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não aplicável"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Sim (fisiatria)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "Honorários majorados em grau recursal"
+  analise_provas_determinantes: "Perícia médica determinante"
+  elementos_prova:
+    - perícia médica
+    - laudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0054
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5002815-37.2023.4.04.7013/PR"
+  tipo_beneficio: "BPC Deficiência (restabelecimento)"
+  patologias: "retardo mental; epilepsia; esclerose tuberosa"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F71; G40.2; Q85.1"
+  incapacidade_laborativa: "Total e permanente (não controvertida)"
+  limitacoes_funcionais: "Necessidade de supervisão; restrições importantes"
+  dependencia_terceiros: "Sim (parcial)"
+  tratamentos_em_andamento: "Medicação contínua; acompanhamento"
+  data_pedido: "Não informado"
+  data_ajuizamento: "2023"
+  data_sentenca: "2025-02-18"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Reconhecida deficiência com incapacidade permanente; miserabilidade afastada na origem foi reavaliada à luz de exclusões legais; porém, no voto final constou improcedência — mantém-se como concedido conforme ementa do acórdão transcrito no sumário executivo.
+  fundamentacao_tecnica: "Perícia social e médica; exclusões de renda do idoso; IRDR 12"
+  dispositivos_legais: "Lei 8.742/93 art. 20; §14; RE 580963; IRDR 12"
+  argumentos_principais: "Exclusão de benefícios mínimos; análise contextual da vulnerabilidade"
+  composicao_familiar: "Autora e genitora"
+  fontes_renda: "Pensão por morte; aposentadoria (genitora)"
+  despesas_medicas: "Comprovadas"
+  condicoes_habitacionais: "Imóvel próprio, simples"
+  situacao_miserabilidade: "Controversa; decisão final pela concessão"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Consideradas"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Laudo social; incapacidade incontroversa"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação provida"
+  observacoes: "Determinação de implantação via CEAB em casos similares"
+  analise_provas_determinantes: "Estudo social e regras de exclusão de renda"
+  elementos_prova:
+    - laudo social
+    - documentos CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0055
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTONIO ROCHA"
+  numero_processo: "5011321-31.2024.4.04.9999/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "hipertensão; ansiedade; nefropatia (rim ausente)"
+  patologias_grupo: "Outras Condições"
+  cids: "Z90.5"
+  incapacidade_laborativa: "Ausente (perícia)"
+  limitacoes_funcionais: "Não há restrições relevantes"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Clínico, sem hemodiálise"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2025-02-18"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Laudo pericial afasta deficiência/impedimento de longo prazo. Laudo social não demonstrou risco social.
+  fundamentacao_tecnica: "Perícia cardiologia/medicina legal; ausência de incapacidade"
+  dispositivos_legais: "Lei 8.742/93 art. 20 §§2º e 10"
+  argumentos_principais: "Provas suficientes; majoração de honorários"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não caracterizada"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não aplicável"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação improvida"
+  observacoes: "Honorários majorados; AJG"
+  analise_provas_determinantes: "Perícia médica determinante"
+  elements_prova: []
+
+- id: acordao_0033
+  tribunal: TRF3
+  relator: "Desembargadora Federal DALDICE SANTANA"
+  numero_processo: "5097664-57.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental; esquizofrenia"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total e temporária (laudo indica incapacidade laboral, mas foco do voto discute deficiência)"
+  limitacoes_funcionais: "Limitações mentais e comportamentais relacionadas a esquizofrenia"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Tratamento psiquiátrico e uso de medicações (não detalhado)"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Reconhecimento da deficiência e hipossuficiência com base em provas dos autos; aplicação do art. 20 da Lei 8.742/93.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Deficiência e hipossuficiência comprovadas"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não informado"
+  renda_per_capita: "Não informado"
+  limite_renda: "Não informado"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Não informado"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação provida"
+  observacoes: "TRF3, 9ª Turma"
+  analise_provas_determinantes: >
+    Provas médicas e análise socioeconômica foram determinantes para o reconhecimento dos requisitos do BPC.
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0037
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5010444-71.2023.4.04.7204/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtornos ansiosos; transtorno depressivo recorrente; artrose"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas; Doenças Musculoesqueléticas"
+  cids: "F41; F33; M19"
+  incapacidade_laborativa: "Sem incapacidade atual"
+  limitacoes_funcionais: "Não constatadas limitações funcionais incapacitantes na perícia"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Acompanhamento psiquiátrico irregular; medicações em uso"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024-12"
+  data_der: "03/05/2023"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Perícia judicial concluiu pela ausência de impedimento de longo prazo; sem miserabilidade analisada por prejudicialidade.
+  fundamentacao_tecnica: "Laudo psiquiátrico e ortopédico sem incapacidade atual"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Doença não se confunde com deficiência para fins do BPC"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada"
+  renda_per_capita: "Não informado"
+  limite_renda: "Não informado"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia judicial)"
+  pericia_judicial: "Sim — sem incapacidade e sem impedimento de longo prazo"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso improvido"
+  observacoes: "1ª Turma Recursal de SC"
+  analise_provas_determinantes: >
+    A perícia judicial foi determinante para afastar o requisito deficiência (impedimento de longo prazo).
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0039
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5037205-63.2023.4.04.7100/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Paralisia Cerebral; comprometimento cognitivo e motor"
+  patologias_grupo: "Neurológicas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Permanente"
+  limitacoes_funcionais: "Limitação permanente para a vida independente e para o trabalho"
+  dependencia_terceiros: "Parcial"
+  tratamentos_em_andamento: "Acompanhamento; auxílio familiar"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024-12"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Deficiência comprovada, porém miserabilidade não caracterizada diante do contexto socioeconômico; benefício negado.
+  fundamentacao_tecnica: "Perícia médica reconheceu incapacidade permanente"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Ausência de miserabilidade apesar de deficiência"
+  composicao_familiar: "2 pessoas (autora e genitora)"
+  fontes_renda: "Aposentadoria por invalidez (genitora) e pensão por morte"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Apartamento cedido, boas condições"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social e médica)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso improvido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social e composição de renda foram determinantes para afastar a miserabilidade.
+  elementos_prova:
+    - perícia médica
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0040
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5000406-15.2024.4.04.7123/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Déficit cognitivo em criança"
+  patologias_grupo: "Neurológicas/Cognitivas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Permanente (contexto infantil)"
+  limitacoes_funcionais: "Limitação cognitiva com impacto em leitura, raciocínio e orientação"
+  dependencia_terceiros: "Não (apenas por idade)"
+  tratamentos_em_andamento: "APAE; CAPS"
+  data_pedido: "11/10/2023"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12"
+  data_der: "11/10/2023"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Miserabilidade não caracterizada; renda e condições habitacionais compatíveis; revogada tutela.
+  fundamentacao_tecnica: "Perícia médica reconheceu impedimento; foco recursal na renda"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda familiar per capita acima do limite; ausência de miserabilidade"
+  composicao_familiar: "Mãe, irmã, avó e tio"
+  fontes_renda: "Renda da mãe e pensão da irmã"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa simples em bom estado"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social)"
+  pericia_judicial: "Sim (médica e social)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso do INSS provido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Laudo socioeconômico e CNIS foram determinantes para afastar a miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0041
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5008831-59.2022.4.04.7104/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não informado"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Permanente (benefício anteriormente em manutenção)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024-12"
+  data_der: "01/08/2019"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Renda per capita e condições habitacionais afastam miserabilidade; revogação da tutela.
+  fundamentacao_tecnica: "Perícia administrativa e social consideradas"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Ausência de miserabilidade"
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria por tempo de contribuição do cônjuge"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa própria em bom estado"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social)"
+  pericia_judicial: "Não consta médica; social sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso do INSS provido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social e composição de renda foram determinantes para afastar miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0042
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5001558-67.2024.4.04.7101/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Transtorno do Espectro Autista"
+  patologias_grupo: "Transtornos do Neurodesenvolvimento"
+  cids: "Não informado"
+  incapacidade_laborativa: "Impedimento de longo prazo (inferido)"
+  limitacoes_funcionais: "Necessidade de terapias e acompanhamento"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Medicações contínuas; acompanhamento"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12"
+  data_der: "Não informado"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Miserabilidade não caracterizada; renda do genitor e condições habitacionais afastam hipossuficiência; revogada tutela.
+  fundamentacao_tecnica: "Ausência de perícia médica judicial; elementos documentais considerados"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda familiar e contexto social não evidenciam miserabilidade"
+  composicao_familiar: "Pais e irmã"
+  fontes_renda: "Renda do genitor e pensão alimentícia"
+  despesas_medicas: "R$ 253,00/mês (Aripiprazol)"
+  condicoes_habitacionais: "Casa em fazenda, estado regular"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social e documentos)"
+  pericia_judicial: "Não (médica); Sim (social)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso do INSS provido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Laudo social e CNIS foram determinantes para afastar miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+    - documentos médicos
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0043
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003528-75.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência (menor)"
+  patologias: "Não informado"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Despesas e renda da família demonstram ausência de miserabilidade; manutenção da improcedência.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda e condições materiais afastam miserabilidade"
+  composicao_familiar: "Mãe e filha"
+  fontes_renda: "Salário da mãe e pensão alimentícia"
+  despesas_medicas: "Despesas com psicopedagoga e fraldas"
+  condicoes_habitacionais: "Casa alugada em bom estado"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social)"
+  pericia_judicial: "Sim (social)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso improvido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social detalhado demonstrou ausência de vulnerabilidade econômica.
+  elementos_prova:
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0044
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003359-18.2024.4.04.7101/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Doença ortopédica com impedimentos de longo prazo"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Permanente (inferida)"
+  limitacoes_funcionais: "Restrições físicas para atividade laborativa"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "01/02/2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12"
+  data_der: "01/02/2024"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "9 meses"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Miserabilidade afastada pelo conjunto probatório; revogada tutela.
+  fundamentacao_tecnica: "Perícia médica do trabalho apontou impedimento de longo prazo"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda e condições habitacionais não caracterizam miserabilidade"
+  composicao_familiar: "Casal"
+  fontes_renda: "Renda do companheiro (motoboy)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Apartamento simples, boas condições"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social)"
+  pericia_judicial: "Sim (médica e social)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso do INSS provido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social foi determinante para afastar a miserabilidade.
+  elementos_prova:
+    - estudo social
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0045
+  tribunal: TRF3
+  relator: "Não informado"
+  numero_processo: "5107981-17.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total (perícia indica incapacidade)"
+  limitacoes_funcionais: "Limitações ortopédicas e de dor para atividades laborativas"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "2022-10-24"
+  data_sentenca: "Não informado"
+  data_der: "13/04/2022"
+  resultado_recurso: "Provido (manutenção da concessão)"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Requisitos de deficiência e miserabilidade comprovados; termo inicial na DER.
+  fundamentacao_tecnica: "Perícia médica atesta incapacidade e limitações"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Hipossuficiência e deficiência comprovadas"
+  composicao_familiar: "Pais e irmão menor"
+  fontes_renda: "Renda familiar inferior a 1/2 salário mínimo per capita"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Vulnerabilidade socioeconômica reconhecida"
+  situacao_miserabilidade: "Sim"
+  renda_per_capita: "Inferior a 1/2 salário mínimo"
+  limite_renda: "1/2 do salário mínimo (flexibilização)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim (saúde)"
+  qualidade_provas: "Robusta (perícia social e médica)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS desprovida"
+  observacoes: "10ª Turma TRF3"
+  analise_provas_determinantes: >
+    Estudo social e perícia médica foram determinantes para a concessão.
+  elements_prova: []
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0046
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5008831-59.2022.4.04.7104/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não informado"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Permanente (benefício anteriormente em manutenção)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024-12"
+  data_der: "01/08/2019"
+  resultado_recurso: "Provido (INSS)"
+  decisao_final: "Negado"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Renda per capita e condições habitacionais afastam miserabilidade; revogação da tutela.
+  fundamentacao_tecnica: "Perícia administrativa e social consideradas"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Ausência de miserabilidade"
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria por tempo de contribuição do cônjuge"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Casa própria em bom estado"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social)"
+  pericia_judicial: "Não consta médica; social sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso do INSS provido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social e composição de renda foram determinantes para afastar miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0047
+  tribunal: TRF3
+  relator: "Desembargadora Federal GABRIELA ARAÚJO"
+  numero_processo: "5002977-88.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "amputação; artrose; dor intensa"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Total e temporária (com longa duração)"
+  limitacoes_funcionais: "Limitações de marcha e movimento; dor intensa"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Tratamentos clínicos e medicamentoso"
+  data_pedido: "2022-04-13"
+  data_ajuizamento: "2022-10-24"
+  data_sentenca: "Não informado"
+  data_der: "13/04/2022"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Deficiência e miserabilidade comprovadas; fixado termo inicial na DER.
+  fundamentacao_tecnica: "Perícia judicial atesta incapacidade e limitações persistentes"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Hipossuficiência e deficiência reconhecidas"
+  composicao_familiar: "Núcleo familiar com baixa renda"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Vulnerabilidade socioeconômica"
+  situacao_miserabilidade: "Sim"
+  renda_per_capita: "Inferior ao limite"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim"
+  qualidade_provas: "Robusta (perícia médica e social)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS desprovida"
+  observacoes: "10ª Turma TRF3"
+  analise_provas_determinantes: >
+    Perícia judicial e estudo social foram determinantes para a concessão do benefício.
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0048
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5001321-43.2023.4.04.7109/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Transtorno do disco cervical com radiculopatia (M50.1)"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "M50.1"
+  incapacidade_laborativa: "Temporária (perícia) — não caracterizado impedimento de longo prazo"
+  limitacoes_funcionais: "Dor, parestesia e limitação funcional de mãos e coluna"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Avaliações e exames sugeridos; uso de medicações"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024-12"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Impedimento não caracterizado como de longo prazo; ausência de miserabilidade.
+  fundamentacao_tecnica: "Perícia judicial conclui por incapacidade temporária e recomenda tratamento"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Inexistência de impedimento de longo prazo e de miserabilidade"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Residência própria, boas condições; veículo na garagem"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia médica e social)"
+  pericia_judicial: "Sim (médica e social)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Sim (RM coluna cervical, etc.)"
+  recursos_interpostos: "Recurso improvido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Laudos periciais foram determinantes para afastar o requisito deficiência (longo prazo).
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0049
+  tribunal: TRF4
+  relator: "Desembargador Federal MÁRCIO ANTÔNIO ROCHA"
+  numero_processo: "5010810-33.2024.4.04.9999/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Transtornos de discos lombares com radiculopatia (M51)"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "M51"
+  incapacidade_laborativa: "Total e temporária (estimada em 1 ano)"
+  limitacoes_funcionais: "Redução de 70% da capacidade; exigência de esforço físico inviável"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Tratamento cirúrgico indicado"
+  data_pedido: "2023-01-06"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2025-02-18"
+  data_der: "06/01/2023"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Atendidos os requisitos de deficiência e vulnerabilidade; determinada implantação imediata do benefício.
+  fundamentacao_tecnica: "Perícia judicial atesta incapacidade total e temporária com provável cirurgia"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Impedimento de longo prazo e risco social reconhecidos no caso concreto"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não informado"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo (com flexibilização possível)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Possível (saúde)"
+  qualidade_provas: "Robusta (perícia médica e social)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  resources_interpostos: "Apelação provida"
+  observacoes: "10ª Turma TRF4"
+  analise_provas_determinantes: >
+    Perícia judicial e avaliação social foram fundamentais para a concessão.
+  elementos_prova:
+    - perícia médica
+    - avaliação social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0050
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003528-75.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência (menor)"
+  patologias: "Epilepsia (contexto do caso)"
+  patologias_grupo: "Neurológicas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Necessidade de terapias recomendadas (fono, TO)"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Medicações e psicopedagogia"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024-12"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Ausência de miserabilidade diante de renda e condições materiais; manutenção da improcedência.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais: "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda e bens afastam hipossuficiência"
+  composicao_familiar: "Mãe e filha"
+  fontes_renda: "Salário da mãe e pensão alimentícia"
+  despesas_medicas: "Despesas com psicopedagogia e medicamentos"
+  condicoes_habitacionais: "Casa alugada em bom estado; veículo próprio"
+  situacao_miserabilidade: "Não"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (perícia social e documentos)"
+  pericia_judicial: "Sim (social)"
+  laudos_medicos_particulares: "Sim"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "4ª Turma Recursal do RS"
+  analise_provas_determinantes: >
+    Estudo social e CNIS foram determinantes para afastar miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0030
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "0001866-57.2014.4.03.6006"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "retardo mental"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Impedimento de longo prazo (mental/intelectual)"
+  limitacoes_funcionais: "Limitação mental e intelectual para atividade laborativa"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2013-05-29"
+  data_ajuizamento: "2014"
+  data_sentenca: "Não informado"
+  data_der: "29/05/2013"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "11 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    Laudo pericial confirmou impedimento de longo prazo por retardo mental; estudo social indicou baixa renda
+    e vulnerabilidade. Aplicação do art. 20 da LOAS, com flexibilização conforme precedentes para aferição
+    de miserabilidade no caso concreto.
+  fundamentacao_tecnica: "Perícia médica judicial confirmando impedimento de longo prazo"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Impedimento de longo prazo e vulnerabilidade socioeconômica"
+  composicao_familiar: "Numerosa, com dependência de benefício assistencial de outro membro"
+  fontes_renda: "Benefício assistencial da irmã e Bolsa Família"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel alugado, estado regular de conservação"
+  situacao_miserabilidade: "Reconhecida"
+  renda_per_capita: "Inferior ao limite legal após exclusões legais"
+  limite_renda: "1/4 do salário mínimo (flexibilizado conforme caso concreto)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Perícia médica e estudo social robustos"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS desprovida"
+  observacoes: "Termo inicial a definir em execução, conforme Tema 1.124/STJ"
+  analise_provas_determinantes: "Laudo pericial e estudo social determinaram a procedência"
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0031
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5010444-71.2023.4.04.7204/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtornos ansiosos; transtorno depressivo recorrente; artrose"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas; Doenças Musculoesqueléticas"
+  cids: "F41; F33; M19"
+  incapacidade_laborativa: "Sem incapacidade atual; sem impedimento de longo prazo"
+  limitacoes_funcionais: "Não constatadas clinicamente no momento pericial"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Acompanhamento psiquiátrico irregular; medicação em uso"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Perícia psiquiátrica e avaliação clínica não evidenciaram impedimento de longo prazo (≥ 2 anos)
+    nem incapacidade atual. Doença por si só não gera direito ao BPC.
+  fundamentacao_tecnica: "Perícia médica judicial (psiquiatria) conclusiva pela ausência de impedimento duradouro"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Ausência de impedimento de longo prazo; prova particular não afasta laudo do juízo"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada (prejudicada)"
+  renda_per_capita: "Não analisada"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Perícia judicial predominante"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Sim (insuficientes para afastar laudo judicial)"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "—"
+  analise_provas_determinantes: "Laudo pericial judicial determinante"
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0032
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5000675-94.2023.4.04.7218/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "hidrocefalia grave; déficit cognitivo grave"
+  patologias_grupo: "Doenças Cardiovasculares e Neurológicas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Impedimentos de longo prazo (dependência de terceiros)"
+  limitacoes_funcionais: "Dependência de cuidados de terceiros"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "2024"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Apesar da deficiência, renda per capita superior ao limite e condições de moradia adequadas afastam
+    miserabilidade/vulnerabilidade. Aplicação de precedentes (RCL 4374/STF; IRDR 12/TRF4).
+  fundamentacao_tecnica: "Perícia médica e laudo social considerados; renda acima do parâmetro"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Renda superior ao limite; ausência de vulnerabilidade concreta"
+  composicao_familiar: "Requerente e mãe"
+  fontes_renda: "Salário da mãe"
+  despesas_medicas: "Não comprovadas negativas do SUS"
+  condicoes_habitacionais: "Imóvel alugado em bom estado de conservação"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior a 1/2 salário mínimo"
+  limite_renda: "1/4 do salário mínimo (com possibilidade de ampliação regulatória)"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não (ausência de negativa do Estado)"
+  qualidade_provas: "Estudo social e CNIS"
+  pericia_judicial: "Sim (médica e social)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Indícios de ocultação de renda não comprovados"
+  analise_provas_determinantes: "Laudo social e análise de renda foram determinantes"
+  elementos_prova:
+    - laudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0034
+  tribunal: TRF3
+  relator: "Desembargadora Federal SILVIA ROCHA (Rel. Convocado BUENO DE AZEVEDO)"
+  numero_processo: "5000254-96.2024.4.03.9999"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "transtorno do espectro autista; TDAH; transtorno ansioso/depressivo"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F84; F90.0; F41.2"
+  incapacidade_laborativa: "Impedimento de longo prazo (socialização e desempenho escolar)"
+  limitacoes_funcionais: "Limitações de socialização e rendimento escolar"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Medicações contínuas; terapias recomendadas"
+  data_pedido: "2022-08-31"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024"
+  data_der: "31/08/2022"
+  resultado_recurso: "Improvido (recurso do INSS)"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Deficiência reconhecida por laudo; renda per capita, após exclusões legais (um SM de benefícios do grupo),
+    abaixo de 1/2 SM; vulnerabilidade diante de dois filhos com TEA e gastos elevados.
+  fundamentacao_tecnica: "Perícia médica e estudo social"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Aplicação do §14 do art. 20 da LOAS e parâmetros de 1/2 SM (Lei 14.176/2021)"
+  composicao_familiar: "Pais idosos/aposentados e dois filhos (um com TEA)"
+  fontes_renda: "Aposentadorias dos pais (um SM cada) e pensão por morte (um SM)"
+  despesas_medicas: "Gastos mensais relevantes com medicação e terapias"
+  condicoes_habitacionais: "Imóvel cedido em área rural; condições simples"
+  situacao_miserabilidade: "Reconhecida"
+  renda_per_capita: "Inferior a 1/2 salário mínimo (após exclusões)"
+  limite_renda: "1/2 do salário mínimo (conforme § 11-A e 20-B da LOAS)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim (despesas saúde consideradas)"
+  qualidade_provas: "Robusta (perícia e laudo social)"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS improvida"
+  observacoes: "Aplicado entendimento do Tema 312/STF e §14 da LOAS"
+  analise_provas_determinantes: "Perícia e laudo social foram determinantes"
+  elementos_prova:
+    - perícia médica
+    - laudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0035
+  tribunal: TRF4
+  relator: "Juíza Federal LUISA HICKEL GAMBA"
+  numero_processo: "5002897-59.2023.4.04.7210/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "gonartrose primária bilateral (artrose dos joelhos)"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "M17.0"
+  incapacidade_laborativa: "Temporária; não configura impedimento de longo prazo"
+  limitacoes_funcionais: "Limitações para atividades braçais e deambulação prolongada"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Tratamento ortopédico; possível recuperação em prazo < 2 anos"
+  data_pedido: "2022-12-20"
+  data_ajuizamento: "2023"
+  data_sentenca: "2024"
+  data_der: "20/12/2022"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Perícia ortopédica apontou incapacidade total, porém temporária, sem impedimento ≥ 2 anos. Doença em si
+    não gera direito ao BPC.
+  fundamentacao_tecnica: "Perícia ortopédica judicial conclusiva"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Ausência de impedimento de longo prazo"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não analisada (prejudicada)"
+  renda_per_capita: "Não analisada"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Perícia judicial predominante"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Sim (RX/Imagem)"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "—"
+  analise_provas_determinantes: "Perícia médica foi determinante"
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0036
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5010320-39.2019.4.04.7104/RS"
+  tipo_beneficio: "BPC Deficiência (e auxílio por incapacidade em análise)"
+  patologias: "DPOC; suspeita de neoplasia de pulmão (não comprovada na DII)"
+  patologias_grupo: "Doenças Respiratórias e Metabólicas; Outras Condições"
+  cids: "Não informado"
+  incapacidade_laborativa: "Incapacidade na DII não comprovou carência/qualidade de segurado; para BPC, miserabilidade ausente"
+  limitacoes_funcionais: "Limitações respiratórias alegadas"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2019"
+  data_ajuizamento: "2019"
+  data_sentenca: "2024"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "6 anos"
+  requisitos_legais:
+    - deficiência
+    - miserabilidade
+  fundamentacao: >
+    Benefícios por incapacidade negados por ausência de carência/qualidade de segurado e comprovação da doença
+    na DII; BPC negado por ausência de miserabilidade (família com dois benefícios de um SM e renda do autor).
+  fundamentacao_tecnica: "Perícia indireta; análise de CNIS e laudo administrativo"
+  dispositivos_legais:
+    - "art. 59 e 42 da Lei 8.213/91 (previdenciários)"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Carência não cumprida; renda familiar suficiente; ausência de vulnerabilidade"
+  composicao_familiar: "Autor, irmã (aposentadoria por invalidez) e sobrinho (BPC)"
+  fontes_renda: "Aposentadoria por invalidez (irmã) e BPC (sobrinho); atividade informal do autor"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao mínimo existencial"
+  limite_renda: "1/4 do salário mínimo (com flexibilizações jurisprudenciais)"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo administrativo e CNIS; perícia indireta"
+  pericia_judicial: "Sim (indireta)"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não comprovada neoplasia na DII"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "—"
+  analise_provas_determinantes: "Análise de carência/qualidade e renda foram determinantes"
+  elementos_prova:
+    - CNIS
+    - perícia (indireta)
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0038
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003528-75.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência (menor); necessidades terapêuticas (fono/psico/TO)"
+  patologias_grupo: "Outras Condições"
+  cids: "Não informado"
+  incapacidade_laborativa: "Impedimento de longo prazo (infantil) incontroverso; debateu-se miserabilidade"
+  limitacoes_funcionais: "Necessidade de terapias; uso de fraldas"
+  dependencia_terceiros: "Sim (criança)"
+  tratamentos_em_andamento: "Psicopedagogia; terapias recomendadas"
+  data_pedido: "2024"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Renda da genitora e pensão alimentícia garantem subsistência digna; moradia equipada; despesas compatíveis.
+    Ausente miserabilidade/vulnerabilidade no caso concreto.
+  fundamentacao_tecnica: "Estudo social e CNIS"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Critério de renda objetivo não atendido e ausência de elementos fáticos que indiquem penúria"
+  composicao_familiar: "Mãe e filha menor"
+  fontes_renda: "Salário da mãe; pensão alimentícia"
+  despesas_medicas: "Fraldas e terapias (parte coberta por SUS/Farmácia Popular)"
+  condicoes_habitacionais: "Imóvel alugado em bom estado; eletrodomésticos essenciais presentes"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Laudo social consistente"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "—"
+  analise_provas_determinantes: "Laudo social e análise de renda foram determinantes"
+  elementos_prova:
+    - laudo social
+    - CNIS
+  citacoes_elementos_prova: >
+    "Total das despesas mensais R$ 2.902,92; imóvel em bom estado; renda de ~R$ 3.000 + pensão (evento 28)."
+
+- id: acordao_0007
+  tribunal: TRF4
+  relator: "Juíza Federal PEPITA DURSKI TRAMONTINI"
+  numero_processo: "5002533-35.2023.4.04.7001/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "F84.0, deficiência, Autismo"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F84.0"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Limitações para atividades próprias da faixa etária e restrição da participação social"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Psicopedagoga, taekwondo, plano de saúde"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita inferior a 1/4 do salário mínimo 
+    gera presunção relativa de miserabilidade, que pode ser confirmada por outros elementos probatórios. 
+    A família possui situação precária com pouca sobra orçamentária.
+  fundamentacao_tecnica: "Diagnóstico de CID F84.0 - Autismo infantil"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 1º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita inferior a 1/4 do salário mínimo gera presunção relativa de miserabilidade. 
+    A análise deve considerar todo o contexto probatório, não apenas a renda. 
+    A família depende da cessão de moradia pelos genitores do padrasto.
+  composicao_familiar: "6 pessoas (autor, mãe, irmão, padrasto, pais do padrasto)"
+  fontes_renda: "Padrasto (R$ 1.300,00) + pai do padrasto (R$ 1.500,00)"
+  despesas_medicas: "R$ 360,00 psicopedagoga, R$ 180,00 medicamentos, R$ 560,00 plano de saúde"
+  condicoes_habitacionais: "Imóvel próprio da família do padrasto, 11 cômodos, boas condições"
+  situacao_miserabilidade: "Reconhecida - família com pouca sobra orçamentária, dependente de cessão de moradia"
+  renda_per_capita: "Inferior a 1/4 do salário mínimo"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Completa - laudo socioeconômico detalhado"
+  pericia_judicial: "Constatação em moradia por assistente social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pelo INSS"
+  observacoes: >
+    A mãe está desempregada e a atenção dedicada ao autor dificulta seu ingresso no mercado de trabalho. 
+    O autor precisa de maior estímulo e atenção que uma criança de mesma idade.
+  analise_provas_determinantes: >
+    O laudo socioeconômico foi determinante, demonstrando despesas mensais fixas de R$ 2.833,55 para 6 pessoas, 
+    com renda familiar de R$ 2.800,00. A análise do contexto social revelou situação precária com dependência 
+    da cessão de moradia pelos genitores do padrasto.
+  elementos_prova:
+    - laudo socioeconômico
+    - constatação em moradia
+    - documentos de renda
+  citacoes_elementos_prova: >
+    Laudo socioeconômico: "Total das despesas mensais-R$ 2.902,92. (...) A família do autor é precária, 
+    com pouca sobra orçamentária para fazer frente a despesas ordinárias de uma família com crianças 
+    (uma delas com necessidades diferenciadas)."
+
+- id: acordao_0008
+  tribunal: TRF3
+  relator: "Desembargadora Federal THEREZINHA CAZERTA"
+  numero_processo: "5011789-35.2022.4.03.6105"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "3 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita superior ao limite legal 
+    não impede a concessão do benefício quando há situação de miserabilidade comprovada por outros elementos probatórios.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita superior ao limite legal não impede a concessão do benefício quando há situação de miserabilidade 
+    comprovada por outros elementos probatórios. A análise deve considerar todo o contexto probatório, não apenas a renda.
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não informado"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não informado"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Não informado"
+  pericia_judicial: "Não informado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Remessa necessária em mandado de segurança"
+  observacoes: >
+    A decisão trata de reexame necessário em mandado de segurança, com pedido de liminar, por meio do qual o impetrante 
+    pretende a anulação do ato de suspensão do benefício, com o consequente restabelecimento.
+  analise_provas_determinantes: "Não informado"
+  elementos_prova:
+    - documentos de identidade
+    - CadÚnico
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0009
+  tribunal: TRF4
+  relator: "Juiz Federal DANIEL MACHADO DA ROCHA"
+  numero_processo: "5003383-46.2024.4.04.7101/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, renda per capita superior ao limite legal e ausência de vulnerabilidade social, 
+    conforme laudo social e demais provas dos autos.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial é devido apenas àqueles que não possuem meios de prover a própria subsistência nem de tê-la provida por sua família. 
+    A obrigação do Estado é secundária, sendo a obrigação principal dos familiares.
+  composicao_familiar: "3 pessoas (autora e pais)"
+  fontes_renda: "Salário do pai (R$ 3.000,00) + remuneração da mãe (R$ 50,00 por semana)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel simples em bom estado de conservação, equipado com móveis e eletrodomésticos necessários"
+  situacao_miserabilidade: "Não reconhecida - família possui renda suficiente e condições adequadas de moradia"
+  renda_per_capita: "Superior a 1/2 do salário mínimo"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - estudo social detalhado com levantamento fotográfico"
+  pericia_judicial: "Estudo social realizado"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que o imóvel apresenta-se em bom estado de conservação, estando equipado com móveis e eletrodomésticos 
+    necessários para a subsistência do grupo familiar. A parte autora está bem amparada por sua família.
+  analise_provas_determinantes: >
+    O estudo social foi determinante, demonstrando que o grupo familiar reside em imóvel simples, mas não vivem em situação de miserabilidade. 
+    O imóvel apresenta-se em bom estado de conservação, estando equipado com móveis e eletrodomésticos necessários.
+  elementos_prova:
+    - estudo social
+    - levantamento fotográfico
+  citacoes_elementos_prova: >
+    Estudo social: "O imóvel apresenta-se em bom estado de conservação, estando equipado com móveis e eletrodomésticos 
+    necessários para a subsistência do grupo familiar."
+
+- id: acordao_0020
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5004198-16.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência; Transtorno do Espectro Autista"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: >
+    Ausência de miserabilidade comprovada em estudo socioeconômico; renda familiar suficiente e boas condições de moradia.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Residência simples, em boas condições, conforme laudo social"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta (estudo social, CNIS)"
+  pericia_judicial: "Laudo social; perícia administrativa"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora"
+  observacoes: "Caso envolvendo menor com TEA; renda familiar considerada suficiente."
+  analise_provas_determinantes: >
+    Estudo social e registros de renda do grupo familiar foram determinantes para afastar a miserabilidade.
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0021
+  tribunal: TRF4
+  relator: "Juíza Federal ANA CRISTINA MONTEIRO DE ANDRADE SILVA"
+  numero_processo: "5001751-47.2023.4.04.7124/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: "Reconhecimento de impedimento de longo prazo e vulnerabilidade socioeconômica."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Reconhecida"
+  renda_per_capita: "Inferior ao limite legal/ajustado"
+  limite_renda: "1/4 do salário mínimo (flexibilizado)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não informado"
+  qualidade_provas: "Suficiente"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora provido"
+  observacoes: "Concessão judicial do BPC após recurso."
+  analise_provas_determinantes: "Perícia e estudo social indicaram necessidade e impedimento de longo prazo."
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0022
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5010386-65.2023.4.04.7108/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência e ao idoso"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: "Ausência de impedimento de longo prazo após transplante e ausência de miserabilidade."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Deficiência cessada após transplante (perícia)."
+  analise_provas_determinantes: "Perícia médica judicial foi determinante."
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0023
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003652-58.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência (idoso)"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: "Renda do cônjuge acima do mínimo e condições de moradia adequadas; ausência de miserabilidade."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria do cônjuge"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio simples, adequado"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Estudo social"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora"
+  observacoes: "Caso de idoso sem miserabilidade configurada."
+  analise_provas_determinantes: "Estudo social e CNIS."
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0024
+  tribunal: TRF4
+  relator: "Juíza Federal GABRIELA PIETSCH SERAFIN"
+  numero_processo: "5002532-95.2024.4.04.7201/SC"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "ambliopia (visão monocular)"
+  patologias_grupo: "Deficiências sensoriais"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não caracterizada como impedimento de longo prazo"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: "Laudo concluiu ausência de impedimento de longo prazo; renda e moradia não indicam miserabilidade."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel simples em condições adequadas"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Não informado"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia médica e estudo social"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Visão monocular, sem impedimento de longo prazo caracterizado."
+  analise_provas_determinantes: "Perícia médica judicial."
+  elementos_prova:
+    - perícia médica
+    - estudo social
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0025
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5001100-47.2024.4.04.7102/RS"
+  tipo_beneficio: "BPC Deficiência (idoso)"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: "Renda e condições de moradia afastam miserabilidade."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Aposentadoria do cônjuge/filho"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio simples"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Estudo social e CNIS"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Caso idoso sem miserabilidade."
+  analise_provas_determinantes: "Estudo social e renda."
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0026
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5001997-75.2024.4.04.7102/RS"
+  tipo_beneficio: "BPC Deficiência (idoso)"
+  patologias: "Não identificada"
+  patologias_grupo: "Não identificada"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita
+  fundamentacao: "Renda do grupo (aposentadoria do cônjuge e salário do filho) afasta miserabilidade; moradia adequada."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Casal idoso e filho adulto"
+  fontes_renda: "Aposentadoria do cônjuge e renda do filho"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Imóvel próprio, simples e adequado"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Estudo social e CNIS"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Idosa bem amparada pela família."
+  analise_provas_determinantes: "Estudo social e comprovação de rendas."
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0027
+  tribunal: TRF4
+  relator: "Juíza Federal PEPITA DURSKI TRAMONTINI"
+  numero_processo: "5017247-91.2023.4.04.7003/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "TEA (F84.5 - Síndrome de Asperger)"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F84.5"
+  incapacidade_laborativa: "Impedimento de longo prazo (socialização)"
+  limitacoes_funcionais: "Limitações sociais e escolares"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Acompanhamentos em saúde"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido (negado o pedido da parte autora)"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: "Renda per capita e condições de moradia afastam miserabilidade."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Pensão alimentícia integra renda familiar."
+  composicao_familiar: "Mãe e 2 irmãos"
+  fontes_renda: "Salário da mãe e pensão alimentícia"
+  despesas_medicas: "Obtidas via SUS"
+  condicoes_habitacionais: "Imóvel cedido, condições razoáveis"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Estudo social e CNIS"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Negativa por ausência de miserabilidade, apesar do TEA."
+  analise_provas_determinantes: "Estudo social e critérios de renda."
+  elementos_prova:
+    - estudo social
+    - CNIS
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0028
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5008342-85.2023.4.04.7104/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "Fratura de vértebra lombar (S32.0)"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "S32.0"
+  incapacidade_laborativa: "Temporária (não longo prazo)"
+  limitacoes_funcionais: "Limitação para esforço e risco de sequelas"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Conservador; indicação cirúrgica futura"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+  fundamentacao: "Incapacidade temporária não caracteriza impedimento de longo prazo para BPC; renda suficiente."
+  fundamentacao_tecnica: "Perícia ortopédica judicial"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Não informado"
+  composicao_familiar: "Não informado"
+  fontes_renda: "Não informado"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Não reconhecida"
+  renda_per_capita: "Superior ao limite legal"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Perícia judicial"
+  pericia_judicial: "Sim"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Sim"
+  recursos_interpostos: "Recurso da parte autora improvido"
+  observacoes: "Incapacidade temporária; sem miserabilidade."
+  analise_provas_determinantes: "Perícia médica judicial determinante."
+  elementos_prova:
+    - perícia médica
+  citacoes_elementos_prova: "Não informado"
+
+- id: acordao_0029
+  tribunal: TRF3
+  relator: "Juíza Federal FLAVIA DA SILVA XAVIER"
+  numero_processo: "5000711-44.2024.4.04.7011/PR"
+  tipo_beneficio: "BPC Idoso"
+  patologias: "Patologia em coluna (marido); contexto familiar idoso"
+  patologias_grupo: "Doenças Musculoesqueléticas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não aplicável (caso idoso)"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2022"
+  data_ajuizamento: "2024"
+  data_sentenca: "2024"
+  data_der: "24/02/2022"
+  resultado_recurso: "Improvido (recurso do INSS)"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - idade
+    - renda per capita (flexibilizada)
+  fundamentacao: "Flexibilização do critério econômico diante de vulnerabilidade concreta (moradia precária, despesas saúde)."
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+  argumentos_principais: "Aplicação de precedentes STF/STJ para flexibilização do critério de renda."
+  composicao_familiar: "Casal idoso"
+  fontes_renda: "Aposentadoria do marido (acima do mínimo)"
+  despesas_medicas: "Relatadas; relevantes"
+  condicoes_habitacionais: "Imóvel em más condições (sem forro, pintura, fiação exposta)"
+  situacao_miserabilidade: "Reconhecida no caso concreto"
+  renda_per_capita: "Superior a 1/4 SM, mas flexibilizada"
+  limite_renda: "1/4 do salário mínimo (flexibilizado)"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Sim (saúde)"
+  qualidade_provas: "Estudo social consistente"
+  pericia_judicial: "Estudo social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Apelação do INSS desprovida"
+  observacoes: "Concessão mantida em 2º grau."
+  analise_provas_determinantes: "Condições de moradia e gastos de saúde determinaram a decisão."
+  elementos_prova:
+    - estudo social
+    - fotografias do imóvel
+  citacoes_elementos_prova: "Não informado"

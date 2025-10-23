@@ -1,0 +1,6 @@
+usucapiao_extrajudicial:
+  id: "usucapiao_extrajudicial"
+  name: "Usucapião Extrajudicial"
+  description: "Procedimento extrajudicial de usucapião realizado em cartório para aquisição de propriedade imóvel por posse prolongada, sem necessidade de ação judicial."
+  category: "imobiliario"
+  first_benefit_stage_id: "usucapiao_extrajudicial_triagem"

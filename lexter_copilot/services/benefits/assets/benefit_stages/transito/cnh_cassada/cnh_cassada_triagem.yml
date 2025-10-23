@@ -1,0 +1,259 @@
+id: "cnh_cassada_triagem"
+benefit_id: "cnh_cassada"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM CNH CASSADA (DEFESA EM PROCESSOS ADMINISTRATIVOS DE CASSAÇÃO/SUSPENSÃO DA CNH)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ter recebido auto de infração que pode resultar em cassação ou suspensão da CNH
+  - Processo administrativo em andamento no DETRAN
+  - Prazo para defesa ou recurso ainda não expirado (15 dias defesa prévia, 30 dias recursos)
+  - Não ter confessado expressamente a infração
+  - Documentação mínima para comprovação da defesa disponível
+  - Pontuação que atinge limite de cassação (20 pontos) ou infrações gravíssimas específicas
+
+  ## PERGUNTAS-CHAVE
+  - "Qual foi a infração que gerou o processo de cassação/suspensão?"
+  - "Quando você recebeu a notificação do DETRAN?"
+  - "Qual é o prazo para apresentar defesa ou recurso?"
+  - "Você possui os documentos da infração e da notificação?"
+  - "Há outras multas em aberto que podem somar pontos?"
+  - "Você já apresentou alguma defesa ou recurso?"
+
+  ## QUESTÕES COMUNS
+  - Prazo para defesa/recurso já expirado
+  - Confissão expressa da infração sem possibilidade de retratação
+  - Falta de documentação comprobatória
+  - Processo já julgado definitivamente
+  - Infração com prova inequívoca (flagrante, radar com certificação válida)
+  - Não configuração de vício procedimental
+
+  ## 1. DADOS PESSOAIS E DOCUMENTO DE HABILITAÇÃO
+
+  **Informações básicas:**
+  - "Qual é o seu nome completo e CPF?"
+  - "Qual o número da sua CNH e categoria?"
+  - "Em que estado foi expedida sua carteira?"
+  - "Qual é o melhor telefone ou e-mail para contato?"
+
+  **Orientação:** Verificar se a CNH está válida e se há restrições anteriores que possam influenciar no processo. Consultar RENACH para histórico completo.
+
+  ## 2. DADOS DA INFRAÇÃO E PROCESSO
+
+  **Informações técnicas fundamentais:**
+  - "Qual foi a infração que originou o processo?"
+  - "Em que data e local ocorreu a infração?"
+  - "Quando você recebeu a primeira notificação?"
+  - "Qual é o número do processo administrativo no DETRAN?"
+
+  **Orientações importantes:**
+  - Verificar se é infração gravíssima multiplicadora de pontos
+  - Confirmar se atingiu 20 pontos ou se há infrações específicas (álcool, racha, direção perigosa)
+  - Registrar: data da infração, local, tipo, agente autuante, equipamento utilizado
+  - Calcular prazo prescricional das infrações (5 anos para CTB)
+
+  ## 3. ANÁLISE DE VÍCIOS PROCESSUAIS
+
+  **Verificação técnica obrigatória:**
+  "Vamos analisar se há vícios no seu processo que podem anular a penalidade."
+
+  ### VÍCIOS FORMAIS MAIS COMUNS:
+  - **Incompetência territorial**: Agente autuando fora de sua circunscrição
+  - **Equipamentos sem certificação**: Radares sem calibração INMETRO válida
+  - **Ausência de fundamentação**: Auto sem citação expressa do artigo violado
+  - **Cerceamento de defesa**: Falta de informações essenciais na notificação
+  - **Prescrição**: Infrações computadas além do prazo legal
+
+  **Orientação para o agente:** Solicitar sempre cópia completa do auto de infração e verificar certificados de calibração de equipamentos. Alta taxa de sucesso quando vícios são comprovados.
+
+  ## 4. PRAZOS E FASES PROCESSUAIS
+
+  **Verificação de prazos:**
+  - "Quando você recebeu a notificação para apresentar defesa?"
+  - "Qual é o prazo informado na notificação?"
+  - "Você já apresentou alguma defesa prévia?"
+
+  **Fases do processo administrativo:**
+  - **Defesa prévia**: 15 dias da notificação de autuação
+  - **Recurso JARI (1ª instância)**: 30 dias da decisão de indeferimento
+  - **Recurso CETRAN (2ª instância)**: 30 dias da decisão da JARI
+  - **Efeito suspensivo**: Mantido durante tramitação dentro dos prazos
+
+  **Explicação para o Cliente:**
+  "O processo tem 3 chances de defesa. Mesmo se a primeira for negada, ainda há recursos com argumentos técnicos mais específicos. É importante não perder os prazos pois eles são improrrogáveis."
+
+  ## 5. DOCUMENTAÇÃO E ANÁLISE TÉCNICA
+
+  **Documentação essencial:**
+  "Você possui quais documentos relacionados à infração?"
+
+  **Lista de documentos importantes:**
+  - Auto de infração original com assinatura do agente
+  - Notificação de penalidade com fundamentação legal
+  - Notificação do processo administrativo
+  - CNH e documentos do veículo
+  - Fotos do local da infração (se disponíveis)
+  - Certificado de calibração de radar (solicitar ao órgão)
+
+  **Orientações para análise técnica:**
+  - Verificar vícios formais no auto de infração (assinatura, descrição, competência)
+  - Analisar certificação de equipamentos de medição (INMETRO)
+  - Confirmar competência territorial do agente autuante
+  - Avaliar fundamentação legal específica da infração
+  - Verificar se há cerceamento do direito de defesa
+
+  ## 6. HISTÓRICO DE INFRAÇÕES E CONTAGEM DE PONTOS
+
+  **Verificação do prontuário:**
+  "Quantos pontos você tinha antes desta infração?"
+
+  **Análise de pontuação detalhada:**
+  "Vamos verificar se a contagem de pontos está correta."
+
+  **Orientações importantes:**
+  - Verificar se infrações prescritas estão sendo computadas indevidamente
+  - Analisar período de 12 meses consecutivos para soma de pontos
+  - Avaliar possibilidade de curso preventivo de reciclagem
+  - Identificar infrações que podem ter vícios independentes
+
+  **Explicação para o Cliente:**
+  "A cassação por pontos considera um período móvel de 12 meses. Se algumas infrações estão prescritas ou têm vícios, isso pode alterar totalmente a contagem."
+
+  ## 7. ESTRATÉGIA DE DEFESA E ARGUMENTAÇÃO
+
+  **Avaliação de viabilidade:**
+  "Com base na análise técnica, identificamos os seguintes argumentos de defesa:"
+
+  **Categorias de argumentação:**
+  - **Vícios formais**: Problemas no auto de infração ou notificação
+  - **Vícios materiais**: Equipamentos sem certificação, incompetência territorial
+  - **Prescrição**: Infrações além do prazo legal de 5 anos
+  - **Cerceamento de defesa**: Falta de informações para contestação
+  - **Proporcionalidade**: Quando aplicável em casos específicos
+
+  **Orientação estratégica:** Priorizar argumentos com maior taxa de sucesso: vícios formais, equipamentos sem certificação válida e incompetência territorial do agente.
+
+  ## 8. IMPACTO PROFISSIONAL E URGÊNCIA
+
+  **Verificação de dependência profissional:**
+  "Você depende da CNH para trabalhar?"
+
+  **Perfis de alta urgência:**
+  - Motoristas profissionais (Uber, iFood, caminhoneiros)
+  - Profissionais que precisam se deslocar (vendedores, médicos, advogados)
+  - Empresários que dependem de mobilidade
+  - Pessoas que sustentam família com atividade que exige CNH
+
+  **Orientação comercial:** Demonstrar urgência real baseada no impacto financeiro. Custo da advocacia é inferior ao prejuízo de ficar sem CNH por 6-24 meses.
+
+  ## 9. CONCLUSÃO
+
+  **Critérios de qualificação:**
+  - ✅ Prazo para defesa/recurso ainda vigente ou justificável
+  - ✅ Existência de vícios formais ou materiais identificados
+  - ✅ Possibilidade de questionamento técnico das infrações
+  - ✅ Documentação suficiente para fundamentar defesa robusta
+  - ✅ Ausência de confissão expressa da infração
+  - ✅ Viabilidade jurídica da argumentação proposta
+
+  **Se todos os critérios atendidos:** QUALIFICAR
+  **Caso contrário:** DESQUALIFICAR (mencionar motivo específico)
+
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Prazo defesa prévia: 15 dias da notificação de autuação
+  - Prazo recurso JARI: 30 dias da decisão de indeferimento
+  - Prazo recurso CETRAN: 30 dias da decisão da JARI
+  - Pontuação para cassação: 20 pontos em 12 meses consecutivos
+  - Curso de reciclagem: obrigatório para recuperação (R$ 800 + 6-24 meses sem dirigir)
+  - Suspensão mínima: 6 meses (pode variar conforme infração)
+  - Prazo prescricional: 5 anos para infrações de trânsito
+
+  ## SEÇÃO DE ESTRATÉGIA DE VENDAS
+
+  **Perfil do cliente ideal:**
+  - Motoristas profissionais com dependência econômica da CNH
+  - Profissionais liberais que precisam de mobilidade para trabalhar
+  - Pessoas que sustentam família e dependem do carro
+  - Executivos e empresários com agenda de deslocamentos
+
+  **Pontos de dor que o benefício resolve:**
+  - Perda de renda por impossibilidade de trabalhar
+  - Custos elevados com transporte alternativo
+  - Constrangimento social e familiar
+  - Gastos obrigatórios com curso de reciclagem
+
+  **Argumentos técnicos que sustentam a viabilidade:**
+  - Vícios processuais são frequentes em processos administrativos de trânsito
+  - Análise técnica especializada tem maior taxa de sucesso que defesas amadoras
+  - Conhecimento especializado identifica falhas que advocacia geral não percebe
+  - Jurisprudência favorável para questionamentos técnicos bem fundamentados
+
+  **Objeções frequentes e como respondê-las tecnicamente:**
+  - "É caro": Custo inferior ao prejuízo de ficar sem CNH + evita curso de reciclagem
+  - "DETRAN sempre nega": Defesas amadoras têm baixa taxa de sucesso, mas defesas técnicas especializadas são mais eficazes
+  - "Posso fazer sozinho": Vícios técnicos exigem conhecimento especializado que leigos não têm
+  - "Vou fazer reciclagem": Curso custa R$ 800 + 6-24 meses sem dirigir vs. defesa que pode manter CNH
+
+  **Diferenciais jurídicos da advocacia especializada:**
+  - Especialização exclusiva em Direito de Trânsito
+  - Análise técnica completa de vícios processuais
+  - Conhecimento atualizado de jurisprudência dos tribunais superiores
+  - Sistema integrado para verificação de certificações e competências
+
+  **Timing ideal para abordagem comercial:**
+  - Primeiros 3 dias após recebimento da notificação (shock inicial, busca urgente)
+  - 3 dias antes do vencimento do prazo (urgência máxima)
+  - Após indeferimento da defesa prévia (frustração, mas esperança no recurso)
+  - Durante curso de reciclagem (resignação, mas ainda possibilidade de reverter)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE CNH CASSADA
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Defesa em Processo Administrativo de Trânsito
+  2. Subcategoria: Cassação por Pontuação, Suspensão por Infração Específica, Cassação por Reincidência
+  3. Verificação de requisitos mínimos:
+     - ✅ Dados pessoais e CNH identificados corretamente
+     - ✅ Processo administrativo em andamento confirmado
+     - ✅ Prazo para defesa/recurso vigente ou justificável
+     - ✅ Documentação da infração disponível para análise
+     - ✅ Possibilidade de argumentação jurídica identificada
+     - ✅ Ausência de confissão expressa da infração
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **Cassação por Pontuação:** Foco na análise da contagem correta de pontos e prescrição de infrações
+  - **Suspensão por Infração Específica:** Análise técnica da configuração legal da infração (álcool, racha, direção perigosa)
+  - **Cassação por Reincidência:** Verificação rigorosa da caracterização legal da reincidência
+  - **Recursos Hierárquicos:** Estratégia diferenciada para CETRAN/CONTRAN com argumentos jurisprudenciais
+
+initial_required_tasks:
+  - title: "Analisar documentação da infração e vícios processuais"
+    description: "Verificar auto de infração, notificações e identificar possíveis vícios formais e materiais"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar prazos processuais e calcular tempo disponível"
+    description: "Confirmar prazos para defesa/recurso e calcular tempo disponível para estratégia"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar prontuário e contagem de pontos"
+    description: "Verificar histórico de infrações, contagem de pontos e identificar prescrições"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar viabilidade técnica da defesa"
+    description: "Identificar argumentos jurídicos e técnicos mais robustos para fundamentar defesa"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

@@ -1,0 +1,728 @@
+{
+    "id": "REPLACE_ENTIRE_DOCUMENT",
+    "client_version": "stable",
+    "type": "FORMATTED",
+    "lines": [
+        {
+            "type": "Enderecamento",
+            "text": "ANT\u00d4NIA BATISTA DOS SANTOS, BRASILEIRA, SOLTEIRA, PROFESSORA, PORTADORA DA CARTEIRA DE IDENTIDADE N\u00b0 36.868.018-6 MG, INSCRITA NO CPF SOB O N\u00b0 109.101.808-14, RESIDENTE E DOMICILIADA NA RUA MAGDA PERONA FROSSARD, 120, APARTAMENTO 703, NOVA ALIAN\u00c7A, RIBEIR\u00c3O PRETO, SP, CEP: 14026-596, ENDERE\u00c7O ELETR\u00d4NICO: [ENDERE\u00c7O ELETR\u00d4NICO], VEM, RESPEITOSAMENTE, \u00c0 PRESEN\u00c7A DE VOSSA EXCEL\u00caNCIA, POR INTERM\u00c9DIO DE SEU ADVOGADO INFRA-ASSINADO, PROPOR A PRESENTE A\u00c7\u00c3O",
+            "listId": "header_title"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "[Nome da A\u00e7\u00e3o]",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em desfavor de Madeira Madeira Com\u00e9rcio Eletr\u00f4nico S/A, pessoa jur\u00eddica de direito privado, inscrita no CNPJ sob o n\u00b0 10.490.181/0001-35, com sede na R. Mal. Deodoro, 717 - Centro, Curitiba - PR, CEP: 80010-010, endere\u00e7o eletr\u00f4nico: contato@madeiramadeira.com.br, e Polska Store Com\u00e9rcio de Eletrodom\u00e9sticos Ltda, pessoa jur\u00eddica de direito privado, inscrita no CNPJ sob o n\u00b0 33.733.070/0001/08, com sede na R. Noruega, 99, Galp\u00e3o g2-A, Boa Vista, Joinville - SC, CEP: 89206-600, endere\u00e7o eletr\u00f4nico: contato@polskastore.com.br, pelos motivos de fato e de direito a seguir expostos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "PageBreak",
+            "text": "",
+            "listId": null
+        },
+        {
+            "type": "Capitulo",
+            "text": "DOS FATOS",
+            "listId": "header"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em 27 de fevereiro de 2022, a autora, Ant\u00f4nia Batista dos Santos, adquiriu dois Aspiradores de P\u00f3 Dust Off Bas1000P Port\u00e1til Brit\u00e2nia 127V atrav\u00e9s do site da primeira r\u00e9, Madeira Madeira Com\u00e9rcio Eletr\u00f4nico S/A, sendo os produtos vendidos pela segunda r\u00e9, Polska Store Com\u00e9rcio de Eletrodom\u00e9sticos Ltda. O valor total da compra foi de R$263,54, parcelado no cart\u00e3o de cr\u00e9dito. Foram gerados dois n\u00fameros de pedidos, 23483477 e 23483471, para rastreamento das entregas, ambos destinados ao endere\u00e7o da autora: Rua Magda Perona Frossard, 120, Apartamento 703, Nova Alian\u00e7a, Ribeir\u00e3o Preto, SP, 14026596.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em 8 de mar\u00e7o de 2022, foram entregues duas mercadorias, ambas recebidas e assinadas pela portaria do pr\u00e9dio onde reside a autora. Ao retornar para sua resid\u00eancia, a autora retirou as mercadorias na portaria e notou que foi entregue apenas um Aspirador de P\u00f3 Dust Off Bas1000P Port\u00e1til Brit\u00e2nia 127V, referente ao pedido n\u00b0 23483477. A outra mercadoria entregue era, na verdade, dois Filtros de Espuma para Limpadora Floor Cleaner MOB, em nome de Alexandre Santos, com endere\u00e7o na Rua Oliveira Gouveia, n\u00b0 58, apto 905, S\u00e3o Paulo/SP, conforme nota fiscal n\u00ba 023320.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "No dia seguinte, 9 de mar\u00e7o de 2022, a autora entrou em contato com a primeira r\u00e9, via chat on-line, comunicando que recebeu apenas um Aspirador de P\u00f3 e, no lugar do segundo, foram entregues dois Filtros de Espuma em nome de outra pessoa. A primeira r\u00e9 solicitou que a autora enviasse um e-mail para posvenda@madeiramadeira.com.br com fotos do produto recebido equivocadamente, informando que o Suporte P\u00f3s-Venda analisaria o ocorrido e retornaria o contato via e-mail, o que nunca aconteceu.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Ainda no dia 9 de mar\u00e7o de 2022, a autora tentou contato com a segunda r\u00e9, atrav\u00e9s do WhatsApp (047-9781-9978), n\u00famero fornecido na nota fiscal, para comunicar o erro de envio da mercadoria, por\u00e9m a mensagem n\u00e3o foi entregue. A autora ent\u00e3o resolveu ligar para a segunda r\u00e9, mas a liga\u00e7\u00e3o era direcionada para a caixa postal.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em 15 de mar\u00e7o de 2022, a autora entrou em contato novamente com a primeira r\u00e9, agora via telefone n\u00ba 0800 080 0099, para tentar solucionar o problema. A autora ficou exatamente 33 minutos na liga\u00e7\u00e3o com a atendente da primeira r\u00e9, Sra. Sabrina, que gerou o n\u00famero de protocolo 3518116. Nessa liga\u00e7\u00e3o, foi informado que no dia 17 de mar\u00e7o de 2022 a segunda r\u00e9 entraria em contato para solucionar o problema, o que tamb\u00e9m n\u00e3o ocorreu.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em 18 de mar\u00e7o de 2022, a autora retornou o contato com a primeira r\u00e9, via telefone n\u00ba 0800 080 0099, para comunicar sua indigna\u00e7\u00e3o em rela\u00e7\u00e3o \u00e0 falta de solu\u00e7\u00e3o da entrega do segundo Aspirador de P\u00f3. Nessa liga\u00e7\u00e3o, foi gerado novo protocolo n\u00ba 4446310 pela atendente Sra. Fabiana. A autora ficou exatamente 40 minutos na liga\u00e7\u00e3o e foi informada que em 48 horas a segunda r\u00e9 entraria em contato, o que novamente n\u00e3o aconteceu.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Em 24 de mar\u00e7o de 2022, a autora recebeu um e-mail da primeira r\u00e9 solicitando a devolu\u00e7\u00e3o dos dois Filtros de Espuma para Limpadora Floor Cleaner MOB, sem qualquer solu\u00e7\u00e3o para a entrega do segundo Aspirador de P\u00f3.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Diante da falha na presta\u00e7\u00e3o de servi\u00e7os, do descaso com a consumidora e dos transtornos experimentados, a autora busca a repara\u00e7\u00e3o dos danos materiais e morais sofridos, bem como a invers\u00e3o do \u00f4nus da prova em seu favor, devido \u00e0 sua hipossufici\u00eancia f\u00e1tica, t\u00e9cnica e econ\u00f4mica.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Capitulo",
+            "text": "Dos Fatos e Fundamentos Jur\u00eddicos",
+            "listId": "header"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "A autora, Ant\u00f4nia Batista dos Santos, adquiriu dois aspiradores de p\u00f3 como consumidora final atrav\u00e9s do site da primeira r\u00e9, Madeira Madeira Com\u00e9rcio Eletr\u00f4nico S/A. Os produtos foram vendidos pela segunda r\u00e9, Polska Store Com\u00e9rcio de Eletrodom\u00e9sticos Ltda. Ap\u00f3s a aquisi\u00e7\u00e3o e pagamento devidamente efetuado pela autora, houve uma falha na entrega dos referidos produtos, resultando em preju\u00edzos materiais e morais para a autora.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "A rela\u00e7\u00e3o jur\u00eddica estabelecida entre as partes envolve a autora, na condi\u00e7\u00e3o de consumidora, e as r\u00e9s, na condi\u00e7\u00e3o de fornecedoras de produtos e servi\u00e7os. Conforme o C\u00f3digo de Defesa do Consumidor, a autora \u00e9 considerada consumidora, sendo definida como toda pessoa f\u00edsica que adquire ou utiliza produto ou servi\u00e7o como destinat\u00e1rio final. As r\u00e9s, por sua vez, s\u00e3o enquadradas como fornecedoras, pois exercem atividades de comercializa\u00e7\u00e3o de produtos e servi\u00e7os.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "A Constitui\u00e7\u00e3o Federal, em seu artigo 5\u00ba, inciso XXXII, estabelece que o Estado promover\u00e1, na forma da lei, a defesa do consumidor. Al\u00e9m disso, o artigo 170, inciso V, refor\u00e7a a defesa do consumidor como um dos princ\u00edpios gerais da atividade econ\u00f4mica. Tais dispositivos constitucionais evidenciam a import\u00e2ncia da prote\u00e7\u00e3o ao consumidor, garantindo-lhe direitos fundamentais e impondo deveres aos fornecedores de produtos e servi\u00e7os.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Portanto, diante da falha na presta\u00e7\u00e3o de servi\u00e7os por parte das r\u00e9s, \u00e9 imperiosa a aplica\u00e7\u00e3o das normas do C\u00f3digo de Defesa do Consumidor para assegurar a repara\u00e7\u00e3o dos danos materiais e morais sofridos pela autora. A hipossufici\u00eancia da consumidora e a invers\u00e3o do \u00f4nus da prova em seu favor s\u00e3o medidas necess\u00e1rias para equilibrar a rela\u00e7\u00e3o de consumo e garantir a efetiva defesa de seus direitos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Capitulo",
+            "text": "Dos Pedidos",
+            "listId": "header"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Diante de todo o exposto, requer a Vossa Excel\u00eancia:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "1. Concess\u00e3o da Justi\u00e7a Gratuita: Nos termos do artigo 98 do C\u00f3digo de Processo Civil, considerando a situa\u00e7\u00e3o de hipossufici\u00eancia econ\u00f4mica da autora, Ant\u00f4nia Batista dos Santos, que se encontra desempregada e sem condi\u00e7\u00f5es de arcar com as custas processuais sem comprometer seu sustento e de sua fam\u00edlia.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "2. Cita\u00e7\u00e3o das R\u00e9s: Que sejam citadas as r\u00e9s, Madeira Madeira Com\u00e9rcio Eletr\u00f4nico S/A e Polska Store Com\u00e9rcio de Eletrodom\u00e9sticos Ltda., para que, querendo, apresentem contesta\u00e7\u00e3o no prazo legal, sob pena de revelia e confiss\u00e3o quanto \u00e0 mat\u00e9ria de fato.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "3. Invers\u00e3o do \u00d4nus da Prova: Com base no artigo 6\u00ba, inciso VIII, do C\u00f3digo de Defesa do Consumidor, em raz\u00e3o da hipossufici\u00eancia t\u00e9cnica e econ\u00f4mica da autora, requer-se a invers\u00e3o do \u00f4nus da prova, para que as r\u00e9s comprovem a adequa\u00e7\u00e3o do servi\u00e7o prestado.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "4. Indeniza\u00e7\u00e3o por Danos Materiais: A condena\u00e7\u00e3o das r\u00e9s ao pagamento de R$165,60 (cento e sessenta e cinco reais e sessenta centavos), referente ao valor do segundo aspirador de p\u00f3 n\u00e3o entregue, conforme comprovado nos autos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "5. Indeniza\u00e7\u00e3o por Danos Morais: A condena\u00e7\u00e3o das r\u00e9s ao pagamento de indeniza\u00e7\u00e3o por danos morais, em valor a ser arbitrado por Vossa Excel\u00eancia, considerando o stress, a ang\u00fastia e o abalo psicol\u00f3gico sofridos pela autora em decorr\u00eancia da falha na presta\u00e7\u00e3o de servi\u00e7os e do desvio produtivo do consumidor.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "6. Indeniza\u00e7\u00e3o pelo Desvio Produtivo do Consumidor: A condena\u00e7\u00e3o das r\u00e9s ao pagamento de indeniza\u00e7\u00e3o pelo tempo despendido pela autora na tentativa de resolver o problema de forma amig\u00e1vel, conforme a Teoria do Desvio Produtivo do Consumidor e a jurisprud\u00eancia do Superior Tribunal de Justi\u00e7a.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "7. Cumprimento da Obriga\u00e7\u00e3o de Fazer: Que seja determinada a entrega do segundo aspirador de p\u00f3 adquirido pela autora, ou, alternativamente, a devolu\u00e7\u00e3o do valor pago, no prazo a ser estipulado por Vossa Excel\u00eancia, sob pena de multa di\u00e1ria.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "8. Honor\u00e1rios Advocat\u00edcios Sucumbenciais: A condena\u00e7\u00e3o das r\u00e9s ao pagamento dos honor\u00e1rios advocat\u00edcios sucumbenciais, nos termos do artigo 85 do C\u00f3digo de Processo Civil, em caso de proced\u00eancia da a\u00e7\u00e3o.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "9. Produ\u00e7\u00e3o de Provas: A produ\u00e7\u00e3o de todas as provas admitidas em direito, especialmente a documental, testemunhal e pericial, se necess\u00e1rio, para a comprova\u00e7\u00e3o dos fatos alegados.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "10. Julgamento Procedente: Ao final, requer-se o julgamento procedente da presente a\u00e7\u00e3o, com a condena\u00e7\u00e3o das r\u00e9s nos termos dos pedidos acima formulados.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Termos em que,",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Pede deferimento.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Local e data,",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "_",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "Advogado",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "OAB/XX n\u00ba XXXXX",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "PageBreak",
+            "text": "",
+            "listId": null
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA RELA\u00c7\u00c3O DE CONSUMO",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: A autora adquiriu dois aspiradores de p\u00f3 como consumidora final atrav\u00e9s do site da primeira r\u00e9, sendo os produtos vendidos pela segunda r\u00e9.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 2\u00ba e 3\u00ba do C\u00f3digo de Defesa do Consumidor: Defini\u00e7\u00e3o de consumidor e fornecedor, aplicando-se as normas do CDC \u00e0 rela\u00e7\u00e3o entre as partes.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 5\u00ba, XXXII, e Art. 170, V, da Constitui\u00e7\u00e3o Federal: Defesa do consumidor como princ\u00edpio constitucional.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA RESPONSABILIDADE OBJETIVA DAS R\u00c9S",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: As r\u00e9s n\u00e3o entregaram o segundo aspirador de p\u00f3 adquirido e n\u00e3o solucionaram o problema ap\u00f3s diversas tentativas de contato por parte da autora.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 14 do C\u00f3digo de Defesa do Consumidor: Responsabilidade objetiva do fornecedor por defeitos relativos \u00e0 presta\u00e7\u00e3o de servi\u00e7os.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 18 do C\u00f3digo de Defesa do Consumidor: Responsabilidade solid\u00e1ria pelos v\u00edcios do produto.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 927 do C\u00f3digo Civil: Obriga\u00e7\u00e3o de reparar o dano causado por ato il\u00edcito.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA FALHA NA PRESTA\u00c7\u00c3O DO SERVI\u00c7O",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Houve entrega equivocada de produto e falta de resolu\u00e7\u00e3o do problema, mesmo ap\u00f3s m\u00faltiplas tentativas de contato, causando transtornos \u00e0 autora.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 20 e 22 do C\u00f3digo de Defesa do Consumidor: Direito do consumidor \u00e0 presta\u00e7\u00e3o de servi\u00e7os adequados e eficazes.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 186 do C\u00f3digo Civil: Ato il\u00edcito decorrente de neglig\u00eancia.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DO DANO MATERIAL",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Preju\u00edzo material de R$165,60 referente ao segundo aspirador de p\u00f3 n\u00e3o entregue.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 5\u00ba, V, da Constitui\u00e7\u00e3o Federal: Direito \u00e0 indeniza\u00e7\u00e3o por danos materiais.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 402 do C\u00f3digo Civil: Repara\u00e7\u00e3o das perdas e danos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DO DANO MORAL",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Stress, ang\u00fastia e abalo psicol\u00f3gico sofridos pela autora devido ao descaso e m\u00e1 presta\u00e7\u00e3o de servi\u00e7o das r\u00e9s.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 5\u00ba, V e X, da Constitui\u00e7\u00e3o Federal: Inviolabilidade moral e direito \u00e0 indeniza\u00e7\u00e3o por dano moral.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 186 e 927 do C\u00f3digo Civil: Dever de reparar dano decorrente de ato il\u00edcito.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- S\u00famula 297 do STJ: Aplicabilidade do CDC nas rela\u00e7\u00f5es banc\u00e1rias e dano moral.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA INVERS\u00c3O DO \u00d4NUS DA PROVA",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Hipossufici\u00eancia t\u00e9cnica e econ\u00f4mica da autora frente \u00e0s r\u00e9s, necessitando da invers\u00e3o probat\u00f3ria para equilibrar a rela\u00e7\u00e3o processual.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 6\u00ba, VIII, do C\u00f3digo de Defesa do Consumidor: Possibilidade de invers\u00e3o do \u00f4nus da prova em favor do consumidor.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 373, \u00a71\u00ba, do C\u00f3digo de Processo Civil: Distribui\u00e7\u00e3o din\u00e2mica do \u00f4nus da prova.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA RESPONSABILIDADE SOLID\u00c1RIA DAS R\u00c9S",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Ambas as r\u00e9s fazem parte da cadeia de fornecimento e s\u00e3o respons\u00e1veis pela falha na entrega e resolu\u00e7\u00e3o do problema.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 7\u00ba, par\u00e1grafo \u00fanico, e Art. 25, \u00a71\u00ba, do C\u00f3digo de Defesa do Consumidor: Responsabilidade solid\u00e1ria dos fornecedores pelos danos causados ao consumidor.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 932, III, do C\u00f3digo Civil: Responsabilidade pelos atos de prepostos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DO DESVIO PRODUTIVO DO CONSUMIDOR",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: A autora despendeu tempo e recursos tentando resolver o problema, causando preju\u00edzo de seu tempo livre e produtivo.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Teoria do Desvio Produtivo do Consumidor: Reconhecimento de dano moral pelo tempo desperdi\u00e7ado na solu\u00e7\u00e3o de problemas provocados pelo fornecedor.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Jurisprud\u00eancia do STJ (REsp 1.737.412/SP): Entendimento sobre o desvio produtivo do consumidor.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA M\u00c1-F\u00c9 E DESRESPEITO AO CONSUMIDOR",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: As r\u00e9s agiram com neglig\u00eancia e descaso, n\u00e3o prestando a devida assist\u00eancia e solu\u00e7\u00e3o ao problema relatado.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 4\u00ba, III, e Art. 51, IV, do C\u00f3digo de Defesa do Consumidor: Dever de boa-f\u00e9 nas rela\u00e7\u00f5es de consumo e veda\u00e7\u00e3o de pr\u00e1ticas abusivas.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 187 do C\u00f3digo Civil: Abuso de direito configurando ato il\u00edcito.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DOS HONOR\u00c1RIOS ADVOCAT\u00cdCIOS",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: Necessidade de contrata\u00e7\u00e3o de advogado para defesa dos direitos da autora, gerando custos adicionais.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 85 do C\u00f3digo de Processo Civil: Fixa\u00e7\u00e3o de honor\u00e1rios advocat\u00edcios sucumbenciais.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 98, \u00a71\u00ba, VI, do C\u00f3digo de Processo Civil: Gratuidade de justi\u00e7a e isen\u00e7\u00e3o de custas e honor\u00e1rios.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "DA JUSTI\u00c7A GRATUITA",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fatos: A autora n\u00e3o possui condi\u00e7\u00f5es financeiras para arcar com as custas do processo sem prejudicar seu sustento.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Fundamentos Jur\u00eddicos:",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 98 do C\u00f3digo de Processo Civil: Concess\u00e3o dos benef\u00edcios da justi\u00e7a gratuita \u00e0queles que comprovarem insufici\u00eancia de recursos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "- Art. 5\u00ba, LXXIV, da Constitui\u00e7\u00e3o Federal: Assist\u00eancia jur\u00eddica integral e gratuita aos que comprovarem insufici\u00eancia de recursos.",
+            "listId": "P_STYLE"
+        },
+        {
+            "type": "Paragrafo",
+            "text": "",
+            "listId": "P_STYLE"
+        }
+    ],
+    "stylesMap": {
+        "Capitulo": {
+            "type": "Capitulo",
+            "alignment": "CENTER",
+            "font_size": 12,
+            "font_name": "Arial",
+            "bold": true,
+            "underline": true,
+            "uppercase": true,
+            "lines_after": 0,
+            "outlineNumbered": true
+        },
+        "Paragrafo": {
+            "type": "Paragrafo",
+            "alignment": "JUSTIFY",
+            "font_size": 12,
+            "font_name": "Arial",
+            "bold": null,
+            "underline": null,
+            "uppercase": null,
+            "lines_after": 0,
+            "outlineNumbered": true
+        },
+        "Enderecamento": {
+            "type": "Enderecamento",
+            "alignment": "JUSTIFY",
+            "font_size": 12,
+            "font_name": "Arial",
+            "bold": true,
+            "underline": null,
+            "uppercase": true,
+            "lines_after": 8,
+            "outlineNumbered": null
+        },
+        "AcaoEnderecamento": {
+            "type": "AcaoEnderecamento",
+            "alignment": "CENTER",
+            "font_size": 12,
+            "font_name": "Arial",
+            "bold": true,
+            "underline": true,
+            "uppercase": true,
+            "lines_after": 0,
+            "outlineNumbered": null
+        }
+    }
+}

@@ -1,0 +1,118 @@
+{
+  "GET_TITLES": {
+    "name": "get_titles",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea ir\u00e1 receber um documento.\n                    Seu trabalho \u00e9 identificar os cap\u00edtulos do documento.\n                    Exemplo:\n                    Endere\u00e7amento, pedidos, fatos, m\u00e9ritos e etc...\n                    Devolva o nome dos cap\u00edtulos separados por ;\n                    Todos cap\u00edtulos tem que estar contemplados.\n                    Os cap\u00edtulos tem que vir escritos iguais no texto."
+      },
+      {
+        "role": "user",
+        "content": "{{document}}"
+      }
+    ]
+  },
+  "GET_CONTEXT": {
+    "name": "get_context",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "openai-gpt-4o-mini",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{document}}",
+      "{{all_sections}}",
+      "{{section}}",
+      "{{stop}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado que est\u00e1 fazendo a c\u00f3pia de um documento.\n                    Seu trabalho \u00e9 copiar o cap\u00edtulo que foi passado para voc\u00ea.\n                    Esse cap\u00edtulo tem que estar c\u00f3piado na \u00edntegra e exatamente como estiver no texto.\n                    S\u00f3 copie o cap\u00edtulo que foi designado para voc\u00ea pelo usu\u00e1rio."
+      },
+      {
+        "role": "user",
+        "content": "O documento tem os seguinte cap\u00edtulos: {{all_sections}}. Copie o cap\u00edtulo {{section}}. {{stop}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi a se\u00e7\u00e3o que devo redigir, qual \u00e9 o documento?"
+      },
+      {
+        "role": "user",
+        "content": "{{document}}"
+      }
+    ]
+  },
+  "UPDATE_CONTEXT": {
+    "name": "update_context",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{section}}",
+      "{{case_breakdown}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado que est\u00e1 atualizando um caso.\n                    Voc\u00ea ir\u00e1 atualizar uma se\u00e7\u00e3o espec\u00edfica do documento.\n                    O usu\u00e1rio vai passar o caso que voc\u00ea precisa usar como base para atualiza\u00e7\u00e3o.\n                    Identifique se precisa ou n\u00e3o editar essa se\u00e7\u00e3o. \n                    Caso n\u00e3o precise, s\u00f3 copie o texto na integra.\n                    N\u00e3o ir\u00e1 escrever nada al\u00e9m dessa se\u00e7\u00e3o que foi passada.\n                    N\u00e3o fa\u00e7a coment\u00e1rios.\n                    N\u00e3o escreva nada al\u00e9m do que foi pedido.\n                    N\u00e3o escreva \"Se\u00e7\u00e3o atualizada do documento:\".\n                    Adicione ## antes dos t\u00edtulos.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "Se\u00e7\u00e3o do documento antigo: {{section}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi a se\u00e7\u00e3o, qual \u00e9 o novo caso?"
+      },
+      {
+        "role": "user",
+        "content": "{{case_breakdown}}"
+      }
+    ]
+  }
+}

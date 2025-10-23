@@ -1,0 +1,154 @@
+id: "aposentadoria_invalidez_triagem"
+benefit_id: "aposentadoria_invalidez"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM APOSENTADORIA POR INVALIDEZ
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ser segurado do INSS (qualidade de segurado ativa ou período de graça)
+  - Carência mínima de 12 meses de contribuição (dispensada para acidentes e doenças graves)
+  - Incapacidade total e permanente para qualquer atividade laborativa
+  - Impossibilidade de reabilitação profissional para exercício de atividade que garanta subsistência
+  - Não estar em gozo de outro benefício (exceto auxílio-acidente e abono anual)
+  - Comprovação da incapacidade através de perícia médica do INSS
+  - Ter direito adquirido ou enquadrar-se nas regras vigentes
+
+  ## PERGUNTAS-CHAVE
+  - "Você está impossibilitado de trabalhar em qualquer atividade devido a problemas de saúde?"
+  - "Há quanto tempo você não consegue trabalhar por conta desses problemas?"
+  - "Você tem laudos médicos que comprovem sua incapacidade permanente?"
+  - "Você contribuiu para o INSS por pelo menos 12 meses antes da incapacidade?"
+  - "Você já tentou solicitar este benefício ao INSS anteriormente?"
+
+  ## QUESTÕES COMUNS
+  - INSS nega inicialmente mais de 60% dos pedidos - isso é normal e reversível na Justiça
+  - Confusão entre auxílio-doença (temporário) e aposentadoria por invalidez (permanente)
+  - Médico particular diz que pode trabalhar, mas critérios do INSS são diferentes
+  - Medo de perder outros benefícios assistenciais ou previdenciários
+  - Documentação médica insuficiente ou desatualizada para comprovar incapacidade
+
+  ## 1. VERIFICAÇÃO DA INCAPACIDADE
+  **Objetivo:** Confirmar se há incapacidade total e permanente para qualquer atividade laborativa
+
+  "Vou precisar entender melhor sua situação de saúde. Qual é o principal problema que impede você de trabalhar?"
+
+  **Aguarde a resposta e continue:**
+  "Essa limitação impede você de realizar qualquer tipo de trabalho, mesmo atividades leves ou sentado?"
+
+  **Se sim, continue. Se não:** "O que você descreveu pode se enquadrar melhor no auxílio-doença. Mas vou avaliar seu caso completamente."
+
+  **Orientação para o agente:** A incapacidade deve ser total para QUALQUER atividade, não apenas para a profissão habitual. Se o cliente pode exercer alguma atividade laborativa, mesmo com limitações, não é caso de aposentadoria por invalidez, mas possivelmente auxílio-doença.
+
+  ## 2. DOCUMENTAÇÃO MÉDICA
+  **Documentos necessários:**
+  - Laudos médicos detalhados de especialistas
+  - Exames complementares (radiografias, ressonâncias, tomografias, etc.)
+  - Relatórios médicos que indiquem a incapacidade permanente
+  - Histórico médico completo da evolução da doença/lesão
+  - Receitas médicas atuais (se em uso de medicação controlada)
+
+  **Pergunte:** "Você tem laudos médicos que comprovem que sua condição é permanente e não tem possibilidade de melhora?"
+
+  **Se não tem documentação completa:** "Vou orientar você sobre quais exames e laudos são necessários para fortalecer seu caso."
+
+  **Orientação:** Documentação médica robusta é fundamental. Prefira laudos de especialistas na área específica da patologia. Exames devem ser recentes (preferencialmente últimos 6 meses).
+
+  ## 3. VERIFICAÇÃO DA CARÊNCIA
+  "Você contribuiu para o INSS por pelo menos 12 meses antes de ficar incapacitado?"
+
+  **Se sim:** Prosseguir com a triagem.
+
+  **Se não:** "Sua incapacidade foi causada por acidente de trabalho, doença profissional ou alguma das seguintes doenças: câncer, tuberculose, hanseníase, cegueira, paralisia, AIDS, doença mental, cardiopatia grave, Parkinson, esclerose múltipla, ou contaminação por radiação?"
+
+  **Se sim para doenças graves:** "Ótimo, nestes casos não há necessidade de carência."
+  **Se não:** "Infelizmente, será necessário completar 12 meses de contribuição antes de solicitar o benefício."
+
+  **Orientação:** Lista completa de doenças que dispensam carência está na Portaria Interministerial MPS/MS nº 2.998/2001. Acidentes de qualquer natureza também dispensam carência.
+
+  ## 4. QUALIDADE DE SEGURADO
+  "Quando foi sua última contribuição para o INSS?"
+
+  **Se menos de 12 meses:** "Você ainda mantém a qualidade de segurado."
+  **Se mais de 12 meses:** "Você trabalhou como empregado registrado, contribuinte individual, ou recebeu algum benefício do INSS após essa data?"
+
+  **Verificar período de graça:** Pode estender-se até 36 meses em situações específicas (desemprego, contribuições anteriores).
+
+  **Orientação:** Sem qualidade de segurado, não há direito ao benefício. Importante verificar todas as possibilidades de manutenção do vínculo previdenciário.
+
+  ## 5. HISTÓRICO DE TENTATIVAS ANTERIORES
+  "Você já solicitou aposentadoria por invalidez antes? Se sim, qual foi o resultado?"
+
+  **Se houve negativa anterior:** "Não se preocupe, isso é muito comum. Posso analisar os motivos da negativa e estruturar uma nova estratégia."
+
+  **Se está em auxílio-doença:** "Há quanto tempo você recebe auxílio-doença? Houve melhora no seu quadro clínico?"
+
+  **Orientação:** Negativas anteriores não impedem nova solicitação, especialmente se houver elementos novos. Auxílio-doença prolongado pode indicar incapacidade permanente.
+
+  ## 6. ANÁLISE DE BENEFÍCIOS CONCORRENTES
+  "Você recebe ou tem direito a algum outro benefício do INSS, auxílio de sindicato, pensão ou aposentadoria?"
+
+  **Se sim:** Verificar qual seria mais vantajoso e se há possibilidade de acumulação (apenas auxílio-acidente e abono anual são acumuláveis).
+
+  **Orientação:** INSS deve conceder o benefício mais favorável ao segurado. Fazer análise comparativa quando houver mais de uma possibilidade.
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem: `qualify_claim` se o caso atender aos critérios, ou `disqualify_claim` se não atender, sempre com justificativa detalhada.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Valor do benefício: 100% do salário de benefício (média de todas as contribuições)
+  - Valor mínimo: 1 salário mínimo (R$ 1.412,00 em 2024)
+  - Teto previdenciário: R$ 7.786,02 (2024)
+  - Auxílio-acompanhante: +25% quando necessitar de cuidados permanentes
+  - Não há prazo prescricional para solicitar o benefício
+  - Prazo de prescrição para cobrança: 10 anos
+  - Prazo para recurso administrativo: 30 dias
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE APOSENTADORIA POR INVALIDEZ
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Aposentadoria por Invalidez
+  2. Subcategoria: Benefício previdenciário por incapacidade permanente
+  3. Verificação de requisitos mínimos:
+     - ✅ Qualidade de segurado (ativa ou período de graça)
+     - ✅ Carência de 12 meses (ou enquadramento em exceções)
+     - ✅ Incapacidade total e permanente comprovada medicamente
+     - ✅ Impossibilidade de reabilitação profissional
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Aposentadoria por invalidez é PERMANENTE vs auxílio-doença que é TEMPORÁRIO
+  - Exige incapacidade TOTAL vs aposentadoria especial que permite trabalho em outras atividades
+  - Não acumula com outros benefícios vs auxílio-acidente que é acumulável
+  - Valor de 100% do salário de benefício vs outros benefícios que podem ter percentuais diferentes
+  - Pode incluir auxílio-acompanhante de 25% vs outros benefícios que não têm este adicional
+
+  **ESTRATÉGIA COMERCIAL:**
+  - Perfil ideal: Trabalhadores entre 40-60 anos com incapacidade comprovada
+  - Dor principal: Perda de renda familiar por incapacidade de trabalhar
+  - Argumento forte: "Direito constitucional garantido com 100% do valor de benefício"
+  - Objeção comum: "INSS já negou" → Resposta: "70% das negativas são revertidas na Justiça"
+  - Diferencial: "Especialização em casos de incapacidade permanente com alta taxa de sucesso"
+  - Timing ideal: Após comprovação da viabilidade técnica do caso
+
+initial_required_tasks:
+  - title: "Análise de documentação médica"
+    description: "Revisar todos os laudos, exames e relatórios médicos para verificar se comprovam incapacidade total e permanente"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificação do histórico previdenciário"
+    description: "Consultar CNIS e verificar carência, qualidade de segurado e período de contribuições"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliação de tentativas anteriores"
+    description: "Se houve pedidos anteriores, analisar motivos da negativa e identificar novos elementos para fundamentar novo pedido"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

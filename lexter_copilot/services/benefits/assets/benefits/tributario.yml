@@ -1,0 +1,13 @@
+isencao_ir_doenca:
+  id: "isencao_ir_doenca"
+  name: "Isenção de IR por Doença Grave"
+  description: "Pedido de isenção de imposto de renda para portadores de doenças graves especificadas em lei, incluindo restituição de valores pagos indevidamente."
+  category: "tributario"
+  first_benefit_stage_id: "isencao_ir_doenca_triagem"
+
+restituicao_tributos:
+  id: "restituicao_tributos"
+  name: "Restituição de Tributos Indevidos (IPVA roubado etc.)"
+  description: "Ações para restituição de tributos pagos indevidamente, como IPVA de veículos roubados, taxas ilegais, impostos em duplicidade."
+  category: "tributario"
+  first_benefit_stage_id: "restituicao_tributos_triagem"

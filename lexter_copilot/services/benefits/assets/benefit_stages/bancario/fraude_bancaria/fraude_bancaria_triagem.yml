@@ -1,0 +1,399 @@
+id: "fraude_bancaria_triagem"
+benefit_id: "fraude_bancaria"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM GOLPE / FRAUDE BANCÁRIA (PIX)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ter conta bancária e/ou cartão de uma instituição financeira
+  - Operação não autorizada devidamente contestada junto ao banco
+  - Prejuízo financeiro comprovado (valor subtraído da conta)
+  - Comunicação imediata ao banco após conhecimento da fraude
+  - Prazo prescricional de até 5 anos do conhecimento do fato
+  - Não ter agido com negligência grave ou culpa exclusiva
+  - Documentação mínima para comprovação (extratos, protocolos)
+
+  ## PERGUNTAS-CHAVE
+  - "Que tipo de operação não autorizada aconteceu?"
+  - "Qual foi o valor total do prejuízo?"
+  - "Quando você descobriu a fraude?"
+  - "Você comunicou imediatamente o banco?"
+  - "O banco estornou algum valor ou negou totalmente?"
+  - "Você tem os extratos e protocolos de atendimento?"
+  - "Como acredita que os dados foram obtidos pelos golpistas?"
+
+  ## QUESTÕES COMUNS
+  - Demora excessiva para comunicar o banco (mais de 30 dias)
+  - Negligência do cliente (senhas compartilhadas, links suspeitos)
+  - Operações feitas com dados corretos e dispositivos habituais
+  - Falta de documentação comprobatória
+  - Prazo prescricional ultrapassado (mais de 5 anos)
+  - Acordo final já assinado ou processo ativo
+  - Banco comprovou autenticidade das operações
+
+  ## 1. DADOS PESSOAIS E INSTITUIÇÃO
+
+  **Informações fundamentais:**
+  - "Qual é o seu nome completo e CPF?"
+  - "Qual é o melhor telefone ou e-mail para contato?"
+  - "Em que cidade e estado você mora?"
+  - "Qual banco/instituição financeira foi afetada?"
+  - "Que tipo de conta você possui (corrente, poupança, cartão)?"
+
+  **Orientação:** Se o cliente possui conta em múltiplos bancos afetados, cada caso deve ser tratado separadamente. Registrar todas as instituições envolvidas.
+
+  ## 2. TIPO DE FRAUDE/GOLPE
+
+  **Identificação do problema principal:**
+  "Que tipo de operação não autorizada aconteceu com sua conta?"
+
+  ### CATEGORIAS PRINCIPAIS:
+
+  **PIX NÃO AUTORIZADO (mais comum)**
+  - Transferências Pix realizadas sem autorização do titular
+  - Chave Pix cadastrada indevidamente em nome da vítima
+  - Golpe do falso sequestro/emergência médica
+  - Engenharia social para obter dados e senhas
+  - Pix programado sem conhecimento do cliente
+  - Golpe do "motoboy" ou entrega falsa
+  - Fraude em Pix via QR Code malicioso
+
+  **CARTÃO CLONADO/FRAUDE DE CARTÃO**
+  - Compras presenciais realizadas com cartão clonado
+  - Compras online com dados do cartão vazados
+  - Saque em caixa eletrônico não autorizado
+  - Cartão virtual comprometido para e-commerce
+  - Compras por aproximação (NFC) fraudulentas
+  - Recarga de cartão de transporte ou celular
+  - Golpe da "maquininha alterada"
+
+  **EMPRÉSTIMOS/FINANCIAMENTOS NÃO SOLICITADOS**
+  - Contratos de crédito pré-aprovado fraudulentos
+  - Refinanciamentos de dívidas não autorizados
+  - Seguros e produtos bancários contratados indevidamente
+  - Consignado fraudulento para aposentados
+  - Cartão de crédito solicitado sem autorização
+  - Abertura de conta sem conhecimento do titular
+
+  **TRANSFERÊNCIAS BANCÁRIAS TRADICIONAIS**
+  - TED/DOC realizadas sem autorização
+  - Débitos automáticos indevidos
+  - Operações via internet banking com login comprometido
+  - Transferências agendadas fraudulentamente
+  - Boletos alterados (troca de beneficiário)
+
+  **GOLPES DIGITAIS E ENGENHARIA SOCIAL**
+  - Phishing: sites falsos idênticos ao banco
+  - Apps maliciosos que capturam dados bancários
+  - WhatsApp clonado para aplicar golpes
+  - Fake news sobre PIX, auxílio emergencial ou benefícios
+  - Golpe do "teste do PIX" ou "PIX premiado"
+  - Golpe da "confirmação de dados" por telefone
+  - SMS ou e-mail falso de bloqueio de cartão
+
+  **INVASÃO DE CONTAS DIGITAIS**
+  - Acesso não autorizado ao internet banking
+  - Aplicativo do banco instalado em dispositivo do golpista
+  - Token digital comprometido
+  - Autenticação biométrica burlada
+  - Senha alterada sem conhecimento do titular
+  - Sessão do app mantida ativa em dispositivo de terceiro
+
+  **GOLPES ESPECÍFICOS CONTRA VULNERÁVEIS**
+  - Golpes contra idosos (aposentadoria, INSS)
+  - Fraudes contra beneficiários de programas sociais
+  - Golpes contra pessoas com deficiência
+  - Fraudes em saques de FGTS ou PIS/PASEP
+  - Golpe do "empréstimo garantido" para negativados
+
+  **Perguntas complementares:**
+  - "Como você acredita que conseguiram seus dados?"
+  - "Você clicou em algum link ou baixou algum aplicativo suspeito?"
+  - "Alguém pediu seus dados por telefone ou WhatsApp?"
+  - "Você compartilhou senhas ou dados com terceiros?"
+
+  ## 3. VALOR E PREJUÍZO FINANCEIRO
+
+  **Quantificação do dano:**
+  - "Qual foi o valor total subtraído da sua conta?"
+  - "Foram várias operações ou uma única?"
+  - "Em que datas ocorreram as operações?"
+  - "Você teve outros prejuízos além do valor roubado?"
+
+  **Orientações para cálculo:**
+  - Somar todas as operações fraudulentas não estornadas
+  - Considerar juros, taxas e IOF cobrados indevidamente
+  - Verificar se houve conta negativa por consequência
+  - Marcar possibilidade de danos morais
+
+  **Critério de competência:**
+  - Se ≤ R$ 60.720 (40 salários-mínimos): Juizado Especial
+  - Se > 40 SM: Vara Cível (advogado obrigatório)
+
+  ## 4. COMUNICAÇÃO AO BANCO E PROVIDÊNCIAS
+
+  **Verificação da comunicação:**
+  - "Quando você descobriu a fraude?"
+  - "Quanto tempo depois comunicou o banco?"
+  - "Como fez a comunicação (telefone, agência, app)?"
+  - "Tem número de protocolo de atendimento?"
+  - "O banco bloqueou imediatamente a conta/cartão?"
+
+  **Resposta da instituição:**
+  - "O banco estornou algum valor?"
+  - "Qual foi a resposta oficial do banco?"
+  - "Tem a negativa por escrito?"
+  - "Banco solicitou algum documento adicional?"
+  - "Banco abriu investigação interna?"
+
+  **Critérios importantes:**
+  - Comunicação deve ser imediata (até 30 dias é razoável)
+  - Protocolos de atendimento são fundamentais
+  - Banco tem 10 dias úteis para investigar e responder
+
+  ## 5. CIRCUNSTÂNCIAS DA FRAUDE
+
+  **Análise de negligência do cliente:**
+  - "Você compartilhou senhas, tokens ou códigos com alguém?"
+  - "Deixou cartão emprestado, perdeu ou foi furtado?"
+  - "Acessou internet banking em computador público ou rede WiFi aberta?"
+  - "Clicou em links suspeitos recebidos por SMS, WhatsApp ou e-mail?"
+  - "Baixou aplicativos de origem duvidosa ou não oficial?"
+  - "Recebeu ligações pedindo dados bancários e forneceu informações?"
+  - "Fotografou ou anotou senhas em local visível?"
+  - "Usou a mesma senha do banco em outros sites?"
+
+  **Medidas de segurança do cliente:**
+  - "Usa autenticação em dois fatores quando disponível?"
+  - "Mantém app do banco sempre atualizado?"
+  - "Verifica extratos bancários regularmente?"
+  - "Já havia sido vítima de golpe bancário antes?"
+  - "Costuma receber alertas do banco sobre movimentações?"
+  - "Tem limite configurado para Pix e transferências?"
+
+  **Casos especiais de análise:**
+  - **Idosos ou pessoas vulneráveis:** Avaliar capacidade de compreensão técnica
+  - **Dispositivos compartilhados:** Família usando mesmo celular/computador
+  - **Ambiente de trabalho:** Fraudes em empresas com múltiplos usuários
+  - **Viagens:** Operações em locais diferentes do habitual
+  - **Situações de emergência:** Golpes explorando urgência (sequestro falso, emergência médica)
+
+  **Orientações técnicas:**
+  - Negligência total (culpa exclusiva): desqualifica o caso
+  - Negligência parcial (concorrência de culpas): reduz indenização em 30-50%
+  - Vulnerabilidade do consumidor: responsabilidade integral do banco
+  - Falha sistêmica: responsabilidade integral do banco independente de negligência
+
+  ## 6. DOCUMENTAÇÃO E PROVAS
+
+  **Documentos essenciais obrigatórios:**
+  - "Você tem os extratos bancários completos das operações fraudulentas?"
+  - "Guardou os números de protocolo de todos os atendimentos com o banco?"
+  - "Tem as conversas/e-mails com respostas oficiais do banco?"
+  - "Possui comprovante da comunicação imediata da fraude?"
+  - "Banco forneceu relatório oficial das investigações internas?"
+
+  **Documentos policiais e administrativos:**
+  - "Fez boletim de ocorrência na polícia civil ou militar?"
+  - "Registrou ocorrência na delegacia eletrônica?"
+  - "Comunicou à FEBRABAN ou ao Banco Central?"
+  - "Abriu reclamação no Registrato (sistema BCB)?"
+
+  **Evidências técnicas da fraude:**
+  - "Tem prints ou gravação das tentativas de golpe (ligações, mensagens)?"
+  - "Salvou URLs de sites falsos que possa ter acessado?"
+  - "Tem comprovante de localização no momento da operação (GPS, fotos)?"
+  - "Banco forneceu dados técnicos da transação (IP, dispositivo, geolocalização)?"
+  - "Existe câmara de segurança do local onde estava quando ocorreu?"
+
+  **Documentos de padrão comportamental:**
+  - Histórico de transações dos últimos 6 meses para comparação
+  - Comprovantes de salário/renda para verificar compatibilidade
+  - Histórico de localização habitual (trabalho, residência)
+  - Comprovantes de que dispositivos eram de uso exclusivo
+
+  **Documentos médicos (se aplicável):**
+  - Atestados que comprovem incapacidade temporária
+  - Laudos psiquiátricos em casos de vulnerabilidade
+  - Receitas médicas que justifiquem uso de medicamentos
+
+  **Documentos contratuais:**
+  - Contrato de conta corrente e termos de uso
+  - Regulamento do cartão de crédito/débito
+  - Termos de uso do Pix e internet banking
+  - Comunicados do banco sobre sistemas de segurança
+
+  **Orientações específicas para documentação:**
+  - Mesmo sem documentação completa, continuar triagem
+  - Marcar "documentos pendentes" e orientar sobre obtenção
+  - Verificar possibilidade de requisição judicial dos dados
+  - Avaliar se documentos faltantes são críticos para o caso
+
+  ## 7. TENTATIVAS DE SOLUÇÃO ADMINISTRATIVA
+
+  **Verificação de reclamações:**
+  - "Reclamou no Banco Central (BCB)?"
+  - "Abriu reclamação no Procon?"
+  - "Usou o canal de ouvidoria do banco?"
+  - "Procurou órgãos de defesa do consumidor?"
+
+  **Critérios de tentativa frustrada:**
+  - Banco negou ressarcimento sem justificativa técnica
+  - Resposta inadequada ou fora do prazo legal
+  - Ofertas irrisórias sem base legal
+  - Falta de investigação adequada
+
+  **Orientação:** Tentativa administrativa não é obrigatória, mas demonstra boa-fé.
+
+  ## 8. PRAZO PRESCRICIONAL E PROCESSOS
+
+  **Verificação temporal:**
+  - "Quando exatamente descobriu a fraude?"
+  - "Quando comunicou o banco pela primeira vez?"
+  - "Já entrou com ação judicial sobre esse caso?"
+  - "Assinou algum acordo ou termo de quitação?"
+
+  **Regra prescricional:**
+  - Prazo: 5 anos do conhecimento do fato (CDC)
+  - Marco inicial: quando soube da operação fraudulenta
+  - Se ultrapassado, desqualificar automaticamente
+
+  **Verificação de processos:**
+  - Desqualificar se já existe processo ativo
+  - Desqualificar se houve acordo final assinado
+
+  ## 9. ANÁLISE DE RESPONSABILIDADE BANCÁRIA
+
+  **Fatores que favorecem o cliente:**
+  - Operação atípica (horário, valor, localização)
+  - Falha nos sistemas de segurança do banco
+  - Ausência de notificação prévia da transação
+  - Padrão inconsistente com histórico do cliente
+  - Múltiplas operações em sequência
+
+  **Fatores que podem prejudicar:**
+  - Operação com todos os dados corretos
+  - Uso do dispositivo habitual do cliente
+  - Operação dentro do padrão usual
+  - Demora excessiva para comunicar
+  - Evidência de negligência do cliente
+
+  ## 10. CONCLUSÃO
+
+  **Critérios de qualificação:**
+  - ✅ Prazo dentro do limite de 5 anos
+  - ✅ Operação fraudulenta comprovada
+  - ✅ Comunicação tempestiva ao banco
+  - ✅ Falha na segurança bancária ou responsabilidade objetiva
+  - ✅ Prejuízo financeiro documentado
+  - ✅ Ausência de negligência grave do cliente
+  - ✅ Documentação disponível ou recuperável
+  - ✅ Ausência de acordo final ou processo ativo
+
+  **Se todos os critérios atendidos:** QUALIFICAR
+  **Caso contrário:** DESQUALIFICAR (mencionar motivo específico)
+
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+
+  **Marco legal e prazos:**
+  - Prazo prescricional: 5 anos do conhecimento do fato (CDC art. 27)
+  - Marco inicial: quando o cliente soube da operação fraudulenta
+  - Responsabilidade objetiva das instituições financeiras (CDC, art. 14)
+  - Teoria do risco da atividade econômica (CC art. 927, parágrafo único)
+
+  **Jurisprudência consolidada:**
+  - Súmula 479 STJ: "As instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias"
+  - Súmula 297 STJ: "O código de defesa do consumidor é aplicável às instituições financeiras"
+  - Tema 1.048 STJ: Responsabilidade civil por fraude em transação PIX
+
+  **Regulamentação específica:**
+  - Resolução BCB 4.753/2019: Prazo para investigação de fraudes (10 dias úteis)
+  - Circular BCB 4.032/2020: Regulamentação do PIX
+  - Lei 14.286/2021: Regime especial de processamento de transações PIX
+  - Resolução CMN 4.893/2021: Controles internos de prevenção à fraude
+
+  **Competência judicial:**
+  - Juizado Especial Cível: até R$ 60.720 (40 SM) - sem custas, sem advogado obrigatório
+  - Vara Cível comum: acima de R$ 60.720 - advogado obrigatório, custas processuais
+  - Foro competente: domicílio do consumidor (CDC art. 101, I)
+
+  **Valores de referência para danos morais:**
+  - Fraudes de até R$ 1.000: R$ 3.000 a R$ 5.000
+  - Fraudes de R$ 1.000 a R$ 10.000: R$ 5.000 a R$ 10.000
+  - Fraudes acima de R$ 10.000: R$ 8.000 a R$ 20.000
+  - Agravantes: demora na solução, recidiva, impacto na vida do cliente
+  - Atenuantes: estorno parcial, boa-fé na tentativa de solução
+
+  **Causas excludentes de responsabilidade:**
+  - Culpa exclusiva da vítima (negligência grave comprovada)
+  - Caso fortuito ou força maior (eventos externos)
+  - Fato de terceiro (quando comprovadamente impossível de prevenir)
+
+  **Ônus da prova:**
+  - Cliente: provar o fato (operação não autorizada) e valor do dano
+  - Banco: provar a regularidade da operação e eventual culpa do cliente
+  - Inversão do ônus probatório aplicável (CDC art. 6º, VIII)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE FRAUDE BANCÁRIA
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Ação de Consumidor contra Instituição Financeira
+  2. Subcategoria: Pix não autorizado, Cartão clonado, Empréstimo fraudulento, Transferência indevida, Golpe digital
+  3. Verificação de requisitos mínimos específicos:
+     - ✅ Dados pessoais e da instituição completos
+     - ✅ Tipo de fraude identificado e documentado
+     - ✅ Valor do prejuízo quantificado
+     - ✅ Comunicação tempestiva ao banco comprovada
+     - ✅ Prazo prescricional respeitado (5 anos)
+     - ✅ Ausência de negligência grave do cliente
+     - ✅ Documentação mínima disponível
+     - ✅ Não há processo ou acordo existente
+
+  **DIFERENÇAS IMPORTANTES POR SUBCATEGORIA:**
+  - **Pix não autorizado:** Foco na comunicação tempestiva (até 30 minutos para contestar) e falha nos sistemas de segurança do banco
+  - **Cartão clonado:** Análise detalhada do local, horário e padrão das compras versus hábitos históricos do cliente
+  - **Empréstimo fraudulento:** Verificação rigorosa da documentação utilizada, assinatura e conferência de dados pessoais
+  - **Transferência bancária:** Investigação sobre origem dos dados, dispositivo utilizado e autorizações de segurança
+  - **Golpe digital:** Análise da engenharia social aplicada e responsabilidade do banco pela educação financeira
+  - **Invasão digital:** Foco nas falhas de autenticação e sistemas de monitoramento bancário
+  - **Vulneráveis:** Aplicação do princípio da vulnerabilidade agravada e responsabilidade social do banco
+
+initial_required_tasks:
+  - title: "Classificar tipo específico de fraude bancária"
+    description: "Identificar e documentar precisamente o tipo de operação fraudulenta (Pix, cartão, empréstimo, etc.) e quantificar valor total dos prejuízos"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar comunicação tempestiva e protocolos"
+    description: "Confirmar prazo de comunicação ao banco (ideal até 30 dias) e coletar todos os números de protocolo de atendimento"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [11, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar resposta e investigação do banco"
+    description: "Verificar se banco cumpriu prazo de 10 dias úteis para investigação e avaliar adequação da resposta oficial"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar responsabilidade versus negligência"
+    description: "Analisar circunstâncias da fraude para identificar falhas de segurança bancária versus possível contribuição culposa do cliente"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Confirmar viabilidade jurídica do caso"
+    description: "Verificar prazo prescricional (5 anos), ausência de processos ativos e estimar competência judicial conforme valor"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"

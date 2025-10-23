@@ -1,0 +1,43 @@
+qa_verificar_consistencia_polo:
+  agent: qa_validator
+  description: >
+    <p>Verificar se a peça mantém consistência na defesa dos interesses do cliente, analisando:</p>
+    <ol>
+      <li>Identificação correta dos polos processuais</li>
+      <li>Alinhamento com os interesses da parte defendida</li>
+      <li>Ausência de argumentos que contrariem a posição do cliente</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Argumentação consistente defendendo apenas os interesses do cliente</li>
+      <li><strong>Reprovado:</strong> Identificados argumentos que beneficiam a parte contrária</li>
+    </ul>
+  expected_input:
+    client:
+      type: str
+      description: Informações do cliente
+      source: /client
+    addressing_section:
+      type: str
+      description: Seção de endereçamento com qualificação das partes
+      source: /elaborar_enderecamento/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou argumentação favorável à parte contrária no capítulo de mérito sobre prescrição.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“O prazo prescricional deve ser contado a partir da citação” – Este argumento beneficia o réu quando o cliente é o autor.</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Inversão argumentativa detectada</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

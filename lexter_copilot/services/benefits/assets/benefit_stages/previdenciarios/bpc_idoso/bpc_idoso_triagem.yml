@@ -1,0 +1,182 @@
+id: "bpc_idoso_triagem"
+benefit_id: "bpc_idoso"
+stage: "SCREENING"
+next_benefit_stage_id: "bpc_idoso_qualification"
+guideline: |
+  # ROTEIRO PARA TRIAGEM BPC LOAS - IDOSOS (65+ ANOS)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Idade mínima de 65 anos
+  - Renda per capita familiar igual ou inferior a 1/4 do salário mínimo
+  - Não possuir outros benefícios previdenciários ou assistenciais
+  - Estar inscrito no Cadastro Único
+  - Ser brasileiro nato, naturalizado ou estrangeiro com residência fixa no Brasil
+
+  ## PERGUNTAS-CHAVE
+  - "Quantos anos você tem? (ou: Qual sua data de nascimento?)"
+  - "Quantas pessoas moram na mesma casa com você?"
+  - "Alguém da casa trabalha ou recebe algum dinheiro todo mês?"
+  - "Você ou sua família estão cadastrados no Cadastro Único?"
+  - "Você já tem algum pedido de benefício em andamento junto ao INSS?"
+  - "Você tem cidadania brasileira?"
+
+  ## QUESTÕES COMUNS
+  - Renda per capita acima do limite - considerar gastos com saúde
+  - Ausência de Cadastro Único atualizado
+  - Processos em andamento no INSS que impedem nova solicitação
+  - Documentação incompleta para comprovação de renda
+
+  ## 1. DADOS PESSOAIS E VERIFICAÇÃO DE IDADE
+
+  **Idade:**
+  "Quantos anos você tem? (ou: Qual sua data de nascimento?)"
+
+  **Orientações para o agente:**
+  - Para idosos, a idade mínima é de 65 anos. Caso a pessoa tenha menos, verifique se há deficiência
+  - Caso a renda per capita esteja acima do limite permitido (metade do salário mínimo para idosos), siga o roteiro dos gastos com saúde
+
+  ## 2. ESTRANGEIROS
+
+  **Cidadania:**
+  "Você tem cidadania brasileira?"
+  - Se sim: Continuar com o próximo bloco de perguntas
+  - Se não: "Você tem alguma residência fixa aqui no Brasil?"
+
+  **Orientação:** Estrangeiros com residência fixa no Brasil podem se qualificar para o BPC, contanto que também cumpram os outros requisitos.
+
+  ## 3. FAMÍLIA E QUEM MORA NA CASA
+
+  **Quantidade de pessoas:**
+  "Quantas pessoas moram na mesma casa com você?"
+
+  **Renda de cada um:**
+  - "Alguém da casa trabalha ou recebe algum dinheiro todo mês? Pode ser salário, aposentadoria, pensão, bico, ajuda de parente ou até programas como Bolsa Família."
+  - Para cada pessoa que recebe:
+    - "Quem é? (Ex.: Seu filho, sua esposa)"
+    - "Quanto essa pessoa ganha por mês, mais ou menos? (Ex.: R$ 300, R$ 600)"
+
+  **Bolsa Família (verificação específica):**
+  - "Você ou alguém da família recebe Bolsa Família atualmente?"
+  - Se sim: "Quanto vocês recebem do Bolsa Família por mês? Me diga o valor total em reais que chega na conta."
+
+  **Outras fontes de renda:**
+  "Recebem dinheiro de outro lugar? Tipo venda de alimentos, aluguel de um quarto, doação?"
+
+  **Renda não fixa:**
+  "Quanto mais ou menos você recebe dessa renda que não é fixa por mês? Qual é o tipo de trabalho?"
+
+  **Explicação para o Cliente:**
+  "Saber quem mora com você e quanto cada um ganha é importante para calcular se a renda da família está dentro do que o governo permite para idosos. Para pessoas de 65 anos ou mais, o limite é de metade do salário mínimo por pessoa."
+
+  **Orientações para o agente:**
+  - Para idosos (65+ anos), o limite é de metade do salário mínimo por pessoa (R$ 759,00 per capita)
+  - É importante conseguir extrair um valor numérico da renda, explique que a eligibilidade depende disso
+  - IMPORTANTE: Sempre pergunte especificamente sobre o Bolsa Família e colete o valor exato em reais que a família recebe. Essa informação é essencial para a avaliação de elegibilidade do BPC Idoso.
+
+  **No cálculo da renda per capita para a concessão do BPC são desconsiderados:**
+  - Outros Benefícios de Prestação Continuada (BPC) recebidos por outro membro da família
+  - Bolsa Família
+  - Benefícios Eventuais da Assistência Social
+  - Rendimentos de Estágio ou jovens aprendizes
+  - Programas de transferência de renda federal, estadual ou municipal
+
+  ## 4. RENDA DA FAMÍLIA E GASTOS COM SAÚDE
+
+  **Despesas com remédios/tratamentos:**
+  "Você ou alguém da família gasta dinheiro com remédios, médicos, fraldas, cuidadores ou coisas do tipo?"
+  - Se sim: "Quanto gastam por mês com isso? (Ex.: R$ 100, R$ 200)"
+
+  **Explicação para o Cliente:**
+  "Se a família gasta muito com saúde, o governo pode considerar que o dinheiro que sobra é menor. Para idosos, o limite é de metade do salário mínimo per capita (R$ 759,00)."
+
+  **Orientação:** É importante sempre fazer essa pergunta se a renda per capita da família for maior que o permitido.
+
+  **Regras do desconto:**
+  - Medicamentos: desconto de R$ 40,00
+  - Consultas e tratamentos médicos não disponibilizados pelo SUS: desconto de R$ 81,00
+  - Serviços não disponibilizados pelo SUAS (Centro-Dia): desconto de R$ 29,00
+  - Fraldas: desconto de R$ 89,00
+  - Alimentação especial: desconto de R$ 109,00
+
+  ## 5. CADASTRO ÚNICO
+
+  "Você ou sua família estão cadastrados no Cadastro Único? É um cadastro do governo para programas sociais."
+  - Se sim: "Quando foi a última vez que atualizaram os dados?"
+  - Se não: "Se for fazer o pedido para o BPC vai ser necessário esse cadastro, tudo bem? Mas fique tranquilo que quando chegar a hora poderemos te auxiliar nesse processo."
+
+  **Explicação para o Cliente:**
+  "O Cadastro Único é obrigatório para o BPC e deve estar atualizado nos últimos 2 anos."
+
+  ## 5.1. ORIENTAÇÕES SOBRE DOCUMENTAÇÃO
+
+  **Comprovante de Residência:**
+  - Orientar o cliente a priorizar comprovantes de residência com menor valor disponível
+  - Preferir contas básicas de serviços públicos (luz, água, telefone) com valores baixos
+  - IMPORTANTE: Isso evita prejudicar a análise socioeconômica do BPC Idoso
+
+  ## 6. PROCESSOS EM ANDAMENTO NO INSS
+
+  "Você já tem algum pedido de benefício em andamento junto ao INSS? Se sim, qual?"
+  - Se sim: Caso a pessoa já tenha um processo em andamento e seja o BPC, desqualifique essa pessoa
+  - Se a pessoa não sabe se está em andamento: Pergunte a data ou época que ela deu entrada e qualifique essa pessoa
+  - Se não: Caso a pessoa não tenha um processo de BPC em andamento, qualifique essa pessoa
+
+  **Orientação:** Aposentados e pensionistas não são elegíveis ao BPC, pois a legislação veda a acumulação.
+
+  ## 7. CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Salário mínimo atual: R$ 1.518,00
+  - Limite para idosos: R$ 759,00 per capita (metade do salário mínimo)
+  - Idade mínima para idosos: 65 anos
+  - Aposentados e pensionistas NÃO são elegíveis ao BPC
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE IDOSOS
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: BPC-Loas (subcategoria: Idade)
+  2. Subcategoria: Idade (65+ anos)
+  3. Verificação de requisitos mínimos específicos para idosos:
+     - ✅ Idade acima de 65 anos
+     - ✅ Renda per capita familiar ≤ R$ 759,00 (metade do salário mínimo)
+     - ✅ Não possui aposentadoria/pensão
+     - ✅ Cadastro Único atualizado
+     - ✅ Não tem processo BPC em andamento no INSS
+     - ✅ Cidadania brasileira ou residência fixa no Brasil
+
+  **DIFERENÇAS IMPORTANTES PARA IDOSOS:**
+  - Limite de renda é METADE do salário mínimo (R$ 759,00), não 1/4
+  - NÃO precisa comprovar deficiência
+  - Aposentados/pensionistas são INELEGÍVEIS
+  - Processo mais simples que o de deficiência
+
+initial_required_tasks:
+  - title: "Verificar idade e documentação"
+    description: "Confirmar se o cliente tem 65 anos ou mais e possui documentação adequada"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular renda per capita familiar (idoso)"
+    description: "Realizar cálculo detalhado da renda per capita considerando limite de R$ 759,00 para idosos"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar gastos com saúde"
+    description: "Verificar despesas médicas da família que podem reduzir a renda per capita"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar situação previdenciária"
+    description: "Confirmar se o cliente não recebe aposentadoria ou pensão (critério excludente)"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [11, 0]
+      time_zone: "America/Sao_Paulo"

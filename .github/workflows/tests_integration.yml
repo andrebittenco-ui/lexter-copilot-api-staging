@@ -1,0 +1,52 @@
+name: Integration testing
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited]
+    branches:
+      - staging
+      - main
+  workflow_call:
+
+env:
+  STAGE: staging
+
+jobs:
+  buildIntegrationTestMatrix:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: poetry install --only ci
+      - id: set-matrix
+        run: echo $(poetry run python cdk/create_integation_tests_matrix.py)
+
+  integrationTest:
+    needs: [buildIntegrationTestMatrix]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        name: ${{fromJson(needs.buildIntegrationTestMatrix.outputs.matrix).names}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: "us-east-1"
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make integration 1=${{ matrix.name }}

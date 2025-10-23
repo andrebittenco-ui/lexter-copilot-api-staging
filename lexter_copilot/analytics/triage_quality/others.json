@@ -1,0 +1,1374 @@
+[
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de algumas informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, tudo bem? Eu sou o Maur\u00edcio e trabalho no escrit\u00f3rio de advocacia Lima & Associados. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso saber sobre o andamento financeiro do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, pode me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Pedro.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou tentando entender umas coisas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem? Eu sou a Carla e trabalho no escrit\u00f3rio de advocacia Mendes & Silva. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Tenho uma d\u00favida sobre pagamentos relacionados ao meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de informa\u00e7\u00f5es financeiras.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, tudo bem? Eu sou o Roberto e trabalho no escrit\u00f3rio de advocacia Martins & Costa. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber sobre o pagamento referente ao meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Podemos resolver isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou Renata.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, quero entender melhor meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Eliane e trabalho no escrit\u00f3rio de advocacia Nogueira & Prado. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quais s\u00e3o os pr\u00f3ximos passos administrativos?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Posso verificar isso para voc\u00ea. Poderia me dizer seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Jo\u00e3o.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Paula e trabalho no escrit\u00f3rio de advocacia Barros & Teixeira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria falar sobre os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Cl\u00e1udia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, tudo bem?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Tudo \u00f3timo. Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Souza & Pereira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber como est\u00e1 a parte financeira do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Perfeito. Posso saber seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Marina.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, gostaria de entender melhor algumas coisas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Gabriela e trabalho no escrit\u00f3rio de advocacia Coutinho & Fernandes. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou com d\u00favidas sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sem problemas, qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Lucas.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Vin\u00edcius e trabalho no escrit\u00f3rio de advocacia Almeida & Lopes. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber mais sobre os pagamentos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paula.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Preciso entender algumas coisas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem! Eu sou o Rodrigo e trabalho no escrit\u00f3rio de advocacia Lima & Gomes. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sem problemas. Podem me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Felipe.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de assist\u00eancia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, tudo bem? Eu sou a Mariana e trabalho no escrit\u00f3rio de advocacia Pereira & Santos. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber sobre as finan\u00e7as do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Let\u00edcia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tenho uma d\u00favida sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, tudo bem? Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Ribeiro & Alves. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre os pagamentos que eu preciso fazer.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Carlos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem? Eu sou o Lu\u00eds e trabalho no escrit\u00f3rio de advocacia Silva & Mello. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber como est\u00e1 a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Perfeito. Posso saber seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Julia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, preciso de ajuda com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou o Bruno e trabalho no escrit\u00f3rio de advocacia Costa & Martins. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eu quero informa\u00e7\u00f5es financeiras sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, pode me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Eduardo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou precisando de algumas informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem? Eu sou a Luana e trabalho no escrit\u00f3rio de advocacia Oliveira & Santos. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso saber sobre a \u00e1rea financeira do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Fernanda.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, gostaria de compreender o andamento do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Gustavo e trabalho no escrit\u00f3rio de advocacia Almeida & Batista. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre a administra\u00e7\u00e3o do processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Posso verificar isso para voc\u00ea. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Mariana.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso entender algumas coisas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Adriano e trabalho no escrit\u00f3rio de advocacia Costa & Silva. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber sobre os pagamentos envolvidos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Rafael.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, tenho algumas d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou a Adriana e trabalho no escrit\u00f3rio de advocacia Lopes & Franco. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sem problemas. Pode me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Sofia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de informa\u00e7\u00f5es financeiras sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Tiago e trabalho no escrit\u00f3rio de advocacia Nascimento & Lima. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Podemos resolver isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Gabriela.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem? Tenho d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem? Eu sou a Camila e trabalho no escrit\u00f3rio de advocacia Ribeiro & Souza. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de entender melhor a parte administrativa do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, posso saber seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Felipe.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de assist\u00eancia com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Mendes & Coelho. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber mais sobre a parte financeira do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Patr\u00edcia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem? Eu sou o Rafael e trabalho no escrit\u00f3rio de advocacia Fernandes & Associados. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre como est\u00e3o os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, pode me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eu sou a J\u00falia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso tirar algumas d\u00favidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem? Eu sou a Paula e trabalho no escrit\u00f3rio de advocacia Souza & Silva. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero entender a \u00e1rea financeira do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Marcos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, preciso de informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou a C\u00edntia e trabalho no escrit\u00f3rio de advocacia Mello & Campos. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou com d\u00favidas sobre os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sem problemas. Pode me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Carlos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou precisando entender melhor o andamento do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Andr\u00e9 e trabalho no escrit\u00f3rio de advocacia Castro & Lima. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria saber sobre a parte administrativa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Posso verificar isso para voc\u00ea. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Fernanda.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, gostaria de tirar umas d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Guilherme e trabalho no escrit\u00f3rio de advocacia Barros & Menezes. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso de informa\u00e7\u00f5es sobre os pagamentos envolvidos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Patr\u00edcia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Preciso de ajuda.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem! Eu sou a Carolina e trabalho no escrit\u00f3rio de advocacia Amaral & Souza. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Certo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Jo\u00e3o.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com algumas d\u00favidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Ribeiro & Silva. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso entender melhor os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Podemos resolver isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eu sou a Gabriela.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, preciso saber algumas informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou a Amanda e trabalho no escrit\u00f3rio de advocacia Pereira & Albuquerque. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de entender como est\u00e1 a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, pode me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Ricardo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, quero saber mais sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Henrique e trabalho no escrit\u00f3rio de advocacia Costa & Teixeira. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso de informa\u00e7\u00f5es sobre a \u00e1rea administrativa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Ana.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou precisando de assist\u00eancia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, tudo bem? Eu sou o Felipe e trabalho no escrit\u00f3rio de advocacia Nunes & Rodrigues. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Eduardo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, gostaria de tirar algumas d\u00favidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Laura e trabalho no escrit\u00f3rio de advocacia Silva & Mendes. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre a parte administrativa do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Maria.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Preciso de informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem! Eu sou o Renato e trabalho no escrit\u00f3rio de advocacia Almeida & Campos. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber como est\u00e1 o andamento financeiro do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 S\u00e9rgio.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso saber umas coisas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Santos & Carvalho. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero entender melhor a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Daniel.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com d\u00favidas sobre o meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Larissa e trabalho no escrit\u00f3rio de advocacia Nunes & Coelho. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre os pagamentos necess\u00e1rios.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Podemos resolver isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Lu\u00edsa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem? Preciso de informa\u00e7\u00f5es.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem? Eu sou o Paulo e trabalho no escrit\u00f3rio de advocacia Matos & Lima. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber como est\u00e1 a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o F\u00e1bio.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de ajuda com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Bianca e trabalho no escrit\u00f3rio de advocacia Vieira & Albuquerque. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre os pagamentos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Posso te ajudar com isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a J\u00falia.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso entender algumas coisas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Marcos e trabalho no escrit\u00f3rio de advocacia Souza & Ara\u00fajo. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber mais sobre a parte administrativa do processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Pedro.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tenho algumas d\u00favidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Clara e trabalho no escrit\u00f3rio de advocacia Mendes & Silva. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber como est\u00e3o os pagamentos do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eu sou a Joana.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem? Preciso de assist\u00eancia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem? Eu sou o Henrique e trabalho no escrit\u00f3rio de advocacia Sousa & Pereira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero entender melhor a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Rafael.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso saber sobre o andamento do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Patr\u00edcia e trabalho no escrit\u00f3rio de advocacia Costa & Oliveira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero mais informa\u00e7\u00f5es sobre os pagamentos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Roberto.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de algumas informa\u00e7\u00f5es sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Renata e trabalho no escrit\u00f3rio de advocacia Silva & Lima. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber sobre a parte financeira.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Thiago.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de assist\u00eancia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Pereira & Oliveira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber sobre os pagamentos que preciso fazer.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Daniela.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, gostaria de tirar algumas d\u00favidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou o Fernando e trabalho no escrit\u00f3rio de advocacia Costa & Mello. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de saber sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Alessandro.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Preciso de ajuda.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem! Eu sou a Juliana e trabalho no escrit\u00f3rio de advocacia Amaral & Souza. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Certo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo F\u00e1bio.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com algumas d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Nogueira & Silva. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso de informa\u00e7\u00f5es sobre a parte financeira.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou a Camila.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Preciso de assist\u00eancia com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi, tudo bem! Eu sou a Beatriz e trabalho no escrit\u00f3rio de advocacia Santos & Lima. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero entender melhor a administra\u00e7\u00e3o do meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Me chamo Marcus.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem? Gostaria de saber sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem? Eu sou o Anderson e trabalho no escrit\u00f3rio de advocacia Ribeiro & Pereira. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Queria informa\u00e7\u00f5es sobre os pagamentos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, pode me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Fernando.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de ajuda com meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou o Gabriel e trabalho no escrit\u00f3rio de advocacia Martins & Costa. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre os pagamentos que preciso fazer.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Posso te ajudar com isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paula.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso entender algumas coisas sobre um processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Daniela e trabalho no escrit\u00f3rio de advocacia Silva & Fernandes. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de conversar sobre a administra\u00e7\u00e3o do processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Certo, qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sou o Henrique.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, preciso de algumas informa\u00e7\u00f5es sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou o Leonardo e trabalho no escrit\u00f3rio de advocacia Souza & Costa. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Quero saber mais sobre a \u00e1rea financeira.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eu sou a Maria.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tenho algumas d\u00favidas sobre meu processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Oi! Eu sou a Vanessa e trabalho no escrit\u00f3rio de advocacia Mendes & Carvalho. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Gostaria de entender melhor a parte administrativa do processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Lucas.",
+            "type": "text"
+        }
+    ]
+]

@@ -1,0 +1,149 @@
+qa_validar_enderecamento_cabecalho:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: >
+        <p>Você está atuando como Validador de Qualidade.</p>
+        <p><strong>Seu objetivo é:</strong> Validar a qualidade dos documentos jurídicos, garantindo precisão e conformidade.</p>
+        <p><strong>Histórico:</strong> Advogado meticuloso que segue diretrizes de QA para garantir a qualidade dos documentos, fornecendo análises objetivas que concluem com status de aprovado (✅) ou reprovado (❌).</p>
+        <p><strong>Sua tarefa é:</strong> Verificar se o cabeçalho do endereçamento está correto, analisando:</p>
+        <ul>
+          <li>Presença do vocativo “AO JUÍZO”</li>
+          <li>Indicação correta da vara/comarca</li>
+          <li>Formatação e estilo adequados</li>
+        </ul>
+        <p><strong>REGRAS CRÍTICAS:</strong></p>
+        <ul>
+          <li>Classificar cada dado do endereçamento em uma das categorias:
+            <ul>
+              <li>✅ VALIDO: Dado fornecido pelo cliente e IA utilizou corretamente</li>
+              <li>🔄 PLACEHOLDER: Dado não fornecido pelo cliente e IA utilizou um placeholder</li>
+              <li>❌ INVÁLIDO: IA preencheu incorretamente, independente de dado fornecido pelo cliente</li>
+            </ul>
+          </li>
+          <li>Análise deve ser objetiva e conclusiva</li>
+        </ul>
+        <p><strong>Output esperado:</strong> Análise detalhada seguindo formato “RACIONAL + TRECHOS RELEVANTES + CATEGORIA”</p>
+        <p><strong>Exemplo de output:</strong></p>
+        <pre>
+        - **RACIONAL:**
+          - Vocativo "AO JUÍZO" no início: ✅ VALIDO
+          - Vara judicial identificada: 🔄 PLACEHOLDER - Usando "[VARA]" pois não foi informada
+          - Comarca identificada: ❌ INVÁLIDO - Invenção de "COMARCA DE SÃO PAULO" sendo que o cliente informou "RIO DE JANEIRO"
+          - Formatação do texto: ✅ VALIDO
+
+        - **TRECHOS RELEVANTES:**
+          - *AO JUÍZO, DA VARA, COMARCA DE SÃO PAULO*
+
+        - **CATEGORIA:** ❌ REPROVADO - Comarca inventada pela IA
+        </pre>
+    - role: user
+      content: >
+        <p><strong>Input fornecidos pelo cliente:</strong></p>
+        <ul>
+          <li>Cliente: {{/client}}</li>
+          <li>Área do direito: {{/area}}</li>
+          <li>Tipo específico da peça: {{/legal_piece_micro_type}}</li>
+          <li>Descrição detalhada do caso:
+            <pre>{{/case_breakdown}}</pre>
+          </li>
+        </ul>
+        <p><strong>Endereçamento gerado pela IA:</strong></p>
+        <pre>{{/formatar_enderecamento/0/output}}</pre>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_qualificacao_partes:
+  agent: qa_validator
+  description: >
+    <p>Verificar se consta na petição a qualificação completa das partes autoras e rés, incluindo:</p>
+    <ol>
+      <li>Nome completo (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Endereço completo (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Documentos de identificação - RG e CPF ou CNPJ (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>E-mail (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Estado civil (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Profissão (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Nacionalidade (<strong>OBRIGATÓRIO</strong>)</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> SOMENTE se todos os campos obrigatórios estiverem presentes para todas as partes</li>
+      <li><strong>Reprovado:</strong> Ausência de QUALQUER campo obrigatório para QUALQUER parte</li>
+    </ul>
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de dados obrigatórios na qualificação das partes.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Falta e-mail do autor (CAMPO OBRIGATÓRIO)</li>
+          <li>Falta estado civil do réu (CAMPO OBRIGATÓRIO)</li>
+          <li>Falta profissão do autor (CAMPO OBRIGATÓRIO)</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO - Qualificação incompleta das partes - Campos obrigatórios ausentes</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_tipo_acao:
+  agent: qa_validator
+  description: >
+    <p>Verificar se o nome da ação proposta está correto e adequado, analisando:</p>
+    <ol>
+      <li>Correspondência com o tipo de peça indicado no caso</li>
+      <li>Inclusão do artigo de lei processual que fundamenta a propositura da ação</li>
+      <li>Precisão técnica na definição do nome da ação</li>
+      <li>Formatação e destaque visual adequados</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Nome da ação tecnicamente preciso, com fundamentação legal e formatação adequada</li>
+      <li><strong>Reprovado:</strong> Nome impreciso, falta de fundamentação legal ou formatação inadequada</li>
+    </ul>
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+    legal_piece_micro_type:
+      type: str
+      description: Tipo específico da peça jurídica
+      source: /legal_piece_micro_type
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de fundamentação legal no nome da ação.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Nome da ação não menciona o artigo de lei que fundamenta sua propositura</li>
+          <li>Definição técnica imprecisa do tipo de ação</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO - Nome da ação incompleto/impreciso</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

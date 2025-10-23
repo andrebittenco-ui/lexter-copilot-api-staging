@@ -1,0 +1,217 @@
+prazos_processos:
+  name: Prazos e Cronogramas
+  description: Informações transparentes sobre cronogramas com gestão adequada de expectativas
+  content: |
+    ## Cronograma Realista do Processo de BPC
+
+    **⚠️ IMPORTANTE:** Os prazos podem variar significativamente conforme cada caso específico e condições do INSS na época.
+
+    **Etapas detalhadas:**
+    1. **Coleta de documentação** (5-15 dias) - Depende da disponibilidade do cliente
+    2. **Análise e preparação técnica** (3-7 dias) - Lexter organiza toda documentação
+    3. **Protocolo no INSS** (1-2 dias) - Entrada oficial do pedido
+    4. **Análise pelo INSS** (45-90 dias) - Prazo legal é 90 dias, mas pode variar
+    5. **Resultado e possível recurso** (se negado, +30-45 dias para recurso)
+
+    **Fatores que aceleram:**
+    - Documentação médica completa e atualizada
+    - Laudos técnicos bem elaborados
+    - Histórico médico organizado cronologicamente
+    - Cooperação ativa do cliente
+
+    **Fatores que atrasam:**
+    - Documentação incompleta ou desatualizada
+    - Necessidade de exames complementares
+    - Períodos de alta demanda (novembro-janeiro)
+    - Necessidade de perícia médica agendada
+  examples:
+    - |
+      "O processo completo costuma levar entre 2 a 4 meses, mas pode variar.
+      Vamos trabalhar juntos para ter toda documentação perfeita, o que pode acelerar a análise.
+      Posso te mostrar exatamente o que precisamos fazer em cada etapa?"
+    - |
+      "Na prática, casos bem documentados podem ter análise mais rápida, mas o INSS
+      tem até 90 dias legalmente. Nossa experiência mostra que documentação completa
+      pode ajudar. Te mando atualizações semanais sobre o andamento."
+    - |
+      "Baseado em nossa experiência com casos similares, uma boa parcela é aprovada
+      na primeira tentativa. Os que precisam de complementação podem levar mais tempo,
+      mas vou te acompanhar do início ao fim."
+
+documentacao_necessaria:
+  name: Documentação Necessária
+  description: Lista completa e organizada de documentos com orientações práticas
+  content: |
+    ## Documentos Essenciais para BPC - Lista Completa
+
+    **📋 Documentos básicos (você provavelmente já tem):**
+    - RG e CPF (originais ou cópias autenticadas)
+    - Comprovante de residência atual (últimos 3 meses)
+    - Certidão de nascimento ou casamento
+    - Número do PIS/PASEP (se tiver)
+
+    **🏥 Documentos médicos (principais para aprovação):**
+    - Relatórios médicos atualizados (últimos 12 meses)
+    - Exames complementares que comprovem a condição
+    - Atestados de especialistas da condição específica
+    - Histórico de internações (se houver)
+    - Receitas médicas atuais
+
+    **💰 Documentos socioeconômicos (todos da família):**
+    - Comprovantes de renda de toda família (3 meses)
+    - Extratos bancários de todas as contas
+    - Declaração de composição familiar
+    - Comprovantes de gastos médicos
+    - Certidões de nascimento de todos os filhos menores
+
+    **✅ Documentos que ajudam (se tiver):**
+    - Cartão do SUS
+    - Histórico escolar (se aplicável)
+    - Laudo de avaliação social
+    - Documentos de outros benefícios (se houver)
+  examples:
+    - |
+      "Vou te enviar uma lista organizada com todos os documentos. Para facilitar,
+      marquei quais você provavelmente já tem em casa e quais precisaremos solicitar.
+      Isso vai deixar tudo mais simples para você!"
+    - |
+      "São vários documentos no total, mas não se assuste! Organizei em 3 grupos: os básicos
+      (que você já tem), os médicos (que vou te ajudar a conseguir) e os de renda
+      (que são simples). Vamos por partes, sem pressa."
+    - |
+      "Preparei um checklist personalizado para seu caso. Dos documentos necessários,
+      você provavelmente já tem alguns em casa. Os outros são médicos, e posso te orientar
+      exatamente onde conseguir cada um. Nada complicado!"
+
+criterios_elegibilidade:
+  name: Critérios de Elegibilidade
+  description: Explicações claras sobre quem tem direito ao BPC usando linguagem acessível
+  content: |
+    ## Quem Tem Direito ao BPC - Critérios Simplificados
+
+    **⚠️ NOTA:** Consulte sempre a legislação vigente e um profissional qualificado para verificação específica do seu caso.
+
+    **👴 Para idosos (65 anos ou mais):**
+    - Ter 65 anos completos ou mais
+    - Renda familiar por pessoa menor que 1/4 do salário mínimo (consulte valor atual)
+    - Ser brasileiro nato, naturalizado ou estrangeiro com residência permanente
+    - Estar inscrito no CadÚnico
+
+    **🏥 Para pessoas com deficiência (qualquer idade):**
+    - Ter deficiência que impeça participação plena na sociedade
+    - Renda familiar por pessoa menor que 1/4 do salário mínimo (consulte valor atual)
+    - Ser brasileiro nato, naturalizado ou estrangeiro com residência permanente
+    - Estar inscrito no CadÚnico
+    - Passar por avaliação médica e social do INSS
+
+    **💡 Dicas importantes:**
+    - Não precisa ter contribuído para o INSS
+    - Não precisa ter trabalhado formalmente
+    - O benefício não gera pensão por morte
+    - Pode ser cancelado se a situação mudar
+    - É revisado periodicamente conforme legislação
+
+    **⚠️ Situações especiais:**
+    - Se recebe outro benefício, pode não ter direito
+    - BPC na família não impede novo BPC para outra pessoa
+    - Aposentadoria de familiar pode afetar o cálculo de renda
+  examples:
+    - |
+      "Pelo que você me contou, você pode se enquadrar nos critérios. Vamos verificar
+      juntos se atende todos os requisitos: idade, renda familiar e sua condição específica.
+      Preciso analisar melhor seus documentos para confirmar."
+    - |
+      "Vamos verificar juntos os critérios principais: você tem a idade necessária,
+      a renda da casa parece estar dentro do limite, você é brasileiro. Agora precisamos
+      verificar os detalhes específicos e organizar a documentação."
+    - |
+      "Sua condição pode se enquadrar no BPC. Com os laudos que você tem
+      e a renda familiar que me informou, podemos analisar suas chances de aprovação.
+      Vou te mostrar casos similares que já trabalhamos."
+
+gratuidade_certidoes_cartorio:
+  name: Gratuidade de Certidões de Cartório
+  description: Direito à gratuidade de certidões para pessoas de baixa renda
+  content: |
+    ## 📝 Direito à Gratuidade de Certidões de Cartório
+
+    **⚖️ Base Legal:**
+    - Lei nº 6.015/1973 (Lei de Registros Públicos)
+    - Lei nº 9.534/1997 (Primeira via gratuita e extensão da gratuidade)
+
+    **✅ Quem tem direito:**
+    - Pessoas inscritas no CadÚnico
+    - Pessoas que apresentem declaração de hipossuficiência (atestado do CRAS ou autodeclaração)
+
+    **🧾 Documentos aceitos para comprovar pobreza:**
+    - Número do NIS ou comprovante do CadÚnico
+    - Declaração emitida pelo CRAS, atestando a situação de pobreza
+    - Declaração simples de hipossuficiência assinada pela própria pessoa (depende do cartório)
+
+    **🏛️ Onde utilizar:**
+    Em cartórios de registro civil para emissão gratuita de:
+    - Certidão de nascimento (1ª e 2ª via)
+    - Certidão de óbito (1ª e 2ª via)
+    - Certidão de casamento
+    - Outros registros civis
+
+    **🔎 Observações importantes:**
+    - Nem todos os cartórios aceitam apenas o CadÚnico; alguns exigem declaração formal do CRAS ou declaração simples
+    - A lei garante a gratuidade, mas a aceitação pode variar conforme estado ou cartório
+    - A primeira via de nascimento e óbito é sempre gratuita para todos
+    - Para outras vias e certidões, é necessária comprovação de baixa renda
+
+  examples:
+    - |
+      "Você sabia que tem direito à certidão gratuita? Como você está inscrito no CadÚnico,
+      pode emitir as certidões necessárias sem custo no cartório. Basta apresentar o
+      comprovante do CadÚnico ou uma declaração de baixa renda."
+    - |
+      "Para emitir sua certidão de nascimento ou casamento gratuitamente, você pode usar
+      seu número do NIS, comprovante do CadÚnico ou pedir uma declaração no CRAS.
+      É um direito garantido por lei para pessoas de baixa renda!"
+
+valores_retroativos:
+  name: Valores e Retroativos
+  description: Informações sobre valores do benefício e cálculos de retroativos
+  content: |
+    ## Valores do BPC e Cálculo de Retroativos
+
+    **⚠️ IMPORTANTE:** Valores estão sujeitos a alterações conforme legislação vigente. Consulte sempre valores atualizados.
+
+    **💰 Valor atual do benefício:**
+    - BPC = 1 salário mínimo atual (consulte valor vigente)
+    - Valor é reajustado conforme legislação
+    - Pagamento conforme cronograma do INSS
+    - Não tem 13º salário
+
+    **📅 Como funciona o retroativo:**
+    - Conta a partir da data do requerimento (protocolo)
+    - Se protocolar e for aprovado depois, recebe os meses de espera
+    - Pagamento do retroativo conforme procedimentos do INSS
+    - Exemplo: protocolo em janeiro, aprovação em abril = retroativo de 3 meses
+
+    **🧮 Simulação de retroativos (valores exemplificativos):**
+    - 2 meses de espera = 2 salários mínimos retroativos
+    - 3 meses de espera = 3 salários mínimos retroativos
+    - 4 meses de espera = 4 salários mínimos retroativos
+    - 6 meses de espera = 6 salários mínimos retroativos
+
+    **⚠️ Informações importantes:**
+    - Não há retroativo anterior ao protocolo
+    - Cada mês de atraso pode significar perda de retroativo
+    - Por isso é importante protocolar quando se tem direito
+    - Mesmo se negado e depois aprovado no recurso, conta da data original
+  examples:
+    - |
+      "Se protocolarmos seu BPC e for aprovado, você receberá no primeiro pagamento
+      o valor mensal atual mais os meses retroativos de espera. O valor exato
+      depende do salário mínimo vigente na época."
+    - |
+      "Cada mês que você demora para protocolar, tendo direito, pode significar perda
+      de retroativo. Se começarmos o quanto antes, você pode receber todos os meses
+      de espera de uma vez quando aprovado."
+    - |
+      "O BPC equivale ao salário mínimo vigente. Se sua aprovação sair depois de alguns meses,
+      você recebe o valor mensal mais todos os meses retroativos desde o protocolo.
+      Depois, mensalmente o valor do salário mínimo."

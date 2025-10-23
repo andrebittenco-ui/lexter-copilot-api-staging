@@ -1,0 +1,39 @@
+qa_validar_fundamentos_legais:
+  agent: qa_validator
+  description: >
+    <p>Verificar se os fundamentos jurídicos citados na peça são válidos e vigentes, analisando:</p>
+    <ol>
+      <li>Existência dos artigos de lei mencionados</li>
+      <li>Vigência atual das normas citadas</li>
+      <li>Precisão das referências legislativas</li>
+      <li>Existência e vigência das súmulas citadas (STF, STJ e tribunais)</li>
+      <li>Existência e vigência das súmulas vinculantes mencionadas</li>
+      <li>Precisão das referências às súmulas e súmulas vinculantes</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Todas as referências legislativas e jurisprudenciais existem e estão vigentes</li>
+      <li><strong>Reprovado:</strong> Identificados artigos inexistentes/revogados ou súmulas canceladas/inexistentes</li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou referência a artigo inexistente e súmula cancelada.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“Conforme art. 999 do Código Civil…” – Este artigo não existe no CC/2002</li>
+          <li>“Aplicando-se a Súmula 229 do STJ…” – Esta súmula foi cancelada em 2009</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Referências legislativas e jurisprudenciais inválidas</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

@@ -1,0 +1,242 @@
+id: "disputa_aerea_triagem"
+benefit_id: "disputa_aerea"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM DISPUTAS AÉREAS (AÇÕES DE CONSUMIDOR CONTRA COMPANHIAS AÉREAS)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ter sido passageiro de voo com problemas
+  - Atraso superior a 4 horas ou cancelamento sem assistência adequada
+  - Overbooking, extravio de bagagem ou outros danos cobertos pela Resolução 400/ANAC
+  - Prazo prescricional de até 5 anos (voos nacionais e internacionais)
+  - Não ter acordo final assinado ou processo ativo sobre o mesmo evento
+  - Documentação mínima para comprovação do problema
+
+  ## PERGUNTAS-CHAVE
+  - "Qual foi o problema com o voo?"
+  - "Quanto tempo de atraso teve?"
+  - "A companhia ofereceu assistência adequada?"
+  - "Você guarda os documentos da viagem?"
+  - "Quando aconteceu o problema?"
+  - "Você já entrou com ação judicial ou aceitou acordo sobre esse voo?"
+
+  ## QUESTÕES COMUNS
+  - Problema não coberto pela regulamentação ANAC
+  - Falta de documentação comprobatória
+  - Prazo prescricional ultrapassado (mais de 5 anos)
+  - Assistência adequada foi prestada conforme regulamentação
+  - Acordo final já assinado ou processo ativo
+  - Atraso inferior a 4 horas com assistência completa
+
+  ## 1. DADOS PESSOAIS
+
+  **Informações básicas:**
+  - "Qual é o seu nome completo e CPF?"
+  - "Qual é o melhor telefone ou e-mail para contato?"
+  - "Em que cidade e estado você mora?"
+
+  **Orientação:** Se o consumidor mora fora do Brasil, a ação pode ser ajuizada no domicílio do consumidor ou no local da contratação.
+
+  ## 2. DADOS DO VOO
+
+  **Informações técnicas fundamentais:**
+  - "Em qual data ocorreu o voo com problema?"
+  - "Qual era a origem e o destino do voo?"
+  - "Você lembra o número do voo e a companhia aérea?"
+  - "Era um voo nacional ou internacional? Havia conexões?"
+
+  **Orientações importantes:**
+  - Prazo prescricional: até 5 anos para voos nacionais (CDC) e internacionais
+  - Se ultrapassar 5 anos, desqualificar o caso
+  - Registrar: data, rota, companhia, número do voo, nacional/internacional
+
+  ## 3. PROBLEMA ENFRENTADO
+
+  **Identificação do problema principal:**
+  "Qual foi o principal problema que você enfrentou?"
+
+  ### CATEGORIAS PRINCIPAIS:
+
+  **ATRASO OU CANCELAMENTO**
+  - Atraso superior a 4 horas
+  - Cancelamento sem reacomodação adequada
+  - Cancelamento com aviso inferior a 72 horas
+
+  **OVERBOOKING / NEGATIVA DE EMBARQUE**
+  - Negativa de embarque por excesso de passageiros
+  - Venda de bilhetes além da capacidade
+
+  **BAGAGEM**
+  - Bagagem extraviada, atrasada ou danificada
+  - Perda definitiva de bagagem
+  - Danos em objetos frágeis
+
+  **MUDANÇA DE HORÁRIO**
+  - Superior a 30 minutos (nacional) ou 1 hora (internacional)
+  - Sem opção adequada de reacomodação
+
+  **REEMBOLSO**
+  - Reembolso não pago ou atrasado
+  - Voucher imposto sem consentimento
+
+  **Perguntas complementares:**
+  - "Você recebeu algum aviso prévio sobre o problema?"
+  - "Você teve gastos extras por causa desse problema? Quanto, aproximadamente?"
+
+  **Explicação para o Cliente:**
+  "A Resolução 400 da ANAC garante assistência (comunicação, alimentação, hospedagem) em atrasos, cancelamentos ou overbooking, além de reacomodação ou reembolso integral se o atraso superar 4 horas."
+
+  ## 4. ASSISTÊNCIA E TENTATIVAS DE SOLUÇÃO
+
+  **Verificação da assistência prestada:**
+  - "A companhia forneceu alimentação, hotel, transporte ou crédito? Quais?"
+  - "Você abriu reclamação na ANAC, Consumidor.gov.br ou PROCON? Tem número de protocolo?"
+  - "Recebeu alguma proposta de acordo ou voucher? Aceitou?"
+
+  **Critérios de assistência obrigatória:**
+  - **Comunicação:** Facilidades gratuitas
+  - **Alimentação:** Conforme tempo de espera
+  - **Hospedagem:** Para pernoites
+  - **Transporte:** Ida e volta ao aeroporto
+
+  **Orientações importantes:**
+  - Se o consumidor assinou quitação ou aceitou acordo final, desqualificar
+  - Se houve reclamação sem resposta em 7 dias, marcar como tentativa frustrada
+  - Se atraso inferior a 4 horas e assistência completa prestada, marcar baixa viabilidade
+
+  ## 5. GASTOS E DANOS
+
+  **Documentação e provas:**
+  "Você guardou bilhete, e-mails, comprovantes ou fotos?"
+
+  **Gastos extras:**
+  "Quanto você gastou com hotel, alimentação, transporte ou itens substitutos?"
+
+  **Impacto pessoal:**
+  "Você perdeu algum evento importante (trabalho, festa, consulta)? Poderia descrever?"
+
+  **Orientações para cálculo:**
+  - Somar danos materiais (gastos + itens perdidos)
+  - Marcar possibilidade de danos morais presumidos
+  - Mesmo se faltarem documentos, continuar e marcar "documentos pendentes"
+
+  ## 6. VALOR DA CAUSA E JUIZADO ESPECIAL
+
+  **Estimativa de prejuízo:**
+  "Somando tudo, tem ideia de quanto foi seu prejuízo financeiro?"
+
+  **Cálculo orientativo:**
+  - Valor da causa = Danos Materiais + Danos Morais
+  - Danos morais sugeridos: R$ 3.000 – R$ 10.000
+  - Se ≤ R$ 60.720 (40 salários-mínimos): Juizado Especial
+  - Se > 40 SM: Vara Cível (advogado obrigatório)
+
+  **Orientação importante:** Nunca prometer valor exato; explicar que o juiz definirá a indenização.
+
+  ## 7. PROCESSOS OU ACORDOS EXISTENTES
+
+  **Verificação de processos:**
+  "Você já entrou com ação judicial ou aceitou acordo final sobre esse voo?"
+
+  **Se sim:**
+  "Qual tribunal e número do processo?"
+
+  **Critério de desqualificação:**
+  - Desqualificar para novo ingresso se já existe processo ativo
+  - Desqualificar se houve quitação ou acordo final assinado
+
+  ## 8. PRAZO PRESCRICIONAL
+
+  **Verificação temporal:**
+  "Quando exatamente aconteceu o problema com o voo?"
+
+  **Regra fundamental:**
+  - Prazo: até 5 anos da data do problema
+  - Vale para voos nacionais e internacionais
+  - Se ultrapassado, desqualificar automaticamente
+
+  ## 9. CONCLUSÃO
+
+  **Critérios de qualificação:**
+  - ✅ Prazo dentro do limite de 5 anos
+  - ✅ Categoria coberta pela Resolução 400/ANAC + CDC
+  - ✅ Existência de dano moral/material
+  - ✅ Possibilidade de documentação
+  - ✅ Ausência de acordo final ou processo ativo
+
+  **Se todos os critérios atendidos:** QUALIFICAR
+  **Caso contrário:** DESQUALIFICAR (mencionar motivo específico)
+
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Prazo prescricional: 5 anos
+  - Atraso mínimo para indenização: 4 horas (sem assistência adequada)
+  - Juizado Especial: até R$ 60.720 (sem custas, sem advogado obrigatório)
+  - Vara Cível: acima de R$ 60.720 (advogado obrigatório)
+  - Resolução 400/ANAC + CDC são as bases legais
+
+  ## TABELA DE ASSISTÊNCIA OBRIGATÓRIA (ANAC)
+
+  **ATRASO DE 1 A 2 HORAS:**
+  - Facilidades de comunicação
+
+  **ATRASO DE 2 A 4 HORAS:**
+  - Comunicação + alimentação
+
+  **ATRASO SUPERIOR A 4 HORAS:**
+  - Comunicação + alimentação + hospedagem + transporte
+  - OU reacomodação em outro voo
+  - OU reembolso integral
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE DISPUTAS AÉREAS
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Ação de Consumidor contra Companhia Aérea
+  2. Subcategoria: Atraso/Cancelamento, Overbooking, Bagagem, Mudança de Horário, Reembolso
+  3. Verificação de requisitos mínimos específicos:
+     - ✅ Dados pessoais completos
+     - ✅ Dados do voo identificados
+     - ✅ Problema enfrentado documentado
+     - ✅ Prazo prescricional respeitado (5 anos)
+     - ✅ Não há processo ou acordo existente
+     - ✅ Assistência inadequada comprovada
+     - ✅ Documentação disponível ou recuperável
+
+  **DIFERENÇAS IMPORTANTES POR SUBCATEGORIA:**
+  - **Atraso/Cancelamento:** Foco na assistência prestada e tempo
+  - **Overbooking:** Verificar se foi oferecida compensação adequada
+  - **Bagagem:** Documentar itens perdidos/danificados e valores
+  - **Mudança de Horário:** Avaliar impacto e alternativas oferecidas
+  - **Reembolso:** Verificar prazo e forma de devolução
+
+initial_required_tasks:
+  - title: "Documentar o problema com o voo"
+    description: "Registrar detalhadamente o tipo de problema ocorrido (atraso, cancelamento, etc.)"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar documentação de viagem"
+    description: "Confirmar se o cliente possui bilhete, boarding pass e outros comprovantes"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [11, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar assistência prestada"
+    description: "Verificar se a companhia ofereceu assistência adequada conforme regulamentação"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar prazo decadencial"
+    description: "Confirmar se o problema ocorreu dentro do prazo de 5 anos"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"

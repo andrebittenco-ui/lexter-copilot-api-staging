@@ -1,0 +1,229 @@
+id: "auxilio_maternidade_triagem"
+benefit_id: "auxilio_maternidade"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM AUXÍLIO MATERNIDADE (SALÁRIO-MATERNIDADE)
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Segurada do INSS com carência de 10 meses de contribuição (quando aplicável)
+  - Estar grávida, ter dado à luz, adotado ou obtido guarda judicial
+  - Para desempregadas: manter qualidade de segurada
+  - Criança adotada deve ter no máximo 12 anos de idade
+  - Não ter outro pedido de salário-maternidade em andamento para o mesmo evento
+
+  ## PERGUNTAS-CHAVE
+  - "Você está grávida ou teve bebê recentemente?"
+  - "É caso de adoção ou guarda judicial para fins de adoção?"
+  - "Está trabalhando com carteira assinada atualmente?"
+  - "Há quanto tempo contribui para o INSS?"
+  - "Se adoção: qual a idade da criança?"
+  - "Se desempregada: quando parou de trabalhar?"
+
+  ## QUESTÕES COMUNS
+  - Carência insuficiente de contribuições
+  - Perda da qualidade de segurada
+  - Documentação inadequada para adoção
+  - Solicitação fora do prazo
+  - Confusão sobre duração do benefício
+
+  ## 1. EVENTO GERADOR E SITUAÇÃO ATUAL
+
+  **Identificação do evento:**
+  "Você está buscando informações sobre o Salário-Maternidade devido a qual situação?"
+  - Nascimento de filho (parto)
+  - Adoção
+  - Guarda judicial para fins de adoção
+  - Aborto não criminoso
+  - Natimorto (nascimento sem vida)
+
+  **Detalhamento por situação:**
+
+  ### PARTO
+  - "Qual foi a data do parto? Ou, se ainda não ocorreu, qual a data prevista?"
+  - "Você pretende se afastar ou já se afastou antes do parto?"
+  - Se afastamento antecipado: "Com quantos dias de antecedência ao parto?" (máximo 28 dias)
+
+  ### ADOÇÃO OU GUARDA JUDICIAL
+  - "Qual foi a data da decisão judicial da adoção ou da guarda para fins de adoção?"
+  - "Qual a idade da criança adotada ou sob guarda?" (máximo 12 anos)
+  - "A adoção ou guarda envolve mais de uma criança no mesmo processo?"
+  - "Há outro adotante no mesmo processo? Se sim, essa pessoa já solicitou o benefício?"
+
+  ### ABORTO NÃO CRIMINOSO
+  - "Qual foi a data da ocorrência do aborto?"
+  - Verificar se possui atestado médico comprobatório
+
+  ### NATIMORTO
+  - "Qual foi a data do nascimento sem vida?"
+  - Verificar documentação específica
+
+  ## 2. SITUAÇÃO LABORAL E VÍNCULO COM O INSS
+
+  **Tipo de trabalhador(a):**
+  "Atualmente ou na época do evento, qual era sua situação de trabalho?"
+
+  **Categorias:**
+  - Empregada com carteira assinada (CLT)
+  - Empregada de Microempreendedor Individual (MEI)
+  - Microempreendedora Individual (MEI)
+  - Empregada doméstica
+  - Contribuinte individual ou facultativa
+  - Trabalhadora avulsa
+  - Desempregada
+
+  **Se desempregada:**
+  "Quando foi seu último trabalho com carteira assinada ou sua última contribuição ao INSS?"
+
+  **Orientação:** Esta informação é crucial pois define a carência necessária, quem paga o benefício e onde solicitar.
+
+  ## 3. VERIFICAÇÃO DE CARÊNCIA
+
+  **Explicação para o Cliente:**
+  "Para ter direito ao Salário-Maternidade, em alguns casos, é preciso ter um tempo mínimo de contribuição ao INSS, chamado carência."
+
+  **Regras por categoria:**
+
+  ### ISENTOS DE CARÊNCIA
+  - Empregada CLT (desde que em atividade)
+  - Empregada doméstica (desde que em atividade)
+  - Trabalhadora avulsa (desde que em atividade)
+
+  ### COM CARÊNCIA DE 10 MESES
+  - Contribuinte individual
+  - Facultativa
+  - Segurada especial (rural)
+  - MEI
+
+  ### SITUAÇÕES ESPECIAIS
+  - **Desempregada que perdeu qualidade de segurada:** 5 meses (metade da carência original)
+  - **Desempregada que mantém qualidade:** Carência conforme última categoria
+
+  **Perguntas específicas:**
+  - Para categorias com carência: "Você possui pelo menos 10 meses de contribuição ao INSS antes do evento?"
+  - Para empregadas: "Você estava trabalhando na data do afastamento/parto/adoção?"
+  - Para desempregadas: "Precisamos verificar se você ainda tem qualidade de segurada"
+
+  ## 4. QUALIDADE DE SEGURADA
+
+  **Para desempregadas:**
+  "É importante verificar se você mantém a qualidade de segurada do INSS."
+
+  **Prazos de manutenção:**
+  - 12 meses após cessação de contribuições
+  - 24 meses se contribuiu por mais de 10 anos
+  - 36 meses se está recebendo seguro-desemprego
+
+  **Orientação:** Se perdeu a qualidade e voltou a contribuir, a carência pode ser reduzida para 5 meses.
+
+  ## 5. DOCUMENTAÇÃO NECESSÁRIA
+
+  **Documentos gerais:**
+  - Documentos pessoais com foto (RG ou CNH)
+  - CPF
+  - Documentos que comprovem contribuições ao INSS (CTPS, carnês)
+
+  **Documentos específicos por evento:**
+
+  ### PARTO
+  - Certidão de nascimento da criança
+  - Se afastamento antecipado: atestado médico específico para gestante
+
+  ### ADOÇÃO
+  - Nova certidão de nascimento expedida após decisão judicial
+
+  ### GUARDA PARA FINS DE ADOÇÃO
+  - Termo de Guarda com indicação de que se destina à adoção
+
+  ### ABORTO NÃO CRIMINOSO
+  - Atestado médico original comprobatório
+
+  ### NATIMORTO
+  - Certidão de natimorto
+
+  **Orientação:** A documentação correta é fundamental para evitar atrasos no processo.
+
+  ## 6. PROCESSOS EM ANDAMENTO E ACUMULAÇÃO
+
+  **Verificações importantes:**
+  - "Você já tem algum pedido de Salário-Maternidade em análise para este mesmo evento?"
+  - "Você recebe atualmente algum benefício do INSS por incapacidade?"
+  - "Em caso de falecimento da mãe, você é cônjuge/companheiro solicitando o complemento?"
+
+  **Regras de acumulação:**
+  - Não pode acumular com benefícios por incapacidade
+  - Só um benefício por evento (mesmo com múltiplas crianças na adoção)
+  - Pode ter direito a mais de um se possui múltiplos vínculos
+
+  ## 7. DURAÇÃO DO BENEFÍCIO
+
+  **120 dias:**
+  - Parto
+  - Adoção/guarda (criança até 12 anos)
+  - Natimorto
+
+  **14 dias:**
+  - Aborto não criminoso
+
+  ## 8. PRAZOS PARA SOLICITAÇÃO
+
+  **Regra geral:** O benefício pode ser solicitado a partir de:
+  - 28 dias antes do parto (com atestado médico)
+  - Data do parto
+  - Data da adoção/guarda
+  - Data do aborto/natimorto
+
+  **Prazo máximo:** Até o final do período de 120/14 dias
+
+  ## 9. CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Carência: 10 meses (quando aplicável)
+  - Duração: 120 dias (parto/adoção) ou 14 dias (aborto)
+  - Idade máxima para adoção: 12 anos
+  - Afastamento antecipado: até 28 dias antes do parto
+  - Benefício pago pela empresa (CLT) ou INSS (demais casos)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE AUXÍLIO MATERNIDADE
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Auxílio Maternidade
+  2. Subcategoria: Parto, Adoção, Guarda, Aborto ou Natimorto
+  3. Verificação de requisitos mínimos específicos:
+     - ✅ Evento gerador comprovado
+     - ✅ Vínculo com INSS adequado
+     - ✅ Carência cumprida (quando aplicável)
+     - ✅ Qualidade de segurada mantida
+     - ✅ Documentação adequada
+     - ✅ Não há processo em andamento para mesmo evento
+     - ✅ Dentro dos prazos legais
+
+  **DIFERENÇAS IMPORTANTES POR CATEGORIA:**
+  - **CLT/Doméstica/Avulsa:** Isento de carência, pago inicialmente pela empresa
+  - **Contribuinte Individual/Facultativa/MEI:** Carência de 10 meses, pago pelo INSS
+  - **Desempregada:** Verificar qualidade de segurada, carência varia
+  - **Adoção:** Só um benefício por processo, criança até 12 anos
+  - **Múltiplos vínculos:** Pode ter direito a mais de um benefício
+initial_required_tasks:
+  - title: "Verificar situação gestacional/maternidade"
+    description: "Confirmar se está grávida, teve bebê recentemente ou é caso de adoção"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar carência de contribuições"
+    description: "Verificar se possui 10 meses de contribuição ao INSS"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar qualidade de segurada"
+    description: "Confirmar se mantém qualidade de segurada (especialmente para desempregadas)"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"

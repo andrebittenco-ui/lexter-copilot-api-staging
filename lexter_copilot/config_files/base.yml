@@ -1,0 +1,47 @@
+AWS_DEFAULT_REGION: "us-east-1"
+main: #used in Makefile
+  SERVICE_NAME: "lexter-copilot-api"
+  ECR_REPO_MAX_IMAGE_COUNT: 30
+  AWS_DEFAULT_REGION: "us-east-1"
+handlers:
+  CHAT_API: "chat_api"
+  CHECK_FILES: "check_files"
+  CHAT_WORKER: "chat_worker"
+  ERROR_CALLBACK: "error_callback"
+  FRONT: "front"
+  PROACTIVE_AGENTS: "proactive_agents"
+api:
+  API_URL_OUTPUT: "ApiUrl"
+  ML_WORKER_BUCKET_OUTPUT: "MLWorkerBucket"
+  AUTH_KEY_SECRET_ARN_OUTPUT: "AuthKeySecretArn"
+front:
+  FRONT_URL_OUTPUT: "FrontUrl"
+  DEFAULT_FARGATE_DESIRED_COUNT: 1
+  DEFAULT_FARGATE_CONTAINER_PORT: 8501
+agents:
+  agnostic_complaint:
+    stable: v12
+  agnostic_reply:
+    stable: v7
+  fallback_default:
+    stable: v1
+  notice:
+    stable: v1
+  create_contracts:
+    stable: v2
+  intent_clf:
+    stable: v1
+  interlocutory_agnostic_appeal:
+    stable: v2
+  evidence_and_required_documents:
+    stable: v1
+  final_agnostic_appeal:
+    stable: v2
+  interview_script:
+    stable: v1
+langfuse:
+  mask_input: false
+  mask_output: false
+  tags: []
+  base_url: "https://langfuse.lexter.ai"
+  project_id: "clzu71wu7000514enw16xxm16"

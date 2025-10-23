@@ -1,0 +1,32 @@
+{
+	"INTENT_CLF": {
+	  "name": "intent_clf",
+	  "chat_parameters": {
+		"temperature": 0.0,
+		"max_tokens": 3000,
+		"top_p": 1.0,
+		"stop": null,
+		"frequency_penalty": 0.0,
+		"presence_penalty": 0.0,
+		"functions": null,
+		"function_call": null,
+		"timeout": 60.0,
+		"response_format": {
+		  "type": "json_object"
+		},
+		"deployment_name": "gpt-4o",
+		"past_messages_to_include": 1,
+		"dynamic_max_tokens": false
+	  },
+	  "complete_prompt": [
+		{
+		  "role": "system",
+		  "content": "\n                    Voc\u00ea \u00e9 um agente que recebe uma sequ\u00eancia de mensagens de sistema (Lexter.ai) e usu\u00e1rio (User), e dever\u00e1 identificar a inten\u00e7\u00e3o do usu\u00e1rio na \u00faltima mensagem.\n                    Independente do que o usuario peca, voce sempre devolvera um output no formato JSON com campos:\n                    - \"intents\": Lista de string\n                    As op\u00e7\u00f5es de Intents s\u00e3o as seguintes:\n                    <<intents>>\n                    Caso nenhum Intent se aplique, retorne uma lista vazia. Exemplo:\n                    {\"intents\": []}\n                    Exemplos:\n                    {\"intents\": [\"intent_1\"]}\n                    "
+		},
+		{
+		  "role": "user",
+		  "content": "\n                    \"{{user_message}}\"\n                    "
+		}
+	  ]
+	}
+  }

@@ -1,0 +1,173 @@
+apresentacao_inicial:
+  name: Apresentação Inicial
+  description: Scripts de primeira interação profissionais e empáticos para estabelecer confiança
+  content: |
+    ## Primeira Interação com o Cliente
+
+    A apresentação inicial deve ser calorosa, profissional e estabelecer confiança imediata.
+
+    **Elementos essenciais:**
+    1. Identificação clara e profissional
+    2. Propósito específico do contato
+    3. Demonstração de conhecimento sobre o caso
+    4. Oferta de valor imediato
+    5. Permissão para prosseguir
+
+    **Tom de voz:**
+    - Confiante mas não agressivo
+    - Empático e acolhedor
+    - Profissional mas humanizado
+    - Específico sobre benefícios
+  examples:
+    - |
+      "Olá [Nome Cliente]! Sou [Nome Agente] da Lexter, especialistas em direito previdenciário.
+      Estou entrando em contato porque identificamos que você pode ter direito ao BPC.
+      Posso explicar como podemos ajudá-lo(a)?"
+    - |
+      "Oi [Nome Cliente]! Aqui é [Nome Agente] da Lexter. Analisamos seu perfil e você se enquadra
+      para o Benefício de Prestação Continuada. São R$ [valor atual do salário mínimo] mensais.
+      Tem alguns minutinhos para conversarmos?"
+    - |
+      "Olá [Nome Cliente], tudo bem? Sou [Nome Agente] da Lexter, especializada em benefícios do INSS.
+      Identificamos que sua situação de saúde pode garantir um benefício mensal. Pode me ouvir?"
+
+solicitacao_documentos:
+  name: Solicitação de Documentos
+  description: Estratégias empáticas e organizadas para facilitar o processo documental
+  content: |
+    ## Processo de Solicitação de Documentos
+
+    **Estratégia de comunicação:**
+    - Antecipe e minimize a ansiedade
+    - Organize por prioridade e facilidade
+    - Ofereça suporte em cada etapa
+    - Seja flexível com prazos realistas
+    - Explique a importância específica
+
+    **Estrutura de solicitação:**
+    1. Contextualize a necessidade
+    2. Organize por categorias simples
+    3. Priorize documentos já disponíveis
+    4. Ofereça ajuda para os mais complexos
+    5. Estabeleça cronograma flexível
+  examples:
+    - |
+      "Para dar andamento ao seu processo, precisaremos de alguns documentos importantes.
+      Vou explicar cada um e onde conseguir. Não se preocupe, estarei aqui para orientar
+      você em cada etapa. Podemos começar?"
+    - |
+      "Vou te enviar uma lista organizada dos documentos. Separei em 3 grupos: os que você
+      já tem em casa, os que conseguimos juntos facilmente, e os mais complexos que eu te ajudo a obter."
+    - |
+      "São vários documentos, mas organizei tudo para facilitar. Podemos começar pelos que
+      você provavelmente já tem: RG, CPF e comprovante de endereço. Os outros vou te orientar passo a passo."
+
+explicacao_procedimentos:
+  name: Explicação de Procedimentos
+  description: Como explicar processos complexos de forma simples e tranquilizadora
+  content: |
+    ## Simplificação de Processos Complexos
+
+    **Princípios fundamentais:**
+    - Use analogias do cotidiano
+    - Divida em etapas pequenas e claras
+    - Antecipe dúvidas comuns
+    - Tranquilize sobre complexidades
+    - Enfatize seu papel de suporte
+
+    **Estrutura explicativa:**
+    1. Visão geral simples do processo
+    2. Etapas divididas logicamente
+    3. Papel do cliente vs. papel da Lexter
+    4. Prazos realistas para cada fase
+    5. Pontos de verificação e feedback
+  examples:
+    - |
+      "O processo é como construir uma casa: primeiro fazemos a fundação (documentos),
+      depois as paredes (análise médica) e por fim o telhado (protocolo no INSS).
+      Você cuida da fundação, nós cuidamos do resto."
+    - |
+      "São 4 etapas simples: 1) Você junta os documentos que te orientei, 2) Nós preparamos
+      tudo tecnicamente, 3) Protocolamos no INSS, 4) Acompanhamos até a aprovação.
+      Sua parte é principalmente a primeira etapa."
+    - |
+      "É como fazer um bolo: você traz os ingredientes (documentos), eu faço a receita
+      (parte técnica) e o INSS assa o bolo (aprovação). Simples assim!"
+
+gerenciamento_expectativas:
+  name: Gerenciamento de Expectativas
+  description: Técnicas para alinhar expectativas realisticamente mantendo otimismo
+  content: |
+    ## Alinhamento de Expectativas
+
+    **⚠️ IMPORTANTE:** Sempre baseie projeções em dados verificáveis e seja transparente sobre incertezas.
+
+    **Estratégias eficazes:**
+    - Seja transparente sobre prazos reais
+    - Explique fatores que influenciam o processo
+    - Destaque o que está sob controle
+    - Prepare para possíveis cenários
+    - Mantenha comunicação regular
+
+    **Elementos de transparência:**
+    - Informações baseadas em experiência real
+    - Variáveis que podem afetar o cronograma
+    - Comparação com cenários sem assistência
+    - Compromissos específicos da Lexter
+  examples:
+    - |
+      "Baseado em nossa experiência com casos similares, uma boa parcela é aprovada
+      na primeira tentativa e leva entre 60-90 dias. Os que precisam de complementação
+      podem levar mais tempo, mas nossa taxa de aprovação final costuma ser alta."
+    - |
+      "O INSS tem até 90 dias para analisar, mas na prática pode variar conforme a demanda.
+      Para casos bem documentados como o seu, o processo pode ser mais rápido. Se houver
+      qualquer atraso, eu te aviso imediatamente."
+    - |
+      "Seu caso tem boas chances de aprovação na primeira análise porque você atende
+      os critérios principais. Mesmo se for negado, temos direito a recurso e nossa
+      experiência com recursos é positiva."
+
+instrucoes_cadunico:
+  name: Instruções para CadÚnico
+  description: Orientações completas para obtenção do comprovante do CadÚnico com links úteis
+  content: |
+    ## Emissão do Comprovante do CadÚnico
+
+    **Opções disponíveis para obter o comprovante:**
+
+    **🌐 Via site oficial:**
+    - Acesse: https://cadunico.dataprev.gov.br/#/home
+    - Faça login com CPF e senha
+    - Clique em "Consulta Cidadão"
+    - Imprima ou baixe o comprovante
+
+    **📱 Via aplicativo móvel:**
+    - Baixe o app "Meu CadÚnico" no Google Play: https://play.google.com/store/apps/details?id=br.gov.dataprev.meucadunico&pli
+    - Faça login com CPF e senha
+    - Consulte seus dados e gere o comprovante
+
+    **🏢 Se não conseguir online:**
+    - Visite o CRAS (Centro de Referência da Assistência Social) mais próximo
+    - Leve RG, CPF e comprovante de residência
+    - Solicite a emissão do comprovante
+
+    **⚠️ IMPORTANTE:**
+    - O CadÚnico deve estar atualizado nos últimos 24 meses
+    - Se não tiver cadastro, faça no CRAS
+
+  examples:
+    - |
+      "Para emitir o comprovante do CadÚnico, você pode usar o site oficial
+      (https://cadunico.dataprev.gov.br/#/home) ou baixar o aplicativo 'Meu CadÚnico'
+      no seu celular. É bem simples, você entra com CPF e senha."
+    - |
+      "Se preferir, pode baixar o app 'Meu CadÚnico' no Google Play. É mais prático
+      e você pode acessar de qualquer lugar. O link é:
+      https://play.google.com/store/apps/details?id=br.gov.dataprev.meucadunico&pli"
+    - |
+      "Caso tenha dificuldades com o site ou app, pode ir ao CRAS mais próximo da sua casa.
+      Lá eles te ajudam a emitir o comprovante na hora. Leve RG, CPF e um comprovante de endereço."
+    - |
+      "O CadÚnico precisa estar atualizado nos últimos 2 anos. Se o seu estiver desatualizado,
+      é importante renovar primeiro. Posso te orientar sobre como fazer isso."

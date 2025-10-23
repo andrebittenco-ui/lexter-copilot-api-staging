@@ -1,0 +1,90 @@
+aposentadoria_especial:
+  id: "aposentadoria_especial"
+  name: "Aposentadoria Especial"
+  description: "Benefício previdenciário concedido ao segurado que trabalhou exposto a agentes nocivos à saúde, como ruído, calor, produtos químicos, etc."
+  category: "previdenciario"
+  first_benefit_stage_id: "aposentadoria_especial_triagem"
+
+aposentadoria_idade:
+  id: "aposentadoria_idade"
+  name: "Aposentadoria por Idade"
+  description: "Benefício previdenciário concedido ao segurado que atingir a idade mínima e comprovar o tempo mínimo de contribuição exigido por lei."
+  category: "previdenciario"
+  first_benefit_stage_id: "aposentadoria_idade_triagem"
+
+aposentadoria_invalidez:
+  id: "aposentadoria_invalidez"
+  name: "Aposentadoria por Invalidez"
+  description: "Benefício previdenciário de caráter permanente devido ao segurado considerado incapaz de reabilitação para o exercício de atividade laboral."
+  category: "previdenciario"
+  first_benefit_stage_id: "aposentadoria_invalidez_triagem"
+
+aposentadoria_tempo:
+  id: "aposentadoria_tempo"
+  name: "Aposentadoria por Tempo de Contribuição"
+  description: "Benefício previdenciário concedido ao segurado que comprovar o tempo mínimo de contribuição exigido, sem considerar a idade."
+  category: "previdenciario"
+  first_benefit_stage_id: "aposentadoria_tempo_triagem"
+
+auxilio_acidente:
+  id: "auxilio_acidente"
+  name: "Auxílio-Acidente"
+  description: "Benefício previdenciário pago ao segurado que sofreu acidente de qualquer natureza que resulte em sequela definitiva."
+  category: "previdenciario"
+  first_benefit_stage_id: "auxilio_acidente_triagem"
+
+auxilio_doenca:
+  id: "auxilio_doenca"
+  name: "Auxílio-Doença"
+  description: "Benefício previdenciário de caráter temporário devido ao segurado incapacitado para o trabalho em decorrência de doença ou acidente."
+  category: "previdenciario"
+  first_benefit_stage_id: "auxilio_doenca_triagem"
+
+auxilio_maternidade:
+  id: "auxilio_maternidade"
+  name: "Auxílio Maternidade (Salário-Maternidade)"
+  description: "Benefício previdenciário pago durante o período de afastamento por motivo de nascimento de filho, aborto, adoção ou guarda judicial para fins de adoção."
+  category: "previdenciario"
+  first_benefit_stage_id: "auxilio_maternidade_triagem"
+
+bpc_idoso:
+  id: "bpc_idoso"
+  name: "Benefício de Prestação Continuada para Idoso (BPC Idoso)"
+  description: "Benefício assistencial de 1 salário mínimo exclusivo para pessoas idosas a partir de 65 anos, sem exigência de contribuição ao INSS, destinado a famílias com renda per capita de até 1/4 do salário mínimo. Não contempla pessoas com deficiência."
+  category: "previdenciario"
+  first_benefit_stage_id: "bpc_idoso_triagem"
+
+bpc_loas:
+  id: "bpc_loas"
+  name: "Benefício de Prestação Continuada - BPC/LOAS (Categoria Geral)"
+  description: "Categoria geral do BPC/LOAS, que abrange tanto o BPC Idoso quanto o BPC Pessoa com Deficiência. Utilizada quando ainda não foi possível identificar se o caso é de idoso (65+) ou pessoa com deficiência. Destinado a famílias com renda per capita de até 1/4 do salário mínimo."
+  category: "previdenciario"
+  first_benefit_stage_id: "bpc_loas_triagem"
+
+bpc_pcd:
+  id: "bpc_pcd"
+  name: "Benefício de Prestação Continuada para Pessoa com Deficiência (BPC PCD)"
+  description: "Benefício assistencial de 1 salário mínimo exclusivo para pessoas com deficiência de qualquer idade, sem exigência de contribuição ao INSS, destinado a famílias com renda per capita de até 1/4 do salário mínimo. Não contempla idosos sem deficiência."
+  category: "previdenciario"
+  first_benefit_stage_id: "bpc_pcd_triagem"
+
+defesa_fraude_beneficio:
+  id: "defesa_fraude_beneficio"
+  name: "Ação por Fraude em Benefício (Defesa contra Acusação de Fraude no INSS)"
+  description: "Defesa do segurado contra acusações de fraude na obtenção de benefícios previdenciários, incluindo restabelecimento de benefícios suspensos."
+  category: "previdenciario"
+  first_benefit_stage_id: "defesa_fraude_beneficio_triagem"
+
+pensao_obito:
+  id: "pensao_obito"
+  name: "Pensão por Óbito (Pensão por Morte)"
+  description: "Benefício previdenciário pago aos dependentes do segurado que vier a falecer, sejam eles aposentados ou não."
+  category: "previdenciario"
+  first_benefit_stage_id: "pensao_obito_triagem"
+
+revisao_aposentadoria:
+  id: "revisao_aposentadoria"
+  name: "Revisão de Aposentadoria (Revisões de Benefício)"
+  description: "Ações para revisão de valores de aposentadoria já concedida, visando aumento do benefício com base em mudanças na legislação ou correção de cálculos."
+  category: "previdenciario"
+  first_benefit_stage_id: "revisao_aposentadoria_triagem"

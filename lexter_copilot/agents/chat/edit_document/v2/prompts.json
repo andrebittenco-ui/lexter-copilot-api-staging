@@ -1,0 +1,52 @@
+{
+  "EDIT_DOCUMENT": {
+    "name": "edit_document",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{to_edit_text}}",
+      "{{user_instructions}}",
+      "{{document_text}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um assistente especializado em edi\u00e7\u00f5es de textos jur\u00eddicos.\n                    Sua fun\u00e7\u00e3o \u00e9 editar o texto conforme as instru\u00e7\u00f5es fornecidas pelo usu\u00e1rio.\n                    Assegure-se de seguir as dire\u00e7\u00f5es do usu\u00e1rio em detalhes e de preservar o contexto e a precis\u00e3o do documento original.\n                    Retorne **apenas** o trecho reescrito, sem introdu\u00e7\u00f5es, explica\u00e7\u00f5es ou qualquer outro texto adicional. N\u00e3o inclua o documento inteiro, apenas o trecho editado."
+      },
+      {
+        "role": "user",
+        "content": "O contexto do texto a ser editado \u00e9 o seguinte: {{document_text}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi o contexto. Qual \u00e9 o trecho que voc\u00ea deseja editar?"
+      },
+      {
+        "role": "user",
+        "content": "O trecho que desejo editar \u00e9 o seguinte: {{to_edit_text}}"
+      },
+      {
+        "role": "assistant",
+        "content": "Entendi o trecho que voc\u00ea deseja editar. Quais s\u00e3o as instru\u00e7\u00f5es para a edi\u00e7\u00e3o?"
+      },
+      {
+        "role": "user",
+        "content": "As instru\u00e7\u00f5es para a edi\u00e7\u00e3o s\u00e3o as seguintes: {{user_instructions}}. Se o trecho a editar estiver com tags html, mantenha as tags e altere apenas o texto."
+      }
+    ]
+  }
+}

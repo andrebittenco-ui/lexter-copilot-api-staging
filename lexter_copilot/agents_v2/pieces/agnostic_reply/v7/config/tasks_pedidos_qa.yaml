@@ -1,0 +1,68 @@
+qa_verificar_ordem_pedidos:
+  agent: qa_validator
+  description: >
+    Verificar se os pedidos da exordial observam a ordem técnico-processual adequada, analisando:
+    1. Sequência técnica: requerimentos preliminares (inversão do ônus probatório, aplicabilidade do CDC), prejudiciais de mérito, pedidos principais, pedidos subsidiários e sucessivos, tutelas provisórias, requerimentos de praxe
+    2. Correlação lógica entre os pedidos e a fundamentação expendida
+    3. Disposição hierárquica dos pleitos formulados
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Pedidos dispostos em sequência técnico-processual adequada
+    - Reprovado: Pedidos em ordem tecnicamente inadequada ou sem hierarquia processual definida
+  expected_input:
+    requests_section:
+      type: str
+      description: Capítulo dos pedidos da exordial formatado
+      source: /formatar_capitulo_pedidos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de fundamentação da peça formatados
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou ausência de requerimentos preliminares antes dos pedidos principais.
+    - **TRECHOS RELEVANTES:**
+      - "1. A condenação do requerido..."
+      - Ausência de requerimento de inversão do ônus probatório e aplicação do CDC
+    - **CATEGORIA:** ❌ REPROVADO - Ordem técnico-processual inadequada
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_qualidade_pedidos:
+  agent: qa_validator
+  description: >
+    Verificar a qualidade técnica dos pedidos da exordial, analisando:
+    1. Presença do pedido de intimação dos advogados do autor
+    2. Concisão e objetividade dos pedidos, evitando repetições e verbosidade
+    3. Definição adequada do valor da causa conforme os pedidos líquidos ou valor fiscal mínimo
+    4. Verificação de repetições nos pedidos apresentados
+
+    Critérios de aprovação/reprovação:
+    - Aprovado: Pedidos concisos, com intimação dos advogados, valor da causa adequado e sem repetições
+    - Reprovado: Ausência de intimação, pedidos repetitivos/verbosos, valor da causa inadequado ou repetições nos pedidos
+  expected_input:
+    requests_section:
+      type: str
+      description: Capítulo dos pedidos da exordial formatado
+      source: /formatar_capitulo_pedidos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de fundamentação formatados para verificar pedidos líquidos
+      source: /formatar_capitulo_merito/*/output
+  expected_output: Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA
+  output_example: |-
+    - **RACIONAL:** Análise identificou ausência de pedido de intimação dos advogados, pedidos repetitivos e repetições nos pedidos.
+    - **TRECHOS RELEVANTES:**
+      - Ausência de requerimento para intimação exclusiva dos advogados do autor
+      - "Requer-se a condenação... Requer-se ainda a condenação..." - Pedidos redundantes
+      - "Requer-se a condenação..." - Repetição do mesmo pedido
+      - Valor da causa: R$ 500,00 - Abaixo do mínimo fiscal quando não há pedidos líquidos
+    - **CATEGORIA:** ❌ REPROVADO - Falhas técnicas nos pedidos
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

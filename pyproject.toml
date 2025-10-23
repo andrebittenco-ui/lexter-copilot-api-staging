@@ -1,0 +1,123 @@
+[tool.poetry]
+name = "lexter-copilot-api"
+version = "0.901.0"
+description = ""
+authors = ["Lucas Kawazoi <lucas@lexter.ai>"]
+readme = "README.md"
+packages = [{include = "lexter_copilot"}]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.dependencies]
+python = ">=3.9.13,<3.11"
+langchain = "^0.3.17"
+scikit-learn = "^1.5.1"
+awswrangler = "^3.9.1"
+beautifulsoup4 = "^4.12.3"
+dpath = "^2.2.0"
+urllib3 = "<2.0.0"
+markdown = "^3.7"
+python-docx = "^1.1.2"
+pymupdf = "^1.24.13"
+imagehash = "^4.3.1"
+pandas = "^2.2.1"
+matplotlib = "^3.9.2"
+launchdarkly-server-sdk = "^9.8.0"
+httpx = {extras = ["http2"], version = "^0.28.1"}
+tiktoken = "^0.7.0"
+orjson = "3.10.14"
+aws-lambda-powertools = "^2.23.0"
+boto3 = "^1.28.32"
+python-dotenv = "^1.0.0"
+requests = "^2.31.0"
+rich = "^13.5.2"
+joblib = "^1.3.2"
+aws-xray-sdk = "^2.12.0"
+botocore = "^1.31.32"
+pydantic = {extras = ["email"], version = "^2.10.6"}
+pydantic-settings = "^2.7.1"
+langchain-community = "^0.3.16"
+langchain-openai = "^0.3.3"
+pyjwt = "^2.10.1"
+google-auth = "^2.38.0"
+google-cloud-secret-manager = "^2.15.0"
+wheel = "^0.41.2"
+gql = "^3.5.2"
+pypdf = "^5.5.0"
+firebase-admin = "^6.9.0"
+slack-sdk = "^3.35.0"
+# gspread = "^6.2.1"
+# google-genai = "^1.23.0"
+pydub = "^0.25.1"
+elevenlabs = "^2.6.0"
+gspread = "^6.2.1"
+google-genai = "1.21.0"
+google-cloud-texttospeech = "2.26.0"
+
+[tool.poetry.group.api.dependencies]
+fastapi = "^0.103.0"
+uvicorn = "^0.23.2"
+mangum = "^0.17.0"
+pyyaml = "^6.0.1"
+
+[tool.poetry.group.worker.dependencies]
+pyyaml = "^6.0.1"
+
+[tool.poetry.group.front.dependencies]
+streamlit = "^1.26.0"
+streamlit-authenticator = "^0.2.2"
+pyyaml = "^6.0.1"
+openai = "^1.59.8"
+plotly = "^6.0.0"
+nest-asyncio = "^1.6.0"
+
+[tool.poetry.group.dev.dependencies]
+aws-cdk-lib = "^2.92.0"
+constructs = "^10.2.69"
+cdk-nag = "^2.27.109"
+pytest = "^7.4.0"
+pytest-cov = "^4.1.0"
+pytest-html = "^3.2.0"
+pre-commit = "^3.3.3"
+black = "^23.7.0"
+flake8 = "^6.1.0"
+pylint = "^2.17.5"
+mypy = "^1.5.1"
+moto = "^4.2.0"
+ipykernel = "^6.25.1"
+gitpython = "^3.1.32"
+langfuse = "^2.0.0"
+
+[tool.poetry.group.ci]
+optional = true
+
+[tool.poetry.group.ci.dependencies]
+json5 = "^0.9.14"
+pyyaml = "^6.0.2"
+
+[tool.isort]
+line_length = 150
+multi_line_output = 3
+include_trailing_comma = true
+default_section = "THIRDPARTY"
+known_third_party = []
+known_first_party = []
+known_local_folder = ["cdk", "tests", "lexter_copilot"]
+
+[tool.semantic_release]
+version_variable = [
+    "lexter_copilot/__init__.py:__version__"
+]
+version_toml = [
+    "pyproject.toml:tool.poetry.version"
+]
+version_pattern = [
+    "README.md:version: v{version}"
+]
+major_on_zero = false
+branch = "staging"
+upload_to_pypi = false
+upload_to_release = true
+build_command = "pip install poetry && poetry build"

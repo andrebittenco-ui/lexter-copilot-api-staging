@@ -1,0 +1,10 @@
+welcome_auxilio_maternidade_contract_carreira_advogados:
+  name: Boas-vindas do Carreira Advogados após assinatura do contrato de auxilio maternidade
+  description: Vídeo de confirmação do Carreira Advogados pós-contrato explicando como conquistaremos seu auxilio maternidade, documentos necessários e política de pagamento apenas após aprovação
+  content: Oi, obrigada por confiar no Carreira Advogados e assinar nosso contrato com a gente. Esse é o primeiro passo para garantir o seu beneficio de salario maternidade. Nosso time está de plantão para coletar documentos, organizar suas informações e te orientar da melhor forma possível. E não se preocupe, você não paga nada até a gente conquistar o seu direito. Até lá, não há custo para você. Pode contar com a gente para garantir o que é seu.
+  wait_time_seconds: 5
+  stage_document_ids_map:
+    staging:
+      - b1ac696ebc2f46e895415aa1cc0ac0b4
+    production:
+      - 99c6d2585474423aae9b7f0c7b7076b0

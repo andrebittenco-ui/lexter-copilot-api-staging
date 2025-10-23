@@ -1,0 +1,45 @@
+qa_verificar_tipo_acao:
+  agent: qa_validator
+  description: >
+    <p>Verificar se o nome da ação proposta está correto e adequado, analisando:</p>
+    <ol>
+      <li>Correspondência com o tipo de peça indicado no caso</li>
+      <li>Inclusão do artigo de lei processual que fundamenta a propositura da ação</li>
+      <li>Precisão técnica na definição do nome da ação</li>
+      <li>Formatação e destaque visual adequados</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Nome da ação tecnicamente preciso, com fundamentação legal e formatação adequada</li>
+      <li><strong>Reprovado:</strong> Nome impreciso, falta de fundamentação legal ou formatação inadequada</li>
+    </ul>
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+    legal_piece_micro_type:
+      type: str
+      description: Tipo específico da peça jurídica
+      source: /legal_piece_micro_type
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de fundamentação legal no nome da ação.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Nome da ação não menciona o artigo de lei que fundamenta sua propositura</li>
+          <li>Definição técnica imprecisa do tipo de ação</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Nome da ação incompleto/impreciso</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

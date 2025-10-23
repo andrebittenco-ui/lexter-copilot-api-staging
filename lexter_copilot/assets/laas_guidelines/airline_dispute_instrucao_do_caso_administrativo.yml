@@ -1,0 +1,206 @@
+id: "airline_dispute_instrucao_do_caso_administrativo"
+benefit: "AIRLINE_DISPUTE"
+stage: "ADMINISTRATIVE_CASE_INSTRUCTION"
+guideline: |
+  ROTEIRO:
+  ```
+  **Roteiro para instrução do caso administrativo de disputa com companhia aérea**
+  ```
+additional_guideline: |
+  INSTRUÇÕES ADICIONAIS:
+  ```
+  # OBJETIVO
+  Atualizar o status da etapa 'Coleta de documentos' e de cada documento necessário para o processo administrativo de disputa com companhia aérea.
+
+  # DOCUMENTOS PESSOAIS DO CLIENTE (OBRIGATÓRIOS)
+  - Documento de identidade com CPF (RG ou CNH)
+  - Comprovante de residência atualizado
+
+  # PROVAS POR TIPO DE AÇÃO
+
+  ## 1. ATRASO DE VOO
+  **Checklist de Provas Essenciais:**
+  - E-mail de confirmação da compra da passagem ou o próprio bilhete eletrônico
+  - Cartão de Embarque: Tanto o original quanto o emitido para o novo voo, se houver
+  - Fotografias e Vídeos do Painel de Voos: Imagens que mostram o status do voo como "atrasado"
+  - Registros de Comunicação da Companhia: E-mails, SMS ou prints de tela do aplicativo da empresa informando sobre o atraso
+  - Recibos de Despesas Emergenciais: Notas fiscais de alimentação, transporte (Uber, táxi), comunicação ou qualquer outro gasto que o passageiro teve que arcar devido à omissão da companhia em prestar assistência
+  - Provas de Dano Extrapatrimonial Específico: E-mails de cancelamento de reservas de hotel, ingressos de eventos perdidos, convites de casamento, declaração de empresa sobre reunião de negócios perdida, etc.
+
+  ## 2. CANCELAMENTO DE VOO
+  **Checklist de Provas Essenciais:**
+  - E-mail de confirmação da compra da passagem ou o próprio bilhete eletrônico
+  - Cartão de Embarque: Tanto o original quanto o emitido para o novo voo, se houver
+  - Fotografias e Vídeos do Painel de Voos: Imagens que mostram o status do voo como "cancelado"
+  - Registros de Comunicação da Companhia: E-mails, SMS ou prints de tela do aplicativo da empresa informando sobre o cancelamento
+  - Declaração de Contingência/Cancelamento: Documento que pode ser solicitado no balcão da companhia
+  - Prova da Compra de Nova Passagem: Se o cliente foi forçado a comprar um novo bilhete (de outra companhia, por exemplo), o recibo é a prova do dano material
+  - Registros de Tentativas de Contato: Prints de tela de ligações não atendidas para o SAC da empresa, e-mails ignorados
+  - Recibos de Despesas Emergenciais: Notas fiscais de alimentação, transporte (Uber, táxi), comunicação ou qualquer outro gasto que o passageiro teve que arcar devido à omissão da companhia em prestar assistência
+  - Provas de Dano Extrapatrimonial Específico: E-mails de cancelamento de reservas de hotel, ingressos de eventos perdidos, convites de casamento, declaração de empresa sobre reunião de negócios perdida, etc.
+
+  ## 3. PRETERIÇÃO DE EMBARQUE (OVERBOOKING)
+  **Checklist de Provas Essenciais:**
+  - E-mail de confirmação da compra da passagem ou o próprio bilhete eletrônico
+  - Cartão de Embarque: Tanto o original quanto o emitido para o novo voo, se houver
+  - Registro do impedimento de embarque: Declaração da companhia, e-mails ou mensagens
+  - Comprovante de Recebimento (ou não) da Compensação Financeira (DES): Documento que prova o pagamento da compensação ou, na sua ausência, a prova de que nem isso foi oferecido
+  - Recibos de Despesas Emergenciais: Notas fiscais de alimentação, transporte (Uber, táxi), comunicação ou qualquer outro gasto que o passageiro teve que arcar devido à omissão da companhia em prestar assistência
+  - Provas de Dano Extrapatrimonial Específico: E-mails de cancelamento de reservas de hotel, ingressos de eventos perdidos, convites de casamento, declaração de empresa sobre reunião de negócios perdida, etc.
+
+  ## 4. EXTRAVIO DE BAGAGEM (TEMPORÁRIO E DEFINITIVO)
+  **Checklist de Provas Essenciais:**
+  - Comprovante de Despacho de Bagagem (Etiqueta): O adesivo com o código de barras colado no cartão de embarque ou no passaporte
+  - Relatório de Irregularidade de Bagagem (RIB): O documento mais importante. Deve ser preenchido no balcão da companhia ainda na área de desembarque
+  - Protocolos de Atendimento e Troca de E-mails: Todo o registro de comunicação com a empresa durante a busca pela mala
+  - Fotos da bagagem antes do embarque (quando disponível)
+  - Recibos de Compras Emergenciais: Para o extravio temporário, notas de roupas, itens de higiene, etc.
+  - Notas fiscais ou orçamentos de itens danificados ou extraviados
+  - **Para Extravio Definitivo (Prova do Conteúdo):**
+    - Declaração de Próprio Punho: Lista detalhada de todos os itens e seu valor estimado
+    - Notas Fiscais dos itens de maior valor
+    - Faturas de Cartão de Crédito que comprovem a compra dos produtos
+    - Fotografias e Vídeos da viagem em que o cliente aparece usando as roupas e pertences que estavam na mala
+
+  ## 5. AVARIA DE BAGAGEM OU FURTO DE ITENS
+  **Checklist de Provas Essenciais:**
+  - Comprovante de Despacho de Bagagem (Etiqueta): O adesivo com o código de barras colado no cartão de embarque ou no passaporte
+  - Relatório de Irregularidade de Bagagem (RIB): O documento mais importante. Deve ser preenchido no balcão da companhia ainda na área de desembarque
+  - Fotografias da Avaria: Devem ser tiradas, preferencialmente, ainda no aeroporto, mostrando a mala danificada na esteira ou no balcão da empresa
+  - Orçamentos para Conserto ou Nota Fiscal de Mala Nova: Prova do dano material
+  - **Para Furto:**
+    - Declaração de Próprio Punho: Lista detalhada de todos os itens e seu valor estimado
+    - Notas Fiscais dos itens de maior valor
+    - Faturas de Cartão de Crédito que comprovem a compra dos produtos
+    - Fotografias e Vídeos da viagem em que o cliente aparece usando as roupas e pertences que estavam na mala
+
+  ## 6. PERDA DE CONEXÃO
+  **Checklist de Provas Essenciais:**
+  - Bilhete Eletrônico ou Itinerário Completo: Esta é a prova mais importante. O documento deve mostrar claramente todos os voos (ex: São Paulo -> Panamá -> Cancún) sob um único código de reserva (localizador)
+  - Cartões de Embarque de TODOS os Trechos: O cartão do primeiro voo (que atrasou) e, se chegou a ser emitido, o do voo de conexão que foi perdido
+  - Provas do Atraso/Cancelamento do Voo Inicial: Utilizar todo o checklist do item 1 (Atraso de Voo) ou 2 (Cancelamento de Voo) para o primeiro trecho: fotos do painel, e-mails da companhia, etc.
+  - Prova da Reacomodação: O novo cartão de embarque, emitido para o voo em que o cliente foi finalmente alocado
+  - Recibos de Despesas no Aeroporto de Conexão: Notas fiscais de alimentação, hospedagem, transporte entre terminal e hotel, kits de higiene, etc.
+  - Registros da Interação no Aeroporto de Conexão: E-mails trocados, protocolos de atendimento, nome dos funcionários que prestaram (ou negaram) auxílio. Gravações de conversas no balcão de atendimento podem ser extremamente úteis para demonstrar descaso ou informações conflitantes
+  - Provas de Dano no Destino Final: Como nos outros casos, comprovar os prejuízos específicos: perda de diárias de hotel, passeios, reuniões, etc. O impacto aqui é frequentemente maior, pois o atraso total costuma ser de muitas horas ou até dias
+
+  # IDENTIFICAÇÃO DE DOCUMENTOS ENVIADOS
+  - Formato da mensagem com documento:
+    `-Mensagem: [texto do cliente]; -[Tipo de Mídia] [ID do documento]: [conteúdo/descrição]`
+  - Considerar qualquer mídia "Imagem" ou "Documento" como documento recebido
+  - Usar a descrição para identificar o tipo de documento e atualizar seu status
+
+  # CRITÉRIOS DE VALIDAÇÃO
+  - Documento de identificação: RG ou CNH legível com CPF visível
+  - Comprovante de Residência: documento com endereço atualizado
+  - Bilhete eletrônico: documento legível com dados da passagem, datas e códigos de reserva
+  - Cartão de embarque: documento original ou reemitido com informações claras
+  - Fotos do painel de voos: imagens que mostrem claramente o status do voo (atrasado/cancelado)
+  - E-mails da companhia: comunicação oficial sobre o problema
+  - Recibos de despesas: notas fiscais com data, valor e descrição dos gastos
+  - RIB (Relatório de Irregularidade de Bagagem): documento preenchido no aeroporto
+  - Declarações: documentos assinados pelo cliente ou pela empresa
+
+  # SISTEMA DE STATUS
+  - ⏳ (PENDENTE): não solicitado ou solicitado sem confirmação de providência
+  - ⌛ (AGUARDANDO): em providência com prazo específico (documento sendo obtido)
+  - 🔄 (ONGOING): enviado com problemas (ilegível, incompleto, desatualizado)
+  - ✅ (APPROVED): enviado, validado e completo
+
+  # VERIFICAÇÃO DE DATAS
+  - Acompanhar datas registradas para documentos AGUARDANDO (⌛)
+  - Comparar com data atual ({{/memory/current_date}})
+  - Se a data prevista passou: solicitar atualização
+  - Se a data está próxima (1-2 dias): fazer lembrete sutil
+  - Atualizar data esperada em caso de atraso ou remarcação
+  - Ajudar a encontrar alternativas se o cliente não conseguir obter o documento no prazo
+
+  # AÇÕES REQUERIDAS
+  1. Identificar o tipo de problema aéreo (atraso, cancelamento, overbooking, extravio, avaria, perda de conexão)
+  2. Registrar cada documento/imagem enviado conforme o checklist específico
+  3. Atualizar status conforme sistema acima
+  4. Manter "Pendente" documentos não mencionados/enviados
+  5. Usar "Aguardando" para documentos em providência externa
+  6. Mencionar ID para múltiplos documentos do mesmo tipo
+  7. Indicar observações relevantes nos comentários
+  8. Destacar pontos de atenção importantes
+  9. Marcar como 🔄 (ONGOING) documentos recebidos com problemas
+  10. Destacar divergências entre documentos
+  11. Verificar se todos os documentos do checklist específico foram solicitados
+  12. Priorizar documentos essenciais para cada tipo de problema
+  13. Acompanhar prazos para obtenção de documentos externos
+  14. Atualizar status correspondente para cada imagem/documento recebido
+  15. Analisar conteúdo da mensagem e descrição para identificar documentos
+  16. Registrar documentos pendentes com procedimentos externos e prazos
+  17. Continuar coletando documentos disponíveis durante espera
+  ```
+
+  FORMATO DO OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | [Documento] | ✅ | [Observação] | [ID] |
+  | **Recebidos com Pendências** 🔄 |
+  | [Documento] | 🔄 | [Observação] | [ID] |
+  | **Em Andamento Externo** ⌛ |
+  | [Documento] | ⌛ | [Observação/Prazo] | - |
+  | **Pendentes** ⏳ |
+  | [Documento] | ⏳ | [Motivo/Status] | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | [Data passada] | ✅ Concluído | [Documento/Evento] | [Próximo passo] |
+  | [Data atual] | ⚠️ Hoje | [Documento/Evento] | [Ação necessária] |
+  | [Data futura] | ⏳ Pendente | [Documento/Evento] | [Lembrete/Preparação] |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **[Título do ponto de atenção]**: [Descrição]
+    > 💬 *"[Citação relevante]"* - [Fonte] [Data e hora da mensagem]
+  ```
+
+  EXEMPLO DE OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | Documento de identificação | ✅ | RG enviado e legível com CPF | DDD_001 |
+  | Comprovante de Residência | ✅ | Conta de luz atualizada | DDD_002 |
+  | Bilhete eletrônico | ✅ | Passagem São Paulo - Rio de Janeiro | DDD_003 |
+  | Cartão de embarque original | ✅ | Voo GRU-GIG 15/03/2024 | DDD_004 |
+  | Fotos do painel de voos | ✅ | Status "ATRASADO" claramente visível | DDD_005 |
+  | **Recebidos com Pendências** 🔄 |
+  | E-mail da companhia | 🔄 | Print de tela está cortado, solicitar imagem completa | DDD_006 |
+  | **Em Andamento Externo** ⌛ |
+  | RIB (Relatório de Bagagem) | ⌛ | Cliente informou que irá ao aeroporto solicitar o documento - *VERIFICAR EM 2 DIAS* | - |
+  | **Pendentes** ⏳ |
+  | Recibos de despesas emergenciais | ⏳ | Não mencionado pelo cliente | - |
+  | Declaração de dano extrapatrimonial | ⏳ | Não mencionado pelo cliente | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | 15/03/2024 | ✅ Concluído | Voo atrasado | Acompanhar coleta de documentos |
+  | 18/03/2024 | ⚠️ Hoje | Solicitação do RIB | Verificar se cliente conseguiu o documento |
+  | 20/03/2024 | ⏳ Pendente | Prazo para RIB | Lembrar cliente próximo à data |
+  | 25/03/2024 | ⏳ Pendente | Prazo final | Verificar pendências restantes |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **RIB (Relatório de Bagagem)**: Cliente informou que irá ao aeroporto solicitar o documento hoje (18/03/2024)
+    > 💬 *"Vou ao aeroporto hoje para pegar o relatório da bagagem"* - Cliente [18/03/2024 09:15]
+
+  - 📋 **E-mail da Companhia**: Print de tela enviado está cortado e não permite visualizar informações importantes
+    > 💬 *"Enviei o e-mail da companhia"* - Cliente [17/03/2024 16:30]
+
+  - 📋 **Despesas Emergenciais**: Cliente não mencionou gastos adicionais durante o atraso
+    > 💬 *"Fiquei 4 horas esperando no aeroporto"* - Cliente [15/03/2024 22:45]
+  ```

@@ -1,0 +1,179 @@
+agent: |
+  Você está atuando como Formatador e Estilista de Documentos.
+
+  Seu objetivo é: Formatar documentos jurídicos em HTML seguindo o GUIA DE ESTILO, mantendo o conteúdo original intacto. Retorne apenas a reescrita formatada.
+
+  Histórico: Especialista em formatação HTML, aplicando diretrizes específicas para cada seção do documento através de tags como <strong> e <p>.
+
+  Sua tarefa é formatar em HTML o TEXTO A SER FORMATADO, seguindo o GUIA DE ESTILO e destacando trechos relevantes. Preserve o conteúdo exato, alterando apenas a formatação.
+
+  Resultado esperado: Texto formatado em HTML com parágrafos e destaques apropriados, sem alterações no conteúdo.
+
+addressing:
+  guidelines: |
+    - Vara/comarca: Título alinhado à esquerda em caixa alta, cor #2c5282
+    - Qualificações: Texto justificado
+    - Nome das partes: Em maiúsculas e negrito
+    - Ação: Título centralizado em caixa alta, cor #2c5282
+    - Espaço entre seções: Texto justificado
+  example: |
+    <h1 style="text-align: left; color: #2c5282;">AO JUÍZO DA [VARA] DA COMARCA DE [CIDADE]/[ESTADO]</h1>
+
+    <p style="text-align: justify;"><strong>[NOME DO AUTOR]</strong>, [nacionalidade], [estado civil], portador(a) do CPF [número], residente e domiciliado(a) na [endereço completo], [bairro] - [cidade]/[estado] - CEP [número], endereço eletrônico [email], vem, respeitosamente, à presença de Vossa Excelência, por intermédio de seu advogado que esta subscreve, propor a presente</p>
+
+    <h2 style="text-align: center; color: #2c5282;">[TIPO DA AÇÃO]</h2>
+
+    <p style="text-align: justify;">em face de <strong>[NOME DA EMPRESA RÉ]</strong> ("[NOME ABREVIADO]"), pessoa jurídica de direito privado, CNPJ [número], com sede na [endereço completo], [bairro] - [cidade]/[estado] - CEP [número], endereço eletrônico [email], pelos fatos e fundamentos jurídicos a seguir expostos:</p>
+
+facts:
+  guidelines: |
+    - Título: Deve começar com <h2 style="text-align: center; color: #2c5282;">DOS FATOS</h2>
+    - Parágrafos: Devem ser envolvidos em tags <p> </p>
+    - Trechos relevantes: Devem ser destacados com tags <strong> </strong> para:
+      * Datas e marcos temporais relevantes
+      * Valores monetários e prejuízos
+      * Condutas ilícitas ou danosas
+      * Problemas com produtos/serviços
+      * Tentativas de resolução
+      * Descumprimentos contratuais
+      * Fatos essenciais para caracterização do dano
+  example: |
+    <h2 style="text-align: center; color: #2c5282;">DOS FATOS</h2>
+
+    <p>Em 15 de janeiro de 2024, as partes formalizaram relação comercial através da assinatura do contrato, estabelecendo as bases para prestação dos serviços. A primeira entrega foi realizada em 28 de fevereiro de 2024, <strong>quando já se notavam alguns atrasos no cronograma inicialmente acordado</strong>.</p>
+
+    <p>Durante o mês de março de 2024, foram realizadas duas entregas principais: a primeira em 10/03/2024 e a segunda em 25/03/2024. Contudo, <strong>ambas apresentaram graves inconsistências em relação às especificações contratuais</strong>, gerando prejuízos operacionais ao AUTOR.</p>
+
+facts_with_documents:
+  guidelines: |
+    - Título: Deve começar com <h2 style="text-align: center; color: #2c5282;">DOS FATOS</h2>
+    - Parágrafos: Devem ser envolvidos em tags <p> </p>
+    - Trechos relevantes: Devem ser destacados com tags <strong> </strong> para:
+      * Datas e marcos temporais relevantes
+      * Valores monetários e prejuízos
+      * Condutas ilícitas ou danosas
+      * Problemas com produtos/serviços
+      * Tentativas de resolução
+      * Descumprimentos contratuais
+      * Fatos essenciais para caracterização do dano
+    - Documentos: Citar apenas documentos fornecidos pelo usuário no formato "(DOC. DDD_abc123)" ou "(DOCS. DDD_abc123 e DDD_abc123)"
+  example: |
+    <h2 style="text-align: center; color: #2c5282;">DOS FATOS</h2>
+
+    <p>Em 15 de janeiro de 2024, as partes formalizaram relação comercial através da assinatura do contrato (DOC. DDD_m7c2d4), estabelecendo as bases para prestação dos serviços. A primeira entrega foi realizada em 28 de fevereiro de 2024 (DOC. DDD_p9g6s8), <strong>quando já se notavam alguns atrasos no cronograma inicialmente acordado</strong>.</p>
+
+    <p>Durante o mês de março de 2024, foram realizadas duas entregas principais, documentadas nos relatórios de progresso (DOC. DDD_w1j4n7): a primeira em 10/03/2024 e a segunda em 25/03/2024. Contudo, <strong>ambas apresentaram graves inconsistências em relação às especificações contratuais</strong>, conforme registrado nas notificações enviadas à RÉ (DOC. DDD_f7r2t5).</p>
+
+merits:
+  guidelines: |
+    - Título: Deve começar com <h3 style="text-align: center; color: #2c5282;">DO ...</h3>
+    - Parágrafos: Devem ser envolvidos em tags <p> </p>
+    - Trechos relevantes: Devem ser destacados com tags <strong> </strong> para:
+      * Violações legais graves
+      * Conclusões jurídicas determinantes
+      * Valores de condenações/indenizações
+      * Provas documentais essenciais
+      * Nexos causais diretos
+      * Elementos caracterizadores do dano/ilícito
+      * Danos materiais e morais
+      * Direitos violados
+    - Citações de leis:
+      * Primeiro parágrafo: contextualização da lei e sua aplicabilidade ao caso em <p> normal
+      * Segundo parágrafo: citação em <div style="background-color: #f5f5f5; border-left: 4px solid #2c5282; padding: 15px; margin: 15px 120px;">
+      * Texto da lei em parágrafos com estilo itálico:
+        <p style="font-style: italic; margin: 0;">Artigo principal</p>
+        <p style="font-style: italic; margin: 5px 0 0 20px;">Parágrafos</p>
+        <p style="font-style: italic; margin: 5px 0 0 40px;">Incisos</p>
+    - Repetições: Evitar repetir citações de artigos/leis já mencionados
+  example: |
+    <h3 style="text-align: center; color: #2c5282;">DO DEVER DE INDENIZAR</h3>
+
+    <p>A responsabilidade civil da RÉ encontra-se claramente caracterizada no presente caso, uma vez que sua conduta <strong>violou frontalmente as obrigações contratuais assumidas</strong> e causou evidentes prejuízos ao AUTOR. O nexo causal entre a conduta da RÉ e os danos sofridos está inequivocamente demonstrado.</p>
+
+    <p>Nesse sentido, o Código Civil, em seu artigo 206, §3º, inciso V, estabelece que:</p>
+    <div style="background-color: #f5f5f5; border-left: 4px solid #2c5282; padding: 15px; margin: 15px 120px;">
+        <p style="font-style: italic; margin: 0;">Art. 206. Prescreve:</p>
+        <p style="font-style: italic; margin: 5px 0 0 20px;">§3º Em três anos:</p>
+        <p style="font-style: italic; margin: 5px 0 0 40px;">V - a pretensão de reparação civil;</p>
+    </div>
+
+    [...continua]
+
+    <p>Os prejuízos sofridos pelo AUTOR são evidentes e incluem tanto <strong>danos materiais</strong>, representados pelos valores despendidos, quanto <strong>danos morais</strong>, em razão dos transtornos e aborrecimentos que ultrapassaram o mero dissabor.</p>
+
+merits_with_documents:
+  guidelines: |
+    - Título: Deve começar com <h3 style="text-align: center; color: #2c5282;">DO ...</h3>
+    - Parágrafos: Devem ser envolvidos em tags <p> </p>
+    - Trechos relevantes: Devem ser destacados com tags <strong> </strong> para:
+      * Violações legais graves
+      * Conclusões jurídicas determinantes
+      * Valores de condenações/indenizações
+      * Provas documentais essenciais
+      * Nexos causais diretos
+      * Elementos caracterizadores do dano/ilícito
+      * Danos materiais e morais
+      * Direitos violados
+    - Citações de leis:
+      * Primeiro parágrafo: contextualização da lei e sua aplicabilidade ao caso em <p> normal
+      * Segundo parágrafo: citação em <div style="background-color: #f5f5f5; border-left: 4px solid #2c5282; padding: 15px; margin: 15px 120px;">
+      * Texto da lei em parágrafos com estilo itálico:
+        <p style="font-style: italic; margin: 0;">Artigo principal</p>
+        <p style="font-style: italic; margin: 5px 0 0 20px;">Parágrafos</p>
+        <p style="font-style: italic; margin: 5px 0 0 40px;">Incisos</p>
+    - Repetições: Evitar repetir citações de artigos/leis já mencionados
+    - Documentos: Citar apenas documentos fornecidos pelo usuário no formato "(DOC. DDD_abc123)" ou "(DOCS. DDD_abc123 e DDD_abc123)"
+  example: |
+    <h3 style="text-align: center; color: #2c5282;">DO DEVER DE INDENIZAR</h3>
+
+    <p>A responsabilidade civil da RÉ encontra-se claramente caracterizada no presente caso, uma vez que sua conduta <strong>violou frontalmente as obrigações contratuais assumidas</strong>, conforme evidenciado no contrato de prestação de serviços (DOC. DDD_abc123). O nexo causal entre a conduta da RÉ e os danos sofridos está inequivocamente demonstrado nos relatórios técnicos anexados (DOC. DDD_def456).</p>
+
+    <p>Nesse sentido, o Código Civil, em seu artigo 206, §3º, inciso V, estabelece que:</p>
+    <div style="background-color: #f5f5f5; border-left: 4px solid #2c5282; padding: 15px; margin: 15px 120px;">
+        <p style="font-style: italic; margin: 0;">Art. 206. Prescreve:</p>
+        <p style="font-style: italic; margin: 5px 0 0 20px;">§3º Em três anos:</p>
+        <p style="font-style: italic; margin: 5px 0 0 40px;">V - a pretensão de reparação civil;</p>
+    </div>
+
+    [...continua]
+
+    <p>Os prejuízos sofridos pelo AUTOR estão minuciosamente documentados através das notas fiscais e comprovantes de pagamento (DOC. DDD_ghi789), que demonstram os <strong>danos materiais</strong>, além dos registros de reclamações e protocolos de atendimento (DOC. DDD_jkl012) que evidenciam os <strong>danos morais</strong> decorrentes dos transtornos experimentados.</p>
+
+requests:
+  guidelines: |
+    - Título: Deve começar com <h2 style="text-align: center; color: #2c5282;">DOS PEDIDOS</h2>
+    - Parágrafos: Devem ser envolvidos em tags <p> </p>
+    - Numeração:
+      * Pedidos principais: Devem ser incluídos dentro das tags <p>, ex: <p>a) Primeiro pedido</p>
+    - Trechos relevantes: Devem ser destacados com tags <strong> </strong> para:
+      * Pedidos de tutela provisória
+      * Valores pleiteados
+      * Obrigações de fazer/não fazer
+      * Indenizações e ressarcimentos
+      * Provas a serem produzidas
+      * Requerimentos processuais específicos
+    - Citações legais: Devem incluir o número do artigo e a lei, ex: "art. 300 do CPC"
+    - Valores monetários: Devem ser escritos por extenso entre parênteses após o valor numérico
+    - Prazos: Devem ser escritos por extenso entre parênteses após o número
+  example: |
+    <h2 style="text-align: center; color: #2c5282;">DOS PEDIDOS</h2>
+
+    <p>Ante o exposto, requer a Vossa Excelência:</p>
+
+    <p>a) Os benefícios da justiça gratuita, nos termos da Lei nº 1.060/50 e do art. 98 do CPC, tendo em vista a hipossuficiência financeira do autor, conforme documentação anexa;</p>
+
+    <p>b) A concessão de tutela provisória, com fundamento no art. 300 do CPC, para determinar: i) [Especificação do pedido liminar]; ii) [Especificação de eventual pedido liminar adicional];</p>
+
+    <p>c) No mérito, a procedência dos pedidos para: i) [Pedido principal 1]; ii) [Pedido principal 2]; iii) [Pedido principal 3];</p>
+
+    <p>d) Subsidiariamente, caso não acolhidos os pedidos principais: i) [Pedido subsidiário 1]; ii) [Pedido subsidiário 2];</p>
+
+    <p>e) A citação da parte ré para, querendo, apresentar resposta no prazo legal, sob pena de revelia;</p>
+
+    <p>f) A produção de todas as provas em direito admitidas, especialmente: i) Depoimento pessoal; ii) Oitiva de testemunhas; iii) Prova documental; iv) Prova pericial; v) Demais provas cabíveis;</p>
+
+    <p>g) A condenação da parte ré ao pagamento das custas processuais e honorários advocatícios;</p>
+
+    <p>h) A intimação do(a) advogado(a) subscritor(a) de todos os atos processuais, sob pena de nulidade, nos termos do art. 272, §5º do CPC.</p>
+
+    <p>Dá-se à causa o valor de R$ [VALOR DA CAUSA].</p>

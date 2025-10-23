@@ -1,0 +1,128 @@
+qa_verificar_fluxo_argumentativo:
+  agent: qa_validator
+  description: >
+    <p>Verificar se os capítulos de mérito mantêm uma narrativa argumentativa coesa e conectada, analisando:</p>
+    <ol>
+      <li>Coesão e continuidade da estratégia de defesa entre capítulos</li>
+      <li>Aproveitamento adequado das argumentações anteriores nos capítulos subsequentes</li>
+      <li>Ordem lógica e sequencial dos argumentos</li>
+      <li>Transições entre capítulos</li>
+      <li>Reforço contínuo dos pontos principais</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Argumentação coesa e conectada entre todos os capítulos</li>
+      <li><strong>Reprovado:</strong> Capítulos desconexos ou sem aproveitamento das teses anteriores</li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    strategy:
+      type: str
+      description: Estratégia definida para a peça
+      source: /estrategia_meritos/0/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou desconexão argumentativa entre capítulos de prescrição e mérito.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Capítulo 2 não aproveita argumento sobre marco inicial desenvolvido no Capítulo 1</li>
+          <li>Ausência de transição lógica entre discussão de prescrição e análise do mérito</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Argumentação desconexa entre capítulos</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_redundancia_textual:
+  agent: qa_validator
+  description: >
+    <p>Verificar se existem estruturas textuais repetitivas entre os capítulos da petição, analisando:</p>
+    <ol>
+      <li>Padrões de construção de parágrafos similares</li>
+      <li>Repetição de estruturas argumentativas</li>
+      <li>Redundância na organização dos capítulos</li>
+      <li>Uso excessivo dos mesmos conectivos e expressões</li>
+      <li>Estruturas semânticas que seguem o mesmo padrão</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Capítulos com estruturas textuais distintas e complementares</li>
+      <li><strong>Reprovado:</strong> Identificados padrões repetitivos de construção textual</li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA + TIPOS DE REPETIÇÃO</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou múltiplos padrões repetitivos na construção textual dos capítulos de mérito.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Conectivos repetitivos: “Portanto, resta evidente…” (5x), “Dessa forma, conclui-se…” (4x)</li>
+          <li>Estruturas similares entre capítulos 2.1 e 2.2</li>
+          <li>Início de parágrafos: “Importante ressaltar que…” (3x seguidos)</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Múltiplos padrões repetitivos detectados</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_analisar_coesao_argumentativa:
+  agent: qa_validator
+  description: >
+    <p>Verificar se existe uma conexão lógica e coesa entre os argumentos apresentados nos diferentes capítulos de mérito, analisando:</p>
+    <ol>
+      <li>Aproveitamento dos fatos narrados nos argumentos de mérito</li>
+      <li>Consistência da linha argumentativa entre capítulos</li>
+      <li>Progressão lógica da narrativa jurídica</li>
+      <li>Referências cruzadas apropriadas entre capítulos</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Argumentação coesa e progressiva, com aproveitamento adequado dos fatos</li>
+      <li><strong>Reprovado:</strong> Capítulos desconexos ou fatos relevantes não aproveitados na argumentação</li>
+    </ul>
+  expected_input:
+    facts_section:
+      type: str
+      description: Capítulo de fatos da petição
+      source: /redigir_capitulo_fatos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    strategy_section:
+      type: str
+      description: Estratégia definida para o caso
+      source: /estruturar_fundamentacao_juridica/0/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou desconexão entre fatos narrados e argumentação de mérito.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“O contrato foi assinado sem a presença de testemunhas” – Fato relevante não aproveitado na argumentação</li>
+          <li>Capítulos 2.1-2.3 não fazem menção a este elemento probatório importante</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Descontinuidade argumentativa identificada</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

@@ -1,0 +1,55 @@
+how_to_photograph_documents:
+  name: Como Fotografar Documentos
+  description: Guia para fotografar documentos corretamente
+  stage_document_ids_map:
+    staging:
+      - 5106bc695aeb482c9e96fcb0e95e9b75
+    production:
+      - 751a72e12e23418bb3b6fa1c11295e91
+
+how_to_sign_documents:
+  name: Como Assinar Documentos no Autentique
+  description: Guia visual para assinar documentos no Autentique
+  stage_document_ids_map:
+    staging:
+      - 0d14a577702b41b59dfc62686c870ed5
+      - e575bac57bd1420fae77f440be75d061
+      - 5076e73929b44d61b24a3927b81ebf48
+      - 878507fe113344ad80b7573ee80c1600
+      - cedd6280b5fb46dba3d17b45cb1b8b2a
+    production:
+      - d04c61e04d354a578a31fb0455c90f9b
+      - 2a7c3e22aad6497ca4584fc3c9b57522
+      - 3ff67ce9fd0748938a0522851d2ed36a
+      - b9d8dccfc5634b578db57abeb0949a1c
+      - 0d92e85b7e19409c9598814eea0bc2d3
+
+how_to_emit_cadunico:
+  name: Como Emitir o Comprovante do CadÚnico
+  description: Guia visual para emitir o comprovante de cadastro do CadÚnico
+  stage_document_ids_map:
+    staging:
+      - ad6241f7814942809f27d4a245e6b2b5
+      - ec56a32274be462b828261daa550d5e3
+      - a83f421b0cc049268da070f171301033
+    production:
+      - 40ea8704b02b49cbb91e79f0f6d689b7
+      - e7357af96f43418f85f3077f7912f1c7
+      - 9c347a789bd44c4ea3156dc20c86992d
+
+how_to_emit_digital_work_card:
+  name: Como Emitir a Carteira de Trabalho Digital
+  description: Guia visual para emitir a Carteira de Trabalho Digital
+  stage_document_ids_map:
+    staging:
+      - dfdb89cba5174e46b48f757c36419ba0
+      - 012a0336b6df4bd9b1596ce8a164f690
+      - b50da1aa7bc3432d952dd602da6b548d
+      - c5e79f6bbb0b41d990661aa1845f1574
+      - 37fb35de2e8e4af79f1ebf66ce3a33c1
+    production:
+      - f9f88ac934d644cb89c9b1ca64af1861
+      - 4cee03ba135e41858043bcec140d3dca
+      - cbe054b8c7d042a89c4668525567eede
+      - 87c85f5408124bab8aafb5920064ef84
+      - 98d6d55f42174eeab02470ee573f674f

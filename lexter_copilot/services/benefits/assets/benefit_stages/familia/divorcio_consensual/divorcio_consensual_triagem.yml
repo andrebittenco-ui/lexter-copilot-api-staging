@@ -1,0 +1,156 @@
+id: "divorcio_consensual_triagem"
+benefit_id: "divorcio_consensual"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM DIVÓRCIO CONSENSUAL EXTRAJUDICIAL
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ambos os cônjuges devem estar completamente de acordo com o divórcio
+  - Ausência de filhos menores ou incapazes (OU questões já resolvidas judicialmente - novidade 2024)
+  - Ausência de gravidez em qualquer estágio
+  - Capacidade civil plena de ambos os cônjuges
+  - Assistência advocatícia obrigatória ou defensor público
+  - Documentação completa disponível (certidão de casamento, documentos pessoais)
+  - Consenso sobre partilha de bens (se aplicável)
+
+  ## PERGUNTAS-CHAVE
+  - "Vocês dois concordam completamente com o divórcio e todos os seus termos?"
+  - "Têm filhos menores de 18 anos ou incapazes? Se sim, as questões já foram resolvidas judicialmente?"
+  - "A esposa está grávida atualmente?"
+  - "Vocês conseguem chegar a um acordo sobre a divisão dos bens?"
+  - "Possuem a certidão de casamento e documentos pessoais atualizados?"
+  - "Qual é o regime de bens do casamento de vocês?"
+
+  ## QUESTÕES COMUNS
+  - Filhos maiores e capazes não impedem o processo extrajudicial
+  - Desde agosto/2024, CNJ permite extrajudicial com filhos menores se questões já resolvidas judicialmente
+  - O regime de bens influencia diretamente na partilha (comunhão parcial é o padrão)
+  - Processo é irrevogável - divórcio não pode ser desfeito
+  - Mais rápido (30-45 dias) e econômico (60-80% menos custos) que judicial
+  - Mesmo valor legal que divórcio judicial, com reconhecimento nacional e internacional
+
+  ## 1. VERIFICAÇÃO DE CONSENSO GENUÍNO
+  **Objetivo:** Confirmar consenso real e espontâneo de ambas as partes
+  - "Vocês chegaram a essa decisão juntos, sem pressão de nenhuma das partes?"
+  - "Algum de vocês está sendo forçado ou pressionado a aceitar o divórcio?"
+  - "Conversaram sobre todos os detalhes e chegaram a acordos em todos os pontos?"
+  - "Existe algum ponto ainda em discussão ou conflito?"
+
+  **Orientação:** O consenso deve ser genuíno, completo e espontâneo. Qualquer sinal de coação, pressão ou discordância fundamental inviabiliza o processo extrajudicial. É melhor ser transparente sobre limitações do que aceitar um caso problemático.
+
+  ## 2. ANÁLISE DA SITUAÇÃO DOS FILHOS
+  **Objetivo:** Verificar se existem filhos e se há impedimentos
+  - "Vocês têm filhos em comum? Se sim, quantos e quais as idades?"
+  - "Algum filho tem deficiência que o torne incapaz civilmente?"
+  - "Se há filhos menores, as questões de guarda, visitação e alimentos já foram resolvidas judicialmente?"
+
+  **Orientação:**
+  - Filhos maiores e capazes: NÃO impedem o extrajudicial
+  - Filhos menores/incapazes: Tradicionalmente impediam, mas desde agosto/2024 é possível SE as questões já estiverem resolvidas judicialmente
+  - Incapacidade: Sempre impede o extrajudicial, independente da idade
+
+  ## 3. VERIFICAÇÃO DE GRAVIDEZ
+  **Objetivo:** Confirmar ausência de gravidez
+  - "A esposa está grávida no momento?"
+
+  **Orientação:** Gravidez é impedimento absoluto para divórcio extrajudicial, independentemente do estágio gestacional. Se houver gravidez, o processo deve ser judicial.
+
+  ## 4. LEVANTAMENTO PATRIMONIAL E REGIME DE BENS
+  **Objetivo:** Entender a situação patrimonial e identificar complexidades
+  - "Qual foi o regime de bens escolhido no casamento? Se não escolheram, é comunhão parcial"
+  - "Vocês possuem bens em comum para dividir? Quais?"
+  - "Já chegaram a um acordo sobre como dividir os bens?"
+  - "Algum dos bens tem financiamento ou está em nome de terceiros?"
+
+  **Orientação regime de bens:**
+  - **Comunhão Parcial (padrão)**: Bens adquiridos durante casamento são comuns
+  - **Separação Total**: Cada um mantém seus bens (pode haver Súmula 377 STF)
+  - **Comunhão Universal**: Todos os bens são comuns (mais complexo)
+  - **Participação Final Aquestos**: Raro, requer cálculo especializado
+
+  ## 5. DOCUMENTAÇÃO E REQUISITOS FORMAIS
+  **Objetivo:** Verificar se possuem documentação necessária
+  - "Possuem certidão de casamento atualizada (até 90 dias)?"
+  - "Documentos pessoais (RG, CPF) estão atualizados?"
+  - "Se houver bens, possuem as escrituras e documentos de propriedade?"
+  - "Vocês moram no Brasil ou no exterior?"
+
+  **Orientação:** Certidão de casamento é fundamental. Para brasileiros no exterior, processo pode ser feito via consulado ou e-notariado. Documentos dos bens são necessários se houver partilha.
+
+  ## 6. ANÁLISE DE VIABILIDADE TÉCNICA
+  **Objetivo:** Identificar possíveis complicações técnicas
+  - "Existe algum processo judicial em andamento entre vocês?"
+  - "Algum dos bens está em discussão judicial ou com terceiros?"
+  - "Há dividas em comum que precisam ser divididas?"
+  - "Precisam de urgência especial? Por quê?"
+
+  **Orientação:** Processos judiciais paralelos, questões com terceiros ou situações de urgência podem requerer estratégia específica ou inviabilizar extrajudicial.
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem com base nos critérios verificados.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - **Custos**: R$ 300-800 (cartório) + honorários advocatícios
+  - **Prazo**: 30 a 45 dias em média
+  - **Presença obrigatória**: Ambos cônjuges no cartório (não cabe procuração)
+  - **Validade**: Mesma força legal que divórcio judicial
+  - **Irrevogabilidade**: Não pode ser desfeito após concluído
+  - **Reconhecimento**: Nacional e internacional (com apostilamento)
+  - **Novidade 2024**: Possível com filhos menores se questões já resolvidas judicialmente
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE DIVÓRCIO CONSENSUAL
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Divórcio Consensual Extrajudicial
+  2. Subcategoria: Direito de Família
+  3. Verificação de requisitos mínimos:
+     - ✅ Consenso mútuo genuíno e completo
+     - ✅ Situação regular dos filhos (maiores OU questões resolvidas)
+     - ✅ Ausência de gravidez
+     - ✅ Documentação disponível e em ordem
+     - ✅ Acordo patrimonial possível
+     - ✅ Capacidade civil plena de ambos
+
+  **DIFERENÇAS IMPORTANTES:**
+  - **Extrajudicial vs Judicial**: Extrajudicial é mais rápido, econômico, mas exige consenso total
+  - **Consensual vs Litigioso**: Consensual requer acordo em todos os pontos
+  - **Com vs Sem filhos**: Com filhos menores tradicionalmente exigia judicial, mas nova regra CNJ (2024) permite se questões já resolvidas
+  - **Presencial vs Digital**: Possível fazer por videoconferência (e-notariado) mas ambos devem participar
+
+  **PERFIL COMERCIAL IDEAL:**
+  - Casal com consenso real e interesse em rapidez/economia
+  - Faixa 35-55 anos, classe B/C, escolaridade superior/técnica
+  - Busca discrição, eficiência e solução civilizada
+  - Filhos maiores ou questões resolvidas
+  - Patrimônio de baixa/média complexidade
+
+  **ARGUMENTOS DE VALOR:**
+  - Economia: 60-80% menos custos que judicial
+  - Rapidez: 30-45 dias vs 6-24 meses judicial
+  - Privacidade: Sem exposição pública
+  - Dignidade: Processo civilizado e respeitoso
+  - Conveniência: Horários flexíveis, menos burocracia
+
+initial_required_tasks:
+  - title: "Verificação completa de consenso e elegibilidade"
+    description: "Confirmar consenso genuíno dos cônjuges, situação dos filhos, ausência de gravidez e capacidade civil de ambos"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Levantamento patrimonial e regime de bens"
+    description: "Identificar regime matrimonial, bens comuns, necessidade de partilha e possibilidade de acordo sobre divisão"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Análise documental e viabilidade técnica"
+    description: "Verificar documentação necessária, identificar possíveis complicações e definir estratégia processual"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

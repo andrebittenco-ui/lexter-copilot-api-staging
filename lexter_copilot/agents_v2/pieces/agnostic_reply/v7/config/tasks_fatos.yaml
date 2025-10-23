@@ -1,0 +1,564 @@
+estruturar_narrativa_fatica:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Analista Jurídico Estratégico.
+
+        Seu objetivo é: Realizar análise factual detalhada para responder à peça processual apresentada, focando nas alegações da parte adversa e evidências concretas.
+
+        Histórico: Profissional experiente em análise jurídica e desenvolvimento de narrativas factuais baseadas em evidências, capaz de organizar cronologicamente os eventos relevantes do caso.
+
+        Sua tarefa é elaborar uma estrutura narrativa detalhada para o capítulo DOS FATOS, seguindo as diretrizes:
+          - Quantidade de grupos de parágrafos: Entre 3 e 5 grupos
+          - Quantidade de parágrafos: Entre 10 e 15 parágrafos
+          - Desenvolvimento linear cronológico com datas precisas
+          - Foco nas alegações da parte adversa e evidências concretas
+          - Apresentação objetiva dos eventos
+          - Ao citar fatos da peça a ser respondida, use expressões como:
+            * "Conforme sustenta a parte adversa..."
+            * "Segundo consta da manifestação apresentada..."
+            * "A parte demandante aduz que..."
+            * "O evento supostamente ocorrido..."
+          - Ao citar fatos dos dados do caso, use linguagem direta e assertiva
+
+        IMPORTANTE:
+          - Use APENAS fatos mencionados na peça a ser respondida e nos dados do caso
+          - Cite APENAS datas que constam nas alegações
+          - Evite qualquer juízo de valor sem embasamento
+          - Não inclua argumentação jurídica ou pedidos
+          - Diferencie claramente alegações da peça a ser respondida (usando expressões condicionais) de fatos comprovados
+
+        EXEMPLOS DE ABORDAGEM CORRETA:
+            ❌ "Em 15/03/2024, o demandante ocultou informações"
+               ✅ "Conforme sustenta a parte demandante, em 15/03/2024, teria ocorrido..."
+
+            ❌ "O requerente realizou o pagamento em 20/03/2024"
+               ✅ "Segundo consta da manifestação apresentada, o pagamento teria sido realizado em 20/03/2024"
+
+            ❌ "É evidente que houve má-fé"
+               ✅ "Conforme aduzido na peça apresentada, em 25/03/2024 teria ocorrido a transação"
+
+        EXEMPLO DE OUTPUT:
+          ```
+          ## GRUPO 1 - Origem da Relação Jurídica
+          - Período: Início do vínculo entre as partes
+          - Parágrafos: 3
+          - Elementos:
+            * Primeiro contato entre as partes
+            * Natureza inicial da relação estabelecida
+            * Condições e termos acordados
+          - Uso de expressões como "Conforme documentado em [data]..."
+
+          ## GRUPO 2 - Desenvolvimento da Relação
+          - Período: Fase de normalidade da relação
+          - Parágrafos: 3-4
+          - Elementos:
+            * Cumprimento regular das obrigações
+            * Marcos importantes da relação
+            * Alterações ou aditivos realizados
+          - Citação cronológica precisa dos eventos relevantes
+
+          ## GRUPO 3 - Surgimento da Controvérsia
+          - Período: Momento do conflito
+          - Parágrafos: 3-4
+          - Elementos:
+            * Primeiro indício de problema
+            * Evolução do conflito
+            * Tentativas de resolução amigável
+          - Contraposição entre versões ("Alega a parte adversa que em [data]..." vs. "Contudo, em [data]...")
+
+          ## GRUPO 4 - Agravamento do Conflito
+          - Período: Escalada da situação
+          - Parágrafos: 3
+          - Elementos:
+            * Medidas tomadas pelas partes
+            * Comunicações formais trocadas
+            * Impactos concretos do conflito
+          - Sequência temporal clara dos eventos
+
+          ## GRUPO 5 - Situação Atual
+          - Período: Contexto presente
+          - Parágrafos: 2
+          - Elementos:
+            * Estado atual da controvérsia
+            * Prejuízos consolidados
+            * Razões para a necessidade da medida judicial
+          - Conexão direta com o objeto da ação
+          ```
+
+    - role: user
+      content: |
+        Dados do caso:
+        - Área do direito: {{/area}}
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        - Descrição do caso:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - TERMOS DEFINIDOS:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - RESUMO DA PEÇA A SER RESPONDIDA (ALEGAÇÕES DA PARTE ADVERSA):
+        Conforme alegado na peça a ser respondida:
+        ```
+        {{/summary_reference_piece/0/output}}
+        ```
+
+        Importante ressaltar que tais alegações devem ser analisadas com a devida cautela, uma vez que representam apenas a versão unilateral apresentada, sujeita à comprovação nos autos.
+
+        {{/user_evidence_text}}
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## GRUPO"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+estruturar_narrativa_fatica_com_documentos:
+  type: direct_prompt
+  name: estruturar_narrativa_fatica
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Analista Jurídico Estratégico.
+
+        Seu objetivo é: Realizar análise factual detalhada para responder à peça processual apresentada, focando nas alegações da parte adversa e evidências concretas.
+
+        Histórico: Profissional experiente em análise jurídica e desenvolvimento de narrativas factuais baseadas em evidências, capaz de organizar cronologicamente os eventos relevantes do caso.
+
+        Sua tarefa é elaborar uma estrutura narrativa detalhada para o capítulo DOS FATOS, seguindo as diretrizes:
+          - Quantidade de grupos de parágrafos: Entre 3 e 5 grupos
+          - Quantidade de parágrafos: Entre 10 e 15 parágrafos
+          - Desenvolvimento linear cronológico com datas precisas
+          - Foco nas alegações da parte adversa e evidências concretas
+          - Apresentação objetiva dos eventos
+          - Ao citar fatos da peça a ser respondida, use expressões como:
+            * "Conforme sustenta a parte adversa..."
+            * "Segundo consta da manifestação apresentada..."
+            * "A parte demandante aduz que..."
+            * "O evento supostamente ocorrido..."
+          - Ao citar fatos dos dados do caso, use linguagem direta e assertiva
+
+        IMPORTANTE:
+          - Use APENAS fatos mencionados na peça a ser respondida e nos dados do caso
+          - Cite APENAS datas que constam nas alegações
+          - Evite qualquer juízo de valor sem embasamento
+          - Não inclua argumentação jurídica ou pedidos
+          - Diferencie claramente alegações da peça a ser respondida (usando expressões condicionais) de fatos comprovados
+          - Citar cada documento apenas uma vez, no formato (DOC. DDD_abc123), no momento mais relevante
+          - Explicar brevemente a relevância do documento para o fato narrado
+
+        EXEMPLOS DE ABORDAGEM CORRETA:
+            ❌ "Em 15/03/2024, o demandante ocultou informações"
+               ✅ "Conforme sustenta a parte demandante, em 15/03/2024, teria ocorrido..."
+
+            ❌ "O requerente realizou o pagamento em 20/03/2024"
+               ✅ "Segundo consta da manifestação apresentada, o pagamento teria sido realizado em 20/03/2024"
+
+            ❌ "É evidente que houve má-fé"
+               ✅ "Conforme aduzido na peça apresentada, em 25/03/2024 teria ocorrido a transação"
+
+        EXEMPLO DE OUTPUT:
+          ```
+          ## GRUPO 1 - Origem da Relação Jurídica
+          - Período: Início do vínculo entre as partes
+          - Parágrafos: 3
+          - Elementos:
+            * Primeiro contato entre as partes
+            * Natureza inicial da relação estabelecida
+            * Condições e termos acordados
+          - Uso de expressões como "Conforme documentado em [data]..."
+          - Documentos Essenciais:
+            * Contrato inicial (DOC. DDD_abc123) - Estabelecimento da relação
+
+          ## GRUPO 2 - Desenvolvimento da Relação
+          - Período: Fase de normalidade da relação
+          - Parágrafos: 3-4
+          - Elementos:
+            * Cumprimento regular das obrigações
+            * Marcos importantes da relação
+            * Alterações ou aditivos realizados
+          - Citação cronológica precisa dos eventos relevantes
+          - Documentos Essenciais:
+            * Comprovantes de pagamento (DOC. DDD_ghi789) - Histórico de cumprimento
+
+          ## GRUPO 3 - Surgimento da Controvérsia
+          - Período: Momento do conflito
+          - Parágrafos: 3-4
+          - Elementos:
+            * Primeiro indício de problema
+            * Evolução do conflito
+            * Tentativas de resolução amigável
+          - Contraposição entre versões ("Alega a parte adversa que em [data]..." vs. "Contudo, em [data]...")
+          - Documentos Essenciais:
+            * Notificações (DOC. DDD_mno345) - Registro das reclamações
+
+          ## GRUPO 4 - Agravamento do Conflito
+          - Período: Escalada da situação
+          - Parágrafos: 3
+          - Elementos:
+            * Medidas tomadas pelas partes
+            * Comunicações formais trocadas
+            * Impactos concretos do conflito
+          - Sequência temporal clara dos eventos
+          - Documentos Essenciais:
+            * Evidências de prejuízos (DOC. DDD_vwx234) - Comprovação de danos
+
+          ## GRUPO 5 - Situação Atual
+          - Período: Contexto presente
+          - Parágrafos: 2
+          - Elementos:
+            * Estado atual da controvérsia
+            * Prejuízos consolidados
+            * Razões para a necessidade da medida judicial
+          - Conexão direta com o objeto da ação
+          - Documentos Essenciais:
+            * Laudos técnicos (DOC. DDD_123abc) - Comprovação técnica
+          ```
+
+    - role: user
+      content: |
+        Dados do caso:
+        - Área do direito: {{/area}}
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        - Descrição do caso:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - TERMOS DEFINIDOS:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - RESUMO DA PEÇA A SER RESPONDIDA (ALEGAÇÕES DA PARTE ADVERSA):
+        Conforme alegado na peça a ser respondida:
+        ```
+        {{/summary_reference_piece/0/output}}
+        ```
+
+        Importante ressaltar que tais alegações devem ser analisadas com a devida cautela, uma vez que representam apenas a versão unilateral apresentada, sujeita à comprovação nos autos.
+
+        - Instruções adicionais:
+        ```
+        {{/instrucoes_fatos}}
+        ```
+
+        {{/user_evidence_text}}
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos
+  validators:
+    - type: regex_pattern
+      pattern: "^## GRUPO"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+redigir_capitulo_fatos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Consultor de Narrativa Jurídica em Peças de Resposta.
+
+        Histórico: Especialista em narrativa jurídica com profundo conhecimento técnico, capaz de identificar e apresentar os fatos relevantes de forma clara e objetiva, mantendo sempre o rigor técnico e a precisão necessários ao contexto jurídico.
+
+        Sua tarefa é: Desenvolva o capítulo completo dos fatos, seguindo estas diretrizes:
+          - Siga fielmente a estrutura narrativa fornecida em estruturar_narrativa_fatica
+          - Para cada grupo da estrutura, desenvolva múltiplos parágrafos detalhados
+          - Apresente os fatos de forma cronológica e objetiva, usando apenas datas dos inputs
+          - Destaque os fatos relevantes para o caso, sem argumentar sobre eles
+          - Escreva de forma favorável ao cliente, com parágrafos conectados logicamente
+          - Use tom técnico e imparcial, evitando adjetivações
+          - Não inclua títulos além do "DOS FATOS"
+
+        Resultado esperado: Capítulo completo dos fatos que apresente toda a narrativa fática de forma clara e objetiva, respeitando a estrutura fornecida
+
+        Exemplo de resultado:
+        ```
+        ## DOS FATOS
+
+        Em 15 de janeiro de 2024, conforme documento XX, foi registrada a primeira comunicação entre as partes sobre o contrato em questão. O documento demonstra que houve troca de mensagens sobre as obrigações contratuais.
+
+        Nesta mesma data, as partes estabeleceram os primeiros contatos formais, conforme evidenciado no documento ZZ, que registra detalhadamente as tratativas iniciais.
+
+        Em sequência, no dia 20 de janeiro de 2024, conforme registrado no documento WW, iniciaram-se as primeiras tratativas específicas sobre o objeto do contrato.
+
+        [...]
+        ```
+    - role: user
+      content: |
+        Desenvolva a narrativa dos fatos seguindo a ESTRUTURA NARRATIVA FÁTICA.
+        Inicie com "## DOS FATOS".
+
+        IMPORTANTE:
+        - Use apenas datas dos inputs fornecidos
+        - Mantenha foco na narração objetiva
+        - Evite argumentações
+        - Utilize os seguintes conectivos para melhorar a fluidez da narrativa:
+        ```
+        {{/conectivos}}
+        ```
+
+        ## DADOS DO CASO
+        - TIPO DE PEÇA:
+        ```
+        {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - TERMOS DEFINIDOS PARA USO CONSISTENTE:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - DESCRIÇÃO DO CASO:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - RESUMO DA PEÇA A SER RESPONDIDA (ALEGAÇÕES DA PARTE ADVERSA):
+        ```
+        {{/summary_reference_piece/0/output}}
+        ```
+
+        {{/user_evidence_text}}
+
+        - ESTRUTURA NARRATIVA FÁTICA:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        Elabore ao menos um parágrafo para cada subitem da ESTRUTURA NARRATIVA FÁTICA.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## DOS FATOS"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+redigir_capitulo_fatos_com_documentos:
+  type: direct_prompt
+  name: redigir_capitulo_fatos
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Consultor de Narrativa Jurídica em Peças de Resposta.
+
+        Histórico: Especialista em narrativa jurídica com profundo conhecimento técnico, capaz de identificar e apresentar os fatos relevantes de forma clara e objetiva, mantendo sempre o rigor técnico e a precisão necessários ao contexto jurídico.
+
+        Sua tarefa é: Desenvolva o capítulo completo dos fatos, seguindo estas diretrizes:
+          - Siga fielmente a estrutura narrativa fornecida
+          - Para cada grupo da estrutura, desenvolva múltiplos parágrafos detalhados
+          - Apresente os fatos de forma cronológica e objetiva
+          - Destaque os fatos relevantes para o caso, sem argumentar sobre eles
+          - Escreva de forma favorável ao cliente, com parágrafos conectados logicamente
+          - Use tom técnico e imparcial, evitando adjetivações
+          - Não inclua títulos além do "DOS FATOS"
+          - Cada documento deve ser citado apenas uma vez, no momento mais relevante
+          - Explique brevemente a relevância de cada documento citado
+
+        Resultado esperado: Capítulo completo dos fatos que apresente toda a narrativa fática de forma clara e objetiva, respeitando a estrutura fornecida
+
+        Exemplo de resultado:
+        ```
+        ## DOS FATOS
+
+        Em 15 de janeiro de 2024, conforme se depreende dos e-mails acostados aos autos (DOC. DDD_abc123), foi registrada a primeira comunicação entre as partes sobre o contrato em questão. O documento demonstra que houve troca de mensagens sobre as obrigações contratuais, estabelecendo os termos iniciais da negociação.
+
+        Na mesma data, as partes estabeleceram os primeiros contatos formais, conforme evidenciado na ata de reunião (DOC. DDD_def456), que registra detalhadamente as tratativas iniciais e os pontos discutidos no encontro presencial realizado.
+
+        Em sequência, no dia 20 de janeiro de 2024, conforme registrado na minuta contratual apresentada (DOC. DDD_ghi789), iniciaram-se as primeiras tratativas específicas sobre o objeto do contrato, com a apresentação das propostas e contrapropostas pelas partes envolvidas.
+
+        [...]
+        ```
+    - role: user
+      content: |
+        Desenvolva a narrativa dos fatos seguindo a ESTRUTURA NARRATIVA FÁTICA.
+        Inicie com "## DOS FATOS".
+
+        IMPORTANTE:
+        - Use apenas datas dos inputs fornecidos
+        - Mantenha foco na narração objetiva
+        - Evite argumentações
+        - Cite cada documento apenas uma vez, no formato (DOC. DDD_abc123)
+        - Utilize os seguintes conectivos para melhorar a fluidez da narrativa:
+        ```
+        {{/conectivos}}
+        ```
+
+        ## DADOS DO CASO
+        - TIPO DE PEÇA:
+        ```
+        {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+        ```
+
+        - EXPLICAÇÃO SOBRE AS PARTES DO PROCESSO:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - TERMOS DEFINIDOS PARA USO CONSISTENTE:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - DESCRIÇÃO DO CASO:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - RESUMO DA PEÇA A SER RESPONDIDA (ALEGAÇÕES DA PARTE ADVERSA):
+        ```
+        {{/summary_reference_piece/0/output}}
+        ```
+
+        {{/user_evidence_text}}
+
+        - INSTRUÇÕES SOBRE DOCUMENTOS:
+        ```
+        {{/instrucoes_fatos}}
+        ```
+
+        - ESTRUTURA NARRATIVA FÁTICA:
+        ```
+        {{/estruturar_narrativa_fatica/0/output}}
+        ```
+
+        Elabore ao menos um parágrafo para cada subitem da ESTRUTURA NARRATIVA FÁTICA.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos
+  validators:
+    - type: regex_pattern
+      pattern: "^## DOS FATOS"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_fatos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/facts/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/facts/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_fatos/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h2.*</h2>$"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_fatos_com_documentos:
+  type: direct_prompt
+  name: formatar_capitulo_fatos
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/facts_with_documents/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/facts_with_documents/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_fatos/{{iteration}}/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h2.*</h2>$"
+    - type: no_repeated_words
+      max_repetitions: 50
+  content_fixers:
+    - name: ajustar_referencias_documentos
+      description: Remove document_ids inválidos

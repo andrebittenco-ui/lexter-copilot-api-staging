@@ -1,0 +1,19 @@
+welcome_bpc_contract_carreira_advogados:
+  name: Boas-vindas do Carreira Advogados após assinatura do contrato BPC
+  description: Vídeo de confirmação do Carreira Advogados pós-contrato explicando como conquistaremos seu BPC de R$1.518/mês, documentos necessários e política de pagamento apenas após aprovação
+  content: Oi, obrigada por confiar no Carreira Advogados e assinar nosso contrato com a gente. Esse é o primeiro passo para garantir o seu salário de 1.518 reais por mês através do BPC. Nosso time está de plantão para coletar documentos, organizar suas informações e te orientar da melhor forma possível. E não se preocupe, você não paga nada até a gente conquistar o seu direito. Até lá, não há custo para você. Pode contar com a gente para garantir o que é seu.
+  wait_time_seconds: 5
+  stage_document_ids_map:
+    staging:
+      - 5e78d0269f414fdab2c9ac731d4de414
+    production:
+      - 7af725976e8c4f56b7c8323e9836c01e
+
+passo_a_passo_assinatura_contrato_video:
+  name: Passo a Passo - Assinatura de Contrato Digital (Vídeo)
+  description: Vídeo completo do Carreira Advogados explicando como assinar contratos digitalmente na plataforma Autentique
+  stage_document_ids_map:
+    staging:
+      - fe8f4aaa515344a09fc2d76ea6f60e18
+    production:
+      - 766c5f9090e44fca83eb335c77ca1b98

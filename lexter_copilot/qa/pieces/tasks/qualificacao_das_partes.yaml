@@ -1,0 +1,45 @@
+qa_verificar_qualificacao_partes:
+  agent: qa_validator
+  description: >
+    <p>Verificar se consta na petição a qualificação completa das partes autoras e rés, incluindo:</p>
+    <ol>
+      <li>Nome completo (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Endereço completo (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Documentos de identificação – RG e CPF ou CNPJ (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>E-mail (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Estado civil (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Profissão (<strong>OBRIGATÓRIO</strong>)</li>
+      <li>Nacionalidade (<strong>OBRIGATÓRIO</strong>)</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> SOMENTE se todos os campos obrigatórios estiverem presentes para todas as partes</li>
+      <li><strong>Reprovado:</strong> Ausência de QUALQUER campo obrigatório para QUALQUER parte</li>
+    </ul>
+  expected_input:
+    case_breakdown:
+      type: str
+      description: Texto original do caso com informações das partes
+      source: /case_breakdown
+    addressing_section:
+      type: str
+      description: Seção de endereçamento da petição
+      source: /formatar_enderecamento/0/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de dados obrigatórios na qualificação das partes.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Falta e-mail do autor (CAMPO OBRIGATÓRIO)</li>
+          <li>Falta estado civil do réu (CAMPO OBRIGATÓRIO)</li>
+          <li>Falta profissão do autor (CAMPO OBRIGATÓRIO)</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Qualificação incompleta das partes – Campos obrigatórios ausentes</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

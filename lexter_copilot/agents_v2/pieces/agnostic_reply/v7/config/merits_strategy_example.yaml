@@ -1,0 +1,917 @@
+civel_consumidor: |
+  ## DA CARACTERIZAÇÃO DO ATO ILÍCITO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 186 e Art. 927 do Código Civil; Art. 373, inciso I do Código de Processo Civil
+    - Demonstração da conduta ilícita
+    - Elementos caracterizadores
+    - Excludentes de ilicitude
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Registro de ocorrência) - Prova central da conduta ilícita
+    - DOC. DDD_def456 (Depoimentos testemunhais) - Corrobora circunstâncias do ato
+
+  ## DO NEXO CAUSAL
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: ...
+    - Demonstração do vínculo entre conduta e resultado
+    - Teoria da causalidade adequada
+    - Concausas e excludentes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_jkl123 (Relatório técnico) - Demonstra relação direta causa-efeito
+    - DOC. DDD_mno456 (Documentação comprobatória) - Evidencia sequência dos eventos
+
+  ## DO ...
+  [continua...]
+
+civel_contratos: |
+  ## DO REGIME JURÍDICO APLICÁVEL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Código Civil, Lei de Contratos
+    - Análise do tipo contratual
+    - Legislação específica aplicável
+    - Princípios contratuais relevantes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Contrato original) - Estabelece regime jurídico
+    - DOC. DDD_def456 (Aditivos contratuais) - Modificações relevantes
+
+  ## DAS QUESTÕES PROBATÓRIAS
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 373 do CPC
+    - Distribuição do ônus da prova
+    - Limitações probatórias
+    - Provas admissíveis
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Documentação comprobatória) - Evidências principais
+    - DOC. DDD_jkl012 (Perícias técnicas) - Suporte técnico às alegações
+
+  ## DO ...
+  [continua...]
+
+
+civel_familia: |
+  ## DO REGIME JURÍDICO APLICÁVEL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Código Civil, Lei do Divórcio
+    - Análise da legislação aplicável ao caso
+    - Competência e jurisdição
+    - Direito internacional privado (se aplicável)
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Certidão de casamento) - Comprova vínculo
+    - DOC. DDD_def456 (Pacto antenupcial) - Regime de bens
+
+  ## DA GUARDA E DIREITO DE CONVIVÊNCIA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: ECA, Código Civil
+    - Melhor interesse da criança
+    - Relação parental
+    - Aptidão dos genitores
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Estudo social) - Avaliação familiar
+    - DOC. DDD_jkl012 (Relatório escolar) - Desenvolvimento infantil
+
+  ## DO...
+  [continua...]
+
+
+civil_previdenciario: |
+  ## DA QUALIDADE DE SEGURADO E CARÊNCIA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 8.213/91, Decreto 3.048/99
+    - Vínculo com a Previdência Social
+    - Período de carência
+    - Manutenção da qualidade de segurado
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (CNIS) - Histórico contributivo
+    - DOC. DDD_def456 (CTPS) - Vínculos empregatícios
+
+  ## DA CARACTERIZAÇÃO DA INCAPACIDADE
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 42 e 59 da Lei 8.213/91
+    - Laudos médicos e exames
+    - Evolução da doença/lesão
+    - Relação com atividade profissional
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Laudos médicos) - Comprovação da incapacidade
+    - DOC. DDD_jkl012 (Exames) - Evidências clínicas
+
+  ## DO...
+  [continua...]
+
+civel_responsabilidade_civil: |
+  ## DO ATO ILÍCITO E NEXO CAUSAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 186 e 927 do CC
+    - Conduta ilícita do réu
+    - Nexo de causalidade
+    - Dano comprovado
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Boletim de Ocorrência) - Registro do acidente
+    - DOC. DDD_def456 (Fotos) - Evidências dos danos
+
+  ## DOS DANOS MATERIAIS E MORAIS
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 944 e 945 do CC
+    - Quantificação dos prejuízos
+    - Extensão dos danos
+    - Critérios de fixação
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Notas fiscais) - Comprovação dos gastos
+    - DOC. DDD_jkl012 (Laudos médicos) - Extensão dos danos
+
+  ## DO...
+  [continua...]
+
+civel_imoveis: |
+  ## DA PROPRIEDADE E POSSE DO IMÓVEL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 1.228 e 1.196 do CC
+    - Registro de propriedade
+    - Exercício da posse
+    - Limitações ao direito de propriedade
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Matrícula) - Comprovação da propriedade
+    - DOC. DDD_def456 (Fotos) - Estado do imóvel
+
+  ## DAS RESTRIÇÕES E ÔNUS REAIS
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 6
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 1.225 do CC
+    - Existência de gravames
+    - Direitos de terceiros
+    - Regularidade fiscal
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Certidões) - Situação do imóvel
+    - DOC. DDD_jkl012 (Contratos) - Obrigações existentes
+
+  ## DO...
+  [continua...]
+
+civel_sucessoes: |
+  ## DO INVENTÁRIO E PARTILHA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 1.784 e 1.829 do CC
+    - Ordem de vocação hereditária
+    - Bens a inventariar
+    - Quinhões dos herdeiros
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Certidão de óbito) - Comprovação do falecimento
+    - DOC. DDD_def456 (Documentos pessoais) - Identificação dos herdeiros
+
+  ## DOS DIREITOS DOS HERDEIROS
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 1.845 e 1.846 do CC
+    - Legítima dos herdeiros necessários
+    - Testamento, se houver
+    - Colação de bens
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Certidões) - Bens do espólio
+    - DOC. DDD_jkl012 (Testamento) - Disposições de última vontade
+
+  ## DO...
+  [continua...]
+
+empresarial_societario: |
+  ## DA DISSOLUÇÃO PARCIAL DA SOCIEDADE
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Arts. 1.028 a 1.032 do CC
+    - Motivos da dissolução
+    - Apuração de haveres
+    - Continuidade da empresa
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Contrato Social) - Cláusulas societárias
+    - DOC. DDD_def456 (Balanços) - Situação patrimonial
+
+  ## DOS DIREITOS DO SÓCIO RETIRANTE
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 1.031 do CC
+    - Critérios de avaliação
+    - Forma de pagamento
+    - Responsabilidades remanescentes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Demonstrações) - Resultados da empresa
+    - DOC. DDD_jkl012 (Perícia) - Avaliação patrimonial
+
+  ## DO...
+  [continua...]
+
+empresarial_recuperacao_falencia: |
+  ## DO PEDIDO DE RECUPERAÇÃO JUDICIAL
+
+    - Importância: 5/5
+    - Complexidade: 5/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Arts. 47 e 51 da Lei 11.101/05
+    - Viabilidade econômica
+    - Plano de recuperação
+    - Preservação da empresa
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Balanços) - Situação econômico-financeira
+    - DOC. DDD_def456 (Plano) - Proposta aos credores
+
+  ## DA DEMONSTRAÇÃO DE VIABILIDADE
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Art. 53 da Lei 11.101/05
+    - Projeções financeiras
+    - Meios de recuperação
+    - Garantias oferecidas
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Laudos) - Avaliação técnica
+    - DOC. DDD_jkl012 (Contratos) - Acordos comerciais
+
+  ## DO...
+  [continua...]
+
+empresarial_propriedade_intelectual: |
+  ## DA VIOLAÇÃO DE MARCA REGISTRADA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 9.279/96 (LPI)
+    - Registro da marca
+    - Comprovação do uso indevido
+    - Danos materiais e morais
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Registro) - Certificado INPI
+    - DOC. DDD_def456 (Provas) - Uso indevido da marca
+
+  ## DA CONCORRÊNCIA DESLEAL
+
+    - Importância: 4/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Arts. 195 e 209 da LPI
+    - Práticas desleais
+    - Desvio de clientela
+    - Prejuízos causados
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Mercado) - Análise do setor
+    - DOC. DDD_jkl012 (Danos) - Prejuízos comprovados
+
+  ## DO...
+  [continua...]
+
+empresarial_contratos: |
+  ## DO INADIMPLEMENTO CONTRATUAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Arts. 389 a 393 do CC
+    - Obrigações descumpridas
+    - Prejuízos causados
+    - Mora contratual
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Contrato) - Instrumento original
+    - DOC. DDD_def456 (Provas) - Descumprimento
+
+  ## DA RESOLUÇÃO CONTRATUAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Arts. 474 e 475 do CC
+    - Gravidade do inadimplemento
+    - Perdas e danos
+    - Restituição das partes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Notificações) - Tentativas de resolução
+    - DOC. DDD_jkl012 (Danos) - Prejuízos sofridos
+
+  ## DO...
+  [continua...]
+bancario_operacoes: |
+  ## DA ILEGALIDADE DAS TARIFAS BANCÁRIAS
+
+    - Importância: 5/5
+    - Complexidade: 3/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Res. CMN 3.919/2010 e CDC
+    - Cobrança indevida de tarifas
+    - Abusividade contratual
+    - Restituição de valores
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Contrato) - Cláusulas abusivas
+    - DOC. DDD_def456 (Extratos) - Cobranças indevidas
+
+  ## DOS JUROS ABUSIVOS E CAPITALIZAÇÃO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei de Usura e Súmulas STJ
+    - Taxa média de mercado
+    - Anatocismo ilegal
+    - Revisão contratual
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Cálculos) - Demonstrativo de excesso
+    - DOC. DDD_jkl012 (Bacen) - Taxas médias do período
+
+  ## DO...
+  [continua...]
+
+bancario_investimentos: |
+  ## DA RESPONSABILIDADE DO BANCO PELOS INVESTIMENTOS
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CVM e CDC
+    - Dever de informação
+    - Perfil do investidor
+    - Prejuízos causados
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Perfil) - Análise do investidor
+    - DOC. DDD_def456 (Prospectos) - Informações prestadas
+
+  ## DA INADEQUAÇÃO DOS PRODUTOS FINANCEIROS
+
+    - Importância: 4/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Instrução CVM 539
+    - Suitability
+    - Risco excessivo
+    - Responsabilidade do gestor
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Produtos) - Características dos investimentos
+    - DOC. DDD_jkl012 (Perdas) - Prejuízos demonstrados
+
+  ## DO...
+  [continua...]
+
+seguros_sinistros: |
+  ## DA NEGATIVA INDEVIDA DO SINISTRO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CDC e Código Civil
+    - Cobertura contratual
+    - Má-fé da seguradora
+    - Danos causados pela negativa
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Apólice) - Coberturas contratadas
+    - DOC. DDD_def456 (Sinistro) - Documentação do evento
+
+  ## DA DEMORA INJUSTIFICADA NA ANÁLISE
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CDC e Circular SUSEP
+    - Prazo regulamentar
+    - Descaso com segurado
+    - Danos pela demora
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Protocolo) - Data do aviso
+    - DOC. DDD_jkl012 (Emails) - Cobranças realizadas
+
+  ## DO...
+  [continua...]
+
+seguros_coberturas: |
+  ## DA ABUSIVIDADE DAS EXCLUSÕES DE COBERTURA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CDC e Súmulas STJ
+    - Cláusulas abusivas
+    - Interpretação mais favorável
+    - Expectativa do segurado
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Contrato) - Cláusulas questionadas
+    - DOC. DDD_def456 (Publicidade) - Promessas da seguradora
+
+  ## DA LIMITAÇÃO INDEVIDA DO VALOR DA COBERTURA
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CDC e Circular SUSEP
+    - Valor de mercado
+    - Depreciação abusiva
+    - Prejuízos causados
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Tabela FIPE) - Valor de referência
+    - DOC. DDD_jkl012 (Orçamentos) - Custos reais
+
+  ## DO...
+  [continua...]
+
+trabalhista_individual: |
+  ## DO VÍNCULO EMPREGATÍCIO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CLT e Súmulas TST
+    - Subordinação
+    - Pessoalidade
+    - Onerosidade
+    - Não eventualidade
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (Mensagens) - Ordens diretas
+    - DOC. DDD_def456 (Pagamentos) - Remuneração regular
+
+  ## DAS HORAS EXTRAS NÃO PAGAS
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CLT e OJ SDI-1
+    - Jornada excessiva
+    - Controle informal
+    - Habitualidade
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Registros) - Marcações de ponto
+    - DOC. DDD_jkl012 (Testemunhas) - Depoimentos sobre jornada
+
+  ## DO...
+  [continua...]
+
+trabalhista_coletivo: |
+  ## DA NEGOCIAÇÃO COLETIVA
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CLT e Constituição Federal
+    - Representatividade sindical
+    - Cláusulas normativas
+    - Ultratividade
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (CCT) - Convenção vigente
+    - DOC. DDD_def456 (Atas) - Negociações realizadas
+
+  ## DO DESCUMPRIMENTO DE NORMAS COLETIVAS
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CLT e Precedentes TST
+    - Obrigações descumpridas
+    - Multas convencionais
+    - Prejuízos coletivos
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Denúncias) - Relatos de irregularidades
+    - DOC. DDD_jkl012 (Fiscalização) - Autos de infração
+
+  ## DO...
+  [continua...]
+tributario_federal: |
+  ## DA INCIDÊNCIA TRIBUTÁRIA FEDERAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CTN e Legislação Federal
+    - Fato gerador
+    - Base de cálculo
+    - Alíquotas aplicáveis
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_abc123 (DCTF) - Declarações fiscais
+    - DOC. DDD_def456 (Pagamentos) - Comprovantes
+
+  ## DA ILEGALIDADE DA COBRANÇA
+
+    - Importância: 4/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Constituição Federal e STF
+    - Bitributação
+    - Princípios tributários
+    - Precedentes vinculantes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_ghi789 (Notificações) - Autos de infração
+    - DOC. DDD_jkl012 (Defesas) - Processos administrativos
+
+  ## DO...
+  [continua...]
+
+tributario_estadual: |
+  ## DO ICMS INDEVIDO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: LC 87/96 e Lei Estadual
+    - Não incidência
+    - Guerra fiscal
+    - Benefícios fiscais
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_mno345 (GIA) - Declarações estaduais
+    - DOC. DDD_pqr678 (Notas) - Documentos fiscais
+
+  ## DA SUBSTITUIÇÃO TRIBUTÁRIA
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Convênios CONFAZ
+    - Base presumida
+    - Restituição
+    - MVA ajustada
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_stu901 (ST) - Apurações ST
+    - DOC. DDD_vwx234 (Protocolos) - Acordos CONFAZ
+
+  ## DO...
+  [continua...]
+
+tributario_municipal: |
+  ## DO ISS INDEVIDO
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: LC 116/03 e Lei Municipal
+    - Local da prestação
+    - Lista de serviços
+    - Alíquota mínima
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_yza567 (NFSe) - Notas fiscais
+    - DOC. DDD_bcd890 (Guias) - Pagamentos ISS
+
+  ## DO...
+  [continua...]
+administrativo_regulatorio: |
+  ## DA ILEGALIDADE DO ATO REGULATÓRIO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei da Agência e Resoluções
+    - Competência regulatória
+    - Desvio de finalidade
+    - Princípios administrativos
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_reg123 (Ato) - Ato administrativo impugnado
+    - DOC. DDD_reg456 (Proc) - Processo administrativo
+
+  ## DA DESPROPORCIONALIDADE DA SANÇÃO
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei de Processo Administrativo
+    - Razoabilidade
+    - Dosimetria
+    - Precedentes administrativos
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_reg789 (Multa) - Auto de infração
+    - DOC. DDD_reg012 (Defesa) - Defesa administrativa
+
+  ## DO...
+  [continua...]
+
+administrativo_contratos_publicos: |
+  ## DO DESEQUILÍBRIO ECONÔMICO-FINANCEIRO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 8.666/93 e Contrato
+    - Fatos imprevisíveis
+    - Planilha de custos
+    - Reajuste contratual
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_cont123 (Contrato) - Instrumento contratual
+    - DOC. DDD_cont456 (Custos) - Planilhas de composição
+
+  ## DA NULIDADE DAS PENALIDADES
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei de Licitações
+    - Devido processo legal
+    - Proporcionalidade
+    - Defesa prévia
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_cont789 (Sanção) - Processo sancionador
+    - DOC. DDD_cont012 (Defesa) - Manifestações defensivas
+
+  ## DO...
+  [continua...]
+
+administrativo_improbidade: |
+  ## DA AUSÊNCIA DE DOLO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei de Improbidade
+    - Elemento subjetivo
+    - Provas documentais
+    - Jurisprudência STJ
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_imp123 (Proc) - Processo administrativo
+    - DOC. DDD_imp456 (Provas) - Documentos comprobatórios
+
+  ## DA PRESCRIÇÃO
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 8.429/92
+    - Termo inicial
+    - Causas interruptivas
+    - Precedentes
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_imp789 (Datas) - Documentos temporais
+    - DOC. DDD_imp012 (Prazos) - Marcos prescricionais
+
+  ## DO...
+  [continua...]
+
+ambiental_licenciamento: |
+  ## DA ILEGALIDADE NO PROCESSO DE LICENCIAMENTO
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 6.938/81
+    - EIA/RIMA ausente
+    - Audiências públicas
+    - Competência do órgão
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_lic123 (Proc) - Processo administrativo
+    - DOC. DDD_lic456 (EIA) - Estudos ambientais
+
+  ## DOS IMPACTOS AMBIENTAIS NÃO MITIGADOS
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Resoluções CONAMA
+    - Danos identificados
+    - Medidas insuficientes
+    - Alternativas técnicas
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_lic789 (Laudo) - Laudos técnicos
+    - DOC. DDD_lic012 (Impacto) - Relatórios de impacto
+
+  ## DO...
+  [continua...]
+
+ambiental_danos: |
+  ## DA CARACTERIZAÇÃO DO DANO AMBIENTAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 15
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Lei 6.938/81
+    - Nexo causal
+    - Responsabilidade objetiva
+    - Extensão dos danos
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_dan123 (Laudo) - Laudos periciais
+    - DOC. DDD_dan456 (Fotos) - Registros fotográficos
+
+  ## DA NECESSIDADE DE REPARAÇÃO INTEGRAL
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 12
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: Princípio do poluidor-pagador
+    - Medidas reparatórias
+    - Compensação ambiental
+    - Dano moral coletivo
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_dan789 (PRAD) - Projeto de recuperação
+    - DOC. DDD_dan012 (Custos) - Orçamentos
+
+  ## DO...
+  [continua...]
+
+outros: |
+  ## DA APLICABILIDADE DO REGIME JURÍDICO
+
+    - Importância: 4/5
+    - Complexidade: 3/5
+    - Parágrafos: 8
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CDC vs CC
+    - Conflito de leis no tempo
+    - Legislação específica aplicável
+    - Hierarquia normativa
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_reg123 (Contrato) - Documentos contratuais
+    - DOC. DDD_reg456 (Normas) - Legislação aplicável
+
+  ## DAS QUESTÕES PROBATÓRIAS FUNDAMENTAIS
+
+    - Importância: 5/5
+    - Complexidade: 4/5
+    - Parágrafos: 10
+
+  Pontos Chave:
+    - Fundamentos Jurídicos: CPC
+    - Inversão do ônus probatório
+    - Limitações probatórias
+    - Valoração das provas
+
+  DOCS. de Suporte (Documentos Principais):
+    - DOC. DDD_prob789 (Provas) - Documentos probatórios
+    - DOC. DDD_prob012 (Laudos) - Laudos técnicos
+
+  ## DO...
+  [continua...]

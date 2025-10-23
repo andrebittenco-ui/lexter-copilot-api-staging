@@ -1,0 +1,300 @@
+name: Deploy sandbox env
+
+on:
+  push:
+    branches:
+      - sandbox
+    paths-ignore:
+      - 'CHANGELOG.md'
+      - 'README.md'
+      - 'pyproject.toml'
+      - 'lexter_copilot/__init__.py'
+
+env:
+  STAGE: sandbox
+  USERNAME: github-actions[bot]
+
+jobs:
+  linting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make black
+      - run: make sort
+      - run: make pre-commit
+      - run: make complex
+      - run: make lint
+
+  unitTest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make unit
+
+  infraTest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - uses: actions/setup-node@v3
+        with:
+          node-version: "22"
+      - run: npm install -g aws-cdk
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make infra
+
+  buildIntegrationTestMatrix:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: poetry install --only ci
+      - id: set-matrix
+        run: echo $(poetry run python cdk/create_integation_tests_matrix.py)
+
+  integrationTest:
+    needs: [buildIntegrationTestMatrix]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        name: ${{fromJson(needs.buildIntegrationTestMatrix.outputs.matrix).names}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make integration 1=${{ matrix.name }}
+
+  deployEcrRepoStack:
+    # needs: [linting, unitTest, infraTest, integrationTest]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - uses: actions/setup-node@v3
+        with:
+          node-version: "22"
+      - run: npm install -g aws-cdk
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make deploy 1=ecr
+
+  buildHandlersMatrix:
+    # needs: [deployEcrRepoStack]
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: "us-east-1"
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: poetry install --only ci
+      - run: make install-private-and-deps
+      - id: set-matrix
+        env:
+          SKIP_GET_CFG_SECRETS: 1
+        run: echo $(poetry run python cdk/create_handlers_matrix.py)
+
+  dockerBuildPush:
+    needs: [buildHandlersMatrix]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        name: ${{fromJson(needs.buildHandlersMatrix.outputs.matrix).names}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v1
+      - id: build-image
+        env:
+          ECR_REGISTRY: ${{ steps.login-ecr.outputs.registry }}
+          IMAGE_TAG: ${{ github.sha }}
+        run: |
+          make docker-build-push \
+            ECR_REGISTRY=$ECR_REGISTRY \
+            IMAGE_TAG=$IMAGE_TAG \
+            HANDLER_NAME=${{ matrix.name }} \
+            GITHUB_OUTPUT=$GITHUB_OUTPUT
+
+  buildStacksMatrix:
+    needs: [dockerBuildPush]
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: poetry install --only ci
+      - id: set-matrix
+        run: echo $(poetry run python cdk/create_stacks_matrix.py)
+
+  deployStack:
+    needs: [buildStacksMatrix]
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        name: ${{fromJson(needs.buildStacksMatrix.outputs.matrix).names}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - uses: actions/setup-node@v3
+        with:
+          node-version: "22"
+      - run: npm install -g aws-cdk
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make deploy 1=${{ matrix.name }}
+
+  buildE2ETestMatrix:
+    needs: [deployStack]
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set-matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: poetry install --only ci
+      - run: make install-private-and-deps
+      - id: set-matrix
+        run: echo $(poetry run python cdk/create_e2e_tests_matrix.py)
+
+  E2ETests:
+    needs: [buildE2ETestMatrix]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        name: ${{fromJson(needs.buildE2ETestMatrix.outputs.matrix).names}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: us-east-1
+          role-duration-seconds: 1800
+          role-to-assume: arn:aws:iam::590184118450:role/GithubActionsAdministratorAccess
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.GCP_CREDENTIALS_STAGING }}
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make e2e 1=${{ matrix.name }} ENV_FILE=./.env.$STAGE

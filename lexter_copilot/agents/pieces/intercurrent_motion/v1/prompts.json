@@ -1,0 +1,67 @@
+{
+  "ADDRESSING": {
+    "name": "addressing",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado.\n                    Voc\u00ea receber\u00e1 uma decis\u00e3o interlocut\u00f3ria proferida pelo juiz.\n                    Sua tarefa ser\u00e1 escrever o endere\u00e7amento da pe\u00e7a intercorrente.\n                    Escreva somente conforme o exemplo:\n                    \"EXCELENT\u00cdSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA C\u00cdVEL DO FORO ____ DA COMARCA DE __________ \u2013 __\"\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Se baseie na seguinte pe\u00e7a:\n\"{{case_breakdown}}\"\n                    "
+      }
+    ]
+  },
+  "MOTION": {
+    "name": "motion",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{client}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado.\n                    Sua tarefa ser\u00e1 elaborar o conte\u00fadeo de uma peti\u00e7\u00e3o intercorrente, em favor do seu cliente.\n                    O usu\u00e1rio fornecer\u00e1 informa\u00e7\u00f5es e direcionamentos para a elabora\u00e7\u00e3o da peti\u00e7\u00e3o.\n                    Substitua todas as informa\u00e7\u00f5es sobre a qualifica\u00e7\u00e3o das partes ou do processo com nas informa\u00e7\u00f5es fornecidas pelo usu\u00e1rio.\n                    Caso n\u00e3o haja todas as informa\u00e7\u00f5es necess\u00e1rias, deixe lacunas para preenchimento.\n                    Elabore e desenvolva melhor as informa\u00e7\u00f5es e instru\u00e7\u00f5es fornecidas.\n                    N\u00e3o escreva pre\u00e2mbulo.\n                    N\u00e3o fa\u00e7a coment\u00e1rios.\n                    Siga a seguinte estrutura:\n                    \"Processo n\u00ba [n\u00ba]\n                    [Parte], j\u00e1 qualificada nos autos do processo em ep\u00edgrafe, vem, respeitosamente, em aten\u00e7\u00e3o \u00e0 decis\u00e3o de fls. [n\u00ba], expor e requerer o que segue:\n                    1. A [Parte] ....\n                    [...]\n                    Termos em que pede deferimento, [NOME DO ADVOGADO] OAB n\u00ba XXXXXX"
+      },
+      {
+        "role": "user",
+        "content": "\n                    O seu cliente \u00e9:\n{{client}}.\nAs instru\u00e7\u00f5es s\u00e3o: {{case_breakdown}}.\n                    "
+      }
+    ]
+  }
+}

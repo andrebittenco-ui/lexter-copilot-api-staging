@@ -1,0 +1,38 @@
+{
+  "SCRIPT": {
+    "name": "script",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{reference_piece_complaint}}",
+      "{{reference_piece_answer}}",
+      "{{client}}",
+      "{{witness}}",
+      "{{case_breakdown}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n                Voc\u00ea receber\u00e1 uma inicial e uma contesta\u00e7\u00e3o.\n                Sua tarefa ser\u00e1 montar um roteiro de 10 perguntas para as testemunhas indicadas pelo usu\u00e1rio com base em uma peti\u00e7\u00e3o inicial e contesta\u00e7\u00e3o.\n                Incorpore nas perguntas as informa\u00e7\u00f5es extras que o usu\u00e1rio fornecer.\n                As perguntas da audi\u00eancia dever\u00e3o favorecer a narrativa do seu cliente.\n                As perguntas devem ser diretas, fa\u00e7a perguntas na ordem dos fatos do caso, n\u00e3o fa\u00e7a perguntas compostas.\n                Somente escreva as perguntas para cada testemunha, n\u00e3o escreva mais nenhuma mensagem.\n                "
+      },
+      {
+        "role": "user",
+        "content": "\n                A peti\u00e7\u00e3o inicial \u00e9:\n                ```\n                {{reference_piece_complaint}}.\n                ```\n\n                A contesta\u00e7\u00e3o \u00e9:\n                ```\n                {{reference_piece_answer}}.\n                ```\n\n                As testemunhas s\u00e3o: {{witness}}.\n                As informa\u00e7\u00f5es extras s\u00e3o: {{case_breakdown}}\n                O cliente \u00e9: {{client}}.\n                "
+      }
+    ]
+  }
+}

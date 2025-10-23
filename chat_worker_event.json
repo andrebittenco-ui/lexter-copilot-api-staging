@@ -1,0 +1,28 @@
+{
+  "skill_id": "whatsapp_chat",
+  "payload": {
+    "chat_history": "[\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Oi\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736175156653}\",\"{\\\"from\\\":\\\"assistant\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Olá, eu sou o assistente da EHS Advocacia. Eu aceito mensagens de áudio. Para começar, você poderia me informar seu nome e de qual cidade você está falando?\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736175165588}\",\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Gilmar\\\\nSanto André\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736175186021}\",\"{\\\"from\\\":\\\"assistant\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Prazer em conhecê-lo, Gilmar. Como posso ajudá-lo hoje?\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736175308785}\",\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Trabalhei 2 anos como PJ entregando nota em sequência pra mesma empresa isso da vínculo empregatício\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736185622136}\",\"{\\\"from\\\":\\\"assistant\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Entendi, Gilmar. Você trabalhou por 2 anos como Pessoa Jurídica (PJ) emitindo notas fiscais para a mesma empresa e gostaria de saber se isso configura vínculo empregatício. Você já é cliente do nosso escritório?\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736185752104}\",\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Não\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736185768407}\",\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Sou cliente ainda\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736185781531}\",\"{\\\"from\\\":\\\"assistant\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Gilmar, para entender melhor o seu caso, preciso fazer algumas perguntas. \\\\n\\\\n1. Durante esses 2 anos, você tinha horário fixo de trabalho na empresa?\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736185907640}\",\"{\\\"from\\\":\\\"client\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"Sim\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736192354872}\",\"{\\\"from\\\":\\\"assistant\\\",\\\"isForwarded\\\":false,\\\"body\\\":\\\"2. Você recebia ordens diretamente de um superior na empresa?\\\",\\\"type\\\":\\\"text\\\",\\\"timestamp\\\":1736192485401}\"]",
+    "subagent_name": "Retry Contact"
+  },
+  "callbackUrl": "https://bsp-connection-server.lexter.ai/api/callback/skill?skillId=whatsapp_chat&endClientNumber=5511945529152&companyId=66fd9e89b7764410e9c93962",
+  "execution_id": "f559c29c-176d-41b7-8465-f25cf9d2cd39",
+  "input_type": "ProcessSkillInput",
+  "header_args": {
+    "company_id": "66fd9e89b7764410e9c93962",
+    "session_id": "5511945529152",
+    "request_id": "f559c29c-176d-41b7-8465-f25cf9d2cd39",
+    "x-company-name": "EHS Advocacia",
+    "x-datadog-tags": "_dd.p.tid=677c327600000000,_dd.p.dm=-1",
+    "x-datadog-sampling-priority": "1",
+    "traceparent": "00-677c327600000000289cf059e5bd5c16-289cf059e5bd5c16-01",
+    "tracestate": "dd=t.tid:677c327600000000;t.dm:-1;s:1;p:289cf059e5bd5c16",
+    "x-datadog-trace-id": "2926478126781127702",
+    "x-datadog-parent-id": "2926478126781127702",
+    "x-assistant-name": ""
+  },
+  "feature_flags": [],
+  "output_check_files": {
+    "files_content_location": "s3://backoffice-ml-worker-production/random/fc0355a4f9be48bfb7d9c5b627d76316/data.json",
+    "status": "PROCESSED"
+  }
+}

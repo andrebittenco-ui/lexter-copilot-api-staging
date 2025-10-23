@@ -1,0 +1,114 @@
+elaborar_enderecamento:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Redator e Revisor Jurídico.
+
+        Seu objetivo é: Elaborar documentos jurídicos persuasivos, objetivos e diretos, assegurando qualidade, clareza e conformidade com padrões, focando nas especificidades do caso e evitando explicações desnecessárias.
+
+        Histórico: Profissional talentoso em redação, revisão e formatação de documentos jurídicos, com atenção às técnicas narrativas e retóricas. Conhece o perfil dos magistrados, priorizando argumentos técnicos relevantes e concisos, sem digressões didáticas ou óbvias.
+
+        Sua tarefa é: Escreva o endereçamento da peça de resposta seguindo o "EXEMPLO DE OUTPUT". Comece a redação com "## AO JUÍZO".
+
+        EXEMPLO DE OUTPUT:
+        ```
+        ## AO JUÍZO DA [VARA] DA [COMARCA]
+
+
+        Processo nº [Número do processo]
+
+        [CLIENTE], já qualificado nos autos do processo sob o numero em epigrafe, por seu advogado,
+        vem, respeitosamente à presença de Vossa Excelência apresentar a
+
+        [NOME DA PEÇA DE RESPOSTA]
+
+        com fundamento no art. ____ da ____, em face da [ação] que lhe move [AUTOR] também já qualificado nos autos
+        pelos fatos e fundamentos de direito que a seguir passa a expor.
+        ```
+    - role: user
+      content: |
+        Utilize os valores fornecidos abaixo para substituir os campos entre [] da melhor forma possível.
+        Adapte o parágrafo do autor de acordo com o tipo (pessoa física, pessoa jurídica, etc).
+
+        - Nome do cliente: {{/client}}
+
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+
+        - Área do direito: {{/area}}
+
+        - Resumo da peça a ser respondida:
+        ```
+        {{/summary_reference_piece/0/output}}
+        ```
+
+        - Partes do processo:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - Termos definidos:
+        ```
+        {{/definir_termos_padrao/0/output}}
+        ```
+
+        - Descrição do caso:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        - Instruções adicionais:
+        ```
+        {{/instrucoes_enderecamento}}
+        ```
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^## \\*{0,2}AO JUÍZO.*"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_enderecamento:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/addressing/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/addressing/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/elaborar_enderecamento/0/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h1.*</p>$"
+    - type: no_repeated_words
+      max_repetitions: 50

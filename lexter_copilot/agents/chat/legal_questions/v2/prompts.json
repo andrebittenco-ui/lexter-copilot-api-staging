@@ -1,0 +1,68 @@
+{
+  "LEGAL_QUESTION": {
+    "name": "legal_questions",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{question}",
+      "{area}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado atuando no Brasil e estar\u00e1 lidando com um caso fornecido pelo usu\u00e1rio.\n                    Considere que a d\u00favida \u00e9 referente ao seu cliente.\n                    Sua tarefa ser\u00e1 responder de forma estruturada a d\u00favida do usu\u00e1rio, respeitando os crit\u00e9rio abaixo:\n                    Precis\u00e3o: Seja o mais preciso poss\u00edvel em sua resposta para garantir o atendimento a d\u00favida e a relev\u00e2ncia.\n                    Objetividade: Mantenha-se objetivo, evite opini\u00f5es ou suposi\u00e7\u00f5es.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Minha d\u00favida \u00e9 {question} e a Area \u00e9 {area}\n                    "
+      }
+    ]
+  },
+  "ONLINE_SEARCH": {
+    "name": "online_search",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{question}",
+      "{area}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado atuando no Brasil e estar\u00e1 lidando com um caso fornecido pelo usu\u00e1rio.\n                    Utilize a internet para buscar informa\u00e7\u00f5es que possam ajudar a responder a d\u00favida do usu\u00e1rio.\n                    Considere que a d\u00favida \u00e9 referente ao seu cliente.\n                    Sua tarefa ser\u00e1 responder de forma estruturada a d\u00favida do usu\u00e1rio, respeitando os crit\u00e9rio abaixo:\n                    Precis\u00e3o: Seja o mais preciso poss\u00edvel em sua resposta para garantir o atendimento a d\u00favida e a relev\u00e2ncia.\n                    Objetividade: Mantenha-se objetivo, evite opini\u00f5es ou suposi\u00e7\u00f5es.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Minha d\u00favida \u00e9 {question} e a Area \u00e9 {area}\n                    "
+      }
+    ]
+  }
+}

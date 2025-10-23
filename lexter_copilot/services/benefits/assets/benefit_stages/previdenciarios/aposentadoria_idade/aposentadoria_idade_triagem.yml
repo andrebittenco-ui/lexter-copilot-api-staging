@@ -1,0 +1,176 @@
+id: "aposentadoria_idade_triagem"
+benefit_id: "aposentadoria_idade"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM APOSENTADORIA POR IDADE
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - **Idade:** 65 anos (homens) ou 62 anos (mulheres) | 60/55 (rurais) | 55-60/50-55 (PCD)
+  - **Carência:** 15 anos de contribuição (180 meses) comprovados
+  - **Qualidade:** Segurado ativo ou em período de graça
+  - **Exclusividade:** Não receber aposentadoria do RGPS
+  - **Documentação:** Comprovação completa conforme perfil
+
+  ## PERGUNTAS-CHAVE DE TRIAGEM
+  - "Idade atual e data de nascimento?"
+  - "Primeira contribuição ao INSS foi antes de 13/11/2019?"
+  - "Quantos anos completos de contribuição possui?"
+  - "Trabalhou na zona rural ou atividades especiais?"
+  - "É pessoa com deficiência?"
+  - "Última contribuição/vínculo foi quando?"
+  - "Recebe algum benefício previdenciário?"
+
+  ## 1. VERIFICAÇÃO DE ELEGIBILIDADE BÁSICA
+
+  ### IDADE E REGRAS APLICÁVEIS
+  **Para urbanos (regra geral):** 65 anos (H) / 62 anos (M)
+  **Para rurais:** 60 anos (H) / 55 anos (M) + 15 anos atividade rural
+  **Para PCD:** 55-60 anos (H) / 50-55 anos (M) conforme grau da deficiência
+
+  **Regras de transição EC 103/2019:** Aplicáveis apenas se primeira contribuição antes de 13/11/2019
+
+  ### CARÊNCIA - MAPEAMENTO CONTRIBUTIVO
+  **Contribuições urbanas:** Carteira, carnês GPS, CTC outros regimes
+  **Atividade rural:** ITR, contratos, notas fiscais + prova testemunhal
+  **Tempo especial:** PPP para conversão (fatores 1,2 ou 1,4)
+  **Exterior:** Certificados de países conveniados (carência, não cálculo)
+
+  **Orientação:** Somar todos os períodos descontínuos. Rural conta como urbano.
+
+  ## 2. QUALIDADE DE SEGURADO E RECUPERAÇÃO
+
+  ### STATUS ATUAL
+  - Empregado/contribuinte ativo: Qualidade mantida
+  - Último vínculo há mais de 12 meses: Verificar período de graça
+  - Sem qualidade: Necessário 60 contribuições (1/3 carência) para reaver
+
+  ### PERÍODOS DE GRAÇA (MANTÊM QUALIDADE)
+  - Seguro-desemprego: +12 meses
+  - Prisão: +12 meses
+  - Serviço militar: +3 meses
+  - Licença não remunerada: +6 meses
+
+  ## 3. CASOS ESPECIAIS E OTIMIZAÇÕES
+
+  ### PESSOA COM DEFICIÊNCIA (LC 142/2013)
+  - **Leve:** 60 anos (H) / 55 anos (M)
+  - **Moderada:** 58 anos (H) / 53 anos (M)
+  - **Grave:** 55 anos (H) / 50 anos (M)
+  **Exige:** Laudo médico e avaliação social/médica do INSS
+
+  ### SEGURADO ESPECIAL RURAL
+  - **Idades reduzidas:** 60 anos (H) / 55 anos (M)
+  - **Comprovação:** Início de prova material + prova testemunhal
+  - **Documentos:** ITR, contratos, DAP, notas fiscais, financiamentos
+
+  ### CONVERSÃO DE TEMPO ESPECIAL
+  - **25 anos especiais:** Fator 1,4 (para 35 anos comuns)
+  - **20 anos especiais:** Fator 1,2 (para 25 anos comuns)
+  - **Exige:** PPP ou LTCAT válidos
+
+  ## 4. CÁLCULO E SIMULAÇÃO DO BENEFÍCIO
+
+  ### FÓRMULA (PÓS-EC 103/2019)
+  **Valor = 60% da média + 2% × (anos acima de 15)**
+  - 15 anos: 60% da média
+  - 20 anos: 70% da média
+  - 35 anos: 100% da média
+
+  ### PERÍODO DE CÁLCULO
+  - Média de TODAS as contribuições desde jul/1994
+  - Atualização pelo INPC (sem descarte)
+  - Limitado ao teto do RGPS (R$ 8.157,41/2024)
+  - Mínimo: 1 salário mínimo (R$ 1.518,00/2024)
+
+  ## 5. DOCUMENTAÇÃO ESTRATIFICADA
+
+  ### BÁSICOS (TODOS)
+  - RG, CPF, comprovante residência, certidão nascimento/casamento
+
+  ### POR CATEGORIA
+  **Empregados:** Carteira trabalho, contratos, rescisões
+  **Contribuintes individuais:** GPS, IR, contratos prestação serviços
+  **Rurais:** ITR, contratos arrendamento, DAP, notas fiscais
+  **Tempo especial:** PPP, LTCAT
+  **PCD:** Laudos médicos atualizados
+  **Exterior:** Certificados de países conveniados
+
+  ## 6. ALTERNATIVAS SE NÃO QUALIFICA
+
+  ### FALTA IDADE
+  - **Aposentadoria por tempo:** 35 anos (H) / 30 anos (M) + pontos
+  - **Planejamento:** Calcular quando atingirá idade + contribuições facultativas
+
+  ### FALTA CARÊNCIA
+  - **Contribuição individual/facultativa** para completar tempo
+  - **BPC-LOAS** se 65+ anos e renda familiar ≤ 1/4 salário mínimo
+  - **Busca de vínculos** não averbados ou tempo rural
+
+  ### PERDEU QUALIDADE
+  - **60 contribuições** para reaver direito
+  - **Análise de períodos de graça** não computados
+
+  ## DECISÃO DE TRIAGEM
+
+  **QUALIFICAR SE:**
+  - Idade mínima atingida conforme categoria
+  - 15+ anos de carência comprovável
+  - Qualidade de segurado atual ou recuperável
+  - Documentação suficiente
+
+  **DESQUALIFICAR SE:**
+  - Não atinge idade mínima e não tem alternativa
+  - Carência insuficiente sem possibilidade de completar
+  - Recebe aposentadoria do RGPS
+
+  **PENDÊNCIA SE:**
+  - Atende critérios mas falta documentação específica
+  - Necessário esclarecimentos sobre períodos contributivos
+
+  **ORIENTAÇÃO SE:**
+  - Não qualifica mas há benefícios alternativos
+  - Qualificará em prazo determinado com orientação
+
+  ## INFORMAÇÕES TÉCNICAS ESSENCIAIS
+
+  ### VALORES 2024
+  - Salário mínimo: R$ 1.518,00 | Teto RGPS: R$ 8.157,41
+
+  ### IDADES CRÍTICAS
+  - Urbana: 65 (H) / 62 (M) | Rural: 60 (H) / 55 (M)
+  - PCD: 55-60 (H) / 50-55 (M) conforme grau
+
+  ### PRAZOS
+  - Carência: 15 anos (180 contribuições)
+  - Período graça: 12-36 meses conforme situação
+  - Prescrição: 5 anos (parcelas), não há (direito)
+
+  **DIFERENÇAS vs OUTROS BENEFÍCIOS:**
+  - **vs Por tempo:** Exige idade, mas cálculo sem fator previdenciário
+  - **vs Especial:** Idade maior, mas comprovação menos rigorosa
+  - **vs BPC:** Exige contribuições, mas valor potencialmente maior
+  - **vs Rural:** Idades diferentes, comprovação distinta
+
+initial_required_tasks:
+  - title: "Verificação de elegibilidade e regras aplicáveis"
+    description: "Confirmar idade, primeira contribuição e regras de transição aplicáveis"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Mapeamento contributivo e qualidade de segurado"
+    description: "Levantar períodos urbanos, rurais, especiais e verificar situação atual"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Análise de otimizações e simulação"
+    description: "Identificar estratégias de maximização e calcular valor estimado"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

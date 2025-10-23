@@ -1,0 +1,368 @@
+[
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDU5ODY4MkVGNDlBNDdBRjkwQjdDRjdDRTJBMjIzN0VBAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Oi",
+        "type": "text",
+        "timestamp": 1749486987973
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjA0NEYyODk5REY1RjQ4QTczRgA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Olá! Meu nome é Lia e faço parte do escritório Carreira Advogados.\\n\\nNosso escritório tem mais de 28 anos de tradição, sempre trabalhando com ética, transparência e compromisso para garantir os melhores resultados para nossos clientes.\\n\\nQual é o seu nome? Como posso te ajudar hoje?",
+        "type": "text",
+        "timestamp": 1749487013559
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDNGMjdCNEMyRDE3NkZBRjBFQUZDRTBCODlDMjRGOEY0AA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Quero o benefício",
+        "type": "text",
+        "timestamp": 1749487059505
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDRERUVENEZENzY5QUU5NUExMUZDQTFBNzYxNUJGOTNBAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Ivan",
+        "type": "text",
+        "timestamp": 1749487065546
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjQ0NDFEQ0U4NkVEQzgzNUEzQQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Olá, Ivan! É um prazer falar com você. \\n\\nO benefício que você está se referindo é o BPC-Loas, correto? Esse é um benefício assistencial muito importante, destinado a pessoas que têm dificuldades financeiras e se enquadram em critérios específicos. Nosso escritório tem bastante experiência em ajudar clientes a conquistarem esse direito.\\n\\nMe conta um pouco mais sobre a sua situação, para que eu possa entender melhor e te orientar. Você já tentou solicitar o benefício antes ou está começando agora?",
+        "type": "text",
+        "timestamp": 1749487102282
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDRENjQ4QTNBRTc2NkVBMzcxQzZCNDM0NjdENjVBNDNBAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Sim, eu tenho hérnia de disco e fico travado, nao consigo me me mexer.",
+        "type": "text",
+        "timestamp": 1749487168242
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkI1OEEwOUQwQTk1QzAxM0IxMQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Entendi, Ivan. Sinto muito pela sua situação, deve ser muito difícil lidar com essa condição. A hérnia de disco pode realmente limitar bastante as atividades do dia a dia, e é importante buscar o suporte necessário para garantir sua qualidade de vida.\\n\\nO BPC-Loas é um benefício que pode ajudar bastante, mas ele exige que alguns critérios sejam atendidos, como a comprovação de que a sua condição de saúde impede você de trabalhar e que sua renda familiar esteja dentro do limite estabelecido por lei.\\n\\nVocê gostaria de fazer uma qualificação para verificarmos se você atende aos critérios para solicitar o benefício? Assim, podemos dar o próximo passo para te ajudar.",
+        "type": "text",
+        "timestamp": 1749487196347
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDBGNEExRTcyNTI5MTczOEE0MTFBNzJFMEM1Rjg4REZBAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Ok",
+        "type": "text",
+        "timestamp": 1749487230043
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkZEMjQ5RThDQjAwN0FGQzlDQgA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Entendido, Ivan. Vamos começar verificando alguns pontos importantes para entender se você se qualifica para o BPC-Loas.\\n\\nPrimeiramente, qual é a sua idade ou data de nascimento?",
+        "type": "text",
+        "timestamp": 1749487261970
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDBDQzk1QkI1ODAxNDIxNEU5MDNBREQ5MzE4NDE0NjJDAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "56",
+        "type": "text",
+        "timestamp": 1749487273003
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkM5ODM3REU2QTg1NzdFMDY2MwA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Obrigado, Ivan. Como você tem 56 anos, a sua elegibilidade ao BPC será analisada com base na sua condição de saúde e na renda da sua família, já que o critério de idade mínima (65 anos) não se aplica no seu caso.\\n\\nAgora, me diga: você tem algum laudo médico ou documento que comprove a sua hérnia de disco e como ela afeta sua vida?",
+        "type": "text",
+        "timestamp": 1749487302506
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDI5REU5QTAzOTU4MEZDQTc3MjZGRkZCQjJCQkFGNUNDAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Tenho",
+        "type": "text",
+        "timestamp": 1749487318446
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjMzNkM2MTI2RTZFNjZCNzM5MgA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Ótimo, Ivan! Ter o laudo médico é essencial para comprovar sua condição de saúde e como ela impacta sua vida. Isso é um dos requisitos para o BPC-Loas.\\n\\nAgora, me conta: essa hérnia de disco dificulta você de realizar atividades do dia a dia, como se cuidar, trabalhar ou até mesmo se locomover? Se puder, explique um pouco mais como isso te afeta.",
+        "type": "text",
+        "timestamp": 1749487348085
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIEI4NTkyMjQyMjQ4RjcyNzg1MjEyNTdBRUQwREI1RDFEAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Sim, eu fico travado, nao consigo me mexer por horas",
+        "type": "text",
+        "timestamp": 1749487385046
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjcyRUJENUQ1NjU2ODc2NTNCRAA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Entendido, Ivan. Isso realmente demonstra como sua condição afeta diretamente sua rotina e limita suas atividades. Esse é um ponto importante para a análise do benefício.\\n\\nAgora, vamos falar sobre sua família e quem mora na sua casa. Quantas pessoas vivem com você atualmente?",
+        "type": "text",
+        "timestamp": 1749487415272
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDNGMzM2NkNGRTU3OEE5MEZCOTI1MkJFNUVBRjdEQkVCAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Sozinho",
+        "type": "text",
+        "timestamp": 1749487426073
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjYzRkE4MDk1MkRDMUUxQUM3RQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Entendido, Ivan. Como você mora sozinho, a análise da renda será feita apenas com base nos seus ganhos.\\n\\nVocê tem alguma fonte de renda atualmente, como salário, aposentadoria, pensão, ou recebe algum tipo de ajuda financeira, como Bolsa Família ou outro programa social? Se sim, qual é o valor aproximado que você recebe por mês?",
+        "type": "text",
+        "timestamp": 1749487455431
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIEIxNjY2OUY5MTBBMDExREYzRDFBRjc0NDM1NzMwMDUzAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Recebo doação de 200",
+        "type": "text",
+        "timestamp": 1749487472193
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkVGNDA0MUExMkVCRkZDMDBFRQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Obrigado por compartilhar, Ivan. Como você recebe uma doação de R$ 200 por mês e mora sozinho, sua renda per capita está dentro do limite permitido para o BPC-Loas, que é de até um quarto do salário mínimo (R$ 379,50 atualmente).\\n\\nAgora, preciso confirmar mais alguns detalhes importantes. Você ou sua família estão cadastrados no Cadastro Único (CadÚnico), que é um registro do governo para programas sociais?",
+        "type": "text",
+        "timestamp": 1749487502340
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDhBNTg0Qjg5QkEwMTFBQ0ZEREQ2NEJDQzNDOEFDRTJGAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Sim",
+        "type": "text",
+        "timestamp": 1749487532977
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkQwREFFRjZFNzUyNzg5NkI1RQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Perfeito, Ivan! Estar cadastrado no Cadastro Único é um passo essencial para solicitar o BPC-Loas.\\n\\nAgora, só mais uma questão importante: você já tem algum pedido de benefício em andamento junto ao INSS? Se sim, sabe me dizer qual é o benefício?",
+        "type": "text",
+        "timestamp": 1749487562094
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDNFRDZCRjQ4RUU5MkYzOTM2Q0Y1RTkxRTYzOURBQ0U1AA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Nao tenho",
+        "type": "text",
+        "timestamp": 1749487572186
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjdFMjcyMTI4MEY0QjFFMzg0NAA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Obrigado por compartilhar, Ivan. Antes de concluirmos, preciso confirmar mais um detalhe importante sobre sua situação trabalhista.\\n\\nAtualmente, você está trabalhando com carteira assinada (CLT), faz algum trabalho autônomo ou está desempregado?",
+        "type": "text",
+        "timestamp": 1749487604480
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDFGOTdGNDQ0NTk4ODYwMTYwQTY1MjNGREM5M0UzMDU1AA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Desempregado",
+        "type": "text",
+        "timestamp": 1749487628560
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjFFNTM0NTNDQThCRDE2NjQ0RgA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Analisei seu caso e gostaria de explorar algumas opções para você. Vamos discutir possíveis soluções para sua situação que podem ser mais ágeis e eficazes.",
+        "type": "text",
+        "timestamp": 1749487681789
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDRBMDJFQjkxRUU0Mjk4MTVCNTgzNDNEMjZBMEVFNTRGAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Ok",
+        "type": "text",
+        "timestamp": 1749487704493
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjQ4Rjk5NEI2QTNEQTRBNzZFOQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Ivan, com base nas informações que você me passou, tenho boas notícias: você atende aos critérios para solicitar o BPC-Loas. Esse benefício garante o valor de 1 salário mínimo (R$ 1.518) por mês, e é destinado a pessoas com idade igual ou superior a 65 anos ou que possuem uma condição de saúde incapacitante, como é o seu caso.\\n\\nAlém disso, sua renda está dentro do limite permitido, e você já está cadastrado no CadÚnico, o que facilita o processo.\\n\\nGostaria de esclarecer alguma dúvida antes de prosseguirmos com os próximos passos?",
+        "type": "text",
+        "timestamp": 1749487734934
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDY4REYzRDFFNzE3MTYyQ0NDQUQ5Mzk3RDdEREJGNTVCAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Não",
+        "type": "text",
+        "timestamp": 1749488202930
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjMxNzc2NkExODMzRDRGQURFMAA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Ótimo, Ivan! Agora vou te explicar como funciona o processo e os honorários do nosso escritório para que possamos te ajudar a conquistar o benefício.\\n\\n1. **Sem custos iniciais**: Você só paga os honorários se o benefício for concedido. Ou seja, não há risco para você.\\n\\n2. **Honorários**: O valor é de 3 salários mínimos (R$ 4.554) + 30% dos valores retroativos (se houver). Os retroativos são os valores acumulados entre a data da solicitação e a concessão do benefício.\\n\\n3. **Facilidade no pagamento**: O pagamento só é feito após o recebimento do benefício, e pode ser parcelado em até 18 vezes, com parcelas de aproximadamente R$ 250 por mês.\\n\\nVocê compreendeu essas condições? Posso esclarecer algo?",
+        "type": "text",
+        "timestamp": 1749488247711
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDlFODA5NDM0QTU0M0U5QzFEOTk3MTUzMjlEOTY2REJEAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Entendi",
+        "type": "text",
+        "timestamp": 1749488263777
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkJBN0Y1NkFCOUUwOTA0MzA4NAA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Agora vamos seguir para a parte de formalização do Contrato e da Procuração, que são documentos necessários para que possamos te representar junto ao INSS e cuidar de todo o seu processo do BPC.\\n\\nPara isso, preciso que me envie os dados abaixo, por favor:\\n1. Nome completo;\\n2. Nacionalidade;\\n3. Estado civil;\\n4. Número do RG/CIN;\\n5. Número do CPF;\\n6. Profissão;\\n7. Endereço completo (incluindo CEP).\\n\\nObrigado!",
+        "type": "text",
+        "timestamp": 1749488299715
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIEVBNkE3NUU1MTJGNUU5QUZDRDEyQUIxRDc4N0NDNDBEAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "1. Ivan Souza\\n2. Brasileiro\\n3. Solteiro\\n4. 482947299284\\n5. 932233329292\\n6. Desempregado \\n7. Rua das flores, São Paulo,  SP",
+        "type": "text",
+        "timestamp": 1749488366566
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjQ4NEI3RjM5MjczRjFDOTlBMQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Ótimo, Ivan! Já recebi boa parte das informações. Só preciso de mais alguns detalhes para completar o seu cadastro e garantir que tudo fique certinho:\\n\\n1. O número da casa ou apartamento na Rua das Flores;\\n2. Se há algum complemento (por exemplo: bloco, apartamento, casa dos fundos, etc.);\\n3. O bairro onde você mora;\\n4. O CEP do seu endereço.\\n\\nPode me passar essas informações, por favor? Assim já finalizamos essa etapa!",
+        "type": "text",
+        "timestamp": 1749488396018
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIERDQTMwMkU3QjJGNDE5ODE4QUU1RUJCQjk5QkRDMzBFAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "1. 23\\n2. Não \\n3. Guapamirim\\n4. 44288302",
+        "type": "text",
+        "timestamp": 1749488431353
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkExQzEyNTI5Mjk5NzkxMTJBOAA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "Aqui está um guia visual explicando como assinar os contratos na plataforma Autentique, nossa parceira para assinatura digital de documentos.",
+        "type": "image",
+        "media": "pt1.png",
+        "timestamp": 1749488679206,
+        "documentId": "0d14a577702b41b59dfc62686c870ed5"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjdCRUIzMDhCRkFERTczRjM4NQA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "",
+        "type": "image",
+        "media": "pt2.png",
+        "timestamp": 1749488683536,
+        "documentId": "e575bac57bd1420fae77f440be75d061"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjA5Rjc4OTE3NjhDOTQ1MEJCMgA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "",
+        "type": "image",
+        "media": "pt3.png",
+        "timestamp": 1749488684784,
+        "documentId": "5076e73929b44d61b24a3927b81ebf48"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjE5QzI4NzNDRkQwQzUxODQ0NgA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "",
+        "type": "image",
+        "media": "pt4.png",
+        "timestamp": 1749488686293,
+        "documentId": "878507fe113344ad80b7573ee80c1600"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEkFCQzhCMEE1NjZEQTcyRkI2MQA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "",
+        "type": "image",
+        "media": "pt5.png",
+        "timestamp": 1749488687670,
+        "documentId": "cedd6280b5fb46dba3d17b45cb1b8b2a"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjI2NDA4MTQ0QjM4NkJFQ0U1MQA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Com essas informações, já gerei o contrato de prestação de serviços e a procuração. Eles estão no seu WhatsApp.O contrato de prestação de serviços serve para formalizar nossa relação profissional, garantindo seus direitos e deveres, assim como os do escritório. Já a procuração é o documento que nos autoriza a te representar junto ao INSS e cuidar de todo o processo do benefício.Agora, vou te guiar na assinatura desses documentos de forma digital e segura.Você deve ter recebido uma mensagem da AUTENTIQUE LTDA no seu WhatsApp, com um link para assinar os documentos. A Autentique é uma empresa parceira do escritório, especializada em assinaturas digitais. Siga este passo a passo:a) Volte para a listagem de conversas e clique em \"Autentique LTDA\".\\nb) Em seguida, clique em \"Assinar documento\" na mensagem para abrir o documento.\\nc) Na tela que irá aparecer, você irá preencher apenas 3 informações: Nome completo, CPF e Data de nascimento.\\nd) Após preencher, basta clicar em: Continuar e depois em Avançar.\\ne) Por fim, confira seus dados e clique em \"Assinar\" (botão azul).f) Pronto! Os documentos foram assinados com sucesso. Se tiver qualquer dúvida durante o processo, estou à disposição para te ajudar. Assim que assinar, por favor, me avise aqui para que eu possa dar continuidade ao seu atendimento.",
+        "type": "text",
+        "timestamp": 1749488688694
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIEFFNEY3M0NGNjU0QzlFMDFFMDYzNEFFNjBCQjVCMUU2AA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "Assinado",
+        "type": "text",
+        "timestamp": 1749488714869
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjFEQTgwRUJEOEQwMjMyNEQwNAA=",
+        "from": "lawyer",
+        "isForwarded": false,
+        "body": "Caso ajude, aqui está um guia para fotografar documentos da melhor forma possível!",
+        "type": "image",
+        "media": "como_fotografar_seus_documentos.png",
+        "timestamp": 1749488751943,
+        "documentId": "5106bc695aeb482c9e96fcb0e95e9b75"
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABEYEjM3RTJERTJDQjJDN0NGMTk5NAA=",
+        "from": "assistant",
+        "isForwarded": false,
+        "body": "Perfeito, Ivan! Obrigado por avisar que já assinou os documentos. Agora, vamos avançar para a próxima etapa: a coleta dos documentos pessoais e médicos necessários para o seu processo do BPC-Loas.\\n\\nSegue a lista dos documentos que precisamos:\\n1. Documento de identidade (RG ou CNH)\\n2. CPF\\n3. Comprovante de residência recente (conta de luz, água, telefone, etc.)\\n4. Laudo ou relatório médico atualizado comprovando sua condição de saúde\\n5. Comprovante de inscrição no Cadastro Único (CadÚnico), se tiver\\n6. Comprovante de renda (se houver)\\n\\nVocê consegue me enviar agora algum desses documentos? Se sim, por favor, envie as fotos ou PDFs aqui. Se tiver dificuldade com algum, me avise para que eu possa te ajudar!",
+        "type": "text",
+        "timestamp": 1749488755835
+    },
+    {
+        "id": "wamid.HBgNNTUyMTk3MTg1NDg0MBUCABIYIDM2QURGMkQ2QjEyREM1NkM1NDM0NzZCOUVBMTU1NjlGAA==",
+        "from": "client",
+        "isForwarded": false,
+        "body": "",
+        "type": "image",
+        "media": "1749488781399.jpeg",
+        "timestamp": 1749488779334,
+        "documentId": "d95b2488b5e647a18d205612a9b54d43"
+    }
+]

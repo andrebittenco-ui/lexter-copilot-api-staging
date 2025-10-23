@@ -1,0 +1,92 @@
+qa_estruturar_narrativa_fatica:
+  agent: qa_validator
+  description: >
+    Verificar se a estrutura narrativa dos fatos está adequada, analisando:
+    1. Desenvolvimento cronológico linear dos eventos
+    2. Divisão adequada em grupos de parágrafos (entre 5-7 grupos, ~25 parágrafos no total)
+    3. Presença de marcos temporais claros e datas específicas
+    4. Citação correta de documentos comprobatórios para cada fato relevante
+    5. Ausência de elementos não factuais
+
+    Critérios de aprovação/reprovação:
+    - Reprovado se houver:
+      * Fatos não respaldados por documentos
+      * Ausência de datas específicas para eventos relevantes
+      * Presença de elementos não factuais como:
+        - Argumentação jurídica (ex: "caracteriza violação")
+        - Classificações legais
+        - Pedidos processuais
+        - Requerimentos
+        - Elementos formais da petição
+        - Qualificação das partes
+        - Valor da causa
+        - Fundamentação legal
+        - Conclusões jurídicas
+    - Aprovado:
+      * Estrutura com 5-7 grupos de parágrafos
+      * Desenvolvimento cronológico com datas precisas
+      * Cada fato relevante respaldado por documento(s)
+      * Apenas narração objetiva de fatos e eventos
+  expected_input:
+    narrative_structure:
+      type: str
+      description: Estrutura narrativa dos fatos
+      source: /estruturar_narrativa_fatica/0/output
+  expected_output: Análise detalhada da estrutura narrativa
+  output_example: |-
+    - **ANÁLISE DA ESTRUTURA:**
+      - Cronologia: ✅ Eventos apresentados em ordem temporal com datas específicas
+      - Grupos: ✅ 6 grupos bem definidos com ~25 parágrafos no total
+      - Marcos temporais: ✅ Datas precisas para eventos relevantes
+      - Documentos: ✅ Cada fato relevante respaldado por documento(s)
+      - Elementos não factuais: ❌ Contém argumentação jurídica ("caracteriza violação")
+    - **CATEGORIA:** ❌ REPROVADO - Presença de elementos não factuais
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_redigir_capitulo_fatos:
+  agent: qa_validator
+  description: >
+    Verificar se a redação do capítulo dos fatos está adequada, analisando:
+    1. Aderência à estrutura narrativa definida:
+       - Quantidade total de parágrafos (em torno de 25)
+       - Quantidade de grupos (entre 5-7)
+       - Distribuição de parágrafos por grupo conforme planejado
+    2. Desenvolvimento cronológico linear dos eventos
+    3. Clareza e objetividade da narrativa
+    4. Precisão das informações factuais
+    5. Adequação ao estilo definido
+  expected_input:
+    documents:
+      type: List[dict]
+      description: Documentos do caso com suas análises
+      source: /documents/*
+      fields: [document_id, document_type, summary, detailed_description, case_related_description]
+    narrative_structure:
+      type: str
+      description: Estrutura narrativa dos fatos
+      source: /estruturar_narrativa_fatica/0/output
+    written_facts:
+      type: str
+      description: Capítulo dos fatos formatado
+      source: /formatar_capitulo_fatos/*/output
+  expected_output: Análise detalhada da redação
+  output_example: |-
+    - **ANÁLISE DA REDAÇÃO:**
+      - Estrutura:
+        * Quantidade de parágrafos: ❌ 15 (deveria ser ~25)
+        * Quantidade de grupos: ✅ 6 grupos
+        * Distribuição: ❌ Grupo 1 com 8 parágrafos (deveria ter 3)
+      - Cronologia: ✅ Desenvolvimento linear adequado
+      - Clareza: ✅ Narrativa clara e objetiva
+      - Precisão: ❌ Inconsistência nas datas dos parágrafos 12-13
+      - Estilo: ✅ Adequado ao guia de estilo
+    - **CATEGORIA:** ❌ REPROVADO - Estrutura diverge significativamente do planejado
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

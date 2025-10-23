@@ -1,0 +1,84 @@
+qa_verificar_ordem_pedidos:
+  agent: qa_validator
+  description: >
+    <p>Verificar se os pedidos da exordial observam a ordem técnico-processual adequada, analisando:</p>
+    <ol>
+      <li>Sequência técnica: requerimentos preliminares (inversão do ônus probatório, aplicabilidade do CDC), prejudiciais de mérito, pedidos principais, pedidos subsidiários e sucessivos, tutelas provisórias, requerimentos de praxe</li>
+      <li>Correlação lógica entre os pedidos e a fundamentação expendida</li>
+      <li>Disposição hierárquica dos pleitos formulados</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Pedidos dispostos em sequência técnico-processual adequada</li>
+      <li><strong>Reprovado:</strong> Pedidos em ordem tecnicamente inadequada ou sem hierarquia processual definida</li>
+    </ul>
+  expected_input:
+    requests_section:
+      type: str
+      description: Capítulo dos pedidos da exordial formatado
+      source: /formatar_capitulo_pedidos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de fundamentação da peça formatados
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de requerimentos preliminares antes dos pedidos principais.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“1. A condenação do requerido...”</li>
+          <li>Ausência de requerimento de inversão do ônus probatório e aplicação do CDC</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Ordem técnico-processual inadequada</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_qualidade_pedidos:
+  agent: qa_validator
+  description: >
+    <p>Verificar a qualidade técnica dos pedidos da exordial, analisando:</p>
+    <ol>
+      <li>Presença do pedido de intimação dos advogados do autor</li>
+      <li>Concisão e objetividade dos pedidos, evitando repetições e verbosidade</li>
+      <li>Definição adequada do valor da causa conforme os pedidos líquidos ou valor fiscal mínimo</li>
+      <li>Verificação de repetições nos pedidos apresentados</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Pedidos concisos, com intimação dos advogados, valor da causa adequado e sem repetições</li>
+      <li><strong>Reprovado:</strong> Ausência de intimação, pedidos repetitivos/verbosos, valor da causa inadequado ou repetições nos pedidos</li>
+    </ul>
+  expected_input:
+    requests_section:
+      type: str
+      description: Capítulo dos pedidos da exordial formatado
+      source: /formatar_capitulo_pedidos/0/output
+    merits_sections:
+      type: str
+      description: Capítulos de fundamentação formatados para verificar pedidos líquidos
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou ausência de pedido de intimação dos advogados, pedidos repetitivos e repetições nos pedidos.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>Ausência de requerimento para intimação exclusiva dos advogados do autor</li>
+          <li>“Requer-se a condenação... Requer-se ainda a condenação...” – Pedidos redundantes</li>
+          <li>“Requer-se a condenação...” – Repetição do mesmo pedido</li>
+          <li>Valor da causa: R$ 500,00 – Abaixo do mínimo fiscal quando não há pedidos líquidos</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO – Falhas técnicas nos pedidos</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]

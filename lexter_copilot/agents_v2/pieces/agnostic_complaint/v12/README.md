@@ -1,0 +1,1 @@
+- Igual ao v11, mas sem o uso de modelos claude

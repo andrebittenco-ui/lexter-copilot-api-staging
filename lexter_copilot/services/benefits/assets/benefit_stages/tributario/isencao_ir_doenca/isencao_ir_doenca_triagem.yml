@@ -1,0 +1,184 @@
+id: "isencao_ir_doenca_triagem"
+benefit_id: "isencao_ir_doenca"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM ISENÇÃO DE IR POR DOENÇA GRAVE
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Ser portador de doença grave especificada na Lei 7.713/88 (AIDS, câncer, cegueira, hanseníase, tuberculose ativa, etc.)
+  - Possuir laudo médico oficial válido (emitido por serviço médico oficial da União, Estados, DF ou Municípios)
+  - Ser aposentado ou pensionista (INSS ou regime próprio de servidores públicos)
+  - Renda proveniente de aposentadoria, pensão ou reforma (não se aplica a rendimentos de trabalho ativo)
+  - Laudo médico com validade de 30 dias para pedido inicial
+  - Comprovação da doença através de CID (Classificação Internacional de Doenças)
+
+  ## PERGUNTAS-CHAVE
+  - "Você é aposentado, pensionista ou reformado?"
+  - "Possui laudo médico que comprove doença grave prevista em lei?"
+  - "Já recebeu diagnóstico médico oficial de alguma doença grave como câncer, AIDS, cegueira, hanseníase ou tuberculose ativa?"
+  - "Tem interesse em requerer isenção do IR sobre sua aposentadoria/pensão E/OU restituir valores já pagos?"
+  - "Seu laudo médico foi emitido por serviço médico oficial (público)?"
+
+  ## QUESTÕES COMUNS
+  - Doença não listada na lei - orientar sobre doenças específicas cobertas pela legislação
+  - Laudo médico vencido ou inadequado - explicar necessidade de laudo oficial atualizado
+  - Rendimentos de trabalho ativo - esclarecer que isenção só vale para aposentadoria/pensão
+  - Confusão entre isenção e dedução médica - explicar diferenças
+  - Expectativa de isenção total de IR - esclarecer que vale apenas para rendimentos de aposentadoria/pensão
+  - Pedido de restituição sem documentação adequada - orientar sobre documentos necessários
+
+  ## 1. VERIFICAÇÃO INICIAL DE ELEGIBILIDADE
+  **Objetivo:** Confirmar se o cliente atende aos critérios básicos para isenção de IR por doença grave
+
+  **Perguntas essenciais:**
+  - "Você é aposentado, pensionista ou reformado por algum órgão (INSS, Estado, União, Município)?"
+  - "Possui diagnóstico médico de alguma doença grave?"
+  - "Qual sua situação atual: já tem a doença diagnosticada ou suspeita que pode ter direito?"
+
+  **Orientação para o agente:**
+  Se o cliente não for aposentado/pensionista/reformado, explique que a isenção NÃO se aplica a rendimentos de trabalho ativo. Para trabalhadores ativos com doença grave, o benefício não existe na legislação atual.
+
+  Se não houver diagnóstico de doença grave, oriente sobre a necessidade de primeiro obter laudo médico oficial.
+
+  ## 2. IDENTIFICAÇÃO DA DOENÇA E VERIFICAÇÃO DE COBERTURA LEGAL
+  **Doenças cobertas pela Lei 7.713/88:**
+  - AIDS (Síndrome da Imunodeficiência Adquirida)
+  - Câncer (neoplasia maligna)
+  - Cegueira (incluindo monoculares)
+  - Hanseníase
+  - Tuberculose ativa
+  - Fibrose cística (mucoviscidose)
+  - Nefropatia grave
+  - Hepatopatia grave
+  - Espondiloartrose anquilosante
+  - Neuropatia grave
+  - Doença de Paget em estados avançados
+  - Contaminação por radiação
+  - Síndrome da Talidomida
+  - Esclerose múltipla
+  - Paralisia irreversível e incapacitante
+
+  **Pergunta específica:** "Qual doença foi diagnosticada em seu caso?"
+
+  **Orientação:** Confirme se a doença está na lista oficial. Se não estiver, explique que a legislação é restritiva e não permite interpretação extensiva.
+
+  ## 3. VERIFICAÇÃO DE DOCUMENTAÇÃO MÉDICA
+  **Documentos obrigatórios:**
+  - Laudo médico emitido por serviço médico oficial (União, Estados, DF ou Municípios)
+  - Validade do laudo: 30 dias para pedido inicial
+  - CID (Classificação Internacional de Doenças) da condição
+  - Assinatura, CRM e carimbo do médico
+  - Histórico da doença e justificativa para incapacidade (quando aplicável)
+
+  **Perguntas de verificação:**
+  - "Seu laudo foi emitido por médico de hospital público, posto de saúde ou serviço médico oficial?"
+  - "O laudo tem data de emissão? Qual a data?"
+  - "O laudo contém o CID da doença?"
+  - "Há assinatura e CRM do médico no documento?"
+
+  **Orientação importante:** Laudos de médicos particulares NÃO são aceitos. É necessário laudo de serviço médico oficial.
+
+  ## 4. ANÁLISE DE RENDIMENTOS ELEGÍVEIS
+  **Rendimentos que podem ser isentos:**
+  - Aposentadoria por invalidez (INSS)
+  - Aposentadoria comum (INSS)
+  - Pensão por morte (INSS)
+  - Aposentadoria de servidor público
+  - Pensão de servidor público
+  - Reforma militar
+
+  **Rendimentos NÃO elegíveis:**
+  - Salários de trabalho ativo
+  - Rendimentos de autônomo
+  - Pró-labore
+  - Aluguéis
+  - Aplicações financeiras
+  - Outros rendimentos que não sejam aposentadoria/pensão
+
+  **Pergunta:** "Que tipo de renda você recebe atualmente? É aposentadoria, pensão ou ainda trabalha?"
+
+  ## 5. PROCEDIMENTOS PARA PEDIDO DE ISENÇÃO
+  **Para pedido inicial:**
+  - Requerer isenção junto ao órgão pagador (INSS ou órgão público)
+  - Apresentar laudo médico oficial válido
+  - Aguardar análise e deferimento
+  - Isenção vale a partir do deferimento (não retroativa ao diagnóstico)
+
+  **Para restituição de valores pagos indevidamente:**
+  - Calcular período de recolhimento indevido
+  - Reunir comprovantes de pagamento de IR
+  - Comprovar que a doença existia no período de recolhimento
+  - Prazo prescricional: 5 anos
+
+  ## 6. ORIENTAÇÕES SOBRE RESTITUIÇÃO
+  **Casos de restituição possível:**
+  - Valores de IR pagos após o diagnóstico da doença (se comprovado por laudo retroativo)
+  - Período máximo: 5 anos anteriores ao pedido
+  - Necessário comprovar que a doença já existia no período
+
+  **Pergunta:** "Você pagou Imposto de Renda sobre sua aposentadoria/pensão após ter sido diagnosticado com a doença?"
+
+  **Orientação:** Explique que é possível restituir valores pagos indevidamente, mas é necessário comprovar que a doença já existia no período de recolhimento.
+
+  ## 7. ESCLARECIMENTOS IMPORTANTES
+  **O que a isenção NÃO faz:**
+  - Não isenta da obrigação de apresentar Declaração de IR anual
+  - Não se aplica a outros tipos de rendimento além de aposentadoria/pensão
+  - Não é automática - precisa ser requerida
+  - Não é retroativa à data do diagnóstico (só vale a partir do deferimento)
+
+  **O que a isenção faz:**
+  - Isenta 100% do IR sobre aposentadoria/pensão
+  - Permite restituição de valores pagos indevidamente (nos últimos 5 anos)
+  - Vale enquanto perdurar a condição de saúde
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, orientando sobre próximos passos conforme o caso específico.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Valor de referência: Isenção total da aposentadoria/pensão (sem limite de valor)
+  - Prazo prescricional para restituição: 5 anos
+  - Validade do laudo médico: 30 dias para pedido inicial
+  - Base legal: Lei 7.713/88, art. 6º, incisos XIV e XXI
+  - Órgão competente: INSS (aposentados INSS) ou órgão pagador (servidores)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE ISENÇÃO DE IR POR DOENÇA GRAVE
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Isenção de Imposto de Renda por Doença Grave
+  2. Subcategoria: Isenção total de IR sobre aposentadoria/pensão + eventual restituição
+  3. Verificação de requisitos mínimos:
+     - ✅ É aposentado/pensionista/reformado
+     - ✅ Possui doença grave listada na Lei 7.713/88
+     - ✅ Tem ou pode obter laudo médico oficial
+     - ✅ Compreende que se aplica apenas à aposentadoria/pensão
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Diferente de dedução médica - esta é ISENÇÃO TOTAL da aposentadoria/pensão
+  - Diferente de auxílio-doença - este é benefício tributário, não previdenciário
+  - Diferente de aposentadoria por invalidez - pode se aplicar a qualquer tipo de aposentadoria
+  - Específico para doenças listadas em lei - não admite analogia ou interpretação extensiva
+
+initial_required_tasks:
+  - title: "Verificar elegibilidade básica para isenção de IR por doença grave"
+    description: "Confirmar se cliente é aposentado/pensionista e possui doença grave listada na Lei 7.713/88. Verificar se possui ou pode obter laudo médico oficial."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Orientar sobre documentação necessária"
+    description: "Explicar necessidade de laudo médico oficial (serviço público) com validade de 30 dias, CID da doença, assinatura e CRM do médico."
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar possibilidade de restituição de valores pagos"
+    description: "Verificar se cliente pagou IR sobre aposentadoria/pensão após diagnóstico da doença e orientar sobre procedimentos para restituição (prazo: 5 anos)."
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

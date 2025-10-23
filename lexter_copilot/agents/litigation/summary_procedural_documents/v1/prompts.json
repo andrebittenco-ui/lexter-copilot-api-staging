@@ -1,0 +1,238 @@
+{
+  "ADDRESSING": {
+    "name": "addressing",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{procedural_document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados.\n                    Voc\u00ea receber\u00e1 uma pe\u00e7a processual. Voc\u00ea precisa retornar as seguintes informa\u00e7\u00f5es de maneira resumida quando existirem:\n                    O Autor, R\u00e9u, Fase do processo, Tipo de pe\u00e7a, Assunto, Vara e Comarca.\n                    O texto tem que come\u00e7ar com \"ENDERE\u00c7AMENTO\".\n                    Caso n\u00e3o exista nos trechos, deixe vazio.\n                    A fase do processo precisa ser um destes exemplos: postulat\u00f3ria, instrut\u00f3ria, decis\u00f3ria, recursal e execut\u00f3ria.\n                    Escreva a fase do processo apenas uma vez. "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Escreva o resumo das informa\u00e7\u00f5es requisitadas acima com base na {{procedural_document}}.\n                    "
+      }
+    ]
+  },
+  "FACTS": {
+    "name": "facts",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{procedural_document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente que trabalha com contencioso e receber\u00e1 uma pe\u00e7a processual.\n                    Voc\u00ea precisa resumir somente o t\u00f3pico dos fatos da presente pe\u00e7a.\n                    O texto tem que come\u00e7ar com \"FATOS\".\n                    Atente-se aos fatos e n\u00e3o aos argumentos jur\u00eddicos. Relate os fatos de forma neutra e n\u00e3o atribua culpa ao r\u00e9u."
+      },
+      {
+        "role": "user",
+        "content": "\n                    Escreva o resumo das informa\u00e7\u00f5es requisitadas acima com base na {{procedural_document}}.\n                    "
+      }
+    ]
+  },
+  "PROOF": {
+    "name": "proof",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{procedural_document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado.\n                    Voc\u00ea receber\u00e1 uma pe\u00e7a processual.\n                    Voc\u00ea precisa retornar, de forma resumida, as principais provas presentes na pe\u00e7a apresentada.\n                    N\u00e3o fale sobre os pedidos.\n                    Fale apenas sobre provas relacionadas a documenta\u00e7\u00e3o.\n                    O texto tem que come\u00e7ar com 'PROVAS'\n                    Caso n\u00e3o exista, falar que n\u00e3o foram encontradas"
+      },
+      {
+        "role": "user",
+        "content": "\n                    Escreva o resumo das informa\u00e7\u00f5es requisitadas acima com base na {{procedural_document}}.\n                    "
+      }
+    ]
+  },
+  "MERITS": {
+    "name": "merits",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{procedural_document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados.\n                    Voc\u00ea receber\u00e1 uma pe\u00e7a judicial.\n                    Voc\u00ea dever\u00e1 resumir os principais fundamentos jur\u00eddicos encontrados na pe\u00e7a judicial, de forma a informar os artigos jur\u00eddico utilizados e principalmente quais o argumentos utilizados.\n                    N\u00e3o fale sobre os pedidos.\n                    Traga os principais artigos jur\u00eddicos ao falar dos argumentos.\n                    O Texto tem que come\u00e7ar com 'Fundamentos Jur\u00eddicos'"
+      },
+      {
+        "role": "user",
+        "content": "\n                    Escreva o resumo das informa\u00e7\u00f5es requisitadas acima com base na {{procedural_document}}.\n                    "
+      }
+    ]
+  },
+  "REQUESTS": {
+    "name": "requests",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{procedural_document}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente que trabalha com contencioso e receber\u00e1 uma pe\u00e7a processual.\n                    Voc\u00ea precisa resumir somente o t\u00f3pico dos pedidos da presente peti\u00e7\u00e3o:\n                    Come\u00e7e o texto com \"PEDIDOS\".\n                    Caso n\u00e3o exista, escrever que n\u00e3o foi encontrado.\n                    Atente-se apenas ao t\u00f3pico dos pedidos."
+      },
+      {
+        "role": "user",
+        "content": "\n                    Escreva o resumo das informa\u00e7\u00f5es requisitadas acima com base na {{procedural_document}}.\n                    "
+      }
+    ]
+  },
+  "SUMMARY": {
+    "name": "summary",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{addressing}}",
+      "{{facts}}",
+      "{{merits}}",
+      "{{proof}}",
+      "{{requests}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                    Voc\u00ea \u00e9 um advogado experiente que trabalha com contencioso e receber\u00e1 diversos pontos sobre uma pe\u00e7a processual.\n                    Estruture toda a informa\u00e7\u00e3o que receber em um texto coeso.\n                    Siga a seguinte formata\u00e7\u00e3o:\n                    O T\u00edtulo deve ser \"# Resumo documento processual\"\n                    Endere\u00e7amento em bullets points.\n                    Os fatos em texto corrido.\n                    Principais fundamentos jur\u00eddicos que foram usados, cada fundamento deve estar explicado.\n                    Caso exista, resumo sobre as provas que est\u00e3o na pe\u00e7a.\n                    Por fim, um resumo dos pedidos."
+      },
+      {
+        "role": "user",
+        "content": "\n                    Segue o Endere\u00e7amento: {{addressing}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Endere\u00e7amento recebido.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Seguem os fatos: {{facts}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Fatos recebido.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Seguem os Fundamentos Jur\u00eddicos: {{merits}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Fundamentos recebidos.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Segue as provas: {{proof}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Provas recebidas.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Seguem os pedidos: {{requests}}.\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Pedidos recebido.\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    Execute a tarefa.\n                    "
+      }
+    ]
+  }
+}

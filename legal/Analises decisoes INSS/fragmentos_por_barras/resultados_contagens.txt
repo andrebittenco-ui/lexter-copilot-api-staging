@@ -1,0 +1,666 @@
+============================================================
+RELATÓRIO DE ANÁLISE DE DECISÕES INSS
+============================================================
+Data de geração: 13/08/2025 19:36:16
+
+
+TRIBUNAIS:
+---------
+  TRF4: 59
+  TRF3: 12
+
+RELATORES:
+---------
+  Juiz Federal OSÓRIO ÁVILA NETO: 19
+  Desembargador Federal MÁRCIO ANTONIO ROCHA: 11
+  Juíza Federal LUISA HICKEL GAMBA: 10
+  Juiz Federal DANIEL MACHADO DA ROCHA: 7
+  Desembargadora Federal THEREZINHA CAZERTA: 5
+  Juíza Federal PEPITA DURSKI TRAMONTINI: 4
+  Juiz Federal JOSÉ FRANCISCO ANDREOTTI SPIZZIRRI: 2
+  Desembargadora Federal DALDICE SANTANA: 2
+  Não informado: 2
+  Não identificado: 1
+  Desembargador Federal BAPTISTA PEREIRA: 1
+  Juíza Federal IVANISE CORREA RODRIGUES PEROTONI: 1
+  Desembargadora Federal GABRIELA ARAÚJO: 1
+  Desembargador Federal MÁRCIO ANTÔNIO ROCHA: 1
+  Desembargadora Federal SILVIA ROCHA (Rel. Convocado BUENO DE AZEVEDO): 1
+  Juíza Federal ANA CRISTINA MONTEIRO DE ANDRADE SILVA: 1
+  Juíza Federal GABRIELA PIETSCH SERAFIN: 1
+  Juíza Federal FLAVIA DA SILVA XAVIER: 1
+
+TIPOS BENEFICIO:
+---------------
+  BPC Deficiência: 55
+  BPC Idoso: 9
+  BPC Deficiência (idoso): 3
+  BPC Deficiência (menor): 2
+  BPC Deficiência (restabelecimento): 1
+  BPC Deficiência (e auxílio por incapacidade em análise): 1
+
+RESULTADOS RECURSO:
+------------------
+  Improvido: 39
+  Provido: 17
+  Provido (INSS): 6
+  Parcialmente provido: 2
+  Improvido (recurso do INSS): 2
+  Improvido (mantida decisão anterior da Turma): 1
+  Improvido (autor e INSS): 1
+  Provido (ordem para reabertura e reanálise administrativa): 1
+  Provido (manutenção da concessão): 1
+  Provido (negado o pedido da parte autora): 1
+
+DECISOES FINAIS:
+---------------
+  Negado: 51
+  Concedido: 18
+  Negado (restabelecimento cassado): 1
+  Não informado: 1
+
+VULNERABILIDADES:
+----------------
+  Não: 38
+  Sim: 20
+  Não informado: 12
+  Não aplicável: 1
+
+DEDUCOES DESPESAS:
+-----------------
+  Não: 44
+  Não informado: 9
+  Sim: 4
+  Não aplicável: 3
+  Parcialmente consideradas: 2
+  Sim (saúde): 2
+  Sim - exclusão de benefício previdenciário de até um salário mínimo: 1
+  Parcial (consideradas despesas essenciais): 1
+  Parcial: 1
+  Consideradas: 1
+  Possível (saúde): 1
+  Não (ausência de negativa do Estado): 1
+  Sim (despesas saúde consideradas): 1
+
+TEMPOS DURACAO:
+--------------
+  1 anos: 36
+  2 anos: 21
+  3 anos: 8
+  Não calculado: 2
+  4 anos: 1
+  9 meses: 1
+  11 anos: 1
+  6 anos: 1
+
+REQUISITOS LEGAIS:
+-----------------
+  deficiência: 59
+  renda per capita: 49
+  miserabilidade: 39
+  idade: 12
+  inexistência de meios de manutenção: 1
+  renda per capita (exclusão de até 1 SM de idoso): 1
+  renda per capita (flexibilizada): 1
+
+ELEMENTOS PROVA:
+---------------
+  perícia médica: 29
+  laudo social: 28
+  estudo social: 24
+  CNIS: 17
+  documentos pessoais: 7
+  CadÚnico: 6
+  registros fotográficos: 6
+  documentos de identidade: 4
+  registros fotográficos da residência: 4
+  laudo socioeconômico: 4
+  fotografias: 4
+  laudo médico pericial: 3
+  documentos médicos: 3
+  documentos clínicos: 3
+  exames complementares: 2
+  constatação em moradia: 2
+  registro fotográfico: 1
+  documentos escolares: 1
+  perícia médica ortopédica: 1
+  perícia médica psiquiátrica: 1
+  registros fotográficos da moradia: 1
+  parecer MPF: 1
+  CNIS (genitor): 1
+  perícia psiquiátrica: 1
+  relatórios oncológicos: 1
+  extratos bancários: 1
+  documentos médicos do cônjuge: 1
+  documentos administrativos: 1
+  exames de imagem: 1
+  documentos CNIS: 1
+  avaliação social: 1
+  perícia (indireta): 1
+  documentos de renda: 1
+  levantamento fotográfico: 1
+  fotografias do imóvel: 1
+
+RENDAS PER CAPITA:
+-----------------
+  Superior ao limite legal: 21
+  Não informado: 20
+  R$ 415,00 (superior ao limite legal): 2
+  Não analisada: 2
+  R$ 712,66: 1
+  Superior a 1/4 do salário mínimo: 1
+  R$ 406,34 (pouco inferior a 1/3 do salário mínimo): 1
+  Superior a meio salário mínimo: 1
+  R$ 600,00 (superior ao limite legal): 1
+  R$ 375,00: 1
+  > 1/4 SM (flexibilizado pelo contexto): 1
+  > 1/4 SM: 1
+  Não informado (contexto indica suficiência): 1
+  Superior ao limite legal (considerada rede de apoio): 1
+  Acima de 1/4 SM: 1
+  Inferior ao limite legal: 1
+  Inferior ao limite legal (consideradas exclusões): 1
+  > 1/4 SM (após exclusões, ainda afastada miserabilidade pelo contexto): 1
+  Superior ao limite legal em períodos avaliados: 1
+  R$ 1.412,00 (laudo): 1
+  Inferior a 1/2 salário mínimo: 1
+  Inferior ao limite: 1
+  Inferior ao limite legal após exclusões legais: 1
+  Superior a 1/2 salário mínimo: 1
+  Inferior a 1/2 salário mínimo (após exclusões): 1
+  Superior ao mínimo existencial: 1
+  Inferior a 1/4 do salário mínimo: 1
+  Superior a 1/2 do salário mínimo: 1
+  Inferior ao limite legal/ajustado: 1
+  Superior a 1/4 SM, mas flexibilizada: 1
+
+LIMITES RENDA:
+-------------
+  1/4 do salário mínimo: 56
+  Não informado: 5
+  1/4 do salário mínimo (flexibilizado): 4
+  1/2 do salário mínimo (flexibilização): 1
+  1/4 do salário mínimo (com flexibilização possível): 1
+  1/4 do salário mínimo (flexibilizado conforme caso concreto): 1
+  1/4 do salário mínimo (com possibilidade de ampliação regulatória): 1
+  1/2 do salário mínimo (conforme § 11-A e 20-B da LOAS): 1
+  1/4 do salário mínimo (com flexibilizações jurisprudenciais): 1
+
+PATOLOGIAS GRUPO:
+----------------
+  Não identificada: 24
+  Doenças Mentais e Psiquiátricas: 17
+  Doenças Musculoesqueléticas: 11
+  Outras Condições: 5
+  Doenças Cardiovasculares e Neurológicas: 3
+  Doenças Respiratórias e Metabólicas: 2
+  Doenças Mentais e Psiquiátricas; Doenças Musculoesqueléticas: 2
+  Neurológicas: 2
+  Doenças Musculoesqueléticas; Doenças Mentais e Psiquiátricas: 1
+  Neurológicas/Cognitivas: 1
+  Transtornos do Neurodesenvolvimento: 1
+  Doenças Respiratórias e Metabólicas; Outras Condições: 1
+  Deficiências sensoriais: 1
+
+PATOLOGIAS ESPECIFICAS:
+----------------------
+  Não informado: 3
+  deficiência: 3
+  diabetes: 2
+  retardo mental; epilepsia: 2
+  transtornos ansiosos; transtorno depressivo recorrente; artrose: 2
+  neoplasia: 1
+  autismo infantil: 1
+  fratura pertrocantérica: 1
+  retardo mental moderado: 1
+  Transtorno de Déficit de Atenção e Hiperatividade: 1
+  deficiência auditiva neurossensorial grave: 1
+  depressão: 1
+  epilepsia: 1
+  lesão de plexo braquial congênita paralisia de MS esquerdo: 1
+  transtornos mentais; alegação de deficiência monocular; outras comorbidades: 1
+  cardiopatia isquêmica stents em 2001/2002: 1
+  discopatia degenerativa lombar; transtorno afetivo bipolar; transtornos por uso de substâncias em abstinência: 1
+  retardo mental; epilepsia; comorbidades maternas hipertensão: 1
+  ansiedade: 1
+  transtornos fóbico-ansiosos; episódio depressivo prolongado: 1
+  Neoplasia maligna do encéfalo C71.0; G94.1: 1
+  hipertensão; diabetes; câncer na bexiga cônjuge: 1
+  retardo mental; paralisia cerebral: 1
+  transtornos de discos lombares com radiculopatia: 1
+  diabetes; sequelas de poliomielite sem incapacidade; transtorno ansioso-depressivo: 1
+  úlcera de membros inferiores; diabetes histórico: 1
+  dor lombar crônica; hérnia hiato; artrose lombar: 1
+  retardo mental; epilepsia; esclerose tuberosa: 1
+  hipertensão; ansiedade; nefropatia rim ausente: 1
+  retardo mental; esquizofrenia: 1
+  Paralisia Cerebral; comprometimento cognitivo e motor: 1
+  Déficit cognitivo em criança: 1
+  Transtorno do Espectro Autista: 1
+  Doença ortopédica com impedimentos de longo prazo: 1
+  amputação; artrose; dor intensa: 1
+  Transtorno do disco cervical com radiculopatia M50.1: 1
+  Transtornos de discos lombares com radiculopatia M51: 1
+  Epilepsia contexto do caso: 1
+  retardo mental: 1
+  hidrocefalia grave; déficit cognitivo grave: 1
+  transtorno do espectro autista; TDAH; transtorno ansioso/depressivo: 1
+  gonartrose primária bilateral artrose dos joelhos: 1
+  DPOC; suspeita de neoplasia de pulmão não comprovada na DII: 1
+  deficiência menor; necessidades terapêuticas fono/psico/TO: 1
+  F84.0: 1
+  Autismo: 1
+  deficiência; Transtorno do Espectro Autista: 1
+  deficiência e ao idoso: 1
+  ambliopia visão monocular: 1
+  TEA F84.5 - Síndrome de Asperger: 1
+  Fratura de vértebra lombar S32.0: 1
+  Patologia em coluna marido; contexto familiar idoso: 1
+
+CIDS:
+----
+  F41; F33; M19: 2
+  CID C508: 1
+  CID-10 F84.0: 1
+  S72.1: 1
+  F91.3: 1
+  F90.0: 1
+  P14.3: 1
+  I25.5 miocardiopatia isquêmica: 1
+  F31.6; F19.8; M54.5: 1
+  F71 retardo mental; outros não informados: 1
+  C71.0; G94.1: 1
+  M51.1: 1
+  F71; Q85.1; G40.2 conforme autos: 1
+  F71; G40.9: 1
+  L97: 1
+  M19; K21; Q40.1: 1
+  F71; G40.2; Q85.1: 1
+  Z90.5: 1
+  M50.1: 1
+  M51: 1
+  F84; F90.0; F41.2: 1
+  M17.0: 1
+  F84.0: 1
+  F84.5: 1
+  S32.0: 1
+
+INCAPACIDADES LABORATIVAS:
+-------------------------
+  Não informado: 18
+  Não aplicável (caso idoso): 8
+  total e permanente: 3
+  sem incapacidade atual: 2
+  Total e permanente (perícia): 2
+  Ausente (perícia): 2
+  Permanente (benefício anteriormente em manutenção): 2
+  temporária: 1
+  Parcial e permanente: 1
+  Permanente; impedimento de longo prazo: 1
+  Não constatada; ausência de impedimento de longo prazo (perícia): 1
+  Não constatada; sem impedimento de longo prazo (perícia): 1
+  Total e temporária (~90 dias); sem impedimento de longo prazo: 1
+  Impedimento de longo prazo (perícia): 1
+  Impedimento de longo prazo (infantil): 1
+  Total e permanente (laudo): 1
+  Total (temporária, estimada 1 ano): 1
+  Impedimento de longo prazo reconhecido; foco na ausência de miserabilidade: 1
+  Não constatada (perícia): 1
+  Ausente (perícia e complementares): 1
+  Total e permanente (não controvertida): 1
+  Total e temporária (laudo indica incapacidade laboral, mas foco do voto discute deficiência): 1
+  Sem incapacidade atual: 1
+  Permanente: 1
+  Permanente (contexto infantil): 1
+  Impedimento de longo prazo (inferido): 1
+  Permanente (inferida): 1
+  Total (perícia indica incapacidade): 1
+  Total e temporária (com longa duração): 1
+  Temporária (perícia) — não caracterizado impedimento de longo prazo: 1
+  Total e temporária (estimada em 1 ano): 1
+  Impedimento de longo prazo (mental/intelectual): 1
+  Sem incapacidade atual; sem impedimento de longo prazo: 1
+  Impedimentos de longo prazo (dependência de terceiros): 1
+  Impedimento de longo prazo (socialização e desempenho escolar): 1
+  Temporária; não configura impedimento de longo prazo: 1
+  Incapacidade na DII não comprovou carência/qualidade de segurado; para BPC, miserabilidade ausente: 1
+  Impedimento de longo prazo (infantil) incontroverso; debateu-se miserabilidade: 1
+  Não caracterizada como impedimento de longo prazo: 1
+  Impedimento de longo prazo (socialização): 1
+  Temporária (não longo prazo): 1
+
+DEPENDENCIAS TERCEIROS:
+----------------------
+  Não informado: 50
+  Não: 7
+  Parcial: 6
+  Sim: 4
+  Parcial (supervisão): 1
+  Sim (parcial): 1
+  Não (apenas por idade): 1
+  Sim (criança): 1
+
+QUALIDADES PROVAS:
+-----------------
+  Robusta: 6
+  Robusta (perícia social): 5
+  Robusta (perícia e laudo social): 4
+  Estudo social e CNIS: 4
+  Robusta - laudo social detalhado com análise fotográfica: 3
+  Robusta - laudo socioeconômico detalhado: 3
+  Robusta (perícia médica e social): 3
+  Completa - laudo social detalhado: 2
+  Não informado: 2
+  Robusta (perícia social e médica): 2
+  Robusta (perícia social e documentos): 2
+  Perícia judicial predominante: 2
+  Robusta - laudo social e registro fotográfico: 1
+  Robusta - perícia médica ortopédica: 1
+  Robusta - perícia médica e social: 1
+  Robusta - perícia médica psiquiátrica: 1
+  Robusta - laudo médico pericial e estudo social: 1
+  Completa - laudo social detalhado com registro fotográfico: 1
+  Robusta - laudo médico pericial e laudo social: 1
+  Perícia médica e laudo social: 1
+  Perícia judicial; parecer MPF: 1
+  Perícia judicial detalhada: 1
+  Laudo social; CadÚnico; fotos: 1
+  Laudo social; fotos; consulta CNIS do genitor: 1
+  Perícia judicial; laudos médicos: 1
+  Laudo social e perícia psiquiátrica: 1
+  Laudo social, fotos e CadÚnico: 1
+  Laudo social; extratos bancários: 1
+  Laudo social e perícia médica: 1
+  Laudo social e documentos administrativos: 1
+  Laudo social detalhado: 1
+  Perícia judicial técnico-científica: 1
+  Robusta (perícia): 1
+  Robusta (perícia judicial): 1
+  Perícia médica e estudo social robustos: 1
+  Laudo administrativo e CNIS; perícia indireta: 1
+  Laudo social consistente: 1
+  Completa - laudo socioeconômico detalhado: 1
+  Robusta - estudo social detalhado com levantamento fotográfico: 1
+  Robusta (estudo social, CNIS): 1
+  Suficiente: 1
+  Estudo social: 1
+  Perícia médica e estudo social: 1
+  Perícia judicial: 1
+  Estudo social consistente: 1
+
+PERICIAS JUDICIAIS:
+------------------
+  Sim: 16
+  Estudo social: 6
+  Não informado: 5
+  Perícia médica e social realizadas: 4
+  Sim (médica e social): 4
+  Perícia socioeconômica realizada: 3
+  Estudo social realizado: 3
+  Não: 3
+  Sim (médica): 3
+  Constatação em moradia por assistente social: 2
+  Não consta médica; social sim: 2
+  Sim (social): 2
+  Perícia socioeconômica realizada por assistente social: 1
+  Perícia social realizada: 1
+  Perícia médica ortopédica realizada: 1
+  Perícia médica psiquiátrica realizada: 1
+  Laudo médico pericial realizado em 07/03/2024: 1
+  Sim (evento 42): 1
+  Sim (cardiologia): 1
+  Sim (psiquiatria): 1
+  Sim (onco/infantil, em parte documental): 1
+  Constatou paralisia cerebral e retardo mental graves: 1
+  Não aplicável ao ponto controvertido: 1
+  Sim (clínica e psiquiatria): 1
+  Sim (fisiatria): 1
+  Laudo social; incapacidade incontroversa: 1
+  Sim — sem incapacidade e sem impedimento de longo prazo: 1
+  Não (médica); Sim (social): 1
+  Sim (indireta): 1
+  Laudo social; perícia administrativa: 1
+
+LAUDOS MEDICOS PARTICULARES:
+---------------------------
+  Não informado: 52
+  Sim: 12
+  Sim (analisados): 2
+  Sim (não prevaleceram): 1
+  Não apresentados relevantes: 1
+  Sim (cônjuge): 1
+  Sim (diversos): 1
+  Sim (insuficientes para afastar laudo judicial): 1
+
+DISPOSITIVOS LEGAIS:
+-------------------
+  art. 20 da Lei 8.742/93: 50
+  art. 203 da Constituição Federal: 33
+  art. 20, § 3º da Lei 8.742/93: 11
+  art. 203 da CF; art. 20 da Lei 8.742/93: 8
+  art. 20, § 2º da Lei 8.742/93: 4
+  Lei 8.742/93 art. 20 §§2º e 10: 3
+  art. 20, § 1º da Lei 8.742/93: 2
+  art. 203 da CF; art. 20 da Lei 8.742/93; Súmula 48 TNU: 2
+  art. 203, inciso V da Constituição Federal: 1
+  art. 203, V da Constituição Federal: 1
+  Lei 13.982/2020: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; §10 do art. 20; precedentes STF/STJ: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; art. 20-B elementos adicionais: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; IRDR 12 TRF4: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; art. 49: 1
+  II: 1
+  Lei 8.213/91: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; §14 do art. 20 exclusões: 1
+  art. 203 da CF; art. 20 da Lei 8.742/93; §14 do art. 20 Lei 13.982/2020: 1
+  CF art. 203: 1
+  V; Lei 8.742/93 art. 20; IRDR 12 TRF4; RE 567985/STF: 1
+  Lei 8.742/93 art. 20; §14; RE 580963; IRDR 12: 1
+  art. 59 e 42 da Lei 8.213/91 (previdenciários): 1
+
+COMPOSICOES FAMILIARES:
+----------------------
+  Não informado: 25
+  Casal idoso: 6
+  2 pessoas (autora e marido): 3
+  3 pessoas (autor e pais): 3
+  3 pessoas (autor, mãe e irmão): 2
+  Autora e genitora: 2
+  Mãe e filha: 2
+  3 pessoas (autor, marido e filho): 1
+  2 pessoas (autor e marido): 1
+  3 pessoas (autor, mãe e irmão de 4 anos): 1
+  2 pessoas (autora e filha de 06 anos): 1
+  Casal; renda principal do cônjuge: 1
+  Autor com mãe; apoio do pai (rendimentos): 1
+  Autora com mãe; pai presta integral sustento: 1
+  Autora e mãe (benefícios): 1
+  Autor sem renda, dependente de auxílio de terceiros: 1
+  Mãe e três filhos, renda informal e auxílios: 1
+  Casal idoso; filha auxilia (condomínio/telefone): 1
+  Reside sozinho; rede de apoio familiar: 1
+  Autora e mãe: 1
+  2 pessoas (autora e genitora): 1
+  Mãe, irmã, avó e tio: 1
+  Pais e irmã: 1
+  Casal: 1
+  Pais e irmão menor: 1
+  Núcleo familiar com baixa renda: 1
+  Numerosa, com dependência de benefício assistencial de outro membro: 1
+  Requerente e mãe: 1
+  Pais idosos/aposentados e dois filhos (um com TEA): 1
+  Autor, irmã (aposentadoria por invalidez) e sobrinho (BPC): 1
+  Mãe e filha menor: 1
+  6 pessoas (autor, mãe, irmão, padrasto, pais do padrasto): 1
+  3 pessoas (autora e pais): 1
+  Casal idoso e filho adulto: 1
+  Mãe e 2 irmãos: 1
+
+FONTES RENDA:
+------------
+  Não informado: 24
+  Salário da mãe e pensão alimentícia: 3
+  Trabalho da genitora como merendeira (R$ 1.700,00): 2
+  Aposentadoria por tempo de contribuição do cônjuge: 2
+  Aposentadoria do marido (R$ 2.138,00): 1
+  Marido: R$ 2.200,00 (aposentadoria) + trabalhos informais (fabricação de móveis): 1
+  Mãe: R$ 1.600,00 (servente escolar): 1
+  Mãe: R$ 450,00 (trabalho informal) + pensão alimentícia: R$ 800,00: 1
+  Marido: R$ 2.224,68 (aposentadoria por idade): 1
+  Marido: R$ 2.062,27 (aposentadoria) + R$ 1.412,00 (salário como caseiro): 1
+  Marido: R$ 600,00 (pedreiro autônomo) + Autora: R$ 600,00 (Auxílio Brasil): 1
+  Mãe: R$ 2.111,95 (trabalho formal desde 22/01/2016): 1
+  Trabalho do pai (R$ 2.400,00 até 04/24): 1
+  Benefício bolsa família (R$ 750,00): 1
+  Salário do cônjuge; Auxílio Brasil (histórico): 1
+  Aposentadoria (cônjuge) + aluguéis: 1
+  Pensão alimentícia; apoio paterno; imóvel herdado: 1
+  Aposentadoria do pai (> 2 SM); apoio familiar: 1
+  Aposentadoria e pensão por morte (genitora): 1
+  Doações; auxílio de terceiros: 1
+  Trabalho informal; Auxílio Emergencial; Bolsa Família: 1
+  Aposentadoria do cônjuge (>1 SM); ajuda de filha: 1
+  Doações, auxílio familiar; apontada renda de padrasto em período anterior.: 1
+  Aposentadoria do cônjuge (>= 1 SM): 1
+  Pensão/aposentadorias da genitora; doações; bens (veículo): 1
+  Programas sociais (Bolsa Família): 1
+  Aposentadoria e pensão da mãe: 1
+  Pensão por morte; aposentadoria (genitora): 1
+  Aposentadoria por invalidez (genitora) e pensão por morte: 1
+  Renda da mãe e pensão da irmã: 1
+  Renda do genitor e pensão alimentícia: 1
+  Renda do companheiro (motoboy): 1
+  Renda familiar inferior a 1/2 salário mínimo per capita: 1
+  Benefício assistencial da irmã e Bolsa Família: 1
+  Salário da mãe: 1
+  Aposentadorias dos pais (um SM cada) e pensão por morte (um SM): 1
+  Aposentadoria por invalidez (irmã) e BPC (sobrinho); atividade informal do autor: 1
+  Salário da mãe; pensão alimentícia: 1
+  Padrasto (R$ 1.300,00) + pai do padrasto (R$ 1.500,00): 1
+  Salário do pai (R$ 3.000,00) + remuneração da mãe (R$ 50,00 por semana): 1
+  Aposentadoria do cônjuge: 1
+  Aposentadoria do cônjuge/filho: 1
+  Aposentadoria do cônjuge e renda do filho: 1
+  Aposentadoria do marido (acima do mínimo): 1
+
+CONDICOES HABITACIONAIS:
+-----------------------
+  Não informado: 22
+  Casa própria de madeira, 2 quartos, banheiro, sala e cozinha, equipada com móveis e utensílios: 2
+  Casa própria em bom estado: 2
+  Imóvel próprio em regular estado de conservação, equipado com eletrodomésticos: 1
+  Imóvel próprio com 2 salas, cozinha, 3 quartos, área da frente e fundo, equipado com móveis e eletrodomésticos: 1
+  Residência cedida pelos avós maternos, de boa qualidade e adequadamente equipada: 1
+  Imóvel próprio de alvenaria com estrutura e equipamentos capazes de suprir as necessidades básicas: 1
+  Imóvel cedido pelos patrões do marido, sem gastos com moradia: 1
+  Imóvel próprio de alvenaria com 6 cômodos, em boas condições, com móveis antigos mas conservados: 1
+  Imóvel cedido pela irmã do autor, de alvenaria, com boas condições de higiene e organização: 1
+  Imóvel cedido: 1
+  Casa própria de alvenaria, 1 dormitório, 1 sala, cozinha, 1 banheiro, condições precárias: 1
+  Imóvel alugado, 04 cômodos sem acabamento, pouca mobília, regular estado de organização: 1
+  Imóvel alugado; mobiliário em bom estado; gastos básicos declarados: 1
+  Imóvel próprio, bom estado; móveis simples porém suficientes: 1
+  Imóvel em boas condições; bens suficientes: 1
+  Imóvel em bom estado; móveis/eletros suficientes: 1
+  Casa ampla e confortável, equipamentos básicos: 1
+  Imóvel simples; bens básicos e antigos: 1
+  Imóvel alugado, simples, bens básicos: 1
+  Apartamento cedido; bom estado; bens básicos: 1
+  Imóvel próprio, estado regular: 1
+  Imóvel próprio, amplo e conservado: 1
+  Moradia precária, porém requisito deficiência não atendido: 1
+  Imóvel próprio em bom estado: 1
+  Imóvel próprio, simples: 1
+  Apartamento cedido, boas condições: 1
+  Casa simples em bom estado: 1
+  Casa em fazenda, estado regular: 1
+  Casa alugada em bom estado: 1
+  Apartamento simples, boas condições: 1
+  Vulnerabilidade socioeconômica reconhecida: 1
+  Vulnerabilidade socioeconômica: 1
+  Residência própria, boas condições; veículo na garagem: 1
+  Casa alugada em bom estado; veículo próprio: 1
+  Imóvel alugado, estado regular de conservação: 1
+  Imóvel alugado em bom estado de conservação: 1
+  Imóvel cedido em área rural; condições simples: 1
+  Imóvel alugado em bom estado; eletrodomésticos essenciais presentes: 1
+  Imóvel próprio da família do padrasto, 11 cômodos, boas condições: 1
+  Imóvel simples em bom estado de conservação, equipado com móveis e eletrodomésticos necessários: 1
+  Residência simples, em boas condições, conforme laudo social: 1
+  Imóvel próprio simples, adequado: 1
+  Imóvel simples em condições adequadas: 1
+  Imóvel próprio simples: 1
+  Imóvel próprio, simples e adequado: 1
+  Imóvel cedido, condições razoáveis: 1
+  Imóvel em más condições (sem forro, pintura, fiação exposta): 1
+
+SITUACOES MISERABILIDADE:
+------------------------
+  Não: 16
+  Não reconhecida: 11
+  Não reconhecida - família possui renda adequada e boas condições de moradia: 5
+  Não informado: 5
+  Sim: 5
+  Não avaliada (prejudicada): 4
+  Não caracterizada: 3
+  Reconhecida: 3
+  Não reconhecida - família possui renda suficiente e condições adequadas de moradia: 2
+  Não analisada - prejudicada pela ausência de deficiência: 2
+  Reconhecida - condições habitacionais simples mas adequadas: 2
+  Não analisada (prejudicada): 2
+  Reconhecida - família em situação de vulnerabilidade: 1
+  Reconhecida - família em situação precária: 1
+  Reconhecida - precariedade das condições de vida: 1
+  Reconhecida - condições habitacionais precárias e baixo padrão construtivo: 1
+  Reconhecida - família sem renda, sobrevive com bolsa família: 1
+  Sim (considerada no conjunto probatório): 1
+  Não analisada por falta do requisito pessoal: 1
+  Controversa; decisão final pela concessão: 1
+  Não analisada: 1
+  Reconhecida - família com pouca sobra orçamentária, dependente de cessão de moradia: 1
+  Reconhecida no caso concreto: 1
+
+RECURSOS INTERPOSTOS:
+--------------------
+  Recurso da parte autora improvido: 12
+  Apelação improvida: 8
+  Recurso inominado interposto pela parte autora: 7
+  Apelação provida: 5
+  Recurso improvido: 5
+  Recurso do INSS provido: 5
+  Recurso inominado interposto pela parte ré: 4
+  Apelação do INSS desprovida: 4
+  Apelação do INSS: 2
+  Apelação da parte autora: 2
+  Recurso inominado improvido: 2
+  Recurso da parte autora: 2
+  Apelação da autora: 1
+  Embargos de declaração opostos pela autora: 1
+  Juízo de retratação; mantida decisão anterior: 1
+  Apelação parcialmente provida (ajustes): 1
+  Apelação parcialmente provida: 1
+  Apelação do INSS provida: 1
+  Apelações do INSS e da parte autora, ambas improvidas: 1
+  Recurso cível improvido: 1
+  Não informado: 1
+  Apelação do INSS improvida: 1
+  Recurso inominado interposto pelo INSS: 1
+  Remessa necessária em mandado de segurança: 1
+  Recurso da parte autora provido: 1
+
+PROVAS DETERMINANTES:
+--------------------
+  laudo social: 19
+  estudo social: 18
+  perícia médica: 12
+  laudo socioeconômico: 8
+  perícia médica judicial: 3
+  registro fotográfico: 1
+
+FUNDAMENTACOES TECNICAS:
+-----------------------
+  incapacidade: 19
+  permanente: 6
+  total: 6
+  temporária: 5
+  limitações: 2

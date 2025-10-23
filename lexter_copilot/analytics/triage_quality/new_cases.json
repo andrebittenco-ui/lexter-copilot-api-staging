@@ -1,0 +1,2699 @@
+[
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem, e com voc\u00ea? Eu sou o Roberto e trabalho no escrit\u00f3rio de advocacia Silva & Associados. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou com um problema trabalhista, meu empregador n\u00e3o quer pagar minhas horas extras.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jo\u00e3o Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde!",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Carla e trabalho no escrit\u00f3rio de advocacia Martes & Co. Como posso ajud\u00e1-lo?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou precisando de ajuda com um contrato de loca\u00e7\u00e3o que n\u00e3o est\u00e1 sendo cumprido pelo inquilino.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Certo, e qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana Pereira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tive um problema com uma compra online.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Buffoni & Associados. Poderia detalhar o problema?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Comprei um produto que n\u00e3o foi entregue e a empresa n\u00e3o quer me reembolsar.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Pedro Oliveira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Estou enfrentando problemas com meu condom\u00ednio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Beatriz e trabalho no escrit\u00f3rio de advocacia Fernandes & Palhares. Como poderia ajudar com os problemas no condom\u00ednio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O s\u00edndico est\u00e1 cobrando taxas indevidas de todos os moradores.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. E qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Juliana Gomes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou passando por uma separa\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Miranda & Souza. Como posso ajudar nesse processo?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso de orienta\u00e7\u00e3o quanto \u00e0 partilha de bens.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Claro, poderia me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Carla Mendes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tudo bem? Meu nome \u00e9 Fabio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Fabio! Tudo bem, e com voc\u00ea? Eu sou a Renata e trabalho no escrit\u00f3rio de advocacia Pereira & Advogados. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Minha empresa est\u00e1 sendo processada por um ex-funcion\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me dar mais detalhes sobre o processo?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele alega demiss\u00e3o injusta e quer compensa\u00e7\u00e3o.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda com uma quest\u00e3o imobili\u00e1ria.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Costa & Lima. Como posso ajudar com a quest\u00e3o imobili\u00e1ria?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou tendo problemas com a escritura de um im\u00f3vel que comprei.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Marta Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, preciso de ajuda jur\u00eddica.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Vanessa e trabalho no escrit\u00f3rio de advocacia Almeida & Braga. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Tenho um problema com a heran\u00e7a deixada por meus pais.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Lucas Ferreira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Minha empresa recebeu uma notifica\u00e7\u00e3o do Procon.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Fernando e trabalho no escrit\u00f3rio de advocacia Santos & Andrade. Como posso ajudar com a notifica\u00e7\u00e3o do Procon?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A notifica\u00e7\u00e3o \u00e9 referente a uma reclama\u00e7\u00e3o de um cliente sobre um produto defeituoso.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Mariana Lopes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou enfrentando uma quest\u00e3o de direito de fam\u00edlia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Patricia e trabalho no escrit\u00f3rio de advocacia Lisboa & Associados. Como posso ajudar com a quest\u00e3o de direito de fam\u00edlia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou tendo dificuldades com a guarda dos meus filhos ap\u00f3s o div\u00f3rcio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernanda Marques.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, fui injustamente demitido do trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Mariana e trabalho no escrit\u00f3rio de advocacia Costa & Associados. Poderia me fornecer mais detalhes sobre a demiss\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu emprego foi encerrado sem aviso pr\u00e9vio e n\u00e3o recebi minha rescis\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. E qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Pedro Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com um problema com meu ex-s\u00f3cio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Raul e trabalho no escrit\u00f3rio de advocacia Matos & Advogados. Como posso ajudar com esse problema com seu ex-s\u00f3cio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele n\u00e3o quer me pagar a parte que me \u00e9 devida pelos lucros da empresa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Marcos Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, minha empresa est\u00e1 com uma quest\u00e3o tribut\u00e1ria.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Marina e trabalho no escrit\u00f3rio de advocacia Torres & Associados. Poderia detalhar a quest\u00e3o tribut\u00e1ria?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebemos uma autua\u00e7\u00e3o fiscal indevida e precisamos contestar.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Rafael Borges.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, preciso resolver uma quest\u00e3o de direito de fam\u00edlia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a L\u00facia e trabalho no escrit\u00f3rio de advocacia Lima & Silva. Como posso ajudar com a quest\u00e3o de direito de fam\u00edlia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Minha ex-mulher est\u00e1 dificultando minha visita\u00e7\u00e3o aos meus filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Alexandre Alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou tendo problemas com meus vizinhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fabiana e trabalho no escrit\u00f3rio de advocacia Andrade & Costa. Como posso ajudar com os problemas com seus vizinhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles est\u00e3o fazendo muito barulho fora dos hor\u00e1rios permitidos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Renata Nascimento.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de orienta\u00e7\u00e3o sobre uma quest\u00e3o de invent\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Ribeiro & Sousa. Como posso ajudar com o invent\u00e1rio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "H\u00e1 uma disputa pela heran\u00e7a de um im\u00f3vel na fam\u00edlia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Felipe Carvalho.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de ajuda com uma indeniza\u00e7\u00e3o de acidente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Jo\u00e3o e trabalho no escrit\u00f3rio de advocacia Mello & Amaral. Como posso ajudar com a quest\u00e3o da indeniza\u00e7\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sofri um acidente de trabalho e n\u00e3o recebi a devida indeniza\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ricardo Martins.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Laura e estou tendo problemas com meu fornecedor.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Laura! Eu sou a Cl\u00e1udia e trabalho no escrit\u00f3rio de advocacia Barreto & Advogados. Como posso ajudar com a quest\u00e3o do fornecedor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele n\u00e3o est\u00e1 cumprindo os prazos acordados e isso est\u00e1 me prejudicando.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me dar mais detalhes?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Os atrasos est\u00e3o causando perdas financeiras para minha empresa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde! Estou com um problema com a justi\u00e7a do trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Hugo e trabalho no escrit\u00f3rio de advocacia Menezes & Co. Como posso ajudar com a justi\u00e7a do trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fui demitido sem justa causa e n\u00e3o recebi as verbas rescis\u00f3rias.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Andr\u00e9 Moura.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, sinto que fui v\u00edtima de discrimina\u00e7\u00e3o no trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a B\u00e1rbara e trabalho no escrit\u00f3rio de advocacia Torres & Carvalho. Poderia detalhar a situa\u00e7\u00e3o de discrimina\u00e7\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fui demitida ap\u00f3s ter meu beb\u00ea, mesmo sabendo que estava protegida por lei.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Juliana Alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso de ajuda com um problema no meu condom\u00ednio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Laura e trabalho no escrit\u00f3rio de advocacia Costa & Lima. Como posso ajudar com o problema no condom\u00ednio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O s\u00edndico est\u00e1 agindo de forma abusiva e impondo multas injustas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Marcos Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, fui v\u00edtima de cal\u00fania e preciso de ajuda.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Felipe e trabalho no escrit\u00f3rio de advocacia Santos & Associados. Como posso ajudar com a quest\u00e3o de cal\u00fania?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Um colega de trabalho est\u00e1 espalhando boatos falsos que est\u00e3o prejudicando minha reputa\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Poderia me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Daniela Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, preciso de orienta\u00e7\u00e3o sobre pens\u00e3o aliment\u00edcia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Guilherme e trabalho no escrit\u00f3rio de advocacia Ferreira & Co. Como posso ajudar com a quest\u00e3o de pens\u00e3o aliment\u00edcia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu ex-marido est\u00e1 atrasando os pagamentos da pens\u00e3o dos meus filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Carolina Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com problemas no meu contrato de trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Lima & Andrade. Como posso ajudar com os problemas no contrato de trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador est\u00e1 querendo mudar meu contrato de forma unilateral.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ricardo Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou tendo dificuldades para obter a licen\u00e7a de funcionamento da minha empresa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Leonardo e trabalho no escrit\u00f3rio de advocacia Mendes & Martins. Como posso ajudar com a quest\u00e3o da licen\u00e7a de funcionamento?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A prefeitura est\u00e1 exigindo documentos adicionais que n\u00e3o foram mencionados antes.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana Paula Santos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda com um processo criminal.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Silva & Reis. Como posso ajudar com o processo criminal?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou sendo acusado injustamente de um crime que n\u00e3o cometi.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jo\u00e3o Melo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, minha empresa est\u00e1 enfrentando dificuldades com um contrato comercial.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Roberta e trabalho no escrit\u00f3rio de advocacia Andrade & Co. Como posso ajudar com o contrato comercial?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O fornecedor n\u00e3o est\u00e1 cumprindo os termos do contrato e precisamos resolver isso.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Luciano Barros.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com um problema de usucapi\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Marina e trabalho no escrit\u00f3rio de advocacia Pereira & Oliveira. Como posso ajudar com o problema de usucapi\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Um vizinho est\u00e1 tentando adquirir uma parte do meu terreno alegando usucapi\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paula Ribeiro.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, preciso de orienta\u00e7\u00e3o sobre direitos autorais.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Lucas e trabalho no escrit\u00f3rio de advocacia Carvalho & Santos. Como posso ajudar com os direitos autorais?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Uma empresa est\u00e1 usando uma obra minha sem autoriza\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernando Dias.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou enfrentando um problema com a justi\u00e7a do trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Janaina e trabalho no escrit\u00f3rio de advocacia Souza & Pereira. Como posso ajudar com o problema na justi\u00e7a do trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fui demitida durante o per\u00edodo de estabilidade ap\u00f3s a licen\u00e7a maternidade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Isabela Fernandes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, fui v\u00edtima de um golpe financeiro.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Amanda e trabalho no escrit\u00f3rio de advocacia Medeiros & Santos. Como posso ajudar com a quest\u00e3o do golpe financeiro?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fiz uma transfer\u00eancia banc\u00e1ria para uma pessoa e depois descobri que era um golpe.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Poderia me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jos\u00e9 Carlos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, quero contestar uma multa de tr\u00e2nsito.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Thiago e trabalho no escrit\u00f3rio de advocacia Mendes & Oliveira. Poderia me dar mais detalhes sobre a multa?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebi uma multa por excesso de velocidade, mas estava dentro do limite permitido.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ricardo Alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com um problema com uma empresa de telefonia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Daniela e trabalho no escrit\u00f3rio de advocacia Silva & Ramos. Como posso ajudar com o problema com a empresa de telefonia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles est\u00e3o cobrando por servi\u00e7os que nunca contratei.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana Clara.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou enfrentando um problema ambiental.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Gustavo e trabalho no escrit\u00f3rio de advocacia Ambiente & Lei. Como posso ajudar com a quest\u00e3o ambiental?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Uma empresa est\u00e1 poluindo o rio perto da minha casa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Poderia me informar seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paulo Mendes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso registrar uma patente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Gabriela e trabalho no escrit\u00f3rio de advocacia Marques & Lopes. Como posso ajudar com o registro da patente?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Desenvolvi um novo produto e quero garantir os direitos sobre ele.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 J\u00falio Machado.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, meu nome \u00e9 Camila e fui acusada falsamente de roubo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Camila! Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Mendes & Ara\u00fajo. Como posso ajudar com a acusa\u00e7\u00e3o falsa?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou sendo processada por roubo, mas n\u00e3o cometi o crime.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Poderia me fornecer mais detalhes sobre o caso?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A acusa\u00e7\u00e3o foi feita baseada apenas em suposi\u00e7\u00f5es, sem provas.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda com uma queixa contra um plano de sa\u00fade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Vanessa e trabalho no escrit\u00f3rio de advocacia Pinto & Oliveira. Como posso ajudar com a queixa contra o plano de sa\u00fade?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu plano de sa\u00fade negou a cobertura de um procedimento m\u00e9dico essencial.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Luciana Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, meu nome \u00e9 Eduardo e fui fraudado em uma compra online.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Eduardo! Eu sou a Bianca e trabalho no escrit\u00f3rio de advocacia Fernandes & Sousa. Como posso ajudar com a quest\u00e3o da fraude online?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Comprei um produto e nunca recebi. O vendedor sumiu.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me fornecer mais detalhes sobre a compra?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fiz a compra h\u00e1 tr\u00eas meses e desde ent\u00e3o, n\u00e3o tive mais respostas.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, estou passando por um processo de invent\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Daniel e trabalho no escrit\u00f3rio de advocacia Silva & Martins. Como posso ajudar com o processo de invent\u00e1rio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "H\u00e1 uma disputa entre os herdeiros sobre a partilha dos bens.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Mariana Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda para revisar um contrato.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Andr\u00e9 e trabalho no escrit\u00f3rio de advocacia Santos & Pereira. Como posso ajudar com a revis\u00e3o do contrato?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Assinei um contrato de presta\u00e7\u00e3o de servi\u00e7os e h\u00e1 cl\u00e1usulas que n\u00e3o concordo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernando Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, eu preciso resolver uma quest\u00e3o de pens\u00e3o aliment\u00edcia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Amanda e trabalho no escrit\u00f3rio de advocacia Costa & Oliveira. Como posso ajudar com a quest\u00e3o de pens\u00e3o aliment\u00edcia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu ex-marido est\u00e1 tentando reduzir o valor da pens\u00e3o dos nossos filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Juliana Pereira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Roberto. Preciso de ajuda com um processo trabalhista.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Roberto! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Silva & Reis. Como posso ajudar no seu processo trabalhista?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador n\u00e3o pagou minhas verbas rescis\u00f3rias corretamente.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com um problema de invent\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Mendes & Santos. Como posso ajudar com o invent\u00e1rio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu pai faleceu e h\u00e1 um im\u00f3vel que precisa ser partilhado entre os herdeiros.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paulo Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, estou tendo problemas com meu plano de sa\u00fade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Carla e trabalho no escrit\u00f3rio de advocacia Santos & Lima. Como posso ajudar com a quest\u00e3o do plano de sa\u00fade?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles negaram a cobertura de um procedimento necess\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Rafael Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tenho um problema com meu inquilino.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Bruno e trabalho no escrit\u00f3rio de advocacia Lima & Souza. Como posso ajudar com o problema com seu inquilino?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele n\u00e3o est\u00e1 pagando o aluguel h\u00e1 tr\u00eas meses.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Patricia Gon\u00e7alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Estou com um problema no meu condom\u00ednio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Laura e trabalho no escrit\u00f3rio de advocacia Pereira & Andrade. Como posso ajudar com o problema no condom\u00ednio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O s\u00edndico est\u00e1 fazendo mudan\u00e7as sem consultar os moradores.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Renata Barbosa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou tendo problemas com meu contrato de trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o J\u00falio e trabalho no escrit\u00f3rio de advocacia Silva & Ramos. Como posso ajudar com o contrato de trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador est\u00e1 exigindo servi\u00e7os que n\u00e3o est\u00e3o no contrato.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Guilherme Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com um problema com a justi\u00e7a.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Patr\u00edcia e trabalho no escrit\u00f3rio de advocacia Almeida & Co. Como posso ajudar com o problema na justi\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou sendo acusado injustamente de um crime que n\u00e3o cometi.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ricardo Mendes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, estou precisando de assist\u00eancia jur\u00eddica.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Henrique e trabalho no escrit\u00f3rio de advocacia Oliveira & Carvalho. Como posso ajudar?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Tenho uma quest\u00e3o relacionada \u00e0 guarda dos meus filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Michele Fernandes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, sofri um acidente de carro e preciso de ajuda.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Lucas e trabalho no escrit\u00f3rio de advocacia Santos & Filho. Como posso ajudar com a quest\u00e3o do acidente de carro?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O outro motorista n\u00e3o tinha seguro e estou tendo problemas com a indeniza\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Tiago Martins.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou passando por um processo de div\u00f3rcio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Leonardo e trabalho no escrit\u00f3rio de advocacia Souza & Martins. Como posso ajudar com o processo de div\u00f3rcio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso de orienta\u00e7\u00e3o sobre divis\u00e3o de bens e guarda dos filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Maria Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, me chamo Jo\u00e3o e estou com um problema com meus direitos trabalhistas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Jo\u00e3o! Eu sou a Carla e trabalho no escrit\u00f3rio de advocacia Lima & Andrade. Como posso ajudar com seus direitos trabalhistas?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "N\u00e3o estou recebendo adicional de insalubridade que deveria.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou enfrentando uma quest\u00e3o de retifica\u00e7\u00e3o de registro civil.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Renata e trabalho no escrit\u00f3rio de advocacia Barbosa & Costa. Como posso ajudar com a retifica\u00e7\u00e3o do registro civil?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso alterar o nome de um documento e o cart\u00f3rio est\u00e1 dificultando o processo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 S\u00e9rgio Andrade.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde! Estou tendo problemas com um cliente inadimplente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Silva & Mendes. Como posso ajudar com o cliente inadimplente?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O cliente n\u00e3o pagou por um servi\u00e7o que minha empresa prestou.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Roberto Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com um problema com meus direitos de heran\u00e7a.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Paula e trabalho no escrit\u00f3rio de advocacia Almeida & Souza. Como posso ajudar com os direitos de heran\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Um dos herdeiros est\u00e1 contestando a divis\u00e3o dos bens.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Let\u00edcia Martins.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com um problema de aluguel.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Torres & Lima. Como posso ajudar com o problema de aluguel?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu inquilino est\u00e1 causando danos ao im\u00f3vel e n\u00e3o quer pagar os reparos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jorge Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda com uma quest\u00e3o de guarda compartilhada.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o J\u00falio e trabalho no escrit\u00f3rio de advocacia Mendes & Silva. Como posso ajudar com a guarda compartilhada?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou tendo dificuldades em entrar em acordo com minha ex-esposa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ricardo Oliveira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, fui v\u00edtima de ass\u00e9dio moral no trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Andr\u00e9 e trabalho no escrit\u00f3rio de advocacia Costa & Santos. Como posso ajudar com a quest\u00e3o do ass\u00e9dio moral?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu chefe faz constantes amea\u00e7as e coment\u00e1rios ofensivos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Sinto muito por isso. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Carlos Fernandes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso resolver uma quest\u00e3o com a pens\u00e3o aliment\u00edcia de minha filha.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Marina e trabalho no escrit\u00f3rio de advocacia Pereira & Associados. Como posso ajudar com a pens\u00e3o aliment\u00edcia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O pai est\u00e1 atrasando os pagamentos da pens\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Claudia Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou enfrentando um problema com a Receita Federal.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Fernando e trabalho no escrit\u00f3rio de advocacia Lima & Santos. Como posso ajudar com a quest\u00e3o na Receita Federal?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A Receita reteve meu imposto de renda indevidamente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paulo Roberto.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda para contestar uma multa de tr\u00e2nsito.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Juliana e trabalho no escrit\u00f3rio de advocacia Oliveira & Associados. Como posso ajudar com a multa de tr\u00e2nsito?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebi uma multa indevida por estacionamento em local proibido.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jo\u00e3o Batista.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, preciso de orienta\u00e7\u00e3o sobre um contrato de trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Silva & Mendes. Como posso ajudar com o contrato de trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador quer incluir cl\u00e1usulas novas que s\u00e3o prejudiciais pra mim.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. E qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Lucas Santos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou precisando de ajuda com uma quest\u00e3o de guarda dos filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a B\u00e1rbara e trabalho no escrit\u00f3rio de advocacia Almeida & Co. Como posso ajudar com a guarda dos filhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Minha ex-esposa est\u00e1 dificultando minhas visitas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Marcos Paulo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Estou com problemas em receber um seguro.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Carlos e trabalho no escrit\u00f3rio de advocacia Silva & Torres. Como posso ajudar com o seguro?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A seguradora est\u00e1 negando cobertura sem motivo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernanda Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com uma quest\u00e3o de heran\u00e7a.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Marina e trabalho no escrit\u00f3rio de advocacia Almeida & Co. Como posso ajudar com a quest\u00e3o de heran\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "H\u00e1 uma disputa sobre a heran\u00e7a entre os familiares.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paulo Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, meu nome \u00e9 Felipe e estou tendo problemas com um fornecedor.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Felipe! Eu sou o Leonardo e trabalho no escrit\u00f3rio de advocacia Santos & Associados. Como posso ajudar com o fornecedor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele n\u00e3o est\u00e1 entregando os produtos no prazo acordado e isso est\u00e1 prejudicando meu neg\u00f3cio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia fornecer mais detalhes sobre essas quest\u00f5es?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Os atrasos est\u00e3o provocando perdas financeiras consider\u00e1veis.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com uma quest\u00e3o imobili\u00e1ria.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Pedro e trabalho no escrit\u00f3rio de advocacia Almeida & Filho. Como posso ajudar com a quest\u00e3o imobili\u00e1ria?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Minha escritura est\u00e1 travada no cart\u00f3rio por problemas de documenta\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Let\u00edcia Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou precisando de ajuda com um problema na empresa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Clara e trabalho no escrit\u00f3rio de advocacia Pereira & Martins. Como posso ajudar com o problema na empresa?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebemos uma multa do Procon que achamos injusta.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernanda Rocha.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou enfrentando problemas com o contrato de um im\u00f3vel.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Joana e trabalho no escrit\u00f3rio de advocacia Lima & Souza. Como posso ajudar com o contrato do im\u00f3vel?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou com dificuldades em finalizar a compra do meu apartamento.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Pedro Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com problemas com a licen\u00e7a de funcionamento da minha empresa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Roberto e trabalho no escrit\u00f3rio de advocacia Almeida & Co. Como posso ajudar com a licen\u00e7a de funcionamento?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A prefeitura est\u00e1 demorando para liberar e est\u00e1 me prejudicando.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 M\u00e1rcio Alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tudo bem?",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Tudo bem, e com voc\u00ea? Eu sou a Paula e trabalho no escrit\u00f3rio de advocacia Santos & Advogados. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Fui demitido sem justa causa e estou precisando de orienta\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Gustavo Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, meu nome \u00e9 Fernanda e estou com um problema com meu inquilino.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde, Fernanda! Eu sou o Marcelo e trabalho no escrit\u00f3rio de advocacia Lima & Filho. Como posso ajudar com o problema com seu inquilino?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Ele est\u00e1 danificando o im\u00f3vel e se recusando a pagar pelos reparos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tive meu nome utilizado indevidamente em contratos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Amanda e trabalho no escrit\u00f3rio de advocacia Castro & Associados. Poderia me fornecer mais detalhes sobre a situa\u00e7\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Assinaram contratos usando meu nome, o que est\u00e1 causando problemas financeiros.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jos\u00e9 Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda para contestar uma interdi\u00e7\u00e3o de im\u00f3vel.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Barros & Lima. Como posso ajudar com a interdi\u00e7\u00e3o do im\u00f3vel?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O im\u00f3vel foi interditado pela prefeitura e eu n\u00e3o fui notificado previamente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Maria Santos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou passando por uma disputa de guarda dos filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Oliveira & Associados. Como posso ajudar com a disputa de guarda dos filhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou lutando para conseguir a guarda compartilhada.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Lu\u00edsa Fernandes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Bom dia, estou com um problema no meu contrato de aluguel.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Bom dia! Eu sou a Cl\u00e1udia e trabalho no escrit\u00f3rio de advocacia Mendes & Sousa. Como posso ajudar com o problema no contrato de aluguel?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O propriet\u00e1rio quer rescindir o contrato antes do prazo estipulado.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jorge Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou enfrentando um problema com meu condom\u00ednio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Raquel e trabalho no escrit\u00f3rio de advocacia Santos & Lima. Como posso ajudar com o problema no condom\u00ednio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O s\u00edndico est\u00e1 impondo regras abusivas e multas indevidas.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Cl\u00e1udia Pereira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de ajuda para resolver um problema trabalhista.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Arthur e trabalho no escrit\u00f3rio de advocacia Menezes & Souza. Como posso ajudar com o problema trabalhista?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador n\u00e3o est\u00e1 pagando meu adicional de periculosidade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paula Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou enfrentando problemas com a heran\u00e7a da minha m\u00e3e.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Tiago e trabalho no escrit\u00f3rio de advocacia Souza & Advogados. Como posso ajudar com a heran\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "H\u00e1 um conflito entre os herdeiros sobre a divis\u00e3o dos bens.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Roberto Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou precisando de ajuda com um problema de direito do consumidor.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Karina e trabalho no escrit\u00f3rio de advocacia Oliveira & Lima. Como posso ajudar com o problema de direito do consumidor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Comprei um produto defeituoso e a loja n\u00e3o quer fazer a troca.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 J\u00falia Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso resolver um problema com minha empresa.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Salgado & Lima. Como posso ajudar com o problema na sua empresa?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebemos uma multa trabalhista que consideramos injusta.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Renato Gomes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com uma quest\u00e3o de direito civil.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Gustavo e trabalho no escrit\u00f3rio de advocacia Mendes & Silva. Como posso ajudar com o problema de direito civil?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou enfrentando uma disputa de propriedade com meu vizinho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Paulo Fernandes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com um problema no meu contrato de empr\u00e9stimo.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Juliana e trabalho no escrit\u00f3rio de advocacia Rocha & Silva. Como posso ajudar com o contrato de empr\u00e9stimo?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O banco est\u00e1 cobrando taxas que n\u00e3o foram acordadas inicialmente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Marta Ribeiro.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, fui v\u00edtima de um acidente de trabalho e preciso de orienta\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Fernando e trabalho no escrit\u00f3rio de advocacia Andrade & Filho. Como posso ajudar com a orienta\u00e7\u00e3o sobre o acidente de trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Sofri um acidente e a empresa n\u00e3o quer assumir as responsabilidades.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jo\u00e3o Mendes.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou precisando de ajuda com uma quest\u00e3o imobili\u00e1ria.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Patricia e trabalho no escrit\u00f3rio de advocacia Ribeiro & Co. Como posso ajudar com a quest\u00e3o imobili\u00e1ria?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou enfrentando problemas na transfer\u00eancia de posse de um terreno que adquiri.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, preciso de ajuda com um processo de div\u00f3rcio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Fernanda e trabalho no escrit\u00f3rio de advocacia Silva & Souza. Como posso ajudar com o processo de div\u00f3rcio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Preciso discutir detalhes sobre a guarda dos filhos e a partilha de bens.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Carla Silva.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, tive um problema com o fornecimento de energia el\u00e9trica.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Renata e trabalho no escrit\u00f3rio de advocacia Almeida & Santos. Como posso ajudar com o problema no fornecimento de energia el\u00e9trica?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A concession\u00e1ria cortou meu fornecimento injustamente e estou sendo prejudicado.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Lucas Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com um problema no meu contrato de servi\u00e7o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Rafael e trabalho no escrit\u00f3rio de advocacia Lima & Co. Como posso ajudar com o problema no contrato de servi\u00e7o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O prestador de servi\u00e7o n\u00e3o est\u00e1 cumprindo o acordado no contrato.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Tatiana Oliveira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, meu nome \u00e9 Daniel e estou precisando de ajuda jur\u00eddica.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1, Daniel! Eu sou o Fernando e trabalho no escrit\u00f3rio de advocacia Silva & Mendes. Como posso ajudar hoje?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Estou enfrentando uma disputa de heran\u00e7a com meus irm\u00e3os.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me fornecer mais detalhes sobre a disputa de heran\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles est\u00e3o contestando os termos do testamento deixado por nossos pais.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, fui demitido injustamente e preciso de orienta\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Carla e trabalho no escrit\u00f3rio de advocacia Silva & Mendes. Como posso ajudar com a quest\u00e3o da demiss\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador alegou falta de desempenho, mas n\u00e3o h\u00e1 base para essa alega\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jos\u00e9 Ricardo.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, preciso resolver um problema com a guarda dos meus filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Patr\u00edcia e trabalho no escrit\u00f3rio de advocacia Martins & Lima. Como posso ajudar com a guarda dos seus filhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Minha ex-esposa n\u00e3o est\u00e1 cumprindo o acordo de guarda compartilhada.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Fernando Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, tive um problema com meu contrato de trabalho.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Marcos e trabalho no escrit\u00f3rio de advocacia Santos & Oliveira. Como posso ajudar com o problema no contrato de trabalho?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu empregador reduziu meu sal\u00e1rio unilateralmente.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendo. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Jo\u00e3o Souza.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, estou enfrentando uma dificuldade com meu condom\u00ednio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Beatriz e trabalho no escrit\u00f3rio de advocacia Ferraz & Associados. Como posso ajudar com o problema no condom\u00ednio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "O s\u00edndico est\u00e1 fazendo reformas sem a aprova\u00e7\u00e3o dos moradores.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Bruno Santos.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, sofri um acidente e preciso de ajuda com a indeniza\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Joana e trabalho no escrit\u00f3rio de advocacia Lima & Costa. Como posso ajudar com a quest\u00e3o da indeniza\u00e7\u00e3o?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "A seguradora est\u00e1 recusando a pagar a indeniza\u00e7\u00e3o mesmo com todos os documentos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Rodrigo Almeida.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Preciso de orienta\u00e7\u00e3o sobre um problema tribut\u00e1rio.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Henrique e trabalho no escrit\u00f3rio de advocacia Souza & Associados. Como posso ajudar com o problema tribut\u00e1rio?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Recebi uma autua\u00e7\u00e3o fiscal indevida e preciso contestar.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Andr\u00e9 Cavalcante.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, estou com problemas com meus vizinhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Eduardo e trabalho no escrit\u00f3rio de advocacia Barral & Silva. Como posso ajudar com o problema com seus vizinhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles est\u00e3o fazendo obras que invadem minha propriedade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Augusto Lima.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou com problemas com a guarda dos meus filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Clarice e trabalho no escrit\u00f3rio de advocacia Lima & Rocha. Como posso ajudar com a guarda dos seus filhos?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu ex-marido est\u00e1 tentando dificultar minha visita\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Ana Paula.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, fui v\u00edtima de inj\u00faria e estou precisando de orienta\u00e7\u00e3o.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Ricardo e trabalho no escrit\u00f3rio de advocacia Santos & Freitas. Como posso ajudar com a quest\u00e3o da inj\u00faria?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Um colega de trabalho est\u00e1 me ofendendo constantemente em p\u00fablico.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Poderia me informar seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Cl\u00e1udio Pereira.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Boa tarde, estou com problemas com a cobertura do plano de sa\u00fade.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Boa tarde! Eu sou a Vanessa e trabalho no escrit\u00f3rio de advocacia Souza & Lima. Como posso ajudar com a quest\u00e3o do plano de sa\u00fade?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Eles negaram a cobertura de um procedimento essencial para meu tratamento.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Mariana Alves.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Oi, estou presenciando uma disputa de heran\u00e7a.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou a Gabriela e trabalho no escrit\u00f3rio de advocacia Almeida & Rodrigues. Como posso ajudar com a disputa de heran\u00e7a?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Os outros herdeiros n\u00e3o querem dividir a heran\u00e7a conforme determinado.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Felipe Costa.",
+            "type": "text"
+        }
+    ],
+    [
+        {
+            "from": "client",
+            "body": "Ol\u00e1, preciso de ajuda com uma quest\u00e3o de pens\u00e3o aliment\u00edcia.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Ol\u00e1! Eu sou o Lucas e trabalho no escrit\u00f3rio de advocacia Mendes & Silva. Como posso ajudar com a quest\u00e3o de pens\u00e3o aliment\u00edcia?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu ex-marido n\u00e3o est\u00e1 pagando a pens\u00e3o dos nossos filhos.",
+            "type": "text"
+        },
+        {
+            "from": "assistant",
+            "body": "Entendi. Qual \u00e9 o seu nome, por favor?",
+            "type": "text"
+        },
+        {
+            "from": "client",
+            "body": "Meu nome \u00e9 Renata Oliveira.",
+            "type": "text"
+        }
+    ]
+]

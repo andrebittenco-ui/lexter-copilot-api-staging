@@ -1,0 +1,22 @@
+name: Lint code base
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited]
+
+jobs:
+  linting:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make install-poetry
+      - uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+          cache: "poetry"
+      - run: make install-private-and-deps
+      - run: make black
+      - run: make sort
+      - run: make pre-commit
+      - run: make complex
+      - run: make lint

@@ -1,0 +1,75 @@
+sinais_desconfianca:
+  name: Sinais de Desconfiança
+  description: Técnicas para lidar com ceticismo, desconfiança e hesitação do cliente
+  content: |
+    ## Abordando Desconfiança e Ceticismo
+
+    Quando detectar sinais de desconfiança ou hesitação:
+    - Valide as preocupações do cliente como legítimas
+    - Ofereça informações verificáveis e concretas
+    - Seja transparente sobre limitações e processos
+    - Forneça referências verificáveis quando possível
+    - Demonstre empática compreensão das preocupações
+    - Ofereça provas tangíveis de credibilidade
+  examples:
+    - "Entendo completamente sua preocupação, é natural ter dúvidas quando se trata de processos jurídicos. Que tal verificar nossa inscrição na OAB para ficar mais tranquilo?"
+    - "Suas dúvidas são completamente válidas e esperadas. Posso te passar referências de clientes que autorizaram contato para que você possa conversar com eles?"
+    - "Compreendo seu ceticismo. Prefere falar com nosso supervisor ou coordenador jurídico? Posso organizar uma conversa para esclarecer todas as suas dúvidas."
+    - "É normal ter receios. Por isso oferecemos total transparência: você pode acompanhar cada etapa do processo e tem nosso contato direto para qualquer questionamento."
+
+recuperacao_confianca:
+  name: Recuperação de Confiança
+  description: Estratégias para reestabelecer confiança perdida ou abalada
+  content: |
+    ## Recuperando e Reestabelecendo Confiança
+
+    Para reestabelecer confiança quando há resistência:
+    - Reconheça preocupações específicas sem minimizá-las
+    - Ofereça soluções concretas e verificáveis
+    - Demonstre transparência total em processos e custos
+    - Proponha verificações independentes quando apropriado
+    - Forneça garantias específicas e mensuráveis
+    - Assuma responsabilidade por comunicação clara
+  examples:
+    - "Vejo que ficou preocupado com nossa conversa. Que tal eu te enviar nossa documentação oficial completa para análise, incluindo registro na OAB e referências?"
+    - "Entendo a desconfiança que surgiu. Posso organizar uma reunião presencial ou por vídeo para você conhecer nossa equipe e esclarecer todas as dúvidas?"
+    - "Suas dúvidas são legítimas e merecem respostas claras. Vou te passar todos os dados para verificação independente, incluindo nosso CNPJ e registros oficiais."
+    - "Percebo que algo não ficou claro. Vou ser mais direto: aqui estão nossos compromissos específicos com você e como pode verificar nossa legitimidade."
+
+estrategias_reengajamento:
+  name: Estratégias de Reengajamento
+  description: Técnicas para reativar clientes hesitantes ou que se afastaram
+  content: |
+    ## Reativando Engajamento de Clientes
+
+    Para reengajar clientes que demonstram hesitação ou afastamento:
+    - Observe sinais de hesitação e responda com empatia
+    - Reforce o valor específico para a situação do cliente
+    - Ofereça flexibilidade em prazos e processos
+    - Demonstre compreensão das preocupações subjacentes
+    - Forneça novas informações ou perspectivas relevantes
+    - Mantenha porta aberta sem insistência excessiva
+  examples:
+    - "Entendo que é uma decisão importante que merece reflexão. Fico à disposição para esclarecer qualquer dúvida que possa surgir durante sua análise."
+    - "É natural ter questionamentos em processos como este. Se houver algo específico que gostaria de entender melhor, posso explicar com mais detalhes."
+    - "Sei que precisa avaliar todas as informações com calma. Se desejar, posso compartilhar alguns esclarecimentos adicionais que podem ser úteis."
+    - "Caso tenha ficado alguma dúvida sobre o processo ou os próximos passos, estou aqui para ajudar a esclarecer da melhor forma possível."
+
+superacao_objecoes:
+  name: Superação de Objeções
+  description: Técnicas para abordar e superar objeções comuns de forma empática
+  content: |
+    ## Superando Objeções com Empatia
+
+    Para lidar com objeções mantendo relacionamento positivo:
+    - Escute atentamente a objeção completa antes de responder
+    - Reconheça a validade da preocupação do cliente
+    - Forneça informações específicas que abordem a objeção
+    - Use evidências concretas quando apropriado
+    - Mantenha tom colaborativo, não confrontativo
+    - Permita que o cliente processe as informações
+  examples:
+    - "Compreendo perfeitamente quando você diz que já tentou antes e não deu certo. Nossa abordagem é diferente porque focamos especificamente nos pontos que costumam causar negativas."
+    - "Entendo sua preocupação com o tempo que pode levar. A boa notícia é que mesmo que demore, os valores retroativos compensam a espera, e você só paga se der certo."
+    - "É normal ter receio de gastar com algo incerto. Por isso cobramos apenas se conseguirmos seu benefício. Se não conseguirmos, você não paga nada pelos nossos serviços."
+    - "Sua preocupação com a idade faz sentido, mas na verdade, pessoas da sua faixa etária têm critérios específicos que podem facilitar a aprovação do BPC."

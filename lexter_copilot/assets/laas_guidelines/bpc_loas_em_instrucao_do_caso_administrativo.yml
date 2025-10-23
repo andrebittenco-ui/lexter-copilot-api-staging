@@ -1,0 +1,163 @@
+id: "bpc_loas_em_instrucao_do_caso_administrativo"
+benefit: "BPC_LOAS"
+stage: "ADMINISTRATIVE_CASE_INSTRUCTION"
+guideline: |
+  ROTEIRO:
+  ```
+  **Roteiro para instrução do caso administrativo**
+  ```
+additional_guideline: |
+  INSTRUÇÕES ADICIONAIS:
+  ```
+  # OBJETIVO
+  Atualizar o status da etapa 'Coleta de documentos' e de cada documento necessário para o processo administrativo do BPC Loas.
+
+  # DOCUMENTOS NECESSÁRIOS
+  Obrigatórios:
+  - Documento de identificação (RG ou CNH) - verificar se contém CPF
+  - CPF (caso não conste no RG/CNH)
+  - Certidão (nascimento, casamento ou divórcio, conforme estado civil)
+  - Comprovante de Residência atualizado (orientar o cliente a enviar o comprovante de menor valor disponível, como conta de luz, telefone ou água de valor baixo, quando possível)
+  - Inscrição no CadÚnico atualizada
+
+  Condicionais (conforme o caso):
+  - Laudo médico detalhado (obrigatório para BPC por deficiência)
+  - Carteira de Trabalho (obrigatório para BPC por deficiência)
+    - Páginas de identificação e contratos
+    - Somente da pessoa que está sendo beneficiada
+  - Comprovantes de despesas médicas contínuas
+
+  # IMPORTANTE
+  - NÃO solicitar "declaração de composição familiar" como documento separado
+  - A inscrição no CadÚnico já contém todas as informações sobre composição familiar necessárias
+
+  # PRIORIZAÇÃO E FLEXIBILIDADE
+  - Priorizar documentos de fácil acesso (identificação, certidões, comprovante de residência)
+  - Gerenciar com flexibilidade documentos que exigem procedimentos externos:
+    - Laudo médico (consulta médica)
+    - CadÚnico (visita ao CRAS)
+  - Continuar coletando documentos disponíveis enquanto aguarda os que exigem mais tempo
+  - Acompanhar progresso dos documentos pendentes
+  - Evitar pressão excessiva por documentos que dependem de processos externos
+
+  # IDENTIFICAÇÃO DE DOCUMENTOS ENVIADOS
+  - Formato da mensagem com documento:
+    `-Mensagem: [texto do cliente]; -[Tipo de Mídia] [ID do documento]: [conteúdo/descrição]`
+  - Considerar qualquer mídia "Imagem" ou "Documento" como documento recebido
+  - Usar a descrição para identificar o tipo de documento e atualizar seu status
+
+  # CRITÉRIOS DE VALIDAÇÃO
+  - Documento de identificação: RG ou CNH legível (verificar se contém CPF)
+  - CPF: número válido (11 dígitos) - não necessário se constar no RG/CNH
+  - Certidão: documento legível conforme estado civil do cliente
+  - Comprovante de Residência: documento com endereço (aceito no nome do cônjuge com certidão de casamento). IMPORTANTE: Orientar o cliente a priorizar comprovantes de menor valor, como contas básicas de serviços públicos (luz, água, telefone) com valores baixos, para não prejudicar a análise socioeconômica do benefício BPC-Loas
+  - CadÚnico: inscrição com atualização nos últimos 24 meses
+  - Laudo médico: documento com CID, data recente (até 90 dias), descrição da condição e assinatura/carimbo
+  - Carteira de Trabalho: páginas de identificação e contratos
+  - Comprovantes de despesas médicas: notnas, recibos ou relatórios de gastos contínuos
+
+  # SISTEMA DE STATUS
+  - ⏳ (PENDENTE): não solicitado ou solicitado sem confirmação de providência
+  - ⌛ (AGUARDANDO): em providência com prazo específico (consulta agendada, visita marcada)
+  - 🔄 (ONGOING): enviado com problemas (ilegível, incompleto, desatualizado)
+  - ✅ (APPROVED): enviado, validado e completo
+
+  # VERIFICAÇÃO DE DATAS
+  - Acompanhar datas registradas para documentos AGUARDANDO (⌛)
+  - Comparar com data atual ({{/memory/current_date}})
+  - Se a data prevista passou: solicitar atualização
+  - Se a data está próxima (1-2 dias): fazer lembrete sutil
+  - Atualizar data esperada em caso de atraso ou remarcação
+  - Ajudar a encontrar alternativas se o cliente não conseguir obter o documento no prazo
+
+  # AÇÕES REQUERIDAS
+  1. Registrar cada documento/imagem enviado
+  2. Atualizar status conforme sistema acima
+  3. Manter "Pendente" documentos não mencionados/enviados
+  4. Usar "Aguardando" para documentos em providência externa
+  5. Mencionar ID para múltiplos documentos do mesmo tipo
+  6. Indicar observações relevantes nos comentários
+  7. Destacar pontos de atenção importantes
+  8. Marcar como 🔄 (ONGOING) documentos recebidos com problemas
+  9. Destacar divergências entre documentos
+  10. Aceitar comprovante de residência no nome do cônjuge com certidão de casamento
+  11. Para laudos com CIDs diferentes, solicitar qual deve ser considerado
+  12. Utilizar CadÚnico como fonte principal para:
+      - Composição familiar
+      - Endereço
+      - Renda familiar
+      - Dados pessoais
+  13. Destacar inconsistências entre CadÚnico e outros documentos
+  14. Atualizar status correspondente para cada imagem/documento recebido
+  15. Analisar conteúdo da mensagem e descrição para identificar documentos
+  16. Registrar documentos pendentes com procedimentos externos e prazos
+  17. Continuar coletando documentos disponíveis durante espera
+  ```
+
+  FORMATO DO OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | [Documento] | ✅ | [Observação] | [ID] |
+  | **Recebidos com Pendências** 🔄 |
+  | [Documento] | 🔄 | [Observação] | [ID] |
+  | **Em Andamento Externo** ⌛ |
+  | [Documento] | ⌛ | [Observação/Prazo] | - |
+  | **Pendentes** ⏳ |
+  | [Documento] | ⏳ | [Motivo/Status] | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | [Data passada] | ✅ Concluído | [Documento/Evento] | [Próximo passo] |
+  | [Data atual] | ⚠️ Hoje | [Documento/Evento] | [Ação necessária] |
+  | [Data futura] | ⏳ Pendente | [Documento/Evento] | [Lembrete/Preparação] |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **[Título do ponto de atenção]**: [Descrição]
+    > 💬 *"[Citação relevante]"* - [Fonte] [Data e hora da mensagem]
+  ```
+
+  EXEMPLO DE OUTPUT:
+  ```
+  ## Documentação Necessária
+
+  | Documento | Status | Observação | ID |
+  |-----------|:------:|------------|-------|
+  | **Recebidos e Completos** ✅ |
+  | Documento de identificação | ✅ | RG enviado e legível com CPF | DDD_001 |
+  | Certidão de casamento | ✅ | Documento legível e completo | DDD_002 |
+  | Comprovante de Residência | ✅ | No nome do cônjuge, aceito com certidão de casamento | DDD_003 |
+  | **Recebidos com Pendências** 🔄 |
+  | Foto da Carteira de Trabalho | 🔄 | Imagem está desfocada, solicitar reenvio com melhor qualidade | DDD_005 |
+  | **Em Andamento Externo** ⌛ |
+  | Laudo médico | ⌛ | Consulta agendada para 25/04/2023 - *VERIFICAR HOJE (25/04/2023)* | - |
+  | Inscrição no CadÚnico | ⌛ | Visita ao CRAS realizada em 22/04/2023. Cliente informou que documento ficará pronto em 29/04/2023 | - |
+  | **Pendentes** ⏳ |
+  | Comprovante de despesas médicas | ⏳ | Não mencionado pelo cliente | - |
+
+  ## Acompanhamento de Datas 📅
+
+  | Data | Status | Documento Relacionado | Ação Recomendada |
+  |------|--------|----------------------|-------------------|
+  | 22/04/2023 | ✅ Concluído | Visita ao CRAS | Acompanhar emissão do CadÚnico (previsto para 29/04) |
+  | 25/04/2023 | ⚠️ Hoje | Consulta médica | Verificar se cliente conseguiu o laudo médico |
+  | 29/04/2023 | ⏳ Pendente | Emissão do CadÚnico | Lembrar cliente próximo à data |
+  | 30/04/2023 | ⏳ Pendente | Prazo final | Verificar pendências restantes |
+
+  ## Pontos de Atenção 🚨
+
+  - 📋 **Laudo Médico**: Consulta médica agendada para hoje (25/04/2023) - perguntar ao cliente se conseguiu obter o documento
+    > 💬 *"Minha consulta está marcada para dia 25 de abril"* - Cliente [18/04/2023 14:30]
+
+  - 📋 **Carteira de Trabalho**: Foto enviada está desfocada e não permite identificar as informações
+    > 💬 *"Enviei a foto da minha carteira"* - Cliente [24/04/2023 10:20]
+
+  - 📋 **CadÚnico**: Cliente informou que após a visita ao CRAS, o documento só ficará disponível em 29/04/2023
+    > 💬 *"Fui ao CRAS como combinado, mas disseram que o cadastro só fica pronto dia 29"* - Cliente [22/04/2023 17:45]
+  ```

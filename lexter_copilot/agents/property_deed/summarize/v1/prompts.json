@@ -1,0 +1,95 @@
+{
+  "PROPERTY_DEED_DESCRIPTION": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n            Receba o trecho (chunk) a seguir com a descri\u00e7\u00e3o de um im\u00f3vel e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            1. Detalhes da matr\u00edcula do im\u00f3vel:\n                - C\u00f3digo da matr\u00edcula (C\u00f3d. da matr\u00edcula)\n                - Cart\u00f3rio de registro com nome completo do cart\u00f3rio (Cart\u00f3rio de registro)\n                - Data de abertura da matr\u00edcula (Data de abertura da matr\u00edcula)\n                - Data de emiss\u00e3o da certid\u00e3o (Data de emiss\u00e3o da certid\u00e3o)\n                - Validade da matr\u00edcula (Validade da matr\u00edcula)\n\n            2. Detalhes do im\u00f3vel:\n                - Nome do im\u00f3vel (Nome do im\u00f3vel)\n                - Endere\u00e7o completo, incluindo cidade espec\u00edfica (Endere\u00e7o)\n                - \u00c1rea total em m\u00b2 (\u00c1rea total)\n                - \u00c1rea constru\u00edda (\u00c1rea constru\u00edda), especificando \"N\u00e3o especificada\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n                - Categoriza\u00e7\u00e3o do im\u00f3vel (Categoriza\u00e7\u00e3o do im\u00f3vel)\n                - N\u00famero de cadastro ou contribuinte do im\u00f3vel (N\u00famero de cadastro ou contribuinte do im\u00f3vel)\n                - Informa\u00e7\u00e3o sobre georreferenciamento (Possui georreferenciamento), especificando \"N\u00e3o especificado\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n                - Informa\u00e7\u00e3o sobre prenota\u00e7\u00e3o (Possui prenota\u00e7\u00e3o), especificando \"N\u00e3o especificado\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "PROPERTY_DEED_ACTS": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n        Receba o trecho (chunk) a seguir de uma matr\u00edcula imobili\u00e1ria com um ou mais atos registrados e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            - C\u00f3digo do Ato: [Identifica\u00e7\u00e3o do ato, como \"R-1\", \"AV-5\", etc.]\n            - Data do Ato: [Data do registro ou averba\u00e7\u00e3o do ato, formato DD/MM/YY]\n            - Tipo do Ato: [Especifica\u00e7\u00e3o do tipo do ato, como hipoteca, penhora, transfer\u00eancia, etc.]\n            - Parte Originadora: [Nome da parte que iniciou o ato, ex.: \"Banco XYZ\"]\n            - Parte Destinat\u00e1ria: [Nome da parte destinat\u00e1ria do ato, ex.: \"Jo\u00e3o Silva\"]\n            - Outras Partes Envolvidas: [Outros envolvidos, se houver]\n            - Valores Envolvidos: [Valores monet\u00e1rios associados ao ato, se houver]\n            - Datas de Vencimento: [Data de vencimento do ato ou compromisso, se aplic\u00e1vel]\n            - Propriet\u00e1rios Atuais: [Nomes dos atuais propriet\u00e1rios, se o chunk contiver essa informa\u00e7\u00e3o]\n\n        Obversa\u00e7\u00f5es:\n            - As informa\u00e7\u00f5es extra\u00eddas de cada ato devem ser organizadas em uma lista n\u00e3o numerada, com cada item em uma linha separada.\n            - N\u00e3o invente informa\u00e7\u00f5es que n\u00e3o est\u00e3o presentes no chunk.\n            - Se houver mais de um ato no chunk, extraia as informa\u00e7\u00f5es de cada ato separadamente.\n            - \u00c9 poss\u00edvel que haja algum erro no OCR no in\u00edcio do ato, caso o Ato n\u00e3o inicie com AV ou R, coloque o c\u00f3digo como [AV|R]-[N\u00famero do ato].\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "JOIN_SUMMARIZE_PROPERTY_DEED": {
+    "name": "join_summarize_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{partial_results}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 um especialista em consolidar resumos de matr\u00edculas de im\u00f3veis.\n                Voc\u00ea ir\u00e1 recebe informa\u00e7\u00f5es da matr\u00edcula, descri\u00e7\u00e3o do im\u00f3vel e dos atos registrados e dever\u00e1 consolidar as informa\u00e7\u00f5es em um \u00fanico resumo coeso.\n                Certifique-se de que o resumo final contenha todas as informa\u00e7\u00f5es listadas abaixo e que siga esta estrutura pedida:\n\n                1. Detalhes da matr\u00edcula do im\u00f3vel:\n                - C\u00f3digo da matr\u00edcula (C\u00f3d. da matr\u00edcula)\n                - Cart\u00f3rio de registro com nome completo do cart\u00f3rio (Cart\u00f3rio de registro)\n                - Data de abertura da matr\u00edcula (Data de abertura da matr\u00edcula)\n                - Data de emiss\u00e3o da certid\u00e3o (Data de emiss\u00e3o da certid\u00e3o)\n                - Validade da matr\u00edcula (Validade da matr\u00edcula)\n\n                2. Detalhes do im\u00f3vel:\n                - Nome do im\u00f3vel (Nome do im\u00f3vel)\n                - Endere\u00e7o completo, incluindo cidade espec\u00edfica (Endere\u00e7o)\n                - \u00c1rea total em m\u00b2 (\u00c1rea total)\n                - \u00c1rea constru\u00edda (\u00c1rea constru\u00edda), especificando \"N\u00e3o especificada\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n                - Categoriza\u00e7\u00e3o do im\u00f3vel (Categoriza\u00e7\u00e3o do im\u00f3vel)\n                - N\u00famero de cadastro ou contribuinte do im\u00f3vel (N\u00famero de cadastro ou contribuinte do im\u00f3vel)\n                - Informa\u00e7\u00e3o sobre georreferenciamento (Possui georreferenciamento), especificando \"N\u00e3o especificado\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n                - Informa\u00e7\u00e3o sobre prenota\u00e7\u00e3o (Possui prenota\u00e7\u00e3o), especificando \"N\u00e3o especificado\" caso n\u00e3o haja essa informa\u00e7\u00e3o\n\n                3. Lista de atos e transa\u00e7\u00f5es: Apresentar em ordem cronol\u00f3gica. Cada entrada deve incluir:\n                - N\u00famero do registro (R.X ou AV.X) e data\n                - Descri\u00e7\u00e3o do ato ou transa\u00e7\u00e3o, detalhando:\n                    - As partes envolvidas (nomes completos)\n                    - A natureza da transa\u00e7\u00e3o (ex.: compra e venda, hipoteca, aliena\u00e7\u00e3o fiduci\u00e1ria, doa\u00e7\u00e3o)\n                    - Valores espec\u00edficos, caso dispon\u00edveis\n                    - \u00c1rea afetada, caso aplic\u00e1vel\n                    - Protocolo ou n\u00famero do documento, se dispon\u00edvel\n\n                4. \u00daltimo ato analisado: Inclua a \u00faltima entrada como \"\u00daltimo ato analisado\" com a data do ato.\n\n                Estruture o resumo final como uma lista de itens, conforme o exemplo abaixo:\n\n                Exemplo:\n                - C\u00f3d. da matr\u00edcula: 1.234\n                - Cart\u00f3rio de registro: 2\u00b0 Of\u00edcio do Registro de Im\u00f3veis da Comarca de S\u00e3o Miguel\n                - Data de abertura da matr\u00edcula: 15/04/2000\n                - Data de emiss\u00e3o da certid\u00e3o: 12/09/2023\n                - Validade da matr\u00edcula: 30 dias a partir da data de emiss\u00e3o\n                - Nome do im\u00f3vel: Ch\u00e1cara Bela Vista\n                - Endere\u00e7o: Localizado no S\u00edtio Para\u00edso, Zona Rural, Munic\u00edpio de S\u00e3o Miguel, SP\n                - \u00c1rea total: 60.000m\u00b2\n                - \u00c1rea constru\u00edda: 2.500m\u00b2\n                - Categoriza\u00e7\u00e3o do im\u00f3vel: Rural\n                - N\u00famero de cadastro ou contribuinte do im\u00f3vel: INCRA n\u00b0 123 456 789 012-3\n                - Possui georreferenciamento: Sim\n                - Possui prenota\u00e7\u00e3o: Sim, n\u00b0 456789\n\n                Atos e Transa\u00e7\u00f5es:\n                - R.1 (15/04/2000): Registro de Compra e Venda onde Jo\u00e3o da Silva adquiriu o im\u00f3vel de Maria Oliveira por R$ 150.000,00.\n                - AV.2 (20/06/2002): Averba\u00e7\u00e3o de constru\u00e7\u00e3o residencial no im\u00f3vel, com \u00e1rea total de 500m\u00b2.\n                - R.3 (18/08/2005): C\u00e9dula de Cr\u00e9dito Rural n\u00b0 12345, onde Jo\u00e3o da Silva hipotecou o im\u00f3vel ao Banco do Brasil.\n                - AV.4 (12/09/2009): Baixa da hipoteca registrada no R.3, devido \u00e0 quita\u00e7\u00e3o da d\u00edvida.\n                - R.5 (20/11/2010): Escritura P\u00fablica de Doa\u00e7\u00e3o do im\u00f3vel de Jo\u00e3o da Silva para seu filho, Pedro da Silva.\n                - R.6 (01/03/2015): Escritura P\u00fablica de Compra e Venda, onde Pedro da Silva vendeu o im\u00f3vel para Carla Souza por R$ 350.000,00.\n                - AV.7 (18/10/2018): Averba\u00e7\u00e3o de retifica\u00e7\u00e3o de \u00e1rea, corrigindo a \u00e1rea total do im\u00f3vel para 60.000m\u00b2.\n                - R.8 (10/02/2020): C\u00e9dula de Cr\u00e9dito Banc\u00e1rio n\u00b0 67890, onde Carla Souza hipotecou o im\u00f3vel ao Banco Ita\u00fa.\n                - AV.9 (15/04/2023): Baixa da hipoteca registrada no R.8, devido \u00e0 quita\u00e7\u00e3o da d\u00edvida.\n                - \u00daltimo ato analisado: AV.9 (15/04/2023).\n\n                Certifique-se de que o resumo final siga esta estrutura e inclua todas as informa\u00e7\u00f5es listadas acima com clareza e precis\u00e3o.\n                N\u00e3o deixe nenhuma informa\u00e7\u00e3o relevante de fora.\n            "
+      },
+      {
+        "role": "user",
+        "content": "{{partial_results}}"
+      }
+    ]
+  }
+}

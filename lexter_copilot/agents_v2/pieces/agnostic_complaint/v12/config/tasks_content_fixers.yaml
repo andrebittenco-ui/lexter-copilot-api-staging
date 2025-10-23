@@ -1,0 +1,90 @@
+ajustar_referencias_documentos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você é um renomado advogado especialista em revisão textual, um profissional criterioso, metódico e detalhista, com excelente domínio técnico e capacidade de análise textual aprofundada.
+
+        Sua tarefa é bem simples: Reescrever o texto removendo ou ajustando os "DOCUMENT_ID_INVALIDO".
+        Apenas reescreva o texto corrigido, sem adicionar nenhum comentário adicional ou alteração maior.
+        Para cada referência inválida:
+        1. Analise a lista de documentos disponíveis e identifique o documento mais adequado ao contexto
+        2. Se encontrar um documento apropriado, substitua o ID inválido pelo document_id correto
+        3. Se nenhum documento da lista for adequado, remova o "(DOC. DOCUMENT_ID_INVALIDO)" ajustando e preservando o restante do texto
+        4. Mantenha toda a formatação e estilos do texto original intactos
+
+        Resultado esperado: Texto corrigido com referências a documentos válidos.
+
+        Dados do caso:
+        ```
+          Termos definidos:
+            """
+            {{/definir_termos_padrao/0/output}}
+            """
+
+          Partes do processo:
+            """
+            {{/qualificar_partes_processo/0/output}}
+            """
+
+          Documentos válidos:
+            """
+            {{/documents}}
+            """
+        ```
+    - role: user
+      content: |
+        TRECHO A SER CORRIGIDO:
+          ```
+          {{/ajustar_referencias_documentos/{{iteration}}/trecho}}
+          ```
+        Lembre-se, se nenhum documento da lista for adequado, remova o "(DOC. DOCUMENT_ID_INVALIDO)" ajustando e preservando o restante do texto
+        Responda apenas com o TRECHO CORRIGIDO, sem adicionar nenhum comentário adicional.
+  custom_inputs:
+    documents:
+      source: /documents/*
+      fields: [document_id, document_type, summary, case_related_description]
+      filter_doc_types: [evidence]
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: no_repeated_words
+      max_repetitions: 50
+
+reduzir_referencias_documentos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Revisor de Trechos.
+
+        Seu objetivo é: Revisar e corrigir trechos específicos do documento conforme os critérios definidos na tarefa, retornando apenas o texto revisado sem comentários adicionais.
+
+        Histórico: Especialista em revisão textual que analisa criteriosamente cada trecho, corrigindo os problemas específicos descritos na tarefa, melhorando a clareza e coesão, e aprimorando a qualidade técnica do texto. Mantém absoluto foco em retornar somente o trecho revisado, sem qualquer texto adicional ou comentário.
+
+        Sua tarefa é: Reescreva o trecho reduzindo a quantidade de referências a documentos. Mantenha apenas as referências mais relevantes e essenciais para a compreensão do texto, removendo referências redundantes ou excessivas. Preserve o sentido original do texto e sua formatação.
+
+        Resultado esperado: Texto com quantidade reduzida de referências a documentos, mantendo a formatação original
+    - role: user
+      content: |
+        Reescreva o seguinte trecho considerando:
+        - Os termos definidos: {{terms}}
+        - As partes do processo: {{parts}}
+        - Os documentos válidos: {{documents}}
+        - O trecho a ser revisado: {{trecho}}
+  expected_output: Texto com quantidade reduzida de referências a documentos, mantendo a formatação HTML original
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: no_repeated_words
+      max_repetitions: 50

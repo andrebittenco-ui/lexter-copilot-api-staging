@@ -1,0 +1,438 @@
+[
+    {
+      "mensagem": "Bom dia | Ana, São Paulo - Gostaria de saber se o escritório oferece a opção de agendamento online para consultas administrativas, e se sim, como posso acessar essa plataforma. Além disso, quais os horários de atendimento presencial para esse tipo de consulta?",
+      "categoria": "Agendamento"
+    },
+    {
+      "mensagem": "Boa tarde | João, Rio de Janeiro - Entendi que vocês trabalham com a venda de guias informativos sobre direitos do consumidor. Gostaria de saber como posso adquirir um exemplar, qual o valor e se há a possibilidade de envio por correio. Também gostaria de saber se há algum desconto para compras em quantidade.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Olá | Maria, Belo Horizonte - Preciso entender melhor o procedimento para solicitar segunda via de um contrato que assinei com o escritório há alguns anos. Quais documentos preciso apresentar e qual o prazo médio para a emissão dessa segunda via? Há alguma taxa envolvida?",
+      "categoria": "Documentação"
+    },
+    {
+      "mensagem": "Boa noite | Pedro, Salvador - Vi no site que vocês possuem um programa de fidelidade. Como funciona esse programa e quais são os benefícios oferecidos? Existe algum material explicativo que eu possa consultar para entender melhor as regras e vantagens?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Lucas, Porto Alegre - Perdi minha senha de acesso ao portal do cliente. Como posso recuperá-la? Existe um procedimento online para isso ou preciso entrar em contato por telefone?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Luiza, Recife - Tenho interesse em participar de um dos workshops oferecidos pelo escritório. Onde posso encontrar a programação completa dos próximos eventos, com datas, horários, valores e temas abordados?",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Boa noite | Marcos, Fortaleza - Gostaria de saber se o escritório oferece algum tipo de serviço de consultoria administrativa para pequenas empresas, e qual o valor médio cobrado por esse tipo de serviço.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Bom dia | Isabela, Brasília - Li no site que o escritório oferece um serviço de revisão de documentos. Gostaria de saber mais detalhes sobre esse serviço, como valores, prazos e tipos de documentos aceitos para revisão.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Boa tarde | Rafael, Goiânia - Preciso de informações sobre como solicitar o cancelamento de um serviço contratado com o escritório. Qual o procedimento a ser seguido e há alguma multa rescisória prevista?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Carolina, Manaus - Gostaria de saber se o escritório disponibiliza algum tipo de atendimento em Libras para pessoas com deficiência auditiva.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Gustavo, Belém - Tenho interesse em estagiar no escritório. Como posso me candidatar a uma vaga de estágio e quais os pré-requisitos exigidos?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Fernanda, Natal - Gostaria de saber se é possível agendar uma consulta administrativa com um advogado específico do escritório.",
+      "categoria": "Agendamento"
+    },
+    {
+      "mensagem": "Boa tarde | Arthur, Teresina - Perdi o comprovante de pagamento de uma consulta. Como posso solicitar uma segunda via deste documento?",
+      "categoria": "Documentação"
+    },
+    {
+      "mensagem": "Olá | Sofia, Campinas - Gostaria de saber o endereço completo do escritório e se há estacionamento disponível para clientes.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Miguel, São Bernardo do Campo - Gostaria de saber se o escritório oferece descontos para estudantes em seus serviços.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Bom dia | Alice, Santo André - Preciso de informações sobre o programa de trainee do escritório. Quais as áreas de atuação disponíveis e como funciona o processo seletivo?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Bernardo, Osasco - Gostaria de saber se o escritório possui convênio com algum plano de saúde para descontos em consultas.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Valentina, Jundiaí - Tenho interesse em me tornar parceiro do escritório. Como funciona esse processo e quais os requisitos?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Helena, Ribeirão Preto - Gostaria de saber se o escritório oferece algum tipo de treinamento ou workshop sobre gestão financeira para pequenas empresas, e se há algum material complementar disponível para download após a participação.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Boa tarde | Enzo, Uberlândia - Tenho interesse em adquirir o guia prático sobre direito imobiliário. Gostaria de saber se há a opção de recebê-lo em formato digital (e-book) e qual o procedimento para compra nesse formato.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Olá | Gabriela, Contagem - Perdi o recibo de pagamento da taxa de inscrição para o workshop sobre direito trabalhista. É possível solicitar uma segunda via por e-mail, e quais informações preciso fornecer para essa solicitação?",
+      "categoria": "Documentação"
+    },
+    {
+      "mensagem": "Boa noite | Lorenzo, Juiz de Fora - Gostaria de saber se o escritório oferece o serviço de tradução juramentada de documentos e quais os idiomas disponíveis. Também gostaria de saber o prazo médio e o custo por página traduzida.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Bom dia | Manuela, Londrina - Li no site que vocês possuem um programa de mentoria para jovens advogados. Como funciona esse programa e quais os critérios para participar? Há algum custo envolvido?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Theo, Joinville - Preciso de informações sobre como formalizar uma reclamação sobre o atendimento recebido no escritório. Existe um canal específico para registrar esse tipo de feedback?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Laura, Anápolis - Gostaria de saber se o escritório oferece descontos para clientes que indicam novos clientes para os seus serviços. Existe algum programa de indicação formalizado?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Samuel, Serra - Tenho interesse em apresentar uma proposta de parceria para o escritório. Com quem devo entrar em contato para discutir essa possibilidade?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Beatriz, Caxias do Sul - Gostaria de saber se é possível agendar uma consulta administrativa por videoconferência, e qual a plataforma utilizada para esse tipo de atendimento.",
+      "categoria": "Agendamento"
+    },
+    {
+      "mensagem": "Boa tarde | Isaac, Campos dos Goytacazes - Gostaria de saber se o escritório disponibiliza um contrato padrão para prestação de serviços administrativos e se posso ter acesso a ele antes de contratar os serviços.",
+      "categoria": "Documentação"
+    },
+    {
+      "mensagem": "Olá | Cecília, Blumenau - Preciso entender melhor a política de privacidade do escritório em relação aos dados pessoais dos clientes. Onde posso encontrar esse documento e quais informações são coletadas e como são utilizadas?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Anthony, Petrópolis - Tenho interesse em adquirir o software de gestão jurídica desenvolvido pelo escritório. Gostaria de saber os requisitos mínimos do sistema para instalação e se há um período de teste gratuito disponível.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Bom dia | Isadora, Uberaba - Gostaria de saber se o escritório oferece algum tipo de suporte técnico para o software de gestão jurídica e qual o horário de atendimento desse suporte.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Benjamin, Cascavel - Preciso agendar uma visita ao escritório para discutir a implementação de um novo sistema de gestão documental. Com quem devo entrar em contato para agendar essa visita?",
+      "categoria": "Agendamento"
+    },
+    {
+      "mensagem": "Olá | Maitê, Canoas - Gostaria de saber se o escritório possui um código de conduta para seus funcionários e se este documento é público.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Noah, Franca - Tenho interesse em participar do programa de voluntariado do escritório. Como posso me inscrever e quais as áreas de atuação disponíveis?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Liz, Pelotas - Gostaria de saber se o escritório oferece algum tipo de benefício para funcionários, como plano de saúde, vale alimentação e vale transporte.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Stella, Maringá - Preciso de informações sobre a política de cancelamento de serviços do escritório. Há algum prazo para solicitar o cancelamento e como é feito o reembolso?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Gael, Ribeirão das Neves - Gostaria de saber se o escritório oferece estágio para estudantes do ensino médio.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Valentina, Vitória - Gostaria de saber se o escritório oferece consultoria sobre a Lei Geral de Proteção de Dados (LGPD) e como posso agendar uma reunião para discutir a adequação da minha empresa à legislação.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Boa tarde | Heitor, Vila Velha - Tenho interesse em contratar o escritório para realizar uma auditoria interna relacionada à gestão de documentos. Gostaria de um orçamento detalhado, incluindo o escopo do trabalho, prazos e valores.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Olá | Alice, Sorocaba - Preciso de informações sobre a política de segurança da informação do escritório, especialmente em relação ao armazenamento e proteção de dados confidenciais dos clientes.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Theo, Blumenau - Tenho interesse em me tornar um palestrante convidado em um dos eventos promovidos pelo escritório. Com quem devo entrar em contato para apresentar minha proposta?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Laura, Londrina - Gostaria de saber se o escritório oferece algum tipo de programa de treinamento para seus funcionários sobre ética profissional e responsabilidade social.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Samuel, Joinville - Gostaria de saber se vocês estão contratando estagiário para a área jurídica.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Pedro Costa, Curitiba - Tenho interesse em contratar os serviços do escritório para um novo caso. Gostaria de agendar uma reunião para discutir a viabilidade, honorários e formas de pagamento. Qual a disponibilidade da agenda para a próxima semana?",
+      "categoria": "Dúvida Financeira"
+    },
+    {
+      "mensagem": "Olá | Beatriz, Caxias do Sul - Gostaria de saber se o escritório possui um programa de desenvolvimento de carreira para seus advogados e quais as oportunidades de crescimento profissional oferecidas.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Isaac, Campos dos Goytacazes - Gostaria de saber como o escritório realiza o controle de horas trabalhadas pelos advogados e como esse controle impacta na cobrança de honorários.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Cecília, Anápolis - Preciso entender melhor o processo de seleção para vagas de advogado júnior no escritório. Quais as etapas do processo e os critérios de avaliação?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Anthony, Petrópolis - Tenho interesse em propor uma parceria entre minha empresa de tecnologia e o escritório, visando o desenvolvimento de soluções inovadoras para a área jurídica. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Elisa, Porto Velho - Gostaria de saber se o escritório oferece algum tipo de desconto para ONGs e entidades sem fins lucrativos.",
+      "categoria": "Vendas de produtos"
+    },
+    {
+      "mensagem": "Boa tarde | Bernardo, Macapá - Preciso de informações sobre o procedimento para solicitar patrocínio do escritório para um evento beneficente.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Mariana, Rio Branco - Gostaria de saber se o escritório possui um programa de estágio voltado para estudantes de direito internacional.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Caio, Boa Vista - Tenho interesse em participar de um programa de mentoria oferecido pelo escritório. Quais as áreas de atuação disponíveis e como posso me inscrever?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Luiza, Palmas - Gostaria de saber se o escritório oferece algum tipo de treinamento para seus funcionários sobre o uso de novas tecnologias na área jurídica.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Arthur, Cuiabá - Preciso de informações sobre a política de reembolso de despesas de viagem para advogados em casos de atuação fora da cidade.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Sofia, Campo Grande - Gostaria de saber se o escritório possui um comitê de ética e qual o seu papel na condução das atividades do escritório.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Miguel, Teresina - Tenho interesse em apresentar uma proposta de parceria para o desenvolvimento de um aplicativo mobile para o escritório. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Isabela, São Luís - Gostaria de saber se o escritório oferece algum tipo de benefício para advogados que trabalham em regime de home office.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Rafael, Maceió - Preciso de informações sobre o procedimento para solicitar acesso aos arquivos digitais do escritório em casos de necessidade de consulta remota.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Lavínia, Aracaju - Gostaria de saber se o escritório possui um programa de compliance e quais as suas principais diretrizes.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Enrico, João Pessoa - Preciso de informações sobre a política de contratação de fornecedores do escritório, especialmente em relação aos critérios de seleção e avaliação.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Cecília, Natal - Gostaria de saber se o escritório oferece algum tipo de treinamento para seus funcionários sobre gestão do tempo e produtividade.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Henrique, Fortaleza - Tenho interesse em propor uma parceria para a realização de um evento conjunto sobre direito digital. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Clara, Recife - Gostaria de saber se o escritório possui um programa de incentivo à inovação e como os funcionários podem contribuir com novas ideias.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Pedro, Salvador - Preciso de informações sobre a política de uso de redes sociais pelos funcionários do escritório. Existem diretrizes específicas a serem seguidas?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Manuela, Curitiba - Gostaria de saber se o escritório realiza pesquisas de satisfação com seus clientes e como posso participar.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Gustavo, Porto Alegre - Tenho interesse em me candidatar a uma vaga de consultor jurídico no escritório. Onde posso encontrar as vagas disponíveis e como posso enviar meu currículo?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Isadora, Belo Horizonte - Gostaria de saber se o escritório possui um programa de responsabilidade social voltado para a comunidade local e como posso me envolver.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Benjamin, Brasília - Preciso de informações sobre a política de gestão de riscos do escritório. Quais os principais riscos mapeados e as medidas adotadas para mitigá-los?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Maitê, Goiânia - Gostaria de saber se o escritório oferece algum tipo de auxílio para advogados que desejam realizar cursos de pós-graduação ou especialização.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Noah, Manaus - Preciso de informações sobre o processo de avaliação de desempenho dos funcionários do escritório. Quais os critérios utilizados e a periodicidade das avaliações?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Liz, Belém - Gostaria de saber se o escritório possui um canal de comunicação interno para sugestões e reclamações dos funcionários.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Henry, Campinas - Tenho interesse em apresentar uma palestra sobre marketing jurídico para os advogados do escritório. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Stella, São Bernardo do Campo - Gostaria de saber se o escritório utiliza algum software de gestão de projetos e qual a sua metodologia de trabalho.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Gael, Santo André - Preciso de informações sobre a política de segurança patrimonial do escritório. Quais as medidas adotadas para garantir a segurança das instalações e dos bens?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Valentina, Osasco - Gostaria de saber se o escritório possui um programa de mentoria reversa, onde jovens profissionais podem compartilhar seus conhecimentos com os mais experientes.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Heitor, Jundiaí - Tenho interesse em propor uma parceria para a criação de um blog sobre direito e tecnologia. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Alice, Ribeirão Preto - Gostaria de saber se o escritório oferece algum tipo de benefício para advogados que possuem filhos pequenos, como creche ou auxílio-creche.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Theo, Uberlândia - Preciso de informações sobre a política de utilização de recursos tecnológicos do escritório, como computadores, softwares e dispositivos móveis.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Laura, Contagem - Gostaria de saber se o escritório possui um programa de desenvolvimento de liderança para advogados que desejam assumir cargos de gestão.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Samuel, Juiz de Fora - Preciso de informações sobre a política de remuneração e benefícios oferecida pelo escritório aos seus colaboradores.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Beatriz, Londrina - Gostaria de saber se o escritório promove ações de diversidade e inclusão e quais as suas principais iniciativas nesse sentido.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Isaac, Joinville - Tenho interesse em participar de um programa de job rotation dentro do escritório, para conhecer diferentes áreas de atuação. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Cecília, Caxias do Sul - Gostaria de saber se o escritório utiliza alguma metodologia ágil para a gestão de projetos e como ela é aplicada na prática.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Anthony, Campos dos Goytacazes - Preciso de informações sobre a política de propriedade intelectual do escritório, especialmente em relação à autoria de trabalhos desenvolvidos pelos advogados.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Elisa, Anápolis - Gostaria de saber se o escritório oferece algum tipo de suporte para advogados que estão iniciando suas carreiras, como mentoria ou treinamento.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Bernardo, Petrópolis - Tenho interesse em desenvolver um projeto de pesquisa em parceria com o escritório, na área de direito e novas tecnologias. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Mariana, Uberaba - Gostaria de saber se o escritório possui um código de ética para fornecedores e quais os seus principais princípios.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Caio, Cascavel - Preciso de informações sobre o processo de seleção de estagiários para a área administrativa do escritório. Quais as etapas do processo e os requisitos básicos?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Luiza, Canoas - Gostaria de saber se o escritório possui alguma política de incentivo à participação dos funcionários em eventos e congressos da área jurídica.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Sofia, Pelotas - Gostaria de saber se o escritório realiza avaliações periódicas do clima organizacional e como os funcionários podem contribuir com suas opiniões e sugestões.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Miguel, Ponta Grossa - Tenho interesse em propor uma parceria para a realização de webinars gratuitos sobre temas jurídicos de interesse da comunidade. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Isabela, Maringá - Gostaria de saber se o escritório possui um programa de reconhecimento e premiação para funcionários que se destacam por seu desempenho e contribuições.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Rafael, Ribeirão das Neves - Preciso de informações sobre a política de segurança de dados do escritório, em relação à proteção contra ataques cibernéticos e vazamento de informações.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Olá | Lavínia, Porto Velho - Gostaria de saber se o escritório possui um programa de voluntariado corporativo e como posso participar das ações sociais promovidas.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa noite | Enrico, Macapá - Tenho interesse em apresentar uma proposta de consultoria para a otimização dos processos administrativos do escritório. Com quem devo entrar em contato?",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Bom dia | Cecília, Rio Branco - Gostaria de saber se o escritório possui um plano de continuidade de negócios, para garantir a operação em situações de emergência ou desastre.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+      "mensagem": "Boa tarde | Henrique, Boa Vista - Preciso de informações sobre a política de gestão documental do escritório, especialmente em relação à digitalização, arquivamento e descarte de documentos físicos.",
+      "categoria": "Procedimentos internos"
+    },
+    {
+        "mensagem": "Boa tarde | Isabela Rodrigues, Brasília - Perdi o contrato de prestação de serviços que assinamos. Seria possível me enviar uma cópia digitalizada?",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Olá | Rafael Souza, Recife - Estou com dificuldades para acessar o portal de acompanhamento processual. Meu login e senha não estão funcionando. Poderiam me auxiliar?",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Olá | Camila Pinto, Guarulhos - Qual o procedimento para solicitar o cancelamento dos serviços contratados?",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Boa tarde | Sophia Oliveira, Natal - Gostaria de saber se há algum tipo de programa de fidelidade ou descontos para clientes recorrentes.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Saudações | Laura Lima, Uberlândia - Perdi o acesso ao sistema de boletos online. Como posso recuperá-lo?",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Olá | Lorenzo Pinto, Aracaju - Gostaria de saber se o escritório oferece algum tipo de seguro de responsabilidade civil profissional.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Saudações | Samuel Moraes, Joinville - Preciso de uma segunda via do contrato de prestação de serviços com as últimas alterações realizadas.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Boa tarde | Gael Oliveira, Aparecida de Goiânia - Gostaria de saber se o escritório oferece descontos para indicações de novos clientes.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Boa noite | Anthony Pereira, Campos dos Goytacazes - Gostaria de saber se o escritório trabalha com advocacia pro bono.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Boa tarde | Isaac Castro, Canoas - Gostaria de saber se o escritório emite nota fiscal eletrônica.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Olá | Rebeca Pinto, Cascavel - Tenho dúvidas sobre a política de privacidade do escritório em relação aos meus dados financeiros.",
+        "categoria": "Dúvida Financeira"
+    },
+    {
+        "mensagem": "Saudações | Maria Luiza Costa, Itaquaquecetuba - Quero saber se é possível receber as faturas por correio, ao invés de e-mail.",
+        "categoria": "Dúvida Financeira"
+    }
+  ]

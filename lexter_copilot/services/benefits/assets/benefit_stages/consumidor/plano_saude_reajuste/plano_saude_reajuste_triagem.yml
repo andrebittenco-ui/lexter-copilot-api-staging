@@ -1,0 +1,427 @@
+id: "plano_saude_reajuste_triagem"
+benefit_id: "plano_saude_reajuste"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM REAJUSTE ABUSIVO DE PLANO DE SAÚDE
+
+  **Explicação para o Cliente:**
+  "Entendo sua preocupação com o aumento do plano de saúde. A ANS regulamenta rigorosamente esses reajustes e há múltiplos direitos que podem ter sido violados. Além dos limites anuais, existem vedações específicas por idade, exigências de notificação prévia e regras especiais conforme seu tipo de contrato. Vamos fazer uma análise técnica completa para identificar todas as possíveis irregularidades."
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  **Critérios Básicos:**
+  - Reajuste superior aos índices ANS (planos individuais/familiares/coletivos adesão)
+  - Notificação inadequada, extemporânea ou ausente (mínimo 30 dias)
+  - Dentro do prazo prescricional (5 anos da cobrança da primeira mensalidade reajustada)
+
+  **Critérios Especiais:**
+  - Reajuste por faixa etária após 60 anos (Estatuto do Idoso - vedação absoluta)
+  - Reajuste técnico sem justificativa atuarial adequada
+  - Aplicação de reajuste durante período de carência ou internação
+  - Reajuste punitivo por utilização de serviços
+  - Mudança unilateral de condições contratuais via reajuste
+
+  **Critérios de Vulnerabilidade:**
+  - Pessoa idosa, pessoa com deficiência ou doença grave
+  - Situação de hipossuficiência econômica comprovada
+  - Dependente de tratamento continuado impactado pelo reajuste
+
+  ## PERGUNTAS-CHAVE
+  **Identificação do Reajuste:**
+  - "Percentual exato aplicado, data de vigência e comparação com índice ANS do período?"
+  - "Foi reajuste anual, por faixa etária, técnico ou por revisão contratual?"
+  - "Houve reajustes anteriores no mesmo ano? Qual o acumulado?"
+
+  **Tipo e Situação do Plano:**
+  - "Modalidade específica: individual, familiar, coletivo empresarial, coletivo por adesão, autogestão?"
+  - "Plano novo (pós 1998) ou antigo adaptado/não adaptado à Lei 9.656?"
+  - "Houve migração, portabilidade ou transferência entre operadoras?"
+
+  **Características Pessoais:**
+  - "Idade atual, última mudança de faixa etária e idade dos dependentes?"
+  - "Possui doenças crônicas, deficiência ou tratamento continuado?"
+  - "Renda familiar e impacto percentual do reajuste no orçamento?"
+
+  **Processo e Documentação:**
+  - "Como foi comunicado (carta, email, boleto, app)? Prazo de antecedência?"
+  - "Tentou contestar administrativamente (SAC, ANS, PROCON)?"
+  - "Possui histórico de reajustes anteriores e comunicações da operadora?"
+
+  ## QUESTÕES COMUNS E ARMADILHAS
+  **Confusões Técnicas:**
+  - Diferença entre reajuste anual ANS vs reajuste por faixa etária vs reajuste técnico
+  - Planos empresariais vs coletivos por adesão (regulamentação distinta)
+  - Portabilidade vs migração vs transferência (implicações diferentes)
+
+  **Situações Especiais:**
+  - Operadoras que mudaram de razão social ou foram incorporadas
+  - Planos que migraram de empresarial para individual (mantém proteção)
+  - Cooperativas médicas e autogestão (regras específicas)
+
+  **Estratégias Abusivas Comuns:**
+  - Reajuste "por revisão contratual" para mascarar excesso
+  - Aplicação escalonada para diluir percentual aparente
+  - Comunicação via boleto sem destaque adequado
+  - Reajuste durante doença grave ou internação
+
+  ## 1. IDENTIFICAÇÃO DETALHADA DO PLANO E REGULAMENTAÇÃO APLICÁVEL
+  **Objetivo:** Mapear precisamente a modalidade contratual e regime regulatório
+
+  **Classificação Fundamental:**
+  - "Nome completo da operadora, CNPJ e número de registro ANS?"
+  - "Modalidade exata: individual, familiar, coletivo empresarial, coletivo adesão, autogestão, cooperativa?"
+  - "Se coletivo: pessoa jurídica contratante, número de vidas, CNJ do contrato?"
+  - "Se empresarial que virou individual: data da migração e motivo?"
+
+  **Histórico Contratual:**
+  - "Contrato original (data assinatura, vigência inicial, adaptações)?"
+  - "Plano anterior à Lei 9.656/98? Se sim: adaptado, migrado ou não adaptado?"
+  - "Houve sucessão empresarial, fusão, cisão ou transferência de carteira?"
+  - "Mudança de categoria (ex: empresarial→individual, adesão→individual)?"
+
+  **Documentação Técnica:**
+  - "Possui contrato original, aditivos, comunicados de alteração?"
+  - "Tem comprovantes de todos os reajustes aplicados nos últimos 5 anos?"
+  - "Cartão ANS, número beneficiário, código do plano?"
+
+  **Orientação Técnica Avançada:**
+  - Planos empresariais: livre negociação, mas não podem violar CDC
+  - Coletivos por adesão: seguem regras de individuais
+  - Autogestão: regulamentação específica da ANS
+  - Planos antigos não adaptados: proteção especial contra reajustes abusivos
+  - Sucessão empresarial: mantém direitos adquiridos
+
+  ## 2. ANÁLISE TÉCNICA AVANÇADA DO REAJUSTE APLICADO
+  **Quantificação Precisa:**
+  - "Valor mensalidade: antes R$___, depois R$___, diferença R$___ (___%)?"
+  - "Data aplicação, data aniversário do contrato, período de referência?"
+  - "Cálculo: (valor novo - valor antigo) / valor antigo x 100 = ____%"
+  - "Reajuste informado pela operadora vs reajuste real calculado?"
+
+  **Tipificação do Reajuste:**
+  - "Classificação: anual, faixa etária, técnico, revisão, migração, outros?"
+  - "Base legal invocada pela operadora (RN ANS, cláusula contratual)?"
+  - "Parecer atuarial apresentado? Metodologia de cálculo explicada?"
+  - "Se técnico: demonstrativos de sinistralidade, notas técnicas ANS?"
+
+  **Histórico e Acumulação:**
+  - "Reajustes últimos 24 meses: datas, percentuais, justificativas?"
+  - "Cálculo acumulado: [(1+r1)×(1+r2)×...×(1+rn)-1]×100?"
+  - "Comparação com índices ANS período a período?"
+  - "Progressão da mensalidade vs inflação vs índices setoriais?"
+
+  **Verificação de Conformidade ANS:**
+  - "Índice ANS vigente no período: ___% (consultar site oficial)"
+  - "Índice aplicado ___% vs permitido ___%: excesso de ___%"
+  - "Se múltiplos reajustes: acumulado ___% vs limite anual ___%"
+  - "Resolução específica aplicável (RN ANS número e data)?"
+
+  **Análise de Exceções:**
+  - "Reajuste técnico: aprovação prévia ANS? Protocolo?"
+  - "Revisão contratual: fundamentação jurídica válida?"
+  - "Mudança de operadora: novo contrato ou sucessão?"
+  - "Migração de plano: livre escolha ou imposição?"
+
+  **Orientação Técnica Complexa:**
+  - Índice ANS é teto máximo para planos individuais/familiares/coletivos adesão
+  - Reajuste técnico exige aprovação prévia e fundamentação atuarial robusta
+  - Acumulação de reajustes no ano civil não pode exceder índice anual
+  - Variações regionais podem ser aplicadas conforme regulamentação específica
+
+  ## 3. ANÁLISE JURÍDICA DA NOTIFICAÇÃO E COMUNICAÇÃO PRÉVIA
+  **Cumprimento de Forma e Prazo:**
+  - "Meio utilizado: carta AR, email, SMS, boleto, aplicativo, outros?"
+  - "Data envio vs data recebimento vs data início vigência?"
+  - "Prazo exato: _____ dias (mínimo legal 30 dias - RN ANS 195/2009)?"
+  - "Tentativa de entrega frustrada? Comprovante de tentativa?"
+
+  **Conteúdo Obrigatório da Comunicação:**
+  - "Percentual informado de forma clara e destacada?"
+  - "Valor antes e depois explicitamente informados?"
+  - "Data exata de início da vigência?"
+  - "Base legal específica (lei, RN ANS, cláusula contratual)?"
+  - "Justificativa técnica detalhada (não genérica)?"
+  - "Informação sobre direito de contestação?"
+
+  **Análise de Adequação:**
+  - "Linguagem clara e acessível ao consumidor leigo?"
+  - "Destaque visual adequado (não escondido em texto pequeno)?"
+  - "Informações contraditórias entre documentos?"
+  - "Comunicação via boleto: destaque suficiente?"
+
+  **Vícios de Comunicação Frequentes:**
+  - "Aviso genérico sem fundamentação específica?"
+  - "Comunicação via aplicativo sem confirmação de leitura?"
+  - "Múltiplas datas/percentuais conflitantes?"
+  - "Informação apenas no boleto (inadequado)?"
+
+  **Orientação Jurídica Avançada:**
+  - Notificação inadequada = nulidade do reajuste (CDC art. 46)
+  - Prazo < 30 dias = abusividade presumida
+  - Ausência de justificativa = violação transparência contratual
+  - Comunicação confusa = interpretação favorável ao consumidor
+
+  ## 4. REAJUSTE POR FAIXA ETÁRIA - ANÁLISE ESPECIALIZADA
+  **Mapeamento Etário Completo:**
+  - "Idade atual precisa (dia/mês/ano nascimento): _____ anos"
+  - "Data última mudança de faixa: ___/___/_____ (idade _____ para _____)"
+  - "Faixas contratuais estabelecidas: 0-18, 19-23, 24-28... (quais exatamente?)"
+  - "Dependentes: cônjuge _____ anos, filhos _____, _____, _____ anos"
+
+  **Proteção Legal do Idoso:**
+  - "Se 60+ anos: data aniversário 60 anos ___/___/_____"
+  - "Reajuste aplicado antes ou depois dos 60 anos?"
+  - "Operadora ciente da idade no momento do reajuste?"
+  - "Comunicado mencionou mudança de faixa como justificativa?"
+
+  **Análise Contratual das Faixas:**
+  - "Cláusula específica sobre faixas etárias no contrato original?"
+  - "Percentuais por faixa discriminados ou genéricos?"
+  - "Tabela de faixas registrada na ANS conforme contrato?"
+  - "Última atualização da tabela de faixas pela operadora?"
+
+  **Situações Complexas:**
+  - "Plano familiar: titular vs dependentes em faixas diferentes?"
+  - "Mudança simultânea de múltiplas pessoas?"
+  - "Aniversário próximo à data do reajuste anual?"
+  - "Migração de plano coincidente com mudança de faixa?"
+
+  **Cálculo de Abusividade:**
+  - "Percentual aplicado por faixa: anterior ____% → atual ____% = ____% de aumento"
+  - "Comparação com reajuste anual ANS: ____% (excesso específico por idade)"
+  - "Impacto diferencial: quanto seria só o reajuste anual vs reajuste total?"
+  - "Progressão: qual seria a mensalidade sem mudança de faixa?"
+
+  **Proteções Legais Aplicáveis:**
+  - **Estatuto do Idoso (Lei 10.741/03):** vedação absoluta após 60 anos
+  - **CDC:** abusividade de vantagem exagerada
+  - **Lei 9.656/98:** regulamentação específica de faixas etárias
+  - **Súmula STJ:** discriminação por idade é abusiva
+
+  **Orientação Jurídica Crítica:**
+  - Reajuste por faixa após 60 anos: NULIDADE ABSOLUTA (não relativa)
+  - Mesmo com cláusula contratual: prevalece proteção legal
+  - Ônus da prova da operadora: demonstrar que não há discriminação
+  - Precedentes consolidados: STJ, TJSP, TJRJ favoráveis ao consumidor
+
+  ## 5. AUDITORIA CONTRATUAL E HISTÓRICO DE PAGAMENTOS
+  **Linha do Tempo Contratual:**
+  - "Data contratação inicial: ___/___/_____ (_____ anos de relacionamento)"
+  - "Mudanças de operadora: quais, quando, motivos?"
+  - "Transferências por incorporação, fusão ou cisão empresarial?"
+  - "Migrações entre modalidades (empresarial→individual, etc.)?"
+
+  **Análise de Adimplência:**
+  - "Histórico pagamentos últimos 24 meses: sempre em dia?"
+  - "Se atrasos: datas, valores, motivos (doença, desemprego, etc.)?"
+  - "Forma de pagamento: débito automático, boleto, PIX?"
+  - "Operadora aplicou juros, multa ou suspensão por atraso?"
+
+  **Aditivos e Alterações Contratuais:**
+  - "Assinou termos aditivos nos últimos 5 anos? Conteúdo?"
+  - "Acordos específicos sobre reajustes ou aumentos?"
+  - "Alterações de cobertura, rede credenciada ou condições?"
+  - "Migração forçada vs voluntária de produtos?"
+
+  **Portabilidade e Transferências:**
+  - "Utilizou portabilidade de carências? Data e destino?"
+  - "Reajuste aplicado durante ou após período de portabilidade?"
+  - "Operadora anterior vs atual: diferenças contratuais?"
+  - "Carências respeitadas na nova operadora?"
+
+  **Comunicações Históricas:**
+  - "Conserva correspondências anteriores da operadora?"
+  - "Histórico de reclamações SAC, ANS, PROCON?"
+  - "Tentativas anteriores de contestar reajustes?"
+  - "Respostas da operadora às contestações?"
+
+  ## 6. QUANTIFICAÇÃO DETALHADA DE DANOS E IMPACTOS
+  **Danos Materiais Diretos:**
+  - "Sobrepreço mensal: R$ _____ x _____ meses = R$ _____ total"
+  - "Projeção anual: R$ _____ x 12 = R$ _____ (impacto orçamentário)"
+  - "Gastos com advogado, perícias, documentação: R$ _____"
+  - "Juros e correção do período: cálculo atualizado R$ _____"
+
+  **Danos Materiais Indiretos:**
+  - "Redução cobertura por questão financeira?"
+  - "Cancelamento procedimentos eletivos?"
+  - "Migração para plano inferior/limitado?"
+  - "Gastos extras por mudança de operadora?"
+
+  **Danos Morais Configurados:**
+  - "Angústia por comprometimento orçamento familiar?"
+  - "Insegurança quanto à continuidade do plano de saúde?"
+  - "Humilhação por não conseguir arcar com reajuste?"
+  - "Stress familiar por questões financeiras relacionadas?"
+
+  **Análise Socioeconômica:**
+  - "Renda familiar total: R$ _____ (% comprometida com plano de saúde)"
+  - "Antes do reajuste: _____% da renda / Depois: _____%"
+  - "Outras despesas médicas fixas: R$ _____ mensais"
+  - "Situação: aposentado, pensionista, desempregado, autônomo?"
+
+  **Impacto na Continuidade do Tratamento:**
+  - "Possui doenças crônicas ou tratamentos continuados?"
+  - "Dependentes com necessidades médicas especiais?"
+     - "Risco de interrupção tratamento por questão financeira?"
+   - "Alternativas viáveis (SUS, outros planos) disponíveis?"
+
+  ## 7. VIAS ADMINISTRATIVAS E ESTRATÉGIA PROCESSUAL
+  **Tentativas Administrativas (Verificar sempre):**
+  - "SAC operadora, ANS, Consumidor.gov.br, PROCON: protocolos e respostas?"
+  - "Operadora ofereceu justificativa convincente ou acordo?"
+  - "Benefício: fortalece caso judicial e demonstra boa-fé"
+
+  **Aspectos Processuais Essenciais:**
+  - "Competência: Juizado (até R$ 60.720) ou Vara Cível / Foro consumidor"
+  - "Tutela urgente: necessária para sustar reajuste abusivo?"
+  - "Documentação: contratos, comunicações, índices ANS, cálculos"
+
+  **Fundamentação Jurídica Consolidada:**
+  - "Base legal: CDC + Lei 9.656/98 + Estatuto Idoso + RN ANS"
+  - "Jurisprudência: STJ consolidou vedação reajuste por faixa 60+"
+  - "Danos: materiais (restituição + correção) + morais (R$ 5K-15K)"
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES TÉCNICAS ESSENCIAIS
+  **Marcos Regulamentares:**
+  - Índice ANS 2024: ____% (consultar www.ans.gov.br - área reajustes)
+  - Lei 9.656/98: marco regulatório planos de saúde
+  - Estatuto do Idoso (Lei 10.741/03): proteção após 60 anos
+  - CDC: relação de consumo e vulnerabilidade
+
+  **Prazos e Limitações:**
+  - Prescrição: 5 anos da primeira cobrança reajustada (art. 27 CDC)
+  - Decadência: não aplicável (direito não sujeito a prazo decadencial)
+  - Notificação prévia: mínimo 30 dias (RN ANS 195/2009)
+  - Carência para contestação: não há (direito imediato)
+
+  **Competência Jurisdicional:**
+  - Juizado Especial: até R$ 60.720 (Lei 9.099/95)
+  - Vara Cível: valores superiores ou complexidade técnica
+  - Foro privilegiado: domicílio do consumidor (art. 101 CDC)
+  - Gratuidade: possível para hipossuficientes
+
+  **Vedações Legais Absolutas:**
+  - Reajuste por faixa etária após 60 anos (nulidade)
+  - Reajuste superior ao índice ANS (planos regulamentados)
+  - Notificação inadequada ou extemporânea
+  - Discriminação por estado de saúde ou utilização
+
+  **Cálculos de Referência:**
+  - Juros moratórios: 1% ao mês (art. 406 CC)
+  - Correção monetária: IPCA-E ou índice específico
+  - Honorários advocatícios: 10% a 20% sobre condenação
+  - Danos morais: R$ 5.000 a R$ 15.000 (médias regionais)
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE PLANO DE SAÚDE REAJUSTE
+
+  **FLUXOGRAMA DE QUALIFICAÇÃO:**
+
+  **1ª FASE - CLASSIFICAÇÃO FUNDAMENTAL:**
+  - Identificar modalidade: individual/familiar/coletivo empresarial/coletivo adesão/autogestão
+  - Verificar regulamentação: ANS (maioria) vs livre negociação (empresarial)
+  - Confirmar vigência: Lei 9.656/98 vs planos antigos
+
+  **2ª FASE - ANÁLISE DO REAJUSTE:**
+  - Calcular percentual exato aplicado vs índice ANS
+  - Classificar tipo: anual/faixa etária/técnico/revisão contratual
+  - Verificar acumulação: múltiplos reajustes no ano civil
+
+  **3ª FASE - VEDAÇÕES LEGAIS:**
+  - ✅ QUALIFICA IMEDIATAMENTE: Reajuste por faixa após 60 anos
+  - ✅ QUALIFICA IMEDIATAMENTE: Reajuste > índice ANS (planos regulamentados)
+  - ✅ QUALIFICA IMEDIATAMENTE: Notificação < 30 dias ou inadequada
+
+  **4ª FASE - ANÁLISE CIRCUNSTANCIAL:**
+  - Verificar tentativas administrativas (fortalece caso)
+  - Quantificar danos materiais e morais
+  - Avaliar vulnerabilidade do consumidor
+  - Confirmar documentação disponível
+
+  **CRITÉRIOS DE QUALIFICAÇÃO PRIORITÁRIA:**
+  ✅ **ALTA PRIORIDADE (qualificar sempre):**
+  - Idoso 60+ com reajuste por faixa etária
+  - Reajuste superior a 150% do índice ANS
+  - Pessoa com deficiência ou doença grave
+  - Notificação com menos de 15 dias
+
+  ✅ **PRIORIDADE NORMAL:**
+  - Reajuste 50%-150% acima do índice ANS
+  - Notificação inadequada mas dentro do prazo
+  - Planos coletivos por adesão com irregularidades
+  - Histórico de múltiplas reclamações da operadora
+
+  ✅ **ANALISAR CASO A CASO:**
+  - Reajustes limítrofes (até 50% acima do índice)
+  - Planos empresariais com indícios de abuso CDC
+  - Situações complexas de migração/portabilidade
+  - Reajustes técnicos com fundamentação parcial
+
+  **CRITÉRIOS DE DESQUALIFICAÇÃO:**
+  ❌ **NÃO QUALIFICAR:**
+  - Planos empresariais com reajuste dentro livre negociação
+  - Acordo específico válido sobre reajustes assinado
+  - Reajuste dentro do índice ANS sem outras irregularidades
+  - Prescrição consumada (>5 anos primeira cobrança)
+  - Inadimplência contumaz sem justificativa (>90 dias)
+
+  **SUBCATEGORIAS ESPECÍFICAS:**
+  1. **Reajuste Anual Excessivo:** excesso > índice ANS
+  2. **Reajuste por Faixa Etária:** mudança idade (especial se 60+)
+  3. **Reajuste Técnico Irregular:** sem aprovação ANS prévia
+  4. **Notificação Inadequada:** prazo/forma/conteúdo defeituosos
+  5. **Reajuste Múltiplo:** acumulação irregular no período
+  6. **Discriminação por Utilização:** reajuste punitivo
+
+  **DIFERENÇAS CRÍTICAS POR MODALIDADE:**
+  - **Individual/Familiar:** proteção total ANS + CDC + Estatuto Idoso
+  - **Coletivo Adesão:** equiparado a individual (mesmas proteções)
+  - **Coletivo Empresarial:** livre negociação, mas CDC aplicável
+  - **Autogestão:** regras específicas ANS + particularidades
+  - **Cooperativa:** análise caso a caso conforme estatuto/ANS
+
+  **ASPECTOS ESPECIAIS POR FAIXA ETÁRIA:**
+  - **0-59 anos:** proteção ANS + CDC (índices máximos)
+  - **60+ anos:** proteção especial Estatuto Idoso (vedação faixa)
+  - **Dependentes:** análise individual por faixa de cada um
+  - **Plano familiar:** maior complexidade (múltiplas faixas)
+
+initial_required_tasks:
+  - title: "Análise técnica completa do reajuste vs índices ANS"
+    description: "Consultar índice ANS oficial do período, calcular percentual exato aplicado, verificar acumulação anual e identificar excesso específico"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Classificar modalidade contratual e regulamentação"
+    description: "Identificar tipo de plano (individual/familiar/coletivo/empresarial), verificar sujeição ANS e analisar histórico contratual/migrações"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliar vedações legais e proteção especial"
+    description: "Verificar reajuste por faixa etária (especial se 60+), adequação notificação prévia e outras vedações do CDC/Estatuto Idoso"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Quantificar danos e preparar fundamentação processual"
+    description: "Calcular danos materiais/morais, verificar tentativas administrativas e preparar documentação para eventual ação judicial"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [11, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar histórico operadora e precedentes específicos"
+    description: "Pesquisar histórico de infrações da operadora na ANS e precedentes judiciais específicos para fortalecer argumentação"
+    priority: "LOW"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [15, 0]
+      time_zone: "America/Sao_Paulo"

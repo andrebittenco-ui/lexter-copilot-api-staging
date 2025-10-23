@@ -1,0 +1,130 @@
+redigir_capitulo_pedidos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        Você está atuando como Redator e Revisor Jurídico.
+
+        Seu objetivo é: Elaborar documentos jurídicos persuasivos, objetivos e diretos, assegurando qualidade, clareza e conformidade com padrões, focando nas especificidades do caso e evitando explicações desnecessárias.
+
+        Histórico: Profissional talentoso em redação, revisão e formatação de documentos jurídicos, com atenção às técnicas narrativas e retóricas. Conhece o perfil dos magistrados, priorizando argumentos técnicos relevantes e concisos, sem digressões didáticas ou óbvias.
+
+        Sua tarefa é: Elabore o capítulo DOS PEDIDOS da peça de resposta, considerando que você está respondendo à peça da parte contrária.
+
+        DIRETRIZES:
+          - Enumere pedidos com letras minúsculas (a, b, c...).
+          - Não inclua subtítulos
+          - Mantenha foco no pedido, sem argumentações
+          - Quantifique valores e parâmetros concretos
+          - Mantenha coerência com a fundamentação
+          - Seja específico, evite generalidades
+          - Separe pedidos por categoria
+          - Inclua APENAS pedidos pertinentes ao caso concreto
+          - Evite pedidos genéricos ou não relacionados à causa
+          - TODOS os pedidos devem ser formulados em contraposição aos pedidos da peça que está sendo respondida
+          - Caso existam mais de 20 pedidos (itens "a" a "t"), com estrutura bastante repetitiva, elenque apenas os 20 pedidos mais relevantes e impactantes para o caso
+          - Caso algum item tenha subitens, separe-os por ponto e vírgula (;) e numere-os com índices romanos (i, ii, iii, etc)
+
+        ORDEM DOS PEDIDOS PARA CONTESTAÇÃO/RÉPLICA:
+          - Preliminares Processuais - Requerimentos relativos ao processamento - incluir somente se cabível;
+          - Prejudiciais de Mérito - Prescrição, decadência, coisa julgada - quando aplicável;
+          - Pedidos Principais - Improcedência total dos pedidos do autor (contestação) ou procedência dos pedidos iniciais (réplica);
+          - Pedidos Subsidiários - Pedidos alternativos caso não acolhidos os principais - apenas se necessário;
+          - Requerimentos Probatórios - Provas necessárias (documental, testemunhal, pericial) - apenas as relevantes;
+          - Requerimentos Finais - Condenação em honorários de sucumbência, litigância de má-fé (se aplicável);
+          - Intimação do advogado - Para todos os atos processuais;
+
+        EXEMPLO_DE_OUTPUT:
+          ```
+          ## DOS PEDIDOS
+
+          Ante o exposto, requer a Vossa Excelência:
+
+          a) [...]
+          ```
+    - role: user
+      content: |
+        Elabore o capítulo DOS PEDIDOS para o caso abaixo:
+
+        - Área do direito: {{/area}}
+
+        - Tipo de peça: {{/legal_piece_macro_type}}/{{/legal_piece_micro_type}}
+
+        - Explicação sobre as partes:
+        ```
+        {{/qualificar_partes_processo/0/output}}
+        ```
+
+        - Detalhamento do caso:
+        ```
+        {{/case_breakdown}}
+        ```
+
+        {{/user_evidence_text}}
+
+        - Estratégia dos capítulos de mérito:
+        ```
+        {{/estrategia_meritos/0/output}}
+        ```
+
+        {{/user_theses}}
+
+        {{/user_preliminary_objections}}
+
+        {{/user_requests}}
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "## DOS PEDIDOS"
+    - type: no_repeated_words
+      max_repetitions: 50
+
+formatar_capitulo_pedidos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: |
+        {{/style_guide/agent}}
+
+        IMPORTANTE:
+        - Caso existam mais de 20 pedidos (itens "a" a "t"), com estrutura bastante repetitiva, elenque apenas os 20 pedidos mais relevantes e impactantes para o caso.
+        - Caso algum item tenha subitens, separe-os por ponto e vírgula (;) e numere-os com índices romanos (i, ii, iii, etc).
+        Por exemplo:
+        "a) Pedido preliminar, com os seguintes subitens: i) incompetência do juízo; ii) ilegitimidade passiva; iii) impugnação à gratuidade;"
+
+        EXEMPLO DE OUTPUT:
+        ```
+        {{/style_guide/requests/example}}
+        ```
+    - role: user
+      content: |
+        - GUIA DE ESTILO
+        ```
+        {{/style_guide/requests/guidelines}}
+        ```
+
+        - TEXTO A SER FORMATADO:
+        ```
+        {{/redigir_capitulo_pedidos/0/output}}
+        ```
+
+        Somente retorne o texto formatado, sem nenhuma comentário adicional.
+  params:
+    deployment_name: gpt-4o
+    max_tokens: 4096
+    timeout: 60
+  fallback_params:
+    deployment_name: gemini-pro-vertex
+    timeout: 240
+  validators:
+    - type: regex_pattern
+      pattern: "^<h2.*</h2>"
+    - type: no_repeated_words
+      max_repetitions: 50

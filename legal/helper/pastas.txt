@@ -1,0 +1,28 @@
+PASTA QUE GERA PETICAO INICIAL
+lexter_copilot/agents_v2/pieces/agnostic_complaint/v12
+├── config
+│   ├── agents.yaml
+│   ├── conectivos_custom.yaml
+│   ├── conectivos_por_tipo_paragrafo.yaml
+│   ├── conectivos.yaml
+│   ├── merits_order.yaml
+│   ├── merits_strategy_example.yaml
+│   ├── style_guide.yaml
+│   ├── tasks_content_fixers.yaml
+│   ├── tasks_enderecamento_qa.yaml
+│   ├── tasks_enderecamento.yaml
+│   ├── tasks_fatos_qa.yaml
+│   ├── tasks_fatos.yaml
+│   ├── tasks_meritos_qa.yaml
+│   ├── tasks_meritos.yaml
+│   ├── tasks_pedidos_qa.yaml
+│   ├── tasks_pedidos.yaml
+│   ├── tasks_preparacao_qa.yaml
+│   ├── tasks_preparacao.yaml
+│   ├── tasks_qa.yaml
+│   ├── tipos_de_paragrafo.yaml
+│   └── vade_mecum.yaml
+├── __init__.py
+├── __pycache__
+│   └── __init__.cpython-310.pyc
+└── README.md

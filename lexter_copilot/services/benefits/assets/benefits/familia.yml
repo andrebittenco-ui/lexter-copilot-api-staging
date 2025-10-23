@@ -1,0 +1,6 @@
+divorcio_consensual:
+  id: "divorcio_consensual"
+  name: "Divórcio Consensual Extrajudicial"
+  description: "Procedimento de divórcio consensual realizado em cartório, sem necessidade de ação judicial, quando há acordo entre as partes."
+  category: "familia"
+  first_benefit_stage_id: "divorcio_consensual_triagem"

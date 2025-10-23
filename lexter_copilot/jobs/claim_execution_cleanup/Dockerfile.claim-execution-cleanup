@@ -1,0 +1,15 @@
+FROM amazon/aws-lambda-python:3.10
+LABEL maintainer="lucas@lexter.ai"
+
+RUN yes | yum groupinstall 'Development Tools'
+RUN yes | yum install git mesa-libGL ffmpeg
+
+ENV PYTHONPATH=./
+RUN python -m pip install --upgrade pip
+
+COPY ./requirements_main.txt ./requirements_main.txt
+RUN pip install -r ./requirements_main.txt
+
+COPY ./lexter_copilot ./lexter_copilot
+
+CMD ["lexter_copilot.jobs.claim_execution_cleanup.lambda_handler.handler"]

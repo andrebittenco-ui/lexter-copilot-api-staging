@@ -1,0 +1,117 @@
+users:
+- display_name: Alessandra Koga
+  id: U077NJJKRDJ
+  name: alessandra.koga
+  real_name: Alessandra Koga
+- display_name: Alexandre Naressi
+  id: U07948A4UER
+  name: alexandre
+  real_name: Alexandre Naressi
+- display_name: Andre
+  id: U027G06TMR7
+  name: andre.monteiro
+  real_name: Andre Monteiro
+- display_name: "D\xE9bora Costa"
+  id: U0799KWM23E
+  name: debora.costa
+  real_name: "D\xE9bora Costa"
+- display_name: Fellipe Hoffmann
+  id: U0799KX76BW
+  name: fellipe.hoffmann
+  real_name: Fellipe Hoffmann
+- display_name: Guilherme Delai
+  id: U018Z38DTV3
+  name: guilherme
+  real_name: Guilherme Delai
+- display_name: Gustavo
+  id: U01TWUT7MU5
+  name: gustavo.chiquitto
+  real_name: Gustavo
+- display_name: Igor R. Romanelli
+  id: U01G32M6ENR
+  name: igor.romanelli
+  real_name: Igor R. Romanelli
+- display_name: Ivan Alvarenga
+  id: U06C6JXJT1V
+  name: ivan.alvarenga
+  real_name: Ivan Alvarenga
+- display_name: Jahara
+  id: U0190E61TD0
+  name: jahara
+  real_name: Pedro Jahara
+- display_name: Jean Peguim
+  id: U0196KNAHS8
+  name: jean
+  real_name: Jean Peguim
+- display_name: Jennifer
+  id: U0678N4DP39
+  name: jennifer.tinti
+  real_name: Jennifer
+- display_name: Layla Sumer
+  id: U03TCRTRD54
+  name: layla.sumer
+  real_name: Layla Sumer
+- display_name: Lucas
+  id: U018TN3KKRC
+  name: lucas
+  real_name: Lucas Kawazoi
+- display_name: Morello (Bota)
+  id: U07D4015DK3
+  name: lucas.morello
+  real_name: Lucas Morello
+- display_name: Antigo (Lucas Morello)
+  id: U06DLLSNMQV
+  name: lucas953
+  real_name: Antigo (Lucas Morello)
+- display_name: Pesse
+  id: U06M35R9JCX
+  name: marcelo.pesse
+  real_name: Marcelo Pesse
+- display_name: Marco Brefere
+  id: U03U95LKSL8
+  name: marco.brefere
+  real_name: "Marco Ant\xF4nio Massabni Brefere"
+- display_name: Pedro Calderon
+  id: U019Q9DAN0G
+  name: pedro
+  real_name: Pedro Calderon
+- display_name: Rafael Almeida
+  id: U06KXMN4JF7
+  name: rafael.almeida
+  real_name: Rafael Almeida
+- display_name: Rafaella Monjian
+  id: U0225L7ENSF
+  name: rafaella.costa
+  real_name: Rafaella Monjian
+- display_name: Rodrigo Campos
+  id: U040GNPNLF7
+  name: rodrigo.campos
+  real_name: Rodrigo Fustinoni Campos
+- display_name: Rodrigo GN
+  id: U06C6JX7B2B
+  name: rodrigo.goncalves
+  real_name: "Rodrigo Gon\xE7alves do Nascimento"
+- display_name: "R\xF4mulo Filho"
+  id: U06R93QFSNS
+  name: romulo.freire
+  real_name: "R\xF4mulo Filho"
+- display_name: Slackbot
+  id: USLACKBOT
+  name: slackbot
+  real_name: Slackbot
+- display_name: "Thayn\xE1 Barroso"
+  id: U07GW6E39K8
+  name: thayna.rocha
+  real_name: "Thayn\xE1 Barroso"
+- display_name: Matuki
+  id: U03CDPMJA5D
+  name: thiago.matuki
+  real_name: Thiago Matuki
+- display_name: Thiago Eiji Matumoto
+  id: U07PVCPFUBH
+  name: thiago.matumoto
+  real_name: Thiago Eiji Matumoto
+- display_name: Victor
+  id: U07F3ASPVLK
+  name: victor.gomes
+  real_name: Victor Gomes

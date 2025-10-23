@@ -1,0 +1,159 @@
+id: "plano_saude_negativa_triagem"
+benefit_id: "plano_saude_negativa"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  **ROTEIRO PARA TRIAGEM NEGATIVA DE PLANO DE SAÚDE**
+
+  **Explicação para o Cliente:**
+  "Entendo sua frustração com a negativa do plano de saúde. É seu direito ter acesso aos procedimentos cobertos. Vamos analisar sua situação para verificar se essa negativa é injustificada e se podemos buscar seus direitos na Justiça."
+
+  **CRITÉRIOS DE ELEGIBILIDADE:**
+  - Plano ativo e adimplente (pequeno atraso por doença/desemprego é aceitável)
+  - Procedimento do Rol ANS ou coberto contratualmente
+  - Prescrição médica adequada com CID e justificativa clara
+  - Negativa formal por escrito da operadora
+  - Carências cumpridas (exceto urgência/emergência máximo 24h)
+  - Dentro do prazo prescricional (5 anos)
+  - Sem quitação/acordo específico assinado
+  - Sem autorização posterior válida
+
+  **PERGUNTAS-CHAVE PARA TRIAGEM RÁPIDA:**
+  - "Qual procedimento foi negado e qual a justificativa da operadora?"
+  - "Seu plano está em dia? Há quanto tempo você o possui?"
+  - "Tem negativa por escrito e prescrição médica completa?"
+  - "É urgência/emergência ou procedimento eletivo?"
+  - "Já tentou resolver com a operadora, ANS ou Consumidor.gov.br?"
+
+  **QUESTÕES ELIMINATÓRIAS COMUNS:**
+  - **Carência não cumprida:** Verificar se é urgência (máximo 24h) ou procedimento eletivo (180 dias)
+  - **Plano inadimplente:** Atraso superior a 60 dias pode justificar suspensão
+  - **Procedimento não coberto:** Conferir Rol ANS e exclusões contratuais válidas
+  - **Acordo já assinado:** Analisar se é específico para esta negativa
+  - **Processo em andamento:** Verificar litispendência sobre mesma negativa
+
+  ## 1. SITUAÇÃO DO PLANO E ELEGIBILIDADE BÁSICA
+  **Verificações obrigatórias:**
+  - "Operadora, tipo de plano (individual/empresarial/familiar) e tempo como beneficiário?"
+  - "Plano em dia? Se atraso, motivo e prazo?"
+  - "É titular ou dependente? Houve mudanças contratuais recentes?"
+
+  **Explicação ao cliente:** "Planos empresariais têm regras especiais. Pequenos atrasos por motivo justificado não impedem direitos em urgências."
+
+  ## 2. DETALHES DO PROCEDIMENTO E PRESCRIÇÃO MÉDICA
+  **Identificação completa:**
+  - "Procedimento específico negado (nome técnico, código se souber)?"
+  - "Especialidade médica, urgência (emergência/eletivo) e valor aproximado?"
+  - "Relatório médico com CID, sintomas e justificativa detalhada?"
+  - "Médico credenciado? Hospital/clínica credenciados?"
+
+  **Orientação técnica:** Urgência/emergência não pode ter carência >24h. CID é fundamental. Procedimentos do Rol ANS são obrigatórios.
+
+  ## 3. ANÁLISE DA NEGATIVA E TENTATIVAS DE RESOLUÇÃO
+  **Documentação da negativa:**
+  - "Negativa por escrito (carta/e-mail/app)? Justificativa específica?"
+  - "Citaram artigo contratual ou código? Foi análise automática ou humana?"
+  - "Tentou contestar? Ofereceram alternativa?"
+
+  **Vias administrativas tentadas:**
+  - "SAC da operadora, ANS, Consumidor.gov.br, PROCON?"
+  - "Protocolos guardados? Prazos de resposta cumpridos?"
+
+  **Explicação ao cliente:** "Negativas genéricas sem fundamentação específica são irregulares. Via administrativa fortalece o caso judicial."
+
+  ## 4. URGÊNCIA MÉDICA E IMPACTOS
+  **Avaliação de urgência:**
+  - "Prazo médico recomendado? Risco de agravamento?"
+  - "Sintomas atuais? Janela terapêutica específica?"
+  - "Conseguiria pagar particular? Alternativa pelo SUS?"
+
+  **Danos identificados:**
+  - "Gastos extras (consultas, medicamentos, deslocamento)?"
+  - "Impacto emocional (ansiedade, humilhação, sofrimento)?"
+  - "Agravamento de saúde por demora?"
+
+  **Orientação técnica:** Urgência justifica tutela judicial. Danos morais são automáticos (in re ipsa) em negativas injustificadas.
+
+  ## 5. IMPEDIMENTOS E SITUAÇÕES ESPECIAIS
+  **Verificação de impedimentos:**
+  - "Acordos/quitações assinados sobre esta negativa?"
+  - "Processos judiciais em andamento com a operadora?"
+  - "Carências em aberto quando solicitou o procedimento?"
+
+  **Situações especiais:**
+  - "Idoso (60+), criança, grávida, doença crônica?"
+  - "Cirurgia reparadora, reprodução assistida, psiquiatria?"
+  - "Plano especial (executivo), coparticipação?"
+
+  **Explicação ao cliente:** "Idosos e crianças têm proteção especial. Doenças graves podem flexibilizar carências."
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM
+
+  **FLUXO DE QUALIFICAÇÃO:**
+  1. **Pré-requisitos básicos:** Plano ativo + negativa formal + prescrição médica
+  2. **Cobertura obrigatória:** Verificar Rol ANS + exclusões contratuais
+  3. **Carências cumpridas:** 24h (urgência) / 180 dias (eletivo) / 300 dias (odonto)
+  4. **Impedimentos:** Acordos + processos + prescrição (5 anos)
+  5. **Viabilidade:** Perspectiva de êxito + danos configurados
+
+  **CRITÉRIOS DE QUALIFICAÇÃO:**
+  ✅ Negativa injustificada de procedimento obrigatório
+  ✅ Plano adimplente e carências cumpridas
+  ✅ Prescrição médica clara e necessária
+  ✅ Sem impedimentos legais
+  ✅ Danos morais/materiais configurados
+
+  **CRITÉRIOS DE DESQUALIFICAÇÃO:**
+  ❌ Plano inadimplente >60 dias sem justificativa
+  ❌ Procedimento legitimamente não coberto
+  ❌ Carência não cumprida (procedimento eletivo)
+  ❌ Acordo específico válido assinado
+  ❌ Prazo prescricional vencido
+
+  **SUBCATEGORIAS ESPECÍFICAS:**
+  - Exame diagnóstico (ressonância, tomografia, etc.)
+  - Cirurgia (reparadora obrigatória vs estética)
+  - Internação hospitalar
+  - Medicamento/material especial
+  - Tratamento continuado
+  - Urgência/emergência
+
+  ## INFORMAÇÕES TÉCNICAS ESSENCIAIS
+  - **Base legal:** CDC (Lei 8.078/90) + Lei 9.656/98 + Resoluções ANS
+  - **Prazos:** Prescrição 5 anos / Carências máximas 24h-180d-300d
+  - **Competência:** Juizado até R$ 60.720 / Foro do consumidor
+  - **Tutela urgente:** Risco à saúde justifica antecipação
+  - **Rol ANS:** Lista taxativa vs exemplificativa (jurisprudência STJ)
+
+  ## CONCLUSÃO
+  Qualificar sempre que houver negativa injustificada com boa perspectiva judicial. Em dúvidas, qualificar para análise jurídica especializada - direito da saúde é complexo e específico.
+
+initial_required_tasks:
+  - title: "Analisar negativa e verificar cobertura ANS"
+    description: "Revisar fundamentação da negativa e confirmar se procedimento está no Rol ANS ou tem cobertura obrigatória"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar situação contratual e carências"
+    description: "Confirmar adimplência do plano, carências cumpridas e analisar cláusulas contratuais aplicáveis"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Analisar prescrição médica e urgência"
+    description: "Verificar adequação do relatório médico, necessidade clínica e avaliar urgência para tutela"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular danos e documentar tentativas administrativas"
+    description: "Levantar danos materiais/morais e verificar tentativas de resolução amigável para fortalecer caso"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [11, 0]
+      time_zone: "America/Sao_Paulo"

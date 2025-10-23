@@ -1,0 +1,763 @@
+{
+  "estatisticas": {
+    "total_fragmentos": 47,
+    "total_decisoes": 160,
+    "patologias_por_fragmento": {},
+    "patologias_mais_comuns": {
+      "hiv": 10,
+      "autismo": 23,
+      "diabetes": 6,
+      "depressão": 9,
+      "neoplasia": 9,
+      "artrite": 9,
+      "paralisia cerebral": 10,
+      "deficiência física": 12,
+      "nefropatia": 6,
+      "deficiência auditiva": 5,
+      "amputação": 9,
+      "osteoporose": 2,
+      "esquizofrenia": 6,
+      "deficiência mental": 12,
+      "parkinson": 6,
+      "cegueira": 7,
+      "tdah": 3,
+      "epilepsia": 4,
+      "síndrome de down": 1,
+      "transtorno ansioso": 5,
+      "espondilose": 1,
+      "escoliose": 1,
+      "bipolar": 2,
+      "transtorno obsessivo": 1,
+      "fibromialgia": 1
+    },
+    "tipos_beneficio": {
+      "** BPC Idoso": 15,
+      "** BPC Deficiente": 32
+    },
+    "resultados_decisoes": {
+      "** Negado": 8,
+      "** Provido": 39
+    },
+    "idades_requerentes": {},
+    "anos_pedidos": {
+      "2018": 3,
+      "2021": 4,
+      "2022": 4,
+      "2013": 5,
+      "2012": 1,
+      "2017": 3,
+      "2025": 3,
+      "2020": 1,
+      "2023": 5,
+      "2024": 5,
+      "2009": 4,
+      "2019": 4,
+      "1998": 3,
+      "2011": 1,
+      "2015": 1
+    }
+  },
+  "resultados": [
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_035_decisoes.md",
+      "patologias": [
+        "hiv",
+        "autismo",
+        "diabetes"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2018
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_045_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2021
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_029_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2021
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_007_decisoes.md",
+      "patologias": [
+        "depressão",
+        "autismo",
+        "neoplasia",
+        "artrite",
+        "paralisia cerebral"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2022
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_012_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2013
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_020_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2012
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_039_decisoes.md",
+      "patologias": [
+        "deficiência física",
+        "diabetes",
+        "paralisia cerebral",
+        "nefropatia",
+        "deficiência auditiva",
+        "amputação",
+        "osteoporose",
+        "autismo",
+        "esquizofrenia",
+        "neoplasia",
+        "deficiência mental",
+        "parkinson",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2017
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_017_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2025
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_025_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2020
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_040_decisoes.md",
+      "patologias": [
+        "paralisia cerebral",
+        "autismo",
+        "hiv",
+        "tdah",
+        "deficiência mental",
+        "cegueira",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2023
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_030_decisoes.md",
+      "patologias": [
+        "deficiência física",
+        "paralisia cerebral",
+        "nefropatia",
+        "deficiência auditiva",
+        "amputação",
+        "autismo",
+        "neoplasia",
+        "deficiência mental",
+        "parkinson",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2023
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_002_decisoes.md",
+      "patologias": [
+        "autismo",
+        "neoplasia"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2013
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_001_decisoes.md",
+      "patologias": [
+        "epilepsia",
+        "depressão",
+        "autismo",
+        "tdah",
+        "diabetes"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2018
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_043_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2024
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_033_decisoes.md",
+      "patologias": [
+        "deficiência física",
+        "paralisia cerebral",
+        "esquizofrenia",
+        "autismo",
+        "hiv",
+        "síndrome de down",
+        "diabetes"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2023
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_026_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2009
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_008_decisoes.md",
+      "patologias": [
+        "autismo"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2023
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_014_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2019
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_023_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 1998
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_011_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2009
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_004_decisoes.md",
+      "patologias": [
+        "deficiência auditiva",
+        "deficiência mental",
+        "autismo",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2023
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_036_decisoes.md",
+      "patologias": [
+        "amputação",
+        "autismo",
+        "hiv",
+        "deficiência mental",
+        "transtorno ansioso",
+        "paralisia cerebral"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2024
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_046_decisoes.md",
+      "patologias": [
+        "epilepsia",
+        "espondilose",
+        "autismo",
+        "esquizofrenia",
+        "hiv",
+        "escoliose",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2011
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_018_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2013
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_003_decisoes.md",
+      "patologias": [
+        "hiv",
+        "deficiência mental",
+        "autismo",
+        "amputação"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2015
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_031_decisoes.md",
+      "patologias": [
+        "depressão",
+        "autismo",
+        "deficiência mental",
+        "artrite",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2025
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_041_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2019
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_024_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 1998
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_038_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2017
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_016_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2013
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_021_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 1998
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_013_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2017
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_028_decisoes.md",
+      "patologias": [
+        "epilepsia",
+        "depressão",
+        "autismo",
+        "deficiência mental",
+        "transtorno ansioso",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2022
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_006_decisoes.md",
+      "patologias": [
+        "amputação",
+        "depressão",
+        "autismo",
+        "esquizofrenia",
+        "hiv",
+        "tdah",
+        "deficiência mental",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2022
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_044_decisoes.md",
+      "patologias": [
+        "deficiência física",
+        "diabetes",
+        "paralisia cerebral",
+        "nefropatia",
+        "deficiência auditiva",
+        "amputação",
+        "depressão",
+        "autismo",
+        "neoplasia",
+        "bipolar",
+        "deficiência mental",
+        "parkinson",
+        "transtorno ansioso",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2022
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_034_decisoes.md",
+      "patologias": [
+        "amputação",
+        "autismo",
+        "hiv",
+        "deficiência mental",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2024
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_047_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2021
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_037_decisoes.md",
+      "patologias": [
+        "hiv",
+        "autismo"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2009
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_019_decisoes.md",
+      "patologias": [
+        "deficiência física",
+        "paralisia cerebral",
+        "nefropatia",
+        "deficiência auditiva",
+        "amputação",
+        "depressão",
+        "autismo",
+        "esquizofrenia",
+        "neoplasia",
+        "deficiência mental",
+        "parkinson",
+        "transtorno ansioso",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2019
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_005_decisoes.md",
+      "patologias": [
+        "paralisia cerebral",
+        "nefropatia",
+        "autismo",
+        "neoplasia",
+        "parkinson",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Negado",
+        "decisao_final": "** Benefício negado",
+        "idade": null,
+        "ano_pedido": 2025
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_010_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2013
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_022_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2024
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_015_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2021
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_027_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2009
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_009_decisoes.md",
+      "patologias": [],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Deficiente",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2019
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_032_decisoes.md",
+      "patologias": [
+        "epilepsia",
+        "amputação",
+        "depressão",
+        "autismo",
+        "neoplasia",
+        "deficiência física"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2018
+      }
+    },
+    {
+      "arquivo": "legal/Analise INSS - BPC/fragmentos/fragmento_042_decisoes.md",
+      "patologias": [
+        "diabetes",
+        "paralisia cerebral",
+        "nefropatia",
+        "osteoporose",
+        "depressão",
+        "transtorno obsessivo",
+        "autismo",
+        "esquizofrenia",
+        "neoplasia",
+        "bipolar",
+        "hiv",
+        "parkinson",
+        "fibromialgia",
+        "transtorno ansioso",
+        "cegueira",
+        "artrite"
+      ],
+      "info_decisao": {
+        "tipo_beneficio": "** BPC Idoso",
+        "resultado_recurso": "** Provido",
+        "decisao_final": "** Benefício concedido",
+        "idade": null,
+        "ano_pedido": 2024
+      }
+    }
+  ],
+  "data_geracao": "2025-08-07T17:27:48.771682"
+}

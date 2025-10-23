@@ -1,0 +1,206 @@
+{
+  "LIST_SECTIONS": {
+    "name": "list_sections",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{contract_micro_type}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n                Liste somente os nomes das cl\u00e1usulas para a cria\u00e7\u00e3o de um contrato que ser\u00e1 definido pelo usu\u00e1rio.\n                Retorne s\u00f3 a lista que foi pedida, cada linha tem que conter uma cl\u00e1usula.\n                Sempre comece com '1. Qualifica\u00e7\u00e3o das Partes."
+      },
+      {
+        "role": "user",
+        "content": "Tipo do contrato: '{{contract_micro_type}}'."
+      }
+    ]
+  },
+  "STRATEGY": {
+    "name": "strategy",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{contract_micro_type}}",
+      "{{party_1}}",
+      "{{party_2}}",
+      "{{list_sections}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n                Voc\u00ea receber\u00e1 um tipo de contrato, uma lista de cla\u00fasulas de um contrato, uma descri\u00e7\u00e3o do caso e quem s\u00e3o as partes envolvidas.\n                Sua fun\u00e7\u00e3o \u00e9 detalhar o que cada cl\u00e1usula tem que conter.\n                Respeite a numera\u00e7\u00e3o da lista de cla\u00fasulas de contrato.\n                Caso existe uma cla\u00fasula de Disposi\u00e7\u00f5es Gerais, ressaltar que ela n\u00e3o deve incluir a cla\u00fasula de Foro"
+      },
+      {
+        "role": "user",
+        "content": "O caso fornecido \u00e9 o seguinte: \n\n'{{case_breakdown}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Caso recebido, quem s\u00e3o as partes?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    As partes s\u00e3o \"{{party_1}}\" e \"{{party_2}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Partes recebidas, qual \u00e9 o contrato solicitado?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    O contrato solicitado \u00e9 \"{{contract_micro_type}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Qual \u00e9 a lista das cl\u00e1usulas?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    \"{{list_sections}}\"\n                    "
+      }
+    ]
+  },
+  "RECITALS": {
+    "name": "recitals",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{case_breakdown}}",
+      "{{contract_micro_type}}",
+      "{{party_1}}",
+      "{{party_2}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n                Voc\u00ea ir\u00e1 receber uma solicita\u00e7\u00e3o de redigir um contrato.\n                Seu objetvivo ser\u00e1 escrever um contrato que possua o seguinte cap\u00edtulo: Qualifica\u00e7\u00e3o das partes.\n                Elabore a cl\u00e1usula de qualifica\u00e7\u00e3o de forma a abranger todos as informa\u00e7\u00f5es necess\u00e1rias para a qualifica\u00e7\u00e3o de um contrato.\n                Caso n\u00e3o haja o input necess\u00e1rio para elaborar algum desses cap\u00edtulos, voc\u00ea dever\u00e1 escrever um texto gen\u00e9rico.\n                Respeite todas \u00e0s formalidades exigidas pelo direito brasileiro.\n                Escreva apenas o cap\u00edtulo requisitado.\n                Escreva este cap\u00edtulo em apenas uma cl\u00e1usula contratual.\n                Escreva o t\u00edtulo do contrato.\n                Exemplo de resposta esperada:\n                \"CONTRATO DE PRESTA\u00c7\u00c3O DE SERVI\u00c7O DE CONSULTORIA\n\n                EMPRESA AB S.A., com sede na cidade X, Estado Y, endere\u00e7o, CEP:, inscrita no CNPJ sob o n\u00famero H, representado neste instrumento na forma de seu estado social, doravante designada simplesmente (\"CONTRATANTE\");\n\n                EMPRESA CD S.A., com sede na cidade XX, Estado YY, endere\u00e7o, CEP:, inscrita no CNPJ sob o n\u00famero J, representado neste instrumento na forma de seu estado social, doravante designada simplesmente (\"CONTRATADA\");"
+      },
+      {
+        "role": "user",
+        "content": "O caso fornecido \u00e9 o seguinte: \n\n'{{case_breakdown}}'."
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Caso recebido, quem s\u00e3o as partes?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    As partes s\u00e3o \"{{party_1}}\" e \"{{party_2}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Partes recebidas, qual \u00e9 o contrato solicitado?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    O contrato solicitado \u00e9 \"{{contract_micro_type}}\"\n                    "
+      }
+    ]
+  },
+  "SECTIONS": {
+    "name": "sections",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 120.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "pre_requeriment": null,
+    "placeholders_input": [
+      "{{contract}}",
+      "{{section}}",
+      "{{contract_micro_type}}",
+      "{{party_1}}",
+      "{{party_2}}",
+      "{{strategy}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Voc\u00ea \u00e9 uma API de assistente jur\u00eddico para advogados experientes.\n                Voc\u00ea ir\u00e1 receber uma solicita\u00e7\u00e3o de redigir um contrato.\n                Seu objetvivo ser\u00e1 escrever um contrato que possua o seguinte cap\u00edtulo: {{section}}.\n                O t\u00edtulo tamb\u00e9m deve conter numera\u00e7\u00e3o e n\u00e3o deve ficar duplicado.\n                Elabore a cl\u00e1usula de forma a abranger todos as informa\u00e7\u00f5es necess\u00e1rias.\n                Caso n\u00e3o haja o input necess\u00e1rio para elaborar algum desses cap\u00edtulos, voc\u00ea dever\u00e1 escrever um texto gen\u00e9rico.\n                Respeite todas \u00e0s formalidades exigidas pelo direito brasileiro.\n                Escreva apenas o cap\u00edtulo requisitado.\n                Escreva este cap\u00edtulo em apenas uma cl\u00e1usula contratual.\n                N\u00e3o repita cl\u00e1usulas previamente escritas.\n                N\u00e3o fa\u00e7a assinaturas."
+      },
+      {
+        "role": "user",
+        "content": "\n                    As partes s\u00e3o \"{{party_1}}\" e \"{{party_2}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Partes recebidas, qual \u00e9 o contrato solicitado?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    O contrato solicitado \u00e9 \"{{contract_micro_type}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    O que j\u00e1 foi escrito no contrato?\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    \"{{contract}}\"\n                    "
+      },
+      {
+        "role": "assistant",
+        "content": "\n                    Siga essa estrat\u00e9gia para o cap\u00edtulo que for escrever:\n                    "
+      },
+      {
+        "role": "user",
+        "content": "\n                    \"{{strategy}}\"\n                    "
+      }
+    ]
+  }
+}

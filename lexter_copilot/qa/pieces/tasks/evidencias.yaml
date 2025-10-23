@@ -1,0 +1,150 @@
+qa_verificar_provas_merito:
+  agent: qa_validator
+  description: >
+    <p>Verificar se os capítulos de mérito fazem uso adequado das provas e documentos do caso, analisando:</p>
+    <ol>
+      <li>Utilização de provas documentais para fundamentar argumentos de mérito</li>
+      <li>Integração entre fundamentos legais e provas apresentadas</li>
+      <li>Menção específica a documentos relevantes em cada tese jurídica</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong> Argumentos de mérito são embasados tanto em fundamentos legais quanto em provas documentais</li>
+      <li><strong>Reprovado:</strong> Capítulos de mérito sem referência a provas ou com fundamentação puramente legal</li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+    facts_section:
+      type: str
+      description: Capítulo de fatos com as provas disponíveis
+      source: /redigir_capitulo_fatos/0/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou capítulos de mérito sem utilização das provas documentais.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“Houve clara violação contratual” - Argumento sem referência aos documentos comprobatórios</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO - Ausência de fundamentação probatória no mérito</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_conteudo_merito:
+  agent: qa_validator
+  description: >
+    <p>Verificar se os capítulos de mérito contêm argumentação jurídica adequada e bem fundamentada, analisando:</p>
+    <ol>
+      <li>Ausência de pedidos nos capítulos de mérito</li>
+      <li>Ausência de narrativa fática pura sem argumentação jurídica</li>
+      <li>Ausência de elementos que deveriam estar em outras seções (qualificação, valor da causa, etc)</li>
+      <li>Foco exclusivo na fundamentação jurídica do direito pleiteado</li>
+      <li>Profundidade e qualidade da argumentação jurídica apresentada</li>
+      <li>Contextualização adequada das citações legais e jurisprudenciais</li>
+      <li>Explicação da relevância e aplicabilidade das citações ao caso concreto</li>
+      <li>Desenvolvimento lógico e robusto dos argumentos jurídicos</li>
+    </ol>
+    <p><strong>Critérios de aprovação/reprovação:</strong></p>
+    <ul>
+      <li><strong>Aprovado:</strong>
+        <ul>
+          <li>Capítulos contêm apenas argumentação jurídica de mérito</li>
+          <li>Argumentação bem desenvolvida e fundamentada</li>
+          <li>Citações devidamente contextualizadas e explicadas</li>
+          <li>Correlação clara entre fundamentos e caso concreto</li>
+        </ul>
+      </li>
+      <li><strong>Reprovado:</strong>
+        <ul>
+          <li>Presença de pedidos, narrativa fática pura ou elementos de outras seções</li>
+          <li>Argumentação superficial ou pouco desenvolvida</li>
+          <li>Citações sem contextualização ou explicação de relevância</li>
+          <li>Fundamentos jurídicos insuficientes ou mal aplicados</li>
+        </ul>
+      </li>
+    </ul>
+  expected_input:
+    merits_sections:
+      type: str
+      description: Capítulos de mérito da petição
+      source: /formatar_capitulo_merito/*/output
+  expected_output: "<p>Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>"
+  output_example: >
+    <ul>
+      <li><strong>RACIONAL:</strong> Análise identificou deficiências na argumentação jurídica dos capítulos de mérito.</li>
+      <li><strong>TRECHOS RELEVANTES:</strong>
+        <ul>
+          <li>“Requer-se a condenação do réu…” - Pedido formulado no capítulo de mérito</li>
+          <li>“O autor é brasileiro, casado…” - Qualificação no capítulo de mérito</li>
+          <li>“No dia 12 de janeiro…” - Narrativa fática pura sem argumentação jurídica</li>
+          <li>“Conforme art. 186 do Código Civil…” - Citação legal sem contextualização ou explicação</li>
+          <li>“Segundo precedente do STJ…” - Citação jurisprudencial sem demonstração de relevância</li>
+          <li>“Houve ato ilícito…” - Argumentação superficial sem desenvolvimento adequado</li>
+        </ul>
+      </li>
+      <li><strong>CATEGORIA:</strong> ❌ REPROVADO - Elementos impróprios e argumentação jurídica insuficiente</li>
+    </ul>
+  params:
+    deployment_name: gpt-4o
+    temperature: 0.1
+    timeout: 120
+  tags: ["qa"]
+
+qa_verificar_filtro_artigos:
+  type: direct_prompt
+  complete_prompt:
+    - role: system
+      content: >
+        <p>Você está atuando como Validador de Qualidade.</p>
+        <p>Seu objetivo é: Garantir que a filtragem de artigos e leis esteja precisa e completa.</p>
+        <p>Histórico: Especialista em validação de documentos jurídicos com foco em precisão e completude das referências legais.</p>
+        <p>Sua tarefa é verificar se a filtragem dos artigos e leis está correta, analisando:</p>
+        <ol>
+          <li>Se todos os artigos citados no texto estão presentes na lista filtrada</li>
+          <li>Se não há artigos na lista filtrada que não são citados no texto</li>
+          <li>Se os artigos foram extraídos com seus textos completos e corretos</li>
+          <li>Se não há duplicações ou omissões relevantes</li>
+        </ol>
+        <p><strong>Resultado esperado:</strong> Análise detalhada seguindo formato - RACIONAL + TRECHO + CATEGORIA</p>
+        <p><strong>Exemplo de output:</strong></p>
+        <pre>
+        - **RACIONAL:** Análise identificou artigo citado no texto que não consta na lista filtrada
+        - **TRECHOS RELEVANTES:**
+          - Texto cita "Art. 186 do CC" mas este não aparece na lista filtrada
+          - Lista inclui Art. 927 que não é mencionado no texto fonte
+        - **CATEGORIA:** ❌ REPROVADO - Filtragem incompleta/imprecisa
+        </pre>
+    - role: user
+      content: |
+        Texto fonte com citações:
+        ```
+        {{/narrative_strategy/{{iteration}}/output}}
+        ```
+
+        Lista de artigos filtrados:
+        ```
+        {{/filtrar_artigos_e_leis/{{iteration}}/output}}
+        ```
+  matrix:
+    how: items_in_list
+    source: /estruturar_narrativa_do_merito
+  params:
+    deployment_name: gemini-1.5-flash
+    max_tokens: 4096
+    timeout: 120
+  fallback_params:
+    deployment_name: gpt-4o
+    max_tokens: 8192
+    timeout: 240
+  validators:
+    - type: no_repeated_words
+      max_repetitions: 50
+  tags: ["qa"]

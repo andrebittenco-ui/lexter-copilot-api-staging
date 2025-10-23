@@ -1,0 +1,195 @@
+- id: acordao_0050
+  tribunal: TRF4
+  relator: "Juiz Federal OSÓRIO ÁVILA NETO"
+  numero_processo: "5003528-75.2024.4.04.7110/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "deficiência ou impedimento de longo prazo, epilepsia"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "Não informado"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Não informado"
+  dependencia_terceiros: "Não informado"
+  tratamentos_em_andamento: "Não informado"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Improvido"
+  decisao_final: "Negado"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na ausência de miserabilidade, considerando que a família possui renda suficiente (R$ 3.000,00 da mãe + R$ 423,00 de pensão alimentícia), 
+    moradia adequada, veículo próprio e condições de arcar com tratamentos especializados. A renda per capita supera o limite legal de 1/4 do salário mínimo.
+  fundamentacao_tecnica: "Não informado"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 3º da Lei 8.742/93"
+  argumentos_principais: >
+    O benefício assistencial é devido apenas àqueles que não possuem meios de prover a própria subsistência nem de tê-la provida por sua família. 
+    A obrigação do Estado é secundária, sendo a obrigação principal dos familiares.
+  composicao_familiar: "2 pessoas (mãe e filha)"
+  fontes_renda: "Salário da mãe (R$ 3.000,00) + pensão alimentícia (R$ 423,00)"
+  despesas_medicas: "R$ 400,00 psicopedagoga, R$ 248,88 fraldas, R$ 100,00 medicamentos"
+  condicoes_habitacionais: "Casa alugada em bom estado, equipada com móveis e eletrodomésticos, veículo próprio"
+  situacao_miserabilidade: "Não reconhecida - família possui renda suficiente e condições adequadas de moradia"
+  renda_per_capita: "R$ 1.711,50"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Não"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - laudo social detalhado com comprovantes de despesas"
+  pericia_judicial: "Perícia socioeconômica realizada com análise fotográfica da residência"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pela parte autora"
+  observacoes: >
+    A decisão destaca que a família consegue arcar com psicopedagoga e possui condições adequadas de vida. 
+    Necessitando de tratamentos específicos não disponibilizados pelo SUS, poderá ingressar com ação própria.
+  analise_provas_determinantes: >
+    O laudo social foi determinante, demonstrando renda familiar adequada (R$ 3.423,00 total), 
+    moradia em bom estado com veículo próprio, e capacidade de arcar com tratamentos especializados. 
+    As provas demonstraram ausência de miserabilidade.
+  elementos_prova:
+    - laudo social
+    - comprovantes de renda
+    - registros fotográficos da residência
+    - notas fiscais de despesas
+  citacoes_elementos_prova: >
+    Laudo social: "A família reside em casa alugada, de alvenaria. Da análise dos registros fotográficos juntados ao laudo, 
+    verifico que a residência está em bom estado de conservação. A moradia está equipada com os móveis e eletrodomésticos necessários à sobrevivência digna."
+
+- id: acordao_0007
+  tribunal: TRF4
+  relator: "Juíza Federal PEPITA DURSKI TRAMONTINI"
+  numero_processo: "5002533-35.2023.4.04.7001/PR"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "F84.0, deficiência, Autismo"
+  patologias_grupo: "Doenças Mentais e Psiquiátricas"
+  cids: "F84.0"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Limitações para atividades próprias da faixa etária e restrição da participação social"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Psicopedagoga, taekwondo, plano de saúde"
+  data_pedido: "2023"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "2 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - miserabilidade
+  fundamentacao: >
+    A decisão fundamentou-se na análise do caso concreto, considerando que a renda per capita inferior a 1/4 do salário mínimo 
+    gera presunção relativa de miserabilidade, que pode ser confirmada por outros elementos probatórios. 
+    A família possui situação precária com pouca sobra orçamentária.
+  fundamentacao_tecnica: "Diagnóstico de CID F84.0 - Autismo infantil"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 1º da Lei 8.742/93"
+  argumentos_principais: >
+    A renda per capita inferior a 1/4 do salário mínimo gera presunção relativa de miserabilidade. 
+    A análise deve considerar todo o contexto probatório, não apenas a renda. 
+    A família depende da cessão de moradia pelos genitores do padrasto.
+  composicao_familiar: "6 pessoas (autor, mãe, irmão, padrasto, pais do padrasto)"
+  fontes_renda: "Padrasto (R$ 1.300,00) + pai do padrasto (R$ 1.500,00)"
+  despesas_medicas: "R$ 360,00 psicopedagoga, R$ 180,00 medicamentos, R$ 560,00 plano de saúde"
+  condicoes_habitacionais: "Imóvel próprio da família do padrasto, 11 cômodos, boas condições"
+  situacao_miserabilidade: "Reconhecida - família com pouca sobra orçamentária, dependente de cessão de moradia"
+  renda_per_capita: "Inferior a 1/4 do salário mínimo"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Completa - laudo socioeconômico detalhado"
+  pericia_judicial: "Constatação em moradia por assistente social"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Não informado"
+  recursos_interpostos: "Recurso inominado interposto pelo INSS"
+  observacoes: >
+    A mãe está desempregada e a atenção dedicada ao autor dificulta seu ingresso no mercado de trabalho. 
+    O autor precisa de maior estímulo e atenção que uma criança de mesma idade.
+  analise_provas_determinantes: >
+    O laudo socioeconômico foi determinante, demonstrando despesas mensais fixas de R$ 2.833,55 para 6 pessoas, 
+    com renda familiar de R$ 2.800,00. A análise do contexto social revelou situação precária com dependência 
+    da cessão de moradia pelos genitores do padrasto.
+  elementos_prova:
+    - laudo socioeconômico
+    - constatação em moradia
+    - documentos de renda
+  citacoes_elementos_prova: >
+    Laudo socioeconômico: "Total das despesas mensais-R$ 2.902,92. (...) A família do autor é precária, 
+    com pouca sobra orçamentária para fazer frente a despesas ordinárias de uma família com crianças 
+    (uma delas com necessidades diferenciadas)."
+
+- id: acordao_0135
+  tribunal: TRF4
+  relator: "Juiz Federal GERSON GODINHO DA COSTA"
+  numero_processo: "5001264-09.2024.4.04.7103/RS"
+  tipo_beneficio: "BPC Deficiência"
+  patologias: "congênito de ausencia de palatos duro e mole, (congênita, deficiência, CID 10 - Q37 - Fenda labial com fenda palatina, cardiopatia, cegueira, Parkinson, neoplasia, artrose"
+  patologias_grupo: "Outras Condições"
+  cids: "Q37"
+  incapacidade_laborativa: "Não informado"
+  limitacoes_funcionais: "Sem mastigação ou deglutição, sem condições de verbalizar, mal formações faciais importantes"
+  dependencia_terceiros: "Sim"
+  tratamentos_em_andamento: "Correção programada para 4 tempos cirúrgicos de 3 em 3 meses"
+  data_pedido: "2024"
+  data_ajuizamento: "Não informado"
+  data_sentenca: "Não informado"
+  data_der: "Não informado"
+  resultado_recurso: "Provido"
+  decisao_final: "Concedido"
+  tempo_duracao: "1 anos"
+  requisitos_legais:
+    - deficiência
+    - renda per capita
+    - impedimento de longo prazo
+  fundamentacao: >
+    A decisão fundamentou-se na gravidade da patologia congênita (Q37 - Fenda labial com fenda palatina), 
+    que causa impedimento de longo prazo com tratamento complexo de 4 cirurgias programadas. 
+    A renda per capita inferior a 1/4 do salário mínimo confirma a miserabilidade.
+  fundamentacao_tecnica: "Perícia médica judicial atestou Q37 - Fenda labial com fenda palatina"
+  dispositivos_legais:
+    - "art. 203 da Constituição Federal"
+    - "art. 20 da Lei 8.742/93"
+    - "art. 20, § 10 da Lei 8.742/93"
+  argumentos_principais: >
+    O impedimento de longo prazo está configurado pela gravidade da patologia congênita e complexidade do tratamento. 
+    A renda per capita de R$ 45,00 confirma a miserabilidade. O benefício visa amparar pessoas à margem da sociedade.
+  composicao_familiar: "2 pessoas (mãe e filho)"
+  fontes_renda: "Programa bolsa família (R$ 90,00 total)"
+  despesas_medicas: "Não informado"
+  condicoes_habitacionais: "Não informado"
+  situacao_miserabilidade: "Reconhecida - renda per capita de R$ 45,00"
+  renda_per_capita: "R$ 45,00"
+  limite_renda: "1/4 do salário mínimo"
+  vulnerabilidade: "Sim"
+  deducao_despesas: "Não"
+  qualidade_provas: "Robusta - perícia médica judicial e laudo social"
+  pericia_judicial: "Perícia médica judicial realizada por Médico Clínico Geral"
+  laudos_medicos_particulares: "Não informado"
+  exames_complementares: "Tomografia computadorizada de crânio, exames auditivos"
+  recursos_interpostos: "Recurso inominado interposto pelo INSS"
+  observacoes: >
+    O autor tem 1 ano de idade e reside apenas com a mãe desempregada. O tratamento é longo e de alta complexidade, 
+    envolvendo fonoaudiologia e fisioterapia além das cirurgias.
+  analise_provas_determinantes: >
+    A perícia médica judicial foi determinante, atestando a gravidade da patologia congênita (Q37) com limitações 
+    severas (sem mastigação ou deglutição, sem verbalização). O laudo social confirmou a miserabilidade 
+    com renda per capita de R$ 45,00. As provas demonstraram impedimento de longo prazo e vulnerabilidade.
+  elementos_prova:
+    - perícia médica judicial
+    - laudo social
+    - exames médicos
+    - documentos de renda
+  citacoes_elementos_prova: >
+    Perícia médica: "Paciente gravemente acometido por mal formação facial. Sem mastigação ou deglutição. 
+    Correção programada para 4 tempos cirúrgicos de 3 em 3 meses." Laudo social: "Renda total é de R$ 90,00, 
+    sendo a renda per capta de R$ 45,00."

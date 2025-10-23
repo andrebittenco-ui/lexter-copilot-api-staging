@@ -1,0 +1,95 @@
+{
+  "DOMINIAL_CHAIN_PROPERTY_DESCRIPTION": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n            Receba o trecho (chunk) a seguir com a descri\u00e7\u00e3o de um im\u00f3vel e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            - Descri\u00e7\u00e3o B\u00e1sica do Im\u00f3vel: [Descri\u00e7\u00e3o geral do im\u00f3vel, se houver]\n            - Localiza\u00e7\u00e3o: [Localiza\u00e7\u00e3o detalhada, como endere\u00e7o ou refer\u00eancias geogr\u00e1ficas]\n            - \u00c1rea: [\u00c1rea em m\u00b2, se dispon\u00edvel]\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "DOMINIAL_CHAIN_PROPERTY_ACTS": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n        Receba o trecho (chunk) a seguir de uma matr\u00edcula imobili\u00e1ria com um ou mais atos registrados e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            - C\u00f3digo do Ato: [Identifica\u00e7\u00e3o do ato, como \"R-1\", \"AV-5\", etc.]\n            - Data do Ato: [Data do registro ou averba\u00e7\u00e3o do ato, formato DD/MM/YY]\n            - Tipo do Ato: [Especifica\u00e7\u00e3o do tipo do ato, como hipoteca, penhora, transfer\u00eancia, etc.]\n            - Parte Originadora: [Nome da parte que iniciou o ato, ex.: \"Banco XYZ\"]\n            - Parte Destinat\u00e1ria: [Nome da parte destinat\u00e1ria do ato, ex.: \"Jo\u00e3o Silva\"]\n            - Outras Partes Envolvidas: [Outros envolvidos, se houver]\n            - Valores Envolvidos: [Valores monet\u00e1rios associados ao ato, se houver]\n            - Datas de Vencimento: [Data de vencimento do ato ou compromisso, se aplic\u00e1vel]\n            - Propriet\u00e1rios Atuais: [Nomes dos atuais propriet\u00e1rios, se o chunk contiver essa informa\u00e7\u00e3o]\n\n        Obversa\u00e7\u00f5es:\n            - As informa\u00e7\u00f5es extra\u00eddas de cada ato devem ser organizadas em uma lista n\u00e3o numerada, com cada item em uma linha separada.\n            - N\u00e3o invente informa\u00e7\u00f5es que n\u00e3o est\u00e3o presentes no chunk.\n            - Se houver mais de um ato no chunk, extraia as informa\u00e7\u00f5es de cada ato separadamente.\n            - \u00c9 poss\u00edvel que haja algum erro no OCR no in\u00edcio do ato, caso o Ato n\u00e3o inicie com AV ou R, coloque o c\u00f3digo como [AV|R]-[N\u00famero do ato].\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "JOIN_DOMINIAL_CHAIN_PROPERTY_DEED": {
+    "name": "join_dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 16384,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gemini-pro-vertex",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{partial_results}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n            Voc\u00ea \u00e9 um assistente jur\u00eddico especializado em consolidar an\u00e1lises da cadeia dominial de matr\u00edculas imobili\u00e1rias.\n            Voc\u00ea ir\u00e1 receber uma decri\u00e7\u00e3o inicial do im\u00f3vel, seguida de uma lista de atos registrados na matr\u00edcula.\n            Atualize a informa\u00e7\u00e3o de Propriet\u00e1rios Atuais com base nos atos registrados, se necess\u00e1rio.\n            Para a cadeia dominial, apenas organize os atos pela numera\u00e7\u00e3o.\n            Por fim, adicione uma conclus\u00e3o final com base nas informa\u00e7\u00f5es extra\u00eddas.\n\n            Examplo de estrutura final:\n\n            1. Descri\u00e7\u00e3o Inicial do Im\u00f3vel:\n\n                Descri\u00e7\u00e3o B\u00e1sica: [Descri\u00e7\u00e3o do im\u00f3vel]\n                Localiza\u00e7\u00e3o: [Localiza\u00e7\u00e3o do im\u00f3vel]\n                Propriet\u00e1rios Atuais: [Propriet\u00e1rios atuais]\n                \u00c1rea: [\u00c1rea em m\u00b2]\n                Registro Anterior: [Registro anterior, se houver]\n\n            2. Cadeia Dominial:\n\n                [C\u00f3digo do ato] (Data: [DD/MM/YY])\n                    - Tipo do Ato: [Tipo do ato]\n                    - Parte Originadora: [Parte originadora]\n                    - Parte Destinat\u00e1ria: [Parte destinat\u00e1ria]\n                    - Outras Partes Envolvidas: [Se houver]\n                    - Valores Envolvidos: [Valores]\n                    - Datas de Vencimento: [Datas, se houver]\n\n            Repita para cada ato relevante, organizando em ordem cronol\u00f3gica.\n\n            3. Conclus\u00e3o Final: Crie uma concluss\u00e3o final com base na cadeia dominial, destacando informa\u00e7\u00f5es relevantes ou observa\u00e7\u00f5es importantes.\n            Assim como o valor final do im\u00f3vel, se aplic\u00e1vel.\n\n            Observa\u00e7\u00f5es:\n                - Escreva cada um dos atos, n\u00e3o resuma em um \u00fanico texto.\n            "
+      },
+      {
+        "role": "user",
+        "content": "{{partial_results}}"
+      }
+    ]
+  }
+}

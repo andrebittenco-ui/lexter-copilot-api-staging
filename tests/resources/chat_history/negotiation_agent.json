@@ -1,0 +1,50 @@
+[
+    {
+        "role": "user",
+        "content": "Oi"
+    },
+    {
+        "role": "assistant",
+        "content": "Olá! Meu nome é Lia e eu trabalho no escritório Carreira Advogados. Como posso ajudar você hoje?"
+    },
+    {
+        "role": "user",
+        "content": "Preciso de ajuda com benefício do INSS"
+    },
+    {
+        "role": "assistant",
+        "content": "Entendo que você precisa de ajuda com benefício do INSS. Para que eu possa te ajudar melhor, poderia me contar um pouco mais sobre a sua situação? Por exemplo, você já recebe algum benefício ou está tentando solicitar um novo?"
+    },
+    {
+        "role": "user",
+        "content": "Estou tentando conseguir o BPC-LOAS, mas já fui negado duas vezes"
+    },
+    {
+        "role": "assistant",
+        "content": "Entendo sua situação. O BPC-LOAS é um benefício importante para pessoas com deficiência ou idosos que enfrentam dificuldades financeiras. Lamento saber que já teve duas negativas. Para avaliar melhor seu caso, preciso de algumas informações. Primeiramente, você está solicitando o benefício como pessoa idosa ou pessoa com deficiência?"
+    },
+    {
+        "role": "user",
+        "content": "Como pessoa com deficiência. Tenho problemas sérios na coluna que me impedem de trabalhar"
+    },
+    {
+        "role": "assistant",
+        "content": "Obrigada pela informação. Para o BPC-LOAS como pessoa com deficiência, além da condição médica, também é avaliada a renda familiar. Você poderia me dizer qual é sua idade e se você mora sozinho ou com familiares? Se mora com outras pessoas, quantas são e qual é a renda total aproximada da família?"
+    },
+    {
+        "role": "user",
+        "content": "Tenho 45 anos e moro com minha esposa. Ela não trabalha, cuidava de minha mãe que faleceu há 6 meses. Nossa renda é zero atualmente."
+    },
+    {
+        "role": "assistant",
+        "content": "Entendi sua situação. Com base nas informações que você me passou, você atende ao critério de renda para o BPC-LOAS, já que a renda per capita da sua família está abaixo de 1/4 do salário mínimo. Agora, quanto à sua condição de saúde, você mencionou problemas na coluna que impedem você de trabalhar. Você tem laudos médicos recentes que comprovem essa condição? E já passou por alguma perícia médica do INSS nas tentativas anteriores?"
+    },
+    {
+        "role": "user",
+        "content": "Sim, tenho laudos recentes de um ortopedista e também de um neurocirurgião. Já passei pela perícia do INSS duas vezes, a última foi há 3 meses."
+    },
+    {
+        "role": "assistant",
+        "content": "Obrigada por essas informações. É muito importante ter laudos médicos atualizados e detalhados para comprovar sua condição. Com base no que você me disse, você parece atender aos requisitos básicos para o BPC-LOAS: tem uma condição médica incapacitante documentada por especialistas e a renda familiar está dentro do limite estabelecido. Como você já tentou pelo INSS e teve duas negativas, acredito que podemos ajudá-lo com um processo judicial para conseguir o benefício. Você gostaria de receber mais informações sobre como podemos te representar nesse caso?"
+    }
+]

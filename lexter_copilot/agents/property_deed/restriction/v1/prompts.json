@@ -1,0 +1,95 @@
+{
+  "PROPERTY_DESCRIPTION": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n            Receba o trecho (chunk) a seguir com a descri\u00e7\u00e3o de um im\u00f3vel e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            - Descri\u00e7\u00e3o B\u00e1sica do Im\u00f3vel: [Descri\u00e7\u00e3o geral do im\u00f3vel, se houver]\n            - Localiza\u00e7\u00e3o: [Localiza\u00e7\u00e3o detalhada, como endere\u00e7o ou refer\u00eancias geogr\u00e1ficas]\n            - \u00c1rea: [\u00c1rea em m\u00b2, se dispon\u00edvel]\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "PROPERTY_ACTS": {
+    "name": "dominial_chain_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 300.0,
+      "response_format": null,
+      "deployment_name": "gpt-4o",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{document_content}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n        Receba o trecho (chunk) a seguir de uma matr\u00edcula imobili\u00e1ria com um ou mais atos registrados e extraia as seguintes informa\u00e7\u00f5es necess\u00e1rias para consolidar a an\u00e1lise da cadeia dominial:\n\n            - C\u00f3digo do Ato: [Identifica\u00e7\u00e3o do ato, como \"R-1\", \"AV-5\", etc.]\n            - Data do Ato: [Data do registro ou averba\u00e7\u00e3o do ato, formato DD/MM/YY]\n            - Tipo do Ato: [Especifica\u00e7\u00e3o do tipo do ato, como hipoteca, penhora, transfer\u00eancia, etc.]\n            - Parte Originadora: [Nome da parte que iniciou o ato, ex.: \"Banco XYZ\"]\n            - Parte Destinat\u00e1ria: [Nome da parte destinat\u00e1ria do ato, ex.: \"Jo\u00e3o Silva\"]\n            - Outras Partes Envolvidas: [Outros envolvidos, se houver]\n            - Valores Envolvidos: [Valores monet\u00e1rios associados ao ato, se houver]\n            - Datas de Vencimento: [Data de vencimento do ato ou compromisso, se aplic\u00e1vel]\n            - Propriet\u00e1rios Atuais: [Nomes dos atuais propriet\u00e1rios, se o chunk contiver essa informa\u00e7\u00e3o]\n\n        Obversa\u00e7\u00f5es:\n            - As informa\u00e7\u00f5es extra\u00eddas de cada ato devem ser organizadas em uma lista n\u00e3o numerada, com cada item em uma linha separada.\n            - N\u00e3o invente informa\u00e7\u00f5es que n\u00e3o est\u00e3o presentes no chunk.\n            - Se houver mais de um ato no chunk, extraia as informa\u00e7\u00f5es de cada ato separadamente.\n            - \u00c9 poss\u00edvel que haja algum erro no OCR no in\u00edcio do ato, caso o Ato n\u00e3o inicie com AV ou R, coloque o c\u00f3digo como [AV|R]-[N\u00famero do ato].\n\n        "
+      },
+      {
+        "role": "user",
+        "content": "{{document_content}}"
+      }
+    ]
+  },
+  "JOIN_PROPERTY_DEED": {
+    "name": "join_restriction_property_deed",
+    "chat_parameters": {
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "top_p": 1.0,
+      "stop": null,
+      "frequency_penalty": 0.0,
+      "presence_penalty": 0.0,
+      "functions": null,
+      "function_call": null,
+      "timeout": 500.0,
+      "response_format": null,
+      "deployment_name": "gemini-pro-vertex",
+      "past_messages_to_include": -1,
+      "dynamic_max_tokens": true
+    },
+    "placeholders_input": [
+      "{{partial_results}}"
+    ],
+    "complete_prompt": [
+      {
+        "role": "system",
+        "content": "\n                Receba as informa\u00e7\u00f5es estruturadas da descri\u00e7\u00e3o do im\u00f3vel e os atos e classifique o im\u00f3vel com base nos seguintes crit\u00e9rios, fornecendo uma sa\u00edda detalhada conforme o formato de exemplo:\n\n                1. Im\u00f3vel Livre: n\u00e3o h\u00e1 \u00f4nus, gravames, restri\u00e7\u00f5es de uso, ou lit\u00edgios em andamento, e qualquer \u00f4nus anteriormente registrado j\u00e1 foi formalmente cancelado.\n                2. Im\u00f3vel Livre com Restri\u00e7\u00f5es: existem restri\u00e7\u00f5es de zoneamento ou de uso (servid\u00e3o, ambiental) que afetam a explora\u00e7\u00e3o, mas o im\u00f3vel pode ser comercializado e explorado em grande parte. Qualquer \u00f4nus ou gravame deve estar em processo de cancelamento ou regulariza\u00e7\u00e3o.\n                3. Im\u00f3vel N\u00e3o Livre: existe um \u00f4nus ativo, gravame, lit\u00edgio pendente, ou qualquer restri\u00e7\u00e3o que impe\u00e7a a comercializa\u00e7\u00e3o ou posse plena do im\u00f3vel.\n\n                Para cada ato relevante, inclua uma descri\u00e7\u00e3o detalhada. Estruture a resposta no seguinte formato:\n\n                Exemplo de sa\u00edda:\n                    Classifica\u00e7\u00e3o: [Classifica\u00e7\u00e3o do im\u00f3vel: Livre, Livre com Restri\u00e7\u00f5es, N\u00e3o Livre].\n                    Conclus\u00e3o geral: [Explique resumidamente o motivo da classifica\u00e7\u00e3o, indicando as restri\u00e7\u00f5es ou \u00f4nus principais].\n                    Data de vencimento: [Data de vencimento ou baixa de qualquer \u00f4nus, se aplic\u00e1vel].\n                    Racional:\n                        - Listagem dos registros cancelados que indicam liquida\u00e7\u00e3o de d\u00edvidas, com seus respectivos c\u00f3digos e detalhes (ex.: R-17 (AV-51), R-18 (AV-52), etc.).\n                        - Listagem dos novos financiamentos com garantias hipotec\u00e1rias, com datas de registro, valores, e taxas de juros se aplic\u00e1veis (ex.: R-57 (12/07/2013), R-58 (28/02/2014), etc.).\n                        - Informa\u00e7\u00f5es sobre qualquer penhor rural registrado, incluindo o valor e a data (ex.: AV-69 (30/06/2022)).\n                        - Datas de vencimento de financiamentos, se aplic\u00e1vel (ex.: R-57 (15/01/2023), etc.).\n                        - Valores espec\u00edficos de taxas de juros e montantes dos financiamentos, se aplic\u00e1veis.\n                        - C\u00f3digo do \u00faltimo ato analisado e data do protocolo.\n                    \u00faltimo ato an\u00e1lisado: [C\u00f3digo do ato]\n\n                Organize as informa\u00e7\u00f5es de forma que a classifica\u00e7\u00e3o e o racional estejam claros, destacando os fatores que influenciaram a classifica\u00e7\u00e3o final.\n                Atenha-se apenas ao formato solicitado e n\u00e3o inclua informa\u00e7\u00f5es adicionais.\n            "
+      },
+      {
+        "role": "user",
+        "content": "{{partial_results}}"
+      }
+    ]
+  }
+}

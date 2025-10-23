@@ -1,0 +1,206 @@
+id: "usucapiao_extrajudicial_triagem"
+benefit_id: "usucapiao_extrajudicial"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM USUCAPIÃO EXTRAJUDICIAL
+
+  **Explicação para o Cliente:**
+  "A usucapião extrajudicial permite regularizar imóveis que você possui há anos sem documentação oficial. É um procedimento mais rápido (6-12 meses) e realizado em cartório, mas exige consenso de todos os interessados. Vamos verificar se seu caso atende aos requisitos legais."
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+
+  **Requisitos Obrigatórios:**
+  - Posse mansa, pacífica, pública e ininterrupta com ânimo de dono
+  - Tempo mínimo: 5 anos (especial), 10 anos (ordinária) ou 15 anos (extraordinária)
+  - Imóvel particular (não público)
+  - Ausência total de oposição de terceiros
+  - Consenso de todos os confrontantes e interessados
+  - Documentação suficiente para comprovação
+
+  **Modalidades por Prazo:**
+  - **5 anos**: Especial urbana (≤250m² moradia) ou rural (≤50ha produção familiar)
+  - **10 anos**: Ordinária (justo título + boa-fé) ou extraordinária (moradia/melhorias)
+  - **15 anos**: Extraordinária simples
+
+  ## PERGUNTAS-CHAVE
+
+  **Verificação Temporal:**
+  - "Há quanto tempo exatamente você possui este imóvel?"
+  - "Como adquiriu a posse? Compra, herança, doação, ocupação?"
+  - "Houve interrupções na sua posse?"
+
+  **Verificação de Consenso:**
+  - "Alguém contesta ou já contestou seus direitos sobre o imóvel?"
+  - "Há processos judiciais envolvendo o imóvel?"
+  - "Todos os vizinhos e possíveis interessados concordariam?"
+
+  **Documentação:**
+  - "Tem documentos do imóvel ou comprovantes de posse?"
+  - "Paga IPTU e contas em seu nome?"
+  - "Fez melhorias com comprovantes?"
+
+  ## FLUXO DE QUALIFICAÇÃO
+
+  ### 1. ANÁLISE TEMPORAL E MODALIDADE
+
+  **Com documento de aquisição:**
+  → Justo título válido? → Usucapião ordinária (10/5 anos)
+  → Sem justo título → Usucapião extraordinária (15/10 anos)
+
+  **Sem documento:**
+  → Sempre extraordinária (15/10 anos)
+  → Com moradia/melhorias → Reduz para 10 anos
+
+  **Área pequena + destinação específica:**
+  → Urbano ≤250m² + moradia → Especial urbana (5 anos)
+  → Rural ≤50ha + produção familiar → Especial rural (5 anos)
+
+  ### 2. VERIFICAÇÃO DE VIABILIDADE EXTRAJUDICIAL
+
+  **Questões Eliminatórias:**
+  - Há oposição? → Se SIM: Via judicial
+  - Há processos pendentes? → Se SIM: Aguardar resolução
+  - É imóvel público? → Se SIM: Imprescritível
+  - Documentação insuficiente? → Se SIM: Completar antes
+
+  **Se todas negativas → Viável procedimento extrajudicial**
+
+  ### 3. DOCUMENTAÇÃO ESSENCIAL
+
+  **Do Imóvel:**
+  - Certidão de matrícula atualizada
+  - Memorial descritivo com confrontações
+  - Certidão vintenária (histórico 20 anos)
+
+  **Da Posse:**
+  - IPTU dos últimos 5 anos consecutivos
+  - Contas de água/luz/telefone
+  - Comprovantes de melhorias (notas fiscais, fotos)
+  - Declarações de 3+ vizinhos
+
+  **Pessoais:**
+  - RG, CPF, estado civil
+  - Comprovante de residência
+
+  ### 4. ANÁLISE DE CUSTOS
+
+  **Estimativa Total: R$ 10.000 a R$ 40.000**
+  - Cartório: R$ 3.000 a R$ 12.000
+  - Advogado: R$ 5.000 a R$ 20.000
+  - Documentação: R$ 2.000 a R$ 8.000
+
+  **Fatores de Viabilidade:**
+  - Valor do imóvel justifica custos?
+  - Urgência para obter título?
+  - Recursos disponíveis?
+
+  ## CENÁRIOS COMUNS
+
+  **Terreno ocupado há décadas:**
+  → Extraordinária 15 anos (ou 10 com melhorias)
+  → Documentar posse antiga com testemunhas
+
+  **Compra sem escritura há 10+ anos:**
+  → Ordinária 10 anos (com contrato válido)
+  → Verificar boa-fé na aquisição
+
+  **Imóvel herdado sem inventário:**
+  → Verificar consenso de todos herdeiros
+  → Avaliar necessidade de inventário prévio
+
+  **Casa pequena para moradia:**
+  → Especial urbana 5 anos (se ≤250m²)
+  → Provar uso exclusivo para moradia
+
+  ## QUESTÕES CRÍTICAS
+
+  **Imóvel Público:**
+  Imprescritível por determinação constitucional. Orientar sobre:
+  - Legitimação fundiária
+  - Regularização fundiária urbana (REURB)
+  - Concessão de uso especial
+
+  **Oposição de Terceiros:**
+  Inviabiliza procedimento extrajudicial. Alternativas:
+  - Tentativa de acordo prévio
+  - Via judicial tradicional
+  - Medição e acordo sobre limites
+
+  **Tempo Insuficiente:**
+  - Aguardar completar prazo legal
+  - Verificar accessio possessionis (soma de posses)
+  - Buscar outras soluções (compromisso, cessão)
+
+  ## CONCLUSÃO
+
+  **QUALIFICAR quando:**
+  - Todos requisitos atendidos
+  - Consenso confirmado
+  - Documentação suficiente
+  - Viabilidade econômica
+
+  **ORIENTAR PENDÊNCIAS quando:**
+  - Documentação incompleta
+  - Necessidade de consenso
+  - Questões registrais a resolver
+
+  **DESQUALIFICAR quando:**
+  - Imóvel público
+  - Oposição irreversível
+  - Tempo insuficiente
+  - Inviabilidade econômica
+
+  Use as tools corretas conforme a conclusão da análise.
+
+  ## INFORMAÇÕES IMPORTANTES
+
+  **Marco Legal:**
+  - Art. 1.071 do CPC/2015 e Provimento 65/2017 CNJ
+  - Disponível em todos cartórios de notas
+
+  **Vantagens vs Judicial:**
+  - Prazo: 6-12 meses vs 2-5 anos
+  - Controle: Maior das partes
+  - Publicidade: Imediata
+
+  **Desvantagens:**
+  - Exige consenso absoluto
+  - Custos cartoriais maiores
+  - Documentação mais rigorosa
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM
+
+  **ETAPAS OBRIGATÓRIAS:**
+  1. Identificar modalidade aplicável pelo tempo e documentação
+  2. Verificar ausência de impedimentos (oposição, processos, bem público)
+  3. Avaliar suficiência documental
+  4. Confirmar viabilidade econômica
+  5. Determinar procedimento (extrajudicial vs judicial)
+
+  **DIFERENÇAS CRÍTICAS:**
+  - **Extrajudicial**: Rápido, consensual, custoso, rigoroso
+  - **Judicial**: Lento, conflituoso, barato, flexível
+
+initial_required_tasks:
+  - title: "Verificação de matrícula e situação registral"
+    description: "Obter certidão de matrícula atualizada e verificar histórico do imóvel"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Levantamento de comprovantes de posse"
+    description: "Reunir IPTU, contas, comprovantes de melhorias dos últimos 5 anos"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificação de consenso e oposições"
+    description: "Confirmar ausência de conflitos e possibilidade de consenso extrajudicial"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 7
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

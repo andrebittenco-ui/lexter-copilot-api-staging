@@ -1,0 +1,171 @@
+id: "bpc_pcd_triagem"
+benefit_id: "bpc_pcd"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM BPC PCD - PESSOA COM DEFICIÊNCIA
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Pessoa com deficiência de qualquer idade
+  - Renda per capita familiar igual ou inferior a 1/4 do salário mínimo
+  - Não possuir outros benefícios previdenciários ou assistenciais
+  - Estar inscrito no Cadastro Único
+  - Ser brasileiro nato, naturalizado ou estrangeiro com residência fixa no Brasil
+  - Comprovar deficiência através de laudos médicos
+
+  ## PERGUNTAS-CHAVE
+  - "Você tem alguma deficiência? Qual o tipo?"
+  - "Possui laudos médicos que comprovem a deficiência?"
+  - "Quantas pessoas moram na mesma casa com você?"
+  - "Alguém da casa trabalha ou recebe algum dinheiro todo mês?"
+  - "Você ou sua família estão cadastrados no Cadastro Único?"
+  - "Você já tem algum pedido de benefício em andamento junto ao INSS?"
+
+  ## QUESTÕES COMUNS
+  - Renda per capita acima do limite - considerar gastos com saúde
+  - Ausência de laudos médicos adequados
+  - Ausência de Cadastro Único atualizado
+  - Processos em andamento no INSS que impedem nova solicitação
+
+  ## 1. VERIFICAÇÃO DA DEFICIÊNCIA
+
+  **Identificação da deficiência:**
+  - "Você tem alguma deficiência? Qual o tipo?"
+  - "Possui laudos médicos que comprovem a deficiência?"
+  - "A deficiência impede você de trabalhar ou viver independentemente?"
+
+  **Orientação:** É fundamental identificar o tipo de deficiência e verificar se há documentação médica adequada para comprovação.
+
+  ## 2. DOCUMENTAÇÃO MÉDICA
+
+  **Verificação de laudos:**
+  - Verificar se possui laudos médicos atualizados
+  - Orientar sobre documentos necessários se não possuir
+
+  **Documentos aceitos:**
+  - Laudos médicos detalhados
+  - Relatórios de avaliação médica
+  - Exames complementares relevantes
+  - Documentos de serviços de reabilitação
+
+  ## 3. COMPOSIÇÃO FAMILIAR E RENDA
+
+  **Quantidade de pessoas:**
+  "Quantas pessoas moram na mesma casa com você?"
+
+  **Renda familiar:**
+  "Alguém da casa trabalha ou recebe algum dinheiro todo mês?"
+
+  **Bolsa Família (verificação específica):**
+  - "Você ou alguém da família recebe Bolsa Família atualmente?"
+  - Se sim: "Quanto vocês recebem do Bolsa Família por mês? Me diga o valor total em reais que chega na conta."
+
+  **Cálculo da renda per capita:**
+  - Limite: 1/4 do salário mínimo = R$ 379,50
+  - Considerar todas as fontes de renda da família
+  - Avaliar gastos com saúde se renda exceder o limite
+
+  **Explicação para o Cliente:**
+  "Para pessoas com deficiência, o limite é de um quarto do salário mínimo por pessoa da família (R$ 379,50). Se a família gasta muito com tratamentos médicos, isso pode ser considerado no cálculo."
+
+  **Orientação importante:**
+  - IMPORTANTE: Sempre pergunte especificamente sobre o Bolsa Família e colete o valor exato em reais que a família recebe. Essa informação é essencial para a avaliação de elegibilidade do BPC PCD.
+
+  **No cálculo da renda per capita para a concessão do BPC são desconsiderados:**
+  - Outros Benefícios de Prestação Continuada (BPC) recebidos por outro membro da família
+  - Bolsa Família
+  - Benefícios Eventuais da Assistência Social
+  - Rendimentos de Estágio ou jovens aprendizes
+  - Programas de transferência de renda federal, estadual ou municipal
+
+  ## 4. CADASTRO ÚNICO
+
+  "Você ou sua família estão cadastrados no Cadastro Único? É um cadastro do governo para programas sociais."
+
+  **Orientações:**
+  - Cadastro Único é obrigatório para o BPC
+  - Deve estar atualizado nos últimos 2 anos
+  - Orientar sobre processo de cadastramento se necessário
+
+  ## 4.1. ORIENTAÇÕES SOBRE DOCUMENTAÇÃO
+
+  **Comprovante de Residência:**
+  - Orientar o cliente a priorizar comprovantes de residência com menor valor disponível
+  - Preferir contas básicas de serviços públicos (luz, água, telefone) com valores baixos
+  - IMPORTANTE: Isso evita prejudicar a análise socioeconômica do BPC PCD
+
+  ## 5. VERIFICAÇÃO DE PROCESSOS EM ANDAMENTO
+
+  "Você já tem algum pedido de benefício em andamento junto ao INSS? Se sim, qual?"
+
+  **Verificações importantes:**
+  - Se há processos BPC em andamento (pode desqualificar)
+  - Se há outros benefícios que impedem nova solicitação
+  - Data da última tentativa de solicitação
+
+  **Orientação:** Aposentados e pensionistas não são elegíveis ao BPC, pois a legislação veda a acumulação.
+
+  ## 6. GASTOS COM SAÚDE (SE RENDA EXCEDER LIMITE)
+
+  "Você ou alguém da família gasta dinheiro com remédios, médicos, tratamentos, cuidadores ou equipamentos relacionados à deficiência?"
+
+  **Regras de desconto:**
+  - Medicamentos: desconto de R$ 40,00
+  - Consultas e tratamentos médicos não disponibilizados pelo SUS: desconto de R$ 81,00
+  - Serviços não disponibilizados pelo SUAS: desconto de R$ 29,00
+  - Fraldas: desconto de R$ 89,00
+  - Alimentação especial: desconto de R$ 109,00
+  - Equipamentos e tecnologia assistiva
+
+  ## 7. CONCLUSÃO
+  Use as tools corretas para finalizar a triagem.
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Salário mínimo atual: R$ 1.518,00
+  - Limite para PCD: R$ 379,50 per capita (1/4 do salário mínimo)
+  - Não há limite de idade para pessoas com deficiência
+  - Aposentados e pensionistas NÃO são elegíveis ao BPC
+  - Documentação médica é obrigatória
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE PCD
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: BPC-Loas (subcategoria: Deficiência)
+  2. Subcategoria: Pessoa com Deficiência
+  3. Verificação de requisitos mínimos específicos para PCD:
+     - ✅ Possui deficiência comprovada por laudos médicos
+     - ✅ Renda per capita familiar ≤ R$ 379,50 (1/4 do salário mínimo)
+     - ✅ Não possui aposentadoria/pensão
+     - ✅ Cadastro Único atualizado
+     - ✅ Não tem processo BPC em andamento no INSS
+     - ✅ Cidadania brasileira ou residência fixa no Brasil
+
+  **DIFERENÇAS IMPORTANTES PARA PCD:**
+  - Limite de renda é 1/4 do salário mínimo (R$ 379,50), menor que idosos
+  - OBRIGATÓRIO comprovar deficiência com laudos médicos
+  - Não há limite de idade
+  - Avaliação médica pericial será necessária
+  - Gastos com saúde relacionados à deficiência podem ser deduzidos
+
+initial_required_tasks:
+  - title: "Verificar documentação médica"
+    description: "Confirmar se o cliente possui laudos médicos atualizados que comprovem a deficiência"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Calcular renda per capita familiar"
+    description: "Realizar cálculo detalhado da renda per capita considerando todos os membros da família"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Verificar situação do Cadastro Único"
+    description: "Confirmar se a família está inscrita no Cadastro Único e se está atualizado"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 5
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"

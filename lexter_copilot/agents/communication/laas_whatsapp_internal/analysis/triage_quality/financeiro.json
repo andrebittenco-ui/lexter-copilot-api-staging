@@ -1,0 +1,162 @@
+[
+  {
+    "mensagem": "Bom dia | Ana Silva, São Paulo - Gostaria de entender melhor as opções de parcelamento disponíveis para o pagamento dos honorários referentes ao processo nº XXX/XXXX. Tenho interesse em um plano que se ajuste ao meu orçamento atual, considerando a possibilidade de parcelas fixas com um pequeno valor de entrada. Poderiam me detalhar as opções, incluindo prazos, taxas de juros (se houver) e as formas de pagamento aceitas (boleto, cartão, transferência, etc.)?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Carlos Oliveira, Rio de Janeiro - Entrei em contato anteriormente sobre o boleto do mês de agosto referente ao caso YYY/YYYY. O boleto venceu e eu não consegui realizar o pagamento devido a um problema com o meu banco. Gostaria de saber como posso regularizar a situação, se há possibilidade de emissão de uma segunda via com data atualizada e se existem encargos por atraso.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Olá | Maria Santos, Belo Horizonte - Recebi a fatura referente aos serviços prestados no mês passado. Notei uma discrepância entre o valor cobrado e o acordado em contrato. Gostaria de esclarecer essa diferença, solicitando um detalhamento dos serviços que compõem o valor total da fatura, para que eu possa confrontar com o que foi previamente combinado.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | João Pereira, Salvador - Estou com dúvidas sobre a forma como os honorários de sucesso são calculados no meu caso (processo nº ZZZ/ZZZZ). O contrato menciona uma porcentagem sobre o valor da causa, mas não especifica se incide sobre o valor bruto ou líquido (já descontados impostos e custas processuais). Poderiam me esclarecer esse ponto?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Luísa Almeida, Porto Alegre - Gostaria de solicitar o envio de todos os comprovantes de pagamento que realizei até o momento referentes ao processo nº AAA/AAAA. Preciso deles para fins de organização financeira pessoal. Qual a melhor forma de recebê-los (e-mail, correio, pessoalmente)?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Larissa Fernandes, Fortaleza - Gostaria de entender melhor como funciona a cobrança de custas processuais. Elas são incluídas na fatura mensal ou são cobradas separadamente?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Gustavo Lima, Manaus - Realizei o pagamento do boleto referente ao mês de julho, porém, ainda consta como pendente no sistema. Poderiam verificar?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Amanda Melo, Goiânia - Gostaria de solicitar um extrato financeiro detalhado de todos os pagamentos e despesas relacionados ao meu processo (nº BBB/BBBB).",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Bruno Castro, Belém - Tenho dúvidas sobre a política de reembolso do escritório em caso de desistência do processo.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Thiago Martins, Campinas - Gostaria de saber se o escritório aceita pagamento com cartão de crédito e quais as bandeiras aceitas.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Juliana Moraes, São Luís - Gostaria de entender como são calculados os honorários para casos de consultoria jurídica.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Felipe Silva, Maceió - Existe a possibilidade de negociar um desconto nos honorários considerando o volume de processos que pretendo ajuizar?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Valentina Pereira, São Bernardo do Campo - Qual o prazo para o envio das faturas mensais?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Miguel Costa, Santo André - Gostaria de saber se posso realizar o pagamento dos honorários em moeda estrangeira.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Alice Almeida, Osasco - Preciso de um recibo detalhado de todos os pagamentos efetuados até o momento, com a discriminação dos serviços prestados.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Heitor Rodrigues, Jundiaí - Quero saber se é possível parcelar as custas processuais.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Olá | Helena Souza, São José dos Campos - Tenho interesse em um plano de pagamento com honorários fixos mensais. É possível?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Arthur Fernandes, Ribeirão Preto - Gostaria de saber se existe a possibilidade de realizar pagamentos adiantados para obter algum desconto.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Bernardo Melo, Contagem - Gostaria de saber quais as formas de contato com o setor financeiro do escritório.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Manuela Castro, Sorocaba - Tenho dúvidas sobre a cláusula de reajuste dos honorários presente no contrato que assinei com vocês.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Henry, Ponta Grossa - Gostaria de saber qual o procedimento para solicitar reembolso de despesas relacionadas a um serviço prestado pelo escritório.",
+    "categoria": "Procedimentos internos"
+  },
+  {
+    "mensagem": "Boa tarde | Arthur, Franca - Preciso de informações sobre o procedimento para solicitar o reembolso de despesas com livros e materiais de estudo relacionados à atuação profissional.",
+    "categoria": "Procedimentos internos"
+  },
+  {
+    "mensagem": "Boa noite | Isadora Martins, Cuiabá - Gostaria de saber se é possível realizar o pagamento via PIX.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Evelyn Silva, Londrina - Estou com dificuldades para entender a cobrança de honorários de sucumbência. Poderiam me explicar melhor?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Olá | Maitê Santos, Anápolis - Qual o procedimento para solicitar a revisão dos honorários cobrados?",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Maria Clara Costa, Serra - Gostaria de saber qual o valor da taxa de administração cobrada pelo escritório.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | João Miguel Almeida, Blumenau - Quero entender como funciona o cálculo dos juros em caso de atraso no pagamento do honorário.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Maria Julia Rodrigues, Carapicuíba - Gostaria de agendar uma reunião para discutir a possibilidade de um plano de pagamento personalizado.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Olá | Pedro Henrique Souza, Franca - Preciso de um comprovante de pagamento para fins de reembolso junto ao meu plano de saúde.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Maria Eduarda Fernandes, Ponta Grossa - Gostaria de saber se o escritório aceita pagamento com cheque.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Cauã Lima, Petrolina - Preciso de um extrato financeiro com a discriminação de todas as despesas processuais.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Beatriz Melo, Vitória da Conquista - Quero saber se é possível suspender o pagamento dos honorários temporariamente por motivo de força maior.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Benjamin Martins, Pelotas - Gostaria de saber se é possível realizar o pagamento por meio de depósito judicial.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Saudações | Lavínia Moraes, Vila Velha - Preciso de uma declaração de quitação anual dos honorários pagos.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Bom dia | Enrico Silva, Maringá - Gostaria de saber se o escritório oferece algum tipo de assessoria financeira para clientes em dificuldades.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa tarde | Giovanna Oliveira, Montes Claros - Quero entender como funciona a cobrança de honorários em caso de acordo extrajudicial caso feche o contrato com vocês.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Davi, Sorocaba - Gostaria de saber se o escritório aceita pagamentos via PIX.",
+    "categoria": "Vendas de produtos"
+  },
+  {
+    "mensagem": "Bom dia | Clara, Curitiba - Gostaria de saber quais as formas de pagamento aceitas pelo escritório, tanto para consultas quanto para a compra de materiais informativos. Vocês aceitam cartão de débito, crédito, transferência bancária ou cheque?",
+    "categoria": "Vendas de produtos"
+  },
+  {
+    "mensagem": "Olá | Lívia Santos, Bauru - Preciso de um relatório detalhado de todas as custas processuais pagas até o momento.",
+    "categoria": "Dúvida Financeira"
+  },
+  {
+    "mensagem": "Boa noite | Lorenzo Pereira, Ribeirão das Neves - Gostaria de saber se o escritório oferece algum tipo de desconto para pagamento à vista.",
+    "categoria": "Dúvida Financeira"
+  }
+]

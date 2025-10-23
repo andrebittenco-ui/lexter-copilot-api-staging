@@ -1,0 +1,85 @@
+STAGE: "sandbox"
+LOG_LEVEL: "DEBUG"
+AWS_DEFAULT_ACCOUNT: "590184118450"
+BUCKET_ML_WORKER: "backoffice-ml-worker-sandbox"
+ATHENA_QUERY_RESULTS_BUCKET: "aws-athena-query-results-590184118450-us-east-1"
+LLM_LOAD_BALANCER_API_URL: "https://api-load-balancer-staging.lexter.ai/"
+DEBUG_MODE: True
+FRONT_URL: "https://lexter-copilot-sandbox.lexter.ai/"
+main: #used in Makefile
+  STACK_NAME: "lexter-copilot-api-sandbox"
+  ECR_REGISTRY: "590184118450.dkr.ecr.us-east-1.amazonaws.com"
+  ECS_CLUSTER_NAME: "ecs-infra-ecs-cluster-sandbox"
+  CERTIFICATE_ARN: "arn:aws:acm:us-east-1:590184118450:certificate/736f017a-fa93-48fb-94b0-60dfd597b92f"
+  DOMAIN_NAME: sandbox.lexter.ai
+  ENABLE_MONITORING: False
+handlers:
+  CHAT_WORKER_MEMORY: 3008
+api:
+  API_URL: "https://lexter-copilot-api-sandbox.lexter.ai"
+jobs:
+  shared_resources:
+    LEXTER_COPILOT_QA_BUCKET_NAME: "lexter.data-lake/silver/lexter_copilot_qa/sandbox"
+    LEXTER_BSP_BUCKET_NAME: "lexter.data-lake/silver/lexter_bsp/sandbox"
+    DATA_ENG_BUCKET_NAME: "lexter.data-lake/gold/data_eng/sandbox"
+    FIVETRAN_GOOGLE_SHEETS_BUCKET_NAME: "lexter.data-lake/silver/fivetran/ftran_google_sheets"
+    DYNAMO_TABLE_NAME: "lexter-copilot-qa-sandbox"
+    MONGO_LEGAL_CORE_BUCKET_NAME: "lexter.data-lake/silver/mongo_legal_core/sandbox"
+external_services:
+  LLM_LOAD_BALANCER_STT_MCH_ARN: "arn:aws:states:us-east-1:590184118450:stateMachine:llm-load-balancer-sandbox"
+  CHAT_WORKER_STT_MCH_ARN: "arn:aws:states:us-east-1:590184118450:stateMachine:lexter-copilot-api-sandbox"
+  PREPROCESS_LAMBDA_ARN: "arn:aws:lambda:us-east-1:590184118450:function:smart-fields-sandbox-sf-ada-preprocess"
+  ALERT_SNS_TOPIC_ARN: "arn:aws:sns:us-east-1:590184118450:aws-alerts-alertas-data-sandbox"
+  COPILOT_API_EXECUTION_ARN: "arn:aws:states:us-east-1:590184118450:execution:lexter-copilot-api-staging:*"
+  DOCUMENTS_PIPELINE_API_URL: "https://documents-pipeline-staging-api.lexter.ai/"
+  DOCUMENTS_PIPELINE_FRONT_URL: "https://documents-pipeline-staging.lexter.ai"
+  COPILOT_API_URL: "https://copilot-api-staging.lexter.ai/api"
+  USERS_API_URL: "https://api-staging.lexter.ai/api/v1"
+  EVENTS_DELIVERY_STREAM_ARN: "arn:aws:firehose:us-east-1:590184118450:deliverystream/lexter-events-staging-bronze-firehose"
+  FEATURE_FLAGS_SLACK_CHANNEL_NAME: "feature-flags-updates-staging"
+  LIA_DOCUMENTS_SLACK_CHANNEL_NAME: "lia-documentos-staging"
+  LIA_NO_ACTION_NEEDED_SLACK_CHANNEL_NAME: "lia-stg-test-slack"
+  LIA_NEED_ACTION_SLACK_CHANNEL_NAME: "lia-stg-test-slack"
+  LIA_NEED_TECH_ACTION_SLACK_CHANNEL_NAME: "alertas-data-staging"
+  ALERTAS_CONCIERGE_SLACK_CHANNEL_NAME: "alertas-concierge-staging"
+  ADMIN_URL: "https://api-staging.lexter.ai/api/v1"
+  ADDIN_URL: "https://assistente-staging.lexter.ai"
+  BSP_SERVER_API_URL: "https://bsp-connection-server.staging.lexter.ai/api"
+  LAAS_UI_URL: "https://app.legalstaging.lexter.ai"
+  LAAS_CORE_API_URL: "https://core.legalstaging.lexter.ai"
+  FILE_CONVERTER_HOST: "https://file-converter.lexter.ai"
+front:
+  SERVICE_NAME: "lexter_copilot_api_sandbox_front"
+  DEFAULT_FARGATE_CPU: 256  # Default is 256 (512 is 0.5 vCPU, 2048 is 2 vCPU)
+  DEFAULT_FARGATE_MEMORY_LIMIT_MIB: 512  # Default is 512
+  COST_OPTIMIZATION_ENABLED: true
+table:
+  NAME: "lexter-copilot-sandbox"
+qa_table:
+  NAME: "lexter-copilot-qa-sandbox"
+assistant_table:
+  NAME: "lexter-copilot-assistant-sandbox"
+secrets:
+  LITE_LLM_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:lite-llm-step-func-default-sandbox-BoAGnZ"
+  TAVILY_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:tavily-api-key-W5q6U9"
+  JUIT_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:juit-beta-test-key-fk87ch"
+  DOCUMENTS_PIPELINE_AUTH_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:documents-pipeline-staging-600PyT"
+  USERS_API_AUTH_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:admin-api-internal-ops-token-staging-Ot8aED"
+  AUTH_TOKEN_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:lexter-copilot-api-staging-RUnTrG"
+  LAUNCH_DARKLY_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:launchdarkly-contencioso-sandbox-LLgEFU"
+  COPILOT_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:copilot-api-sandbox-Wq3sec"
+  BSP_SERVER_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:whatsapp-server-api-staging-Jkwr0F"
+  GCP_SERVICE_ACCOUNT_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:test-google-tts-service-account-key-wC20eJ"
+  GCP_ONCALL_ROTATION_CREDENTIALS_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:gcp-oncall-rotation-credentials-ub8maG"
+  LAAS_CORE_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:laas-core-basic-auth-sandbox-WUVKs5"
+  FILE_CONVERTER_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:file-converter-client-production-8BNPpT"
+  LAAS_FIREBASE_PRIVATE_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:laas-firebase-sandbox-cred-json-NKt9Uc"
+  GOOGLE_GENAI_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:google-ai-studio-api-key-jO2Rtg"
+  ELEVEN_LABS_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:eleven-labs-secret-key-sandbox-EdfoWC"
+  SLACK_WEBHOOK_URL_AND_TOKEN_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:slack-lia-app-0CKp7Z"
+  LANGFUSE_PUBLIC_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:langfuse-public-key-kZc3vw"
+  LANGFUSE_SECRET_KEY_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:590184118450:secret:langfuse-secret-key-nIxMdc"
+langfuse:
+  tags: ["stage:sandbox", "product:assistant"]
+DEFAULT_COMPANY_ID: "6792a0c94fdcaf61fbda52ad"
+DEFAULT_PARTNER_ID: "6792a0c94fdcaf61fbda52ad" #TO DO atualizar para o partner_id do laas

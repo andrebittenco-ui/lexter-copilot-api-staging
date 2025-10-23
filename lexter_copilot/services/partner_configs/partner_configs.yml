@@ -1,0 +1,152 @@
+- name: Carreira Advogados
+  description: Informações sobre o escritório de advocacia Carreira Advogados
+  enabled_for_fup_administrative_case: true
+  AUTENTIQUE_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:autentique-carreira-advogados-api-key-WIBJm1"
+  partner_info: |
+    Carreira Advogados
+
+    # Sobre o Escritório
+    ## Qual é a história do Carreira Advogados?
+
+    O Carreira Advogados possui mais de 28 anos de tradição, construindo uma reputação sólida no mercado jurídico. O escritório se destaca pela excelência e pela busca constante em oferecer soluções jurídicas eficazes, sempre pautadas pela ética, transparência e compromisso com o cliente.
+    O Carreira Advogados possui uma equipe altamente qualificada, profissionais experientes e especializados em diversas áreas do direito.
+
+    Resultados comprovados: Milhares de clientes satisfeitos e reconhecimento no mercado.
+
+    ## Áreas de Atuação
+
+    O Carreira Advogados atua em diversas frentes, dentre as quais se destacam:
+
+    Direito Previdenciário: Focado em aposentadorias e benefícios, auxiliando clientes a garantir seus direitos previdenciários.
+    Direito do Trabalho: Atuação em reclamações trabalhistas, acidentes de trabalho e demais questões laborais.
+    Direito Civil: Soluções para inventários, usucapião, indenizações e outras demandas civis.
+    Consultoria Jurídica: Serviços voltados para o ambiente empresarial, incluindo advocacia pró empresa, compliance, planejamento trabalhista e previdenciário.
+
+    ## Equipe e Estrutura
+
+    O escritório conta com um time de profissionais experientes e altamente qualificados. Entre os nomes que se destacam estão Fatima Carreira, Cristiane Carreira, Daniele Carreira, Sueli Abe, Rudnei Santos, Janaina Campos, Rafael Franco, Sara Neves, Rodrigo Carvalho, Débora Dziabas, Jean Paulo Araujo e Mayara Cristine – todos devidamente registrados na OAB/SP.
+    Cada caso é analisado individualmente, e a equipe se dedica a entender as particularidades e necessidades de cada cliente. Isso assegura soluções sob medida, que consideram a realidade e os objetivos específicos de cada demanda.
+
+    ## Premiações e Reconhecimento
+    ### O escritório já foi premiado?
+
+    Sim, o Carreira Advogados é reconhecido no mercado pela sua excelência, tendo recebido premiações que atestam seu comprometimento, ética e inovação. Esses prêmios reforçam a credibilidade e a confiança dos clientes depositada no trabalho desenvolvido.
+
+    ### Quais os critérios para os prêmios recebidos?
+
+    Os prêmios geralmente avaliam a qualidade do atendimento, os resultados alcançados, a capacidade de inovação e o compromisso ético do escritório.
+
+    ## Depoimentos e Satisfação dos Clientes
+    ### Há algum índice de satisfação dos clientes divulgado?
+
+    Sim, mais de 3.800 clientes já confiaram no escritório, reforçando a eficácia dos serviços prestados e a alta taxa de satisfação.
+
+    ## Contato e Agendamento
+    ### Quais são os canais de contato disponíveis?
+
+    O Carreira Advogados oferece diversos canais para facilitar o contato com seus clientes:
+
+    E-mail: contato@carreiraadvogados.com.br
+    WhatsApp: Com opção de atendimento imediato.
+    Instagram: https://www.instagram.com/carreiraadvogados/
+    Site: https://www.carreiraadvogados.com.br/
+  initial_message: |
+    Olá! Meu nome é Lia e faço parte do escritório Carreira Advogados.
+
+    Nosso escritório tem mais de 28 anos de tradição, sempre trabalhando com ética, transparência e compromisso para garantir os melhores resultados para nossos clientes.
+
+    Como posso te ajudar hoje? Qual é o seu nome?
+  alternative_number_msg: |
+    INSTRUÇÃO ESPECIAL (OBRIGATÓRIO):
+    ```
+    Informe o usuário:
+    "Para garantir comunicação contínua, salve nosso número alternativo: +55 11 93503-2529.
+    Adicione este contato à sua agenda para facilitar o atendimento caso ocorra instabilidade neste canal."
+    ```
+  stage_company_partner_ids_map:
+    sandbox:
+      - company_id: "any-carreira"
+        partner_id: "any-carreira"
+    staging:
+      - company_id: "6716d7fd0af2dae4d1e60511"
+        partner_id: "6821f90f219d6482dbad22f7"
+      - company_id: "683ee8354f817201a4114705"  # Lexter company
+        partner_id: "683ee8354f817201a4114705"  # Tech Demo
+    production:
+      - company_id: "6716dba0fb585dc861a0e374"  # Lexter company
+        partner_id: "684ad9c979804ce9e1e7ad71"  # Tech Demo
+      - company_id: "67bc9f8b38430bcc74d5b31d"
+        partner_id: "68499de774ee334b8f741f98"  # Carreira Advogados
+
+- name: Lara Advogados
+  description: Informações sobre o escritório de advocacia Lara Advogados
+  enabled_for_fup_administrative_case: false
+  AUTENTIQUE_API_SECRET_ARN: "arn:aws:secretsmanager:us-east-1:216495393214:secret:autentique-lara-advogados-api-key-dDHAAv"
+  partner_info: |
+    Lara Advogados
+
+    # Sobre o Escritório
+    ## Qual é a história do Lara Advogados?
+
+    Com mais de 25 anos de atuação, o escritório Lara Advogados se destaca por profissionalismo e excelência jurídica na defesa dos direitos dos passageiros aéreos.
+    Nossa equipe especializada possui vasta experiência em direito aeronáutico, oferecendo soluções jurídicas eficazes e personalizadas para cada caso.
+
+    Resultados comprovados: Mais de duas décadas dedicadas exclusivamente à defesa dos direitos dos passageiros aéreos.
+
+    ## Áreas de Atuação
+
+    O Lara Advogados atua em diversas frentes, dentre as quais se destacam:
+
+    Atrasos e Cancelamentos: Defesa dos seus direitos em casos de atrasos e cancelamentos de voos. Assistência material e orientação jurídica especializada.
+    Extravio de Bagagem: Acompanhamento completo em casos de bagagem extraviada ou danificada. Orientação jurídica para recuperação e indenização.
+    Overbooking: Defesa em casos de overbooking e negação de embarque. Orientação sobre compensações e direitos estabelecidos por lei.
+
+    ## Contato e Agendamento
+    ### Quais são os canais de contato disponíveis?
+
+    O Lara Advogados oferece diversos canais para facilitar o contato com seus clientes:
+
+    E-mail: thiago.lara@laraadvogados.adv.br
+    WhatsApp: Com opção de atendimento imediato.
+    Instagram: https://www.instagram.com/laraadvogados/
+    Site: https://www.laraadvogados.adv.br/
+  initial_message: |
+    Olá! Meu nome é Lia e faço parte do escritório *Lara Advogados*.
+
+    Com mais de 25 anos de atuação, o escritório Lara Advogados se destaca por profissionalismo e excelência jurídica na defesa dos direitos dos passageiros aéreos.
+
+    Como posso te ajudar hoje? Qual é o seu nome?
+  stage_company_partner_ids_map:
+    sandbox:
+      - company_id: "any-lara"
+        partner_id: "any-lara"
+    staging:
+      - company_id: "685af3fb9964f18b94a7248b"
+        partner_id: "685af3fb9964f18b94a7248b"
+    production:
+      - company_id: "6716d7fd0af2dae4d1e60511"
+        partner_id: "686d85acd315263efd54bc8e"
+
+- name: O Nosso Direito
+  description: Portal educativo sobre direitos do cidadão brasileiro
+  crew_override: "concierge"
+  enabled_for_fup_administrative_case: false
+  partner_info: |
+    O Nosso Direito
+
+    Portal educativo gratuito dedicado a esclarecer direitos sociais do cidadão brasileiro.
+
+    **Missão**: Democratizar o acesso à informação sobre direitos sociais através de linguagem clara e acessível.
+    **Contato**: WhatsApp (11) 93503-3576 - 24h | Site: https://onossodireito.com/
+
+    **Importante**: Portal educativo - não oferece atendimento jurídico.
+  stage_company_partner_ids_map:
+    sandbox:
+      - company_id: "sem_company_id"
+        partner_id: "6880f438d8d97e41514d84c9"
+    staging:
+      - company_id: "sem_company_id"
+        partner_id: "6880f438d8d97e41514d84c9"
+    production:
+      - company_id: "sem_company_id"
+        partner_id: "6880f438d8d97e41514d84c9"

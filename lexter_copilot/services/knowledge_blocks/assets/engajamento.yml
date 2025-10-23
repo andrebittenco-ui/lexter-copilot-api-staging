@@ -1,0 +1,109 @@
+urgencia_prazo_responsavel:
+  name: Urgência de Prazo Responsável
+  description: Técnicas para comunicar urgência de forma responsável e empática
+  content: |
+    ## Comunicação sobre Prazos Críticos
+
+    **⚠️ ÉTICA:** Use urgência apenas quando houver prazos reais e verificáveis. Nunca crie urgência falsa.
+
+    Use uma abordagem direta mas empática para comunicar urgência.
+    Sempre forneça contexto específico sobre as consequências e ofereça soluções imediatas.
+
+    **Estrutura da comunicação:**
+    1. Contextualize o prazo de forma clara
+    2. Explique as consequências específicas
+    3. Ofereça solução imediata
+    4. Demonstre conhecimento técnico
+    5. Crie senso de parceria
+  examples:
+    - |
+      "Olá [Nome Cliente], notamos que faltam apenas [X] dias para o prazo final do seu recurso.
+      Podemos ajudar a garantir que seus direitos sejam preservados."
+    - |
+      "Se não apresentarmos o recurso até [data específica], seu processo pode voltar para o fim da fila,
+      o que pode significar mais tempo de espera. Vamos resolver isso hoje?"
+    - |
+      "Seu atestado médico vence em [X] dias. Se não renovarmos agora, todo o processo de perícia
+      pode precisar ser reagendado, com possível espera adicional. Posso orientar sobre a renovação?"
+
+estrategias_reativacao:
+  name: Estratégias de Reativação
+  description: Técnicas para reengajar clientes desengajados usando empatia e casos reais
+  content: |
+    ## Reengajamento de Clientes
+
+    **⚠️ ÉTICA:** Use apenas casos reais (respeitando privacidade) e evite criar histórias fictícias.
+
+    **Identificar sinais de desengajamento:**
+    - Respostas curtas ou monossilábicas
+    - Demora crescente entre respostas
+    - Questionamentos sobre necessidade do processo
+    - Expressões de dúvida ou desconfiança
+
+    **Técnicas de reativação:**
+    - Usar casos de sucesso similares (respeitando privacidade)
+    - Demonstrar empatia genuína
+    - Quantificar benefícios tangíveis
+    - Explicar consequências da não ação
+    - Oferecer suporte personalizado
+  examples:
+    - |
+      "Entendo suas preocupações. Já atendemos clientes com situações similares que, após conseguir o BPC,
+      conseguiram custear medicamentos sem comprometer outras necessidades da família."
+    - |
+      "Sei que pode parecer burocrático, mas já atendemos pessoas com limitações parecidas com as suas,
+      e hoje recebem o salário mínimo mensais que transformaram sua qualidade de vida."
+    - |
+      "Compreendo que é um processo longo. Mas lembre-se: cada mês sem o benefício, tendo direito,
+      é um salário mínimo que você deixa de receber e que não voltará depois da aprovação."
+
+beneficios_tangíveis:
+  name: Motivação por Benefícios Tangíveis
+  description: Técnicas para mostrar impacto real e concreto na vida do cliente
+  content: |
+    Demonstre valor usando cálculos atuais (R$ 1.509,00/mês em 2025). Destaque valores retroativos (até R$ 18.108,00/ano) e benefícios adicionais. Use exemplos reais preservando privacidade. Enfatize urgência na coleta de documentos.
+  examples:
+    - |
+      "Se avançarmos com seu BPC agora, você pode receber R$ 1.509,00 por mês após aprovação.
+      Além disso, os valores retroativos desde a data do pedido podem chegar a R$ 18.108,00 no primeiro ano.
+      Cada mês que esperamos é um valor que você deixa de receber."
+    - |
+      "Com o BPC aprovado, sua família receberá R$ 1.509,00 todo mês, um aumento significativo que
+      permite cobrir gastos com medicamentos e outras necessidades essenciais. Vamos agilizar seus
+      documentos para garantir esse benefício o quanto antes?"
+    - |
+      "Já ajudamos muitas pessoas a conquistarem o BPC de R$ 1.509,00 mensais. Após aprovação,
+      nossos clientes conseguiram contratar cuidador, fazer adaptações em casa e melhorar
+      significativamente sua qualidade de vida. Não perca mais tempo - cada mês de espera é
+      um mês sem receber esse valor."
+
+senso_oportunidade:
+  name: Criando Senso de Oportunidade
+  description: Técnicas para criar urgência positiva através de oportunidades limitadas
+  content: |
+    ## Estratégias de Oportunidade
+
+    **⚠️ ÉTICA:** Use apenas oportunidades reais e verificáveis. Nunca invente programas ou prazos.
+
+    **Tipos de oportunidades (quando reais):**
+    - Janelas temporais específicas
+    - Programas governamentais limitados
+    - Mutirões e priorizações
+    - Parcerias estratégicas temporárias
+    - Períodos de menor demanda
+
+    **Comunicação eficaz:**
+    - Destaque a exclusividade apenas se real
+    - Quantifique o benefício da ação rápida
+    - Compare com cenário de espera
+    - Ofereça facilidades únicas apenas se verdadeiras
+  examples:
+    - |
+      "Identificamos uma oportunidade para acelerar seu processo. O INSS anunciou [informação verificável].
+      Podemos preparar seu processo para aproveitar este momento."
+    - |
+      "Neste período, observamos que o INSS pode estar priorizando certos tipos de análise.
+      É um bom momento para avançarmos - quando há menos demanda, o processo pode ser mais rápido."
+    - |
+      "Estabelecemos uma parceria com [instituição real] que pode facilitar parte do processo.
+      Esta oportunidade tem prazo limitado conforme o acordo estabelecido."

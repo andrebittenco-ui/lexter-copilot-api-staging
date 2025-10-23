@@ -1,0 +1,27 @@
+disputa_aerea:
+  id: "disputa_aerea"
+  name: "Ações contra Companhias Aéreas (Direitos do Passageiro Aéreo)"
+  description: "Ações de direito do consumidor para reparação por danos causados por companhias aéreas, como atrasos, cancelamentos, overbooking, extravio de bagagem."
+  category: "consumidor"
+  first_benefit_stage_id: "disputa_aerea_triagem"
+
+negativacao_indevida:
+  id: "negativacao_indevida"
+  name: "Ações por Negativação Indevida (Nome indevidamente inscrito em SPC/Serasa)"
+  description: "Ações para remoção de negativação indevida e indenização por danos morais causados pela inscrição indevida do nome em órgãos de proteção ao crédito."
+  category: "consumidor"
+  first_benefit_stage_id: "negativacao_indevida_triagem"
+
+plano_saude_negativa:
+  id: "plano_saude_negativa"
+  name: "Negativa de Cobertura de Plano de Saúde"
+  description: "Ações contra operadoras de planos de saúde por negativa indevida de cobertura de procedimentos, internações, cirurgias ou medicamentos."
+  category: "consumidor"
+  first_benefit_stage_id: "plano_saude_negativa_triagem"
+
+plano_saude_reajuste:
+  id: "plano_saude_reajuste"
+  name: "Reajuste Abusivo de Plano de Saúde"
+  description: "Ações contra operadoras de planos de saúde por reajustes abusivos ou ilegais, buscando devolução de valores e limitação de aumentos."
+  category: "consumidor"
+  first_benefit_stage_id: "plano_saude_reajuste_triagem"

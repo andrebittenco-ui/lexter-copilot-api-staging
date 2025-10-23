@@ -1,0 +1,215 @@
+id: "rescisao_indireta_triagem"
+benefit_id: "rescisao_indireta"
+stage: "SCREENING"
+next_benefit_stage_id: null
+guideline: |
+  # ROTEIRO PARA TRIAGEM RESCISÃO INDIRETA
+
+  ## CRITÉRIOS DE ELEGIBILIDADE
+  - Existência de relação de emprego formal (carteira assinada ou contrato CLT)
+  - Ocorrência de falta grave cometida pelo empregador (conforme art. 483, CLT)
+  - Empregado ainda na ativa ou demitido há menos de 2 anos
+  - Situação que justifique a rescisão por culpa do empregador
+  - Provas ou indícios das faltas cometidas pelo empregador
+  - Ausência de perdão tácito das faltas por parte do empregado
+
+  ## PERGUNTAS-CHAVE
+  - "Você ainda está trabalhando na empresa ou foi demitido recentemente?"
+  - "Há quanto tempo vem ocorrendo essa situação problemática?"
+  - "Quais são exatamente os problemas que seu empregador vem causando?"
+  - "Você tem alguma prova ou documentação dessas situações?"
+  - "Já tentou resolver a situação internamente com a empresa?"
+  - "Quando foi a última vez que houve alguma irregularidade?"
+
+  ## QUESTÕES COMUNS
+  - Confusão entre rescisão indireta e demissão por justa causa (conceitos opostos)
+  - Dificuldade em reunir provas das faltas do empregador
+  - Casos onde já houve perdão tácito das faltas
+  - Situações limítrofes entre problemas pontuais e faltas graves
+  - Medo de perder o emprego se buscar seus direitos
+  - Desconhecimento sobre prazos prescricionais
+
+  ## 1. VERIFICAÇÃO DA RELAÇÃO DE EMPREGO
+  **Objetivo:** Confirmar existência de vínculo empregatício formal
+
+  **Perguntas específicas:**
+  - "Você tem carteira de trabalho assinada por esta empresa?"
+  - "Há quanto tempo trabalha na empresa?"
+  - "Qual sua função e salário atual?"
+  - "A empresa cumpre normalmente com os pagamentos e obrigações trabalhistas básicas?"
+
+  **Orientação para o agente:** Rescisão indireta só se aplica a empregados com vínculo formal CLT. Contratos PJ, autônomos ou trabalho informal não se enquadram. É importante confirmar que existe um contrato de trabalho regido pela CLT.
+
+  **Se o vínculo não for CLT:** Explicar que rescisão indireta é instituto específico do direito do trabalho e orientar sobre outras possíveis soluções jurídicas.
+
+  ## 2. IDENTIFICAÇÃO DAS FALTAS GRAVES DO EMPREGADOR
+  **Objetivo:** Verificar se as condutas se enquadram no artigo 483 da CLT
+
+  **Hipóteses mais comuns:**
+  - **Não pagamento de salários**: "A empresa está atrasando seus salários? Por quanto tempo?"
+  - **Assédio moral**: "Você tem sido humilhado, isolado ou pressionado excessivamente no trabalho?"
+  - **Condições inadequadas de trabalho**: "O ambiente de trabalho oferece riscos à sua saúde ou segurança?"
+  - **Alterações contratuais prejudiciais**: "A empresa mudou suas funções, salário ou local de trabalho sem sua concordância?"
+  - **Descumprimento de obrigações contratuais**: "A empresa deixou de cumprir alguma obrigação prevista no seu contrato?"
+
+  **Orientação para análise:**
+  Foque nas situações mais graves e com maior probabilidade de caracterizar rescisão indireta. Atraso salarial superior a 3 meses é quase sempre aceito pelos tribunais. Assédio moral precisa de provas consistentes.
+
+  **Para cada situação relatada, pergunte:**
+  - "Quando isso começou a acontecer?"
+  - "Com que frequência ocorre?"
+  - "Você tem alguma prova disso?"
+  - "Outras pessoas presenciaram?"
+
+  ## 3. DOCUMENTAÇÃO E PROVAS DISPONÍVEIS
+  **Objetivo:** Avaliar a qualidade probatória do caso
+
+  **Documentos essenciais:**
+  - Carteira de trabalho e contratos
+  - Holerites e comprovantes de pagamento
+  - Mensagens, e-mails ou gravações (se legais)
+  - Atestados médicos (casos de assédio/estresse)
+  - Testemunhas de colegas de trabalho
+
+  **Perguntas sobre documentação:**
+  - "Você tem mensagens de WhatsApp ou e-mails que comprovem a situação?"
+  - "Há colegas de trabalho que presenciaram os fatos e poderiam testemunhar?"
+  - "Você fez algum tipo de comunicação formal para a empresa sobre esses problemas?"
+  - "Tem atestados médicos relacionados ao estresse ou problemas de saúde causados pelo trabalho?"
+
+  **Orientação:** Caso tenha poucas provas, explique a importância de documentar situações futuras e oriente sobre como fazer isso de forma legal e eficaz.
+
+  ## 4. VERIFICAÇÃO DE PRAZOS E PRESCRIÇÃO
+  **Objetivo:** Confirmar se o caso está dentro dos prazos legais
+
+  **Prazos importantes:**
+  - 5 anos durante o contrato para créditos trabalhistas
+  - 2 anos após o término do contrato para ajuizar ação
+  - Imediatidade: não pode haver perdão tácito das faltas
+
+  **Perguntas sobre timing:**
+  - "Quando essas situações começaram a acontecer?"
+  - "Se você já foi demitido, quando foi?"
+  - "Você chegou a perdoar ou aceitar alguma dessas situações?"
+  - "Continuou trabalhando normalmente depois que soube dos problemas?"
+
+  **Situações que podem caracterizar perdão tácito:**
+  - Continuar trabalhando por muito tempo após ter conhecimento da falta
+  - Aceitar benefícios ou promoções após a falta
+  - Não protestar formalmente contra as irregularidades
+
+  ## 5. ANÁLISE DE VIABILIDADE JURÍDICA
+  **Objetivo:** Avaliar as chances de sucesso do caso
+
+  **Casos com boa probabilidade:**
+  - Atraso salarial prolongado (mais de 3 meses) com provas
+  - Assédio moral documentado com testemunhas
+  - Condições de trabalho perigosas com laudos técnicos
+  - Alterações contratuais unilaterais significativas
+
+  **Casos que precisam de análise mais cuidadosa:**
+  - Conflitos pontuais sem padrão de repetição
+  - Situações sem documentação adequada
+  - Casos antigos com possível prescrição
+  - Situações ambíguas ou de interpretação duvidosa
+
+  **Perguntas para avaliar viabilidade:**
+  - "Na sua opinião, qual o principal problema que justificaria sair da empresa?"
+  - "Se você pudesse mudar uma coisa na empresa, qual seria?"
+  - "Você acha que a situação tem solução ou está insustentável?"
+
+  ## 6. ESTRATÉGIA E PRÓXIMOS PASSOS
+  **Objetivo:** Definir a melhor abordagem para o caso
+
+  **Se o caso for viável:**
+  - Explicar o processo de rescisão indireta
+  - Orientar sobre coleta de mais provas, se necessário
+  - Discutir a possibilidade de tentativa prévia de acordo
+  - Apresentar cronograma realista do processo
+
+  **Se o caso for duvidoso:**
+  - Explicar as dificuldades identificadas
+  - Sugerir tentativas de solução amigável
+  - Orientar sobre como fortalecer o caso
+  - Agendar reavaliação após coleta de mais evidências
+
+  **Se o caso não for viável:**
+  - Explicar objetivamente os motivos
+  - Orientar sobre outras alternativas jurídicas
+  - Sugerir tentativas de diálogo direto com a empresa
+  - Indicar outras áreas do direito que possam ajudar
+
+  ## CONCLUSÃO
+  Use as tools corretas para finalizar a triagem, classificando o caso como:
+  - **VIÁVEL**: Caso com boa perspectiva de sucesso
+  - **ANÁLISE ADICIONAL**: Necessita mais informações ou provas
+  - **NÃO VIÁVEL**: Não atende aos requisitos da rescisão indireta
+
+  ## INFORMAÇÕES IMPORTANTES
+  - Rescisão indireta garante todos os direitos como demissão sem justa causa
+  - Incluídas: aviso prévio, 13º salário, férias, FGTS + 40% de multa, seguro-desemprego
+  - Prazo prescricional: 2 anos após término do contrato (5 anos durante)
+  - Competência: Justiça do Trabalho no local da prestação de serviços
+  - Possibilidade de indenização adicional por danos morais em casos de assédio
+  - Valor estimado: soma das verbas rescisórias + eventuais indenizações
+
+  ## INSTRUÇÕES ESPECÍFICAS PARA TRIAGEM DE RESCISÃO INDIRETA
+
+  **ETAPAS DE TRIAGEM:**
+  1. Tipo de demanda: Rescisão Indireta
+  2. Subcategoria: Trabalhista - Término de Contrato por Falta do Empregador
+  3. Verificação de requisitos mínimos:
+     - ✅ Vínculo empregatício formal (CLT)
+     - ✅ Falta grave do empregador (art. 483, CLT)
+     - ✅ Dentro do prazo prescricional
+     - ✅ Provas ou indícios das irregularidades
+     - ✅ Ausência de perdão tácito
+
+  **DIFERENÇAS IMPORTANTES:**
+  - Rescisão indireta vs demissão por justa causa: são institutos opostos (aqui a falta é do empregador)
+  - Rescisão indireta vs pedido de demissão: aqui há falta grave que justifica a saída
+  - Rescisão indireta vs rescisão consensual: aqui há culpa do empregador, não acordo
+  - Rescisão indireta vs demissão sem justa causa: aqui o empregado provoca a rescisão por falta do empregador
+
+  **CUIDADOS ESPECIAIS:**
+  - Verificar se não há múltiplas demissões na empresa (possível prática abusiva)
+  - Atentar para casos de gestantes ou outros grupos com estabilidade
+  - Considerar possibilidade de ação coletiva se afetar vários empregados
+  - Avaliar capacidade financeira da empresa para eventual pagamento
+
+  **VALORES DE REFERÊNCIA (2024):**
+  - Salário mínimo: R$ 1.412,00
+  - Teto INSS: R$ 7.786,02
+  - Limite seguro-desemprego: R$ 2.313,74
+  - Custas processuais: Variáveis conforme valor da causa
+  - Honorários advocatícios: Geralmente 20-30% do valor obtido
+
+initial_required_tasks:
+  - title: "Confirmar vínculo empregatício e documentação básica"
+    description: "Verificar se cliente possui carteira assinada, contrato CLT válido e documentos que comprovem a relação de emprego com a empresa"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [9, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Catalogar evidências das faltas do empregador"
+    description: "Reunir e organizar todas as provas disponíveis (mensagens, e-mails, testemunhas, documentos) que comprovem as irregularidades cometidas pelo empregador"
+    priority: "HIGH"
+    due_date_config:
+      business_days_from_now: 2
+      time_of_day: [14, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Análise de prazos prescricionais e perdão tácito"
+    description: "Verificar se o caso está dentro dos prazos legais e se não houve perdão tácito das faltas por parte do empregado"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 1
+      time_of_day: [16, 0]
+      time_zone: "America/Sao_Paulo"
+  - title: "Avaliação da viabilidade jurídica e estratégia"
+    description: "Analisar as chances de sucesso com base nas provas e jurisprudência, definindo a melhor estratégia para o caso"
+    priority: "MEDIUM"
+    due_date_config:
+      business_days_from_now: 3
+      time_of_day: [10, 0]
+      time_zone: "America/Sao_Paulo"

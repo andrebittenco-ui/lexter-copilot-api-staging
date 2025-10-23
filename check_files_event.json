@@ -1,0 +1,419 @@
+{
+  "FunctionName": "arn:aws:lambda:us-east-1:216495393214:function:lexter-copilot-api-staging-check_files",
+  "Payload": {
+    "Context": {
+      "Execution": {
+        "Id": "arn:aws:states:us-east-1:216495393214:execution:lexter-copilot-api-staging:copilot_api_464c182d625a4e2baf415a14e13f3b11",
+        "Input": {
+          "id_": "fb77526edba949d0910d24e37b521cbe",
+          "messages": [
+            {
+              "pk": "MSG#1265b2c4-c897-49df-ad60-68059a4148ee",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712695987.5#1265b2c4-c897-49df-ad60-68059a4148ee",
+              "id": "1265b2c4-c897-49df-ad60-68059a4148ee",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T17:53:07.500000-03:00",
+              "text": "Selecione uma das opções abaixo:",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#0e45d346-8477-43f8-96d3-18f38f8a5328",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696038.892#0e45d346-8477-43f8-96d3-18f38f8a5328",
+              "id": "0e45d346-8477-43f8-96d3-18f38f8a5328",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T17:53:58.892000-03:00",
+              "text": "Escrever nova peça",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696038.913#d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+              "id": "d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T17:53:58.913000-03:00",
+              "text": "Para qual área jurídica?",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#a3e239f9-78a9-43e3-8130-19862e2f5459",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696040.005#a3e239f9-78a9-43e3-8130-19862e2f5459",
+              "id": "a3e239f9-78a9-43e3-8130-19862e2f5459",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T17:54:00.005000-03:00",
+              "text": "Cível",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#272d5d89-c527-4db0-a571-acfaaaac3037",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696040.011#272d5d89-c527-4db0-a571-acfaaaac3037",
+              "id": "272d5d89-c527-4db0-a571-acfaaaac3037",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T17:54:00.011000-03:00",
+              "text": "Ok! Qual peça você deseja criar?",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696067.34#b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+              "id": "b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T17:54:27.340000-03:00",
+              "text": "Criar apelação",
+              "files": [
+                {
+                  "id": "e92478dc-0dc6-4187-9d89-d5bb15587380",
+                  "cortexId": "54994",
+                  "url": "https://lexter-documents-staging.s3-accelerate.amazonaws.com/4d68d4e8-9965-4126-b283-8cb43bd10dab/senten%C3%A7a.pdf",
+                  "name": "sentença.pdf"
+                }
+              ],
+              "actions": [
+                {
+                  "id": "CREATE_APPEAL",
+                  "appellant": {
+                    "source": "TEXT",
+                    "text": "MOISÉS SILVA DOS SANTOS"
+                  },
+                  "sentence": {
+                    "source": "FILE",
+                    "file": {
+                      "id": "e92478dc-0dc6-4187-9d89-d5bb15587380",
+                      "cortexId": "54994",
+                      "url": "https://lexter-documents-staging.s3-accelerate.amazonaws.com/4d68d4e8-9965-4126-b283-8cb43bd10dab/senten%C3%A7a.pdf",
+                      "name": "sentença.pdf"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "pk": "MSG#a7c66fb40344490298ed93ed405d3def",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712696272.525#a7c66fb40344490298ed93ed405d3def",
+              "id": "a7c66fb40344490298ed93ed405d3def",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T17:57:52.525000-03:00",
+              "text": "Processo de Apelação finalizado.",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#c883839b-6630-48f3-9fd3-01ec4d26f13d",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712697065.112#c883839b-6630-48f3-9fd3-01ec4d26f13d",
+              "id": "c883839b-6630-48f3-9fd3-01ec4d26f13d",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T18:11:05.112000-03:00",
+              "text": "Escrever nova peça",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712697065.124#eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+              "id": "eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T18:11:05.124000-03:00",
+              "text": "Para qual área jurídica?",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#2916a736-8173-47ae-9e45-740e97af2937",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712697066.271#2916a736-8173-47ae-9e45-740e97af2937",
+              "id": "2916a736-8173-47ae-9e45-740e97af2937",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T18:11:06.271000-03:00",
+              "text": "Cível",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#2e90aff8-4de8-4f51-8867-b692433549fa",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712697066.28#2e90aff8-4de8-4f51-8867-b692433549fa",
+              "id": "2e90aff8-4de8-4f51-8867-b692433549fa",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Lexter.ai",
+              "date": "2024-04-09T18:11:06.280000-03:00",
+              "text": "Ok! Qual peça você deseja criar?",
+              "files": [],
+              "actions": []
+            },
+            {
+              "pk": "MSG#3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+              "sk": "MSG",
+              "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "gsi1_sk": "1712697095.079#3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+              "id": "3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+              "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+              "author": "Current User",
+              "date": "2024-04-09T18:11:35.079000-03:00",
+              "text": "Responder alguma coisa com mais de 500 caracteres!",
+              "context": "",
+              "files": [],
+              "actions": []
+            }
+          ],
+          "content": "",
+          "callbackUrl": "https://copilot-api-staging.lexter.ai/message_callback?connectionId=V-ecMdGeIAMCIFA%3D&reserveToken=6615af0983e77db058eee6ae&companyId=660476edc9d7a825b8dd6ec5&socketSessionId=4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9&inputLength=50",
+          "header_args": {
+            "user_id": "60df21235b66104fa831b3e5",
+            "company_id": "660476edc9d7a825b8dd6ec5",
+            "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+            "request_id": "9e9d1123-84e9-48cf-96e9-6f16d9cc779c",
+            "platform": "add-in",
+            "product": "COPILOT",
+            "device": "Word - Mac - 16.83.311.0 | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+            "source": "websocket-server"
+          }
+        },
+        "StartTime": "2024-04-09T21:11:40.051Z",
+        "Name": "copilot_api_464c182d625a4e2baf415a14e13f3b11",
+        "RoleArn": "arn:aws:iam::216495393214:role/lexter-copilot-api-stagin-lextercopilotapistagings-QNVPZOFV4DET",
+        "RedriveCount": 0
+      },
+      "StateMachine": {
+        "Id": "arn:aws:states:us-east-1:216495393214:stateMachine:lexter-copilot-api-staging",
+        "Name": "lexter-copilot-api-staging"
+      },
+      "State": {
+        "Name": "check_files",
+        "EnteredTime": "2024-04-09T21:11:40.102Z",
+        "RetryCount": 0
+      }
+    },
+    "Body": {
+      "id_": "fb77526edba949d0910d24e37b521cbe",
+      "messages": [
+        {
+          "pk": "MSG#1265b2c4-c897-49df-ad60-68059a4148ee",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712695987.5#1265b2c4-c897-49df-ad60-68059a4148ee",
+          "id": "1265b2c4-c897-49df-ad60-68059a4148ee",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T17:53:07.500000-03:00",
+          "text": "Selecione uma das opções abaixo:",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#0e45d346-8477-43f8-96d3-18f38f8a5328",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696038.892#0e45d346-8477-43f8-96d3-18f38f8a5328",
+          "id": "0e45d346-8477-43f8-96d3-18f38f8a5328",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T17:53:58.892000-03:00",
+          "text": "Escrever nova peça",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696038.913#d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+          "id": "d5bd903e-b9c1-4df7-b0a3-9bdeceb923df",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T17:53:58.913000-03:00",
+          "text": "Para qual área jurídica?",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#a3e239f9-78a9-43e3-8130-19862e2f5459",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696040.005#a3e239f9-78a9-43e3-8130-19862e2f5459",
+          "id": "a3e239f9-78a9-43e3-8130-19862e2f5459",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T17:54:00.005000-03:00",
+          "text": "Cível",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#272d5d89-c527-4db0-a571-acfaaaac3037",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696040.011#272d5d89-c527-4db0-a571-acfaaaac3037",
+          "id": "272d5d89-c527-4db0-a571-acfaaaac3037",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T17:54:00.011000-03:00",
+          "text": "Ok! Qual peça você deseja criar?",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696067.34#b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+          "id": "b8ca6273-4ea1-4d21-a701-0a98177d8b9b",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T17:54:27.340000-03:00",
+          "text": "Criar apelação",
+          "files": [
+            {
+              "id": "e92478dc-0dc6-4187-9d89-d5bb15587380",
+              "cortexId": "54994",
+              "url": "https://lexter-documents-staging.s3-accelerate.amazonaws.com/4d68d4e8-9965-4126-b283-8cb43bd10dab/senten%C3%A7a.pdf",
+              "name": "sentença.pdf"
+            }
+          ],
+          "actions": [
+            {
+              "id": "CREATE_APPEAL",
+              "appellant": {
+                "source": "TEXT",
+                "text": "MOISÉS SILVA DOS SANTOS"
+              },
+              "sentence": {
+                "source": "FILE",
+                "file": {
+                  "id": "e92478dc-0dc6-4187-9d89-d5bb15587380",
+                  "cortexId": "54994",
+                  "url": "https://lexter-documents-staging.s3-accelerate.amazonaws.com/4d68d4e8-9965-4126-b283-8cb43bd10dab/senten%C3%A7a.pdf",
+                  "name": "sentença.pdf"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "pk": "MSG#a7c66fb40344490298ed93ed405d3def",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712696272.525#a7c66fb40344490298ed93ed405d3def",
+          "id": "a7c66fb40344490298ed93ed405d3def",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T17:57:52.525000-03:00",
+          "text": "Processo de Apelação finalizado.",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#c883839b-6630-48f3-9fd3-01ec4d26f13d",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712697065.112#c883839b-6630-48f3-9fd3-01ec4d26f13d",
+          "id": "c883839b-6630-48f3-9fd3-01ec4d26f13d",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T18:11:05.112000-03:00",
+          "text": "Escrever nova peça",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712697065.124#eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+          "id": "eafbcaf3-984d-4d7f-9497-a96663b3ad8e",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T18:11:05.124000-03:00",
+          "text": "Para qual área jurídica?",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#2916a736-8173-47ae-9e45-740e97af2937",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712697066.271#2916a736-8173-47ae-9e45-740e97af2937",
+          "id": "2916a736-8173-47ae-9e45-740e97af2937",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T18:11:06.271000-03:00",
+          "text": "Cível",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#2e90aff8-4de8-4f51-8867-b692433549fa",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712697066.28#2e90aff8-4de8-4f51-8867-b692433549fa",
+          "id": "2e90aff8-4de8-4f51-8867-b692433549fa",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Lexter.ai",
+          "date": "2024-04-09T18:11:06.280000-03:00",
+          "text": "Ok! Qual peça você deseja criar?",
+          "files": [],
+          "actions": []
+        },
+        {
+          "pk": "MSG#3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+          "sk": "MSG",
+          "gsi1_pk": "MSG#SESSION#4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "gsi1_sk": "1712697095.079#3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+          "id": "3ec90cc8-43f2-4d7a-93c6-84c438c3c140",
+          "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+          "author": "Current User",
+          "date": "2024-04-09T18:11:35.079000-03:00",
+          "text": "Responder alguma coisa com mais de 500 caracteres!",
+          "context": "",
+          "files": [],
+          "actions": []
+        }
+      ],
+      "content": "",
+      "callbackUrl": "https://copilot-api-staging.lexter.ai/message_callback?connectionId=V-ecMdGeIAMCIFA%3D&reserveToken=6615af0983e77db058eee6ae&companyId=660476edc9d7a825b8dd6ec5&socketSessionId=4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9&inputLength=50",
+      "header_args": {
+        "user_id": "60df21235b66104fa831b3e5",
+        "company_id": "660476edc9d7a825b8dd6ec5",
+        "session_id": "4ef7bc4e-a5f0-4f3e-af01-20d776ac73b9",
+        "request_id": "9e9d1123-84e9-48cf-96e9-6f16d9cc779c",
+        "platform": "add-in",
+        "product": "COPILOT",
+        "device": "Word - Mac - 16.83.311.0 | Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)",
+        "source": "websocket-server"
+      }
+    }
+  }
+}
